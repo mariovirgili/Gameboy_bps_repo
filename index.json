@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-17T07:15:11+00:00",
+  "generated_at": "2026-12-17T07:34:19+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 29,
+  "count": 31,
   "entries": [
     {
       "id": "5c027a3922f64c3d",
@@ -122,6 +122,114 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:888205798:2026-12-16T02:13:20Z:2064714",
         "release_notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0.1\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and …"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "fa64a8b702f7f9ad",
+      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "2EA8D9D4",
+      "target_crc32": "A296857E",
+      "source_rom": {
+        "crc32": "2EA8D9D4",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "A296857E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 51514,
+      "sha256": "fa64a8b702f7f9adc3072d5c744dc0870d93ef4d6dae0d2f2ab9ce92eb3e245e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "B0F2FE63",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoemonDynamitesGBC_0.9",
+        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+        "published_at": "2026-12-17T07:33:43Z",
+        "prerelease": false,
+        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:894609251:2026-12-17T07:33:32Z:51514",
+        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps` | mixed case | E93613B8 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A296857E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Seikuushi Dynamites …"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "cf885cac2e00bb4d",
+      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "2EA8D9D4",
+      "target_crc32": "E93613B8",
+      "source_rom": {
+        "crc32": "2EA8D9D4",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "E93613B8",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+      "size": 51453,
+      "sha256": "cf885cac2e00bb4d84e54c9cd3a3c8c484458c330d31aa3f73434d770a6d4966",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "178D4548",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoemonDynamitesGBC_0.9",
+        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+        "published_at": "2026-12-17T07:33:43Z",
+        "prerelease": false,
+        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:894609198:2026-12-17T07:33:31Z:51453",
+        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps` | mixed case | E93613B8 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A296857E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Seikuushi Dynamites …"
       },
       "first_seen": "2026-12-17"
     },

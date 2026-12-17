@@ -5,15 +5,16 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 5 |
-| Game Boy Color | 385 | 15 |
+| Game Boy Color | 385 | 16 |
 
 Last change to the patch catalog: 2026-12-17.
 
-## Titles with translation patches (20)
+## Titles with translation patches (21)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
+| ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1) |
@@ -618,7 +619,7 @@ Last change to the patch catalog: 2026-12-17.
 |  | Game Boy Wars 3 | `30C26262` | — |
 |  | Game Conveni 21 | `994314B3` | — |
 |  | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | `73311CFA` | — |
-|  | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | `2EA8D9D4` | — |
+| ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
 |  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
 |  | GB Harobots | `1C0368FA` | — |
