@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-17T07:34:19+00:00",
+  "generated_at": "2026-12-17T10:57:41+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 31,
+  "count": 33,
   "entries": [
     {
       "id": "5c027a3922f64c3d",
@@ -1212,6 +1212,114 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:884985342:2026-12-15T12:20:42Z:7031",
         "release_notes": "English translation patch for **Super Chinese Fighter GB** (Game Boy, Culture Brain 1996), a one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- All 60 move names (12 characters x 5 moves) on the move-select screen, with command kanji replaced by letters (N = near, J = jump, + = hold, R = rapid press)\n- All 12 endings with speaker tags, the 9-screen staff roll and the roulette line\n- Title logo redrawn as SUPER CHINESE FIGHTER GB; mode menu, Continue?, game over, roulette icon, copyright line and Super Game Boy border logos in English\n- Secret: hold Down + A and press Start on the title screen to equip all 5 moves\n\nApply `super-chinese-fighter-gb-en-1.0.bps` to `Super Chinese Fighter GB (Japan) (SGB Enhanced).gb` (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239). Result: CRC32 2B949068, SHA-1 0b29e2e86ca71dcf735d5c010b5006c51686edda.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-fighter-gb/README.md"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "e1f86848cd94245b",
+      "game": "The Black Onyx",
+      "variant": "The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "582FE338",
+      "target_crc32": "C0AEF75E",
+      "source_rom": {
+        "crc32": "582FE338",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Black Onyx, The (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "C0AEF75E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 34071,
+      "sha256": "e1f86848cd94245be08699b5c1626fea6fffb9af93fbdc046d66d1d3ef9ac0ac",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "29CEA564",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BlackOnyxGBC_0.9",
+        "release_name": "[GBC Release] The Black Onyx (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9",
+        "published_at": "2026-12-17T10:56:51Z",
+        "prerelease": false,
+        "asset_name": "The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:895392911:2026-12-17T10:56:20Z:34071",
+        "release_notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.bps` | mixed case | 0101F1D7 |\n| `The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C0AEF75E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "382fa3acb96be32e",
+      "game": "The Black Onyx",
+      "variant": "The.Black.Onyx.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "582FE338",
+      "target_crc32": "0101F1D7",
+      "source_rom": {
+        "crc32": "582FE338",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Black Onyx, The (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "0101F1D7",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "The.Black.Onyx.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.bps",
+      "size": 33888,
+      "sha256": "382fa3acb96be32e89a4ce935579096248563c25edf89e3920bac403bbc87942",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "D5BBD59F",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BlackOnyxGBC_0.9",
+        "release_name": "[GBC Release] The Black Onyx (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9",
+        "published_at": "2026-12-17T10:56:51Z",
+        "prerelease": false,
+        "asset_name": "The.Black.Onyx.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:895392838:2026-12-17T10:56:20Z:33888",
+        "release_notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.bps` | mixed case | 0101F1D7 |\n| `The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C0AEF75E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
       },
       "first_seen": "2026-12-17"
     },

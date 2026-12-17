@@ -5,14 +5,15 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 5 |
-| Game Boy Color | 385 | 16 |
+| Game Boy Color | 385 | 17 |
 
 Last change to the patch catalog: 2026-12-17.
 
-## Titles with translation patches (21)
+## Titles with translation patches (22)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
+| ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
@@ -548,7 +549,7 @@ Last change to the patch catalog: 2026-12-17.
 |  | Beyblade - Fighting Tournament | `1EC9DB95` | — |
 |  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
 |  | Billiard Club | `210C4137` | — |
-|  | Black Onyx, The | `582FE338` | — |
+| ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 |  | Boku no Camp-jou | `C87120B5` | — |
 |  | Bomberman Max - Ain Version | `545E0DA2` | — |
 |  | Bouken! Dondoko Shima | `5FE759C7` | — |
