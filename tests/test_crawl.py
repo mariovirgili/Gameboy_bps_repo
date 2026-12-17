@@ -240,6 +240,8 @@ check("Broken entry" not in tl, "title list entries without a valid CRC32 are sk
 check(dk["platform"] == "gb" and E["grand-battle-v1.3"]["platform"] == "gbc", "system from the title list when the names do not say it")
 check(c.parse_release_name("[GBC Release] Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Game Boy Color) - English v0.9")[:2]
       == ("Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen", "gbc"), "[GBC Release] title and system")
+check(c.parse_release_name("Hiryuu no Ken Retsuden GB English v1.0")[0] == "Hiryuu no Ken Retsuden GB"
+      and c.parse_release_name("Qui Qui - English patch v1.0")[0] == "Qui Qui", "trailing 'English' / 'English patch' dropped from titles")
 check(c.platform_from_text("Game Boy Advance") == "gba" and c.platform_from_text("dt-lords-of-genomes GB") == "gb", "GBA is not Game Boy")
 check(c.title_key("Hanafuda (Japan) (Rev 1) [S].gbc") == "hanafuda", "ROM names compared without bracketed parts")
 check("no-intro" not in tl.lower() and "libretro" not in tl.lower(), "titles page does not name where the list comes from")

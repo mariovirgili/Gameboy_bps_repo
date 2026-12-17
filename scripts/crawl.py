@@ -491,6 +491,8 @@ def parse_release_name(name: str | None) -> tuple[str | None, str | None, bool]:
         title = title[:pm.start()].strip()
     plat = plat or platform_from_text(s)
     title = VERSION_RE.sub("", title).strip(" -–—:")
+    # 'Game English v1.0', 'Game - English patch v1.0': the trailing words are not part of the title.
+    title = re.sub(r"(?:\s+(?:english|translation|translated|patch|ai))+$", "", title, flags=re.I).strip(" -–—:")
     if not title or GENERIC_TITLE.match(title):
         title = None
     return title, plat, superseded
