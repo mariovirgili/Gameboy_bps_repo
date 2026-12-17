@@ -11,24 +11,24 @@
  ],
  "patches": [
   {
-   "id": "9ff5c8f812fd50bb",
+   "id": "7df5cc14f7b8fe84",
    "game": "Jibaku-kun: Zero no Ki no Kajitsu",
-   "variant": "jibakukun-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "jibakukun-en-1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "73250DD4",
-   "target_crc32": "123CE734",
+   "target_crc32": "8080CD1B",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
-   "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
-   "size": 233394,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
+   "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
+   "size": 233389,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
-   "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
+   "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
   },
   {
    "id": "f489ae8b6cf3ee7f",
@@ -49,6 +49,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
    "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+  },
+  {
+   "id": "9ff5c8f812fd50bb",
+   "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+   "variant": "jibakukun-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73250DD4",
+   "target_crc32": "123CE734",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
+   "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
+   "size": 233394,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
+   "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
   }
  ],
  "produced_by": []

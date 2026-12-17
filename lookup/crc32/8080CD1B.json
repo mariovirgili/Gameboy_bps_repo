@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8080CD1B"
+ },
+ "crc32": "8080CD1B",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7df5cc14f7b8fe84",
+   "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+   "variant": "jibakukun-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73250DD4",
+   "target_crc32": "8080CD1B",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
+   "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
+   "size": 233389,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
+   "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
+  }
+ ]
+}

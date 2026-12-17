@@ -143,6 +143,57 @@
     }
    ]
   },
+  "11BE4B45": {
+   "crc32": "11BE4B45",
+   "size": 131072,
+   "names": [
+    "Dungeon Land",
+    "Dungeon Land (Japan).gb"
+   ],
+   "patches": [
+    {
+     "id": "782c75b0dc3a6c0e",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "3810AC35",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.bps",
+     "sha256": "782c75b0dc3a6c0e37ea4f247762f3bc331339de98be3c62707f5437ac92beba",
+     "size": 139458,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+    },
+    {
+     "id": "5a2ec0be2eb8075d",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "43DF0F13",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5a2ec0be2eb8075d47b2cc7001fd134c6e534a2ce3ebc1716fbeee75c0f16baa",
+     "size": 139466,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+    }
+   ],
+   "produced_by": []
+  },
   "123CE734": {
    "crc32": "123CE734",
    "size": 2097152,
@@ -156,7 +207,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73250DD4",
@@ -440,6 +491,34 @@
     }
    ]
   },
+  "3810AC35": {
+   "crc32": "3810AC35",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "782c75b0dc3a6c0e",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "3810AC35",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.bps",
+     "sha256": "782c75b0dc3a6c0e37ea4f247762f3bc331339de98be3c62707f5437ac92beba",
+     "size": 139458,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+    }
+   ]
+  },
   "41624952": {
    "crc32": "41624952",
    "size": 1048576,
@@ -520,6 +599,34 @@
     }
    ],
    "produced_by": []
+  },
+  "43DF0F13": {
+   "crc32": "43DF0F13",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a2ec0be2eb8075d",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "43DF0F13",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5a2ec0be2eb8075d47b2cc7001fd134c6e534a2ce3ebc1716fbeee75c0f16baa",
+     "size": 139466,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+    }
+   ]
   },
   "449CF2E4": {
    "crc32": "449CF2E4",
@@ -1094,24 +1201,24 @@
    ],
    "patches": [
     {
-     "id": "9ff5c8f812fd50bb",
+     "id": "7df5cc14f7b8fe84",
      "game": "Jibaku-kun: Zero no Ki no Kajitsu",
-     "variant": "jibakukun-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "jibakukun-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73250DD4",
-     "target_crc32": "123CE734",
+     "target_crc32": "8080CD1B",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
-     "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
-     "size": 233394,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
+     "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
+     "size": 233389,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
-     "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
+     "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
     },
     {
      "id": "f489ae8b6cf3ee7f",
@@ -1132,6 +1239,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
      "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    },
+    {
+     "id": "9ff5c8f812fd50bb",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+     "variant": "jibakukun-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "123CE734",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
+     "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
+     "size": 233394,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
+     "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
     }
    ],
    "produced_by": []
@@ -1243,6 +1370,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
      "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    }
+   ]
+  },
+  "8080CD1B": {
+   "crc32": "8080CD1B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7df5cc14f7b8fe84",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+     "variant": "jibakukun-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "8080CD1B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
+     "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
+     "size": 233389,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
+     "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
     }
    ]
   },
