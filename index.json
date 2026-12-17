@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-17T13:33:52+00:00",
+  "generated_at": "2026-12-17T15:39:56+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 35,
+  "count": 37,
   "entries": [
     {
       "id": "d8c8c36b99001ba0",
@@ -118,6 +118,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:895977820:2026-12-17T13:31:06Z:530880",
         "release_notes": "**Daikaijuu Monogatari - The Miracle of the Zone** is Hudson's 1998 Game Boy card battle RPG based on the MOZ card game, released only in Japan. On your birthday your parents give you a deck of Zone cards, and you set out to become the Zone Champion: duel the regulars at your dad's bar, enter local tournaments, travel the world to the Majors (Paris, London, Cairo, Sydney, New York and more) and earn an invitation to the King's Cup in Hawaii. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb* (No-Intro, 512 KB, CRC32 26D2D5C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 1 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.GB.EN.v0.9.bps` | mixed case | DCA01036 |\n| `Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 061928FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Miracle.of.the.Zone.GB.EN.v0.9.bps\" \"Daikaijuu …"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "5c55f6a22e2fd54e",
+      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+      "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "692D6794",
+      "target_crc32": "BBFC1DBE",
+      "source_rom": {
+        "crc32": "692D6794",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc"
+      },
+      "target_rom": {
+        "crc32": "BBFC1DBE",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 1056283,
+      "sha256": "5c55f6a22e2fd54e950bd00add5c2cf52e8a7055869016774892beb1134516d3",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "6ED11FE4",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MiracleZone2GBC_0.9",
+        "release_name": "[GBC Release] Daikaijuu Monogatari - The Miracle of the Zone II (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+        "published_at": "2026-12-17T15:38:39Z",
+        "prerelease": false,
+        "asset_name": "Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:896501060:2026-12-17T15:37:38Z:1056283",
+        "release_notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
+      },
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "dc4ec3e24fa13b36",
+      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+      "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "692D6794",
+      "target_crc32": "03EC822A",
+      "source_rom": {
+        "crc32": "692D6794",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc"
+      },
+      "target_rom": {
+        "crc32": "03EC822A",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
+      "size": 1056705,
+      "sha256": "dc4ec3e24fa13b3680f1562983e427337dcdebaf5d7b3bf3d93e8d89e3fe340f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "92399260",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MiracleZone2GBC_0.9",
+        "release_name": "[GBC Release] Daikaijuu Monogatari - The Miracle of the Zone II (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+        "published_at": "2026-12-17T15:38:39Z",
+        "prerelease": false,
+        "asset_name": "Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:896500823:2026-12-17T15:37:36Z:1056705",
+        "release_notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
       },
       "first_seen": "2026-12-17"
     },
