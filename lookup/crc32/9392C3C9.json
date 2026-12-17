@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9392C3C9"
+ },
+ "crc32": "9392C3C9",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "76576cc2113cc1bb",
+   "game": "Special Forces Plan A (Final Fantasy VIII)",
+   "variant": "tezhong-budui-en-balanced-edition-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C13653C5",
+   "target_crc32": "9392C3C9",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.1/tezhong-budui-en-balanced-edition-1.1.bps",
+   "sha256": "76576cc2113cc1bb2b9c9ecd2bb8c13b536d8af5d6b1cdae0df34fbe252d9e29",
+   "size": 268842,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1",
+   "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English v1.1\n\n**Choose your edition.** Standard keeps the original difficulty of Waixing’s unlicensed Chinese adaptation of Final Fantasy VIII (特种部队A计划). Balanced gives Squall and Quistis a better start, keeps the cast leveled through party changes and reworks several punishing battles. Both include the full English translation and the same story.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Start with your own clean Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply **one** BPS file to that original with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Do not stack the two patches. Save the result as a new 2 MiB `.gbc` file.\n3. Check the result. **Standard** has CRC32 `5061E641`. **Balanced Edition** has CRC32 `9392C3C9`. Standard is byte-for-byte identical to v1.0. If you already play Standard, there is nothing to update.\n4. **Start a new game for Balanced.** Give it a separate filename and back up your battery saves. Older saves retain their existing inventory, levels and EXP …"
+  }
+ ]
+}

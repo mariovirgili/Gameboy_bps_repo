@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "48C2CD38"
+ },
+ "crc32": "48C2CD38",
+ "size": 131072,
+ "names": [
+  "Kinnikuman - The Dream Match",
+  "Kinnikuman - The Dream Match (Japan).gb"
+ ],
+ "patches": [
+  {
+   "id": "8ce4a19415bba774",
+   "game": "Kinnikuman: The Dream Match",
+   "variant": "kinnikuman-dream-match-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "48C2CD38",
+   "target_crc32": "0AA1E7F4",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0/kinnikuman-dream-match-en-1.0.bps",
+   "sha256": "8ce4a19415bba7742f7d80d72c925348dd9aefa54f3ab2b72e5f9b5fb9f1c436",
+   "size": 7046,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
+   "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+  }
+ ],
+ "produced_by": []
+}

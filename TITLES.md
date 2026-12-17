@@ -1,0 +1,911 @@
+# Game Boy & Game Boy Color games
+
+Every Japanese Game Boy and Game Boy Color title (and edition with content missing from the overseas releases) tracked by [gameboy-claims](https://github.com/PokemonGoDB/gameboy-claims), and the translation patches available for it in this repository. ✅ = at least one patch is made for one of the title's ROMs (matched by CRC32); ⚠️ = a patch exists for this title but for another dump of it (different CRC32), named in the notes. The page is regenerated automatically every time new patches are collected; the patches can be applied on the fly in the [WonderSwan & Game Boy AI/MTL Tester](https://mariovirgili.github.io/wonderswan-web/).
+
+| System | Titles | With a translation patch |
+| --- | ---: | ---: |
+| Game Boy | 483 | 5 |
+| Game Boy Color | 385 | 13 |
+
+Last change to the patch catalog: 2026-12-17.
+
+## Titles with translation patches (18)
+
+| | Title | System | Patches (newest version of each author) |
+| :---: | --- | --- | --- |
+| ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
+| ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
+| ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
+| ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1) |
+| ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
+| ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+| ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
+| ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
+| ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
+| ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
+| ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
+| ✅ | Sanrio Timenet - Kako Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
+| ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
+| ✅ | Tezhong budui A jihua - Final Fantasy VIII | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
+| ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1) |
+| ✅ | Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1) |
+| ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) |
+| ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+
+## Game Boy (483 titles)
+
+| | Title | CRC32 | Translation patches |
+| :---: | --- | --- | --- |
+|  | 3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!! | `B61CD120` | — |
+|  | 3-pun Yosou - Umaban Club | `CAFE0D2B` | — |
+|  | Aa Harimanada | `5BFFCC28` | — |
+|  | After Burst | `C0049D77` | — |
+|  | Akazukin Chacha | `898609B4` | — |
+|  | America Oudan Ultra Quiz | `3BE275CD` | — |
+|  | America Oudan Ultra Quiz Part 2 | `1B3231C8` `739C26FC` | — |
+|  | America Oudan Ultra Quiz Part 3 - Champion Taikai | `80CAC37C` | — |
+|  | America Oudan Ultra Quiz Part 4 | `A76043C8` | — |
+|  | Amida | `60128AA8` | — |
+|  | Animal Breeder | `C2EEC22F` | — |
+|  | Animal Breeder 2 | `8D573F37` | — |
+|  | Another Bible | `4A486435` | — |
+|  | Aoki Densetsu Shoot! | `08727760` | — |
+|  | Aretha | `1DB65649` | — |
+|  | Aretha II | `086E4FC5` | — |
+|  | Aretha III | `430D3D6B` | — |
+|  | Asmik-kun World 2 | `CAAE6B11` | — |
+|  | Astro Rabby | `61E48EEF` | — |
+|  | Ayakashi no Shiro | `DA90F5FC` | — |
+|  | Bakenou TV '94 | `D1C3F371` | — |
+|  | Bakenou V3 | `4E2FFFE5` | — |
+|  | Bakuchou Retrieve Master | `8A546DEC` | — |
+|  | Bakuchou Retsuden Shou - Hyper Fishing | `AB3477C4` | — |
+|  | Banishing Racer | `3D13EC6A` | — |
+|  | Bass Fishing Tatsujin Techou | `7625E5A5` | — |
+|  | Battle Crusher | `EA4EB1A1` | — |
+|  | Battle Dodge Ball | `A99242C0` | — |
+|  | Battle of Kingdom | `35914DEB` | — |
+|  | Battle Pingpong | `7C787BC4` | — |
+|  | Battle Space | `A828FD4F` | — |
+|  | BattleCity | `A37A814A` | — |
+|  | Bikkuri Nekketsu Shin Kiroku! - Dokodemo Kin Medal | `86D11D10` | — |
+|  | Bishoujo Senshi Sailor Moon | `C2763E73` | — |
+|  | Bishoujo Senshi Sailor Moon R | `EA759875` | — |
+|  | Block Kuzushi GB | `54B67501` | — |
+|  | Blodia | `51FF6E53` | — |
+|  | Bomberman GB 3 | `F658B7A7` | — |
+|  | Booby Boys | `EC83C0B6` | — |
+|  | Burning Paper | `88F8C991` | — |
+|  | Capcom Quiz - Hatena no Daibouken | `8042AFC5` | — |
+|  | Captain Tsubasa J - Zenkoku Seiha e no Chousen | `33A1E1CF` | — |
+|  | Captain Tsubasa VS | `A795E851` | — |
+|  | Card Game | `D05F4C90` | — |
+|  | Cave Noire | `44256A2F` | — |
+|  | Chachamaru Boukenki 3 - Abyss no Tou | `9DFD4BC0` | — |
+|  | Chachamaru Panic | `AA920298` | — |
+|  | Chalvo 55 - Super Puzzle Action | `74D50B47` | — |
+|  | Chibi Maruko-chan - Maruko Deluxe Theater | `886049F9` | — |
+|  | Chibi Maruko-chan - Okozukai Daisakusen! | `EAB175FF` | — |
+|  | Chibi Maruko-chan 2 - Deluxe Maruko World | `ABFF3314` | — |
+|  | Chibi Maruko-chan 3 - Mezase! Game Taishou no Maki | `44E933C8` | — |
+|  | Chibi Maruko-chan 4 - Kore ga Nihon Da yo! Ouji-sama | `E55138BE` | — |
+|  | Chiki Chiki Machine Mou Race | `7E40044A` | — |
+|  | Chiki Chiki Tengoku | `EB33F601` | — |
+|  | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | `B3E8028D` | — |
+|  | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | `E5520693` | — |
+|  | Chousoku Spinner | `B4FA9CF2` | — |
+|  | Collection Pocket | `34E62C8B` | — |
+|  | Crayon Shin-chan - Ora no Gokigen Collection | `DC723A9E` | — |
+|  | Crayon Shin-chan - Ora to Shiro wa Otomodachi Da yo | `2699942C` | — |
+|  | Crayon Shin-chan 2 - Ora to Wanpaku Gokko Dazo | `CA6E0BE0` | — |
+|  | Crayon Shin-chan 3 - Ora no Gokigen Athletic | `24A12807` | — |
+|  | Crayon Shin-chan 4 - Ora no Itazura Daihenshin | `37D4AA8C` | — |
+|  | Cult Jump | `943059BA` | — |
+|  | Cult Master - Ultraman ni Miserarete | `C3EB82EF` | — |
+|  | Dai-2-ji Super Robot Taisen G | `DF8B2B20` | — |
+|  | Daikaijuu Monogatari - The Miracle of the Zone | `26D2D5C2` | — |
+|  | Daiku no Gen-san - Robot Teikoku no Yabou | `70819E03` | — |
+|  | Daisenryaku | `C8F80D90` | — |
+|  | Dino Breeder | `3F0AAFEC` `5B289AB4` | — |
+|  | Dino Breeder 2 | `05A3AB7A` | — |
+|  | Dirty Racing | `43AF45B1` | — |
+|  | Dodge Boy | `F58DC358` | — |
+|  | Doraemon - Taiketsu HimitsuDougu!! | `A42524A3` | — |
+|  | Doraemon 2 - Animal Planet Densetsu | `843BD5BC` | — |
+|  | Doraemon Kart | `DD4E588F` | — |
+|  | Doraemon no Game Boy de Asobouyo Deluxe 10 | `B368E717` | — |
+|  | Doraemon no Study Boy 1 - Shou 1 Kokugo Kanji | `652B3CA4` | — |
+|  | Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan | `5333D083` | — |
+|  | Doraemon no Study Boy 3 - Ku Ku Master | `0356A509` | — |
+|  | Doraemon no Study Boy 4 - Shou ni Kokugo Kanji | `45E3E8F2` | — |
+|  | Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan | `6B39F607` | — |
+|  | Doraemon no Study Boy 6 - Gakushuu Kanji Master 1006 | `5A16C88D` | — |
+|  | Double Yakuman | `252C32B5` | — |
+|  | Double Yakuman II | `A3D77A55` | — |
+|  | Double Yakuman Jr. | `34AC7268` | — |
+|  | Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai | `82511A8F` | — |
+|  | Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! | `229E9113` | — |
+|  | Dragon Ball Z - Gokuu Gekitouden | `FF3C027D` | — |
+|  | Dragon Ball Z - Gokuu Hishouden | `38DA46D7` | — |
+|  | Dragon Slayer Gaiden - Nemuri no Oukan | `10DCBDC3` | — |
+|  | Dragon Slayer I | `308A2465` | — |
+|  | Druaga no Tou | `F924BDB1` | — |
+|  | Dungeon Land | `11BE4B45` | — |
+|  | DX Bakenou Z | `3EF2E823` `FADFD0F6` | — |
+|  | Family Jockey | `D6EF1450` | — |
+|  | Family Jockey 2 - Meiba no Kettou | `0325E729` | — |
+|  | Famista 2 | `241A6E4C` | — |
+|  | Famista 3 | `BDC4CCC3` | — |
+|  | Final Reverse | `E94A6942` | — |
+|  | Flappy Special | `3B6CDDA4` | — |
+|  | Fleet Commander VS. | `71BF3256` | — |
+|  | Frisky Tom | `0BEF84A1` | — |
+|  | From TV Animation Slam Dunk - Gakeppuchi no Kesshou League | `AE478A6F` | — |
+|  | From TV Animation Slam Dunk 2 - Zenkoku e no Tip Off | `CB35900A` | — |
+|  | From TV Animation Slam Dunk Limited Edition | `AD55DBF0` | — |
+|  | Fushigi no Dungeon - Fuurai no Shiren GB - Tsukikage Mura no Kaibutsu | `2962AFB4` | — |
+|  | G Arms - Operation Gundam | `39058153` | — |
+|  | Game Boy Controller Kensa Cartridge | `F5657FCE` | — |
+|  | Game Boy Wars | `F5D364DB` | — |
+|  | Game Boy Wars Turbo | `94563424` | — |
+|  | Game Boy Wars Turbo - Famitsu Version | `86D04BFB` | — |
+|  | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | `9694D69D` | — |
+|  | Game de Hakken!! Tamagotchi 2 | `19889C43` | — |
+|  | Gamera - Daikaijuu Kuuchuu Kessen | `62769EC1` | — |
+|  | Ganso!! Yancha Maru | `004443E6` | — |
+|  | GB Genjin Land - Viva! Chikkun Oukoku | `B08BB116` | — |
+|  | GB Pachi-Slot Hisshouhou! Jr. | `A2E210E9` | — |
+|  | GBKiss Mini Games | `92A03FC3` | — |
+|  | Gegege no Kitarou - Youkai Souzoushu Arawaru! | `28E507B0` | — |
+|  | Gekitou Power Modeller | `48C1EE22` | — |
+|  | Gem Gem | `A64A8710` | — |
+|  | Genjin Collection | `B2EEDD36` | — |
+|  | Genjin Cottsu | `95E8FCB1` | — |
+|  | Genki Bakuhatsu Gambaruger | `6226D280` | — |
+|  | Gerry Anderson's Thunderbirds | `149E9393` | — |
+|  | GI King! - Sanbiki no Yosouya | `150BC291` | — |
+|  | Ginga - Card & Puzzle Collection | `87D0637B` | — |
+|  | Go Go Ackman | `61D80946` | — |
+|  | Go! Go! Hitchhike | `845735DE` | — |
+|  | God Medicine - Fantasy Sekai no Tanjou | `A1B29AB8` | — |
+|  | God Medicine - Fukkokuban | `847E0772` | — |
+|  | Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho | `26772E04` `5D43A385` | — |
+|  | Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Kanji no Tatsujin | `180D54A7` `62B00F69` | — |
+|  | Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Keisan no Tatsujin | `04214F92` `71ACBB67` | — |
+|  | Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Nanmon no Sho | `3C907F2C` | — |
+|  | Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Zukei no Tatsujin | `479E2C18` | — |
+|  | Goukaku Boy Series - 99 Nendo Ban Eitango Center 1500 | `9C0D14C3` | — |
+|  | Goukaku Boy Series - Eijukugo Target 1000 | `CA20C594` | — |
+|  | Goukaku Boy Series - Eiken 2kyuu Level no Kaiwa Hyougen 333 | `46AF90DA` | — |
+|  | Goukaku Boy Series - Eitango Target 1900 | `F8406560` | — |
+|  | Goukaku Boy Series - Gakken - Kanyouku Kotowaza 210 | `44F5A443` | — |
+|  | Goukaku Boy Series - Gakken - Rekishi 512 | `10BD83BA` | — |
+|  | Goukaku Boy Series - Gakken - Yojijukugo 288 | `631A752E` `C8E01C7C` | — |
+|  | Goukaku Boy Series - Kirihara Shoten Hinshutsu Eibunpou Gohou Mondai 1000 | `41C17421` | — |
+|  | Goukaku Boy Series - Koukou Nyuushi Derujun - Chuugaku Eijukugo 350 | `E4271F4B` | — |
+|  | Goukaku Boy Series - Koukou Nyuushi Derujun - Chuugaku Eitango 1700 | `D3168ECA` | — |
+|  | Goukaku Boy Series - Koukou Nyuushi Derujun - Kanji Mondai no Seifuku | `84E30E6C` | — |
+|  | Goukaku Boy Series - Koukou Nyuushi Derujun - Rekishi Nendai Anki Point 240 | `7E262A4D` | — |
+|  | Goukaku Boy Series - Koukou Nyuushi Derujun - Rika Anki Point 250 | `70468755` | — |
+|  | Goukaku Boy Series - Nihonshi Target 201 | `CF133379` | — |
+|  | Goukaku Boy Series - Shikakui Atama o Maruku Suru - Kokugo Battle Hen | `7E6E16D5` `8BD567D1` | — |
+|  | Goukaku Boy Series - Shikakui Atama o Maruku Suru - Rika Battle Hen | `62AA54A4` `C34AE38F` | — |
+|  | Goukaku Boy Series - Shikakui Atama o Maruku Suru - Sansuu Battle Hen | `0DADB829` `DE74FD69` | — |
+|  | Goukaku Boy Series - Shikakui Atama o Maruku Suru - Shakai Battle Hen | `87F0CFAD` `8BA62B3D` | — |
+|  | Goukaku Boy Series - Shikakui Atama o Maruku Suru - Suuji de Asobou Sansuu Hen | `74821248` `F141B2DC` | — |
+|  | Goukaku Boy Series - Yamakawa Ichimonittou - Nihonshi B Yougo Mondaishuu | `A09C1790` | — |
+|  | Goukaku Boy Series - Yamakawa Ichimonittou - Sekaishi B Yougo Mondaishuu | `D185B939` | — |
+|  | Goukaku Boy Series - Z-Kai Kyuukyoku no Eigo Koubun 285 | `D792F747` | — |
+|  | Goukaku Boy Series - Z-Kai Kyuukyoku no Eijukugo 1017 | `12E738EA` | — |
+|  | Goukaku Boy Series - Z-Kai Kyuukyoku no Eitango 1500 | `3FAC5C42` | — |
+|  | Goukaku Boy Series - Z-Kai Reibun de Oboeru - Chuugaku Eitango 1132 | `DC010F04` | — |
+|  | Goukaku Boy Series - Z-Kai Reibun de Oboeru - Kyuukyoku no Kobun Tango | `99062C13` | — |
+|  | Grander Musashi RV | `E97F2E9A` | — |
+|  | Hayaoshi Quiz - Ouza Ketteisen | `60727BF9` | — |
+|  | Heisei Tensai Bakabon | `AC044E9A` | — |
+|  | Hello Kitty - Pocket Camera | `257AD445` | — |
+|  | Heracles no Eikou - Ugokidashita Kamigami | `4F8A61BF` | — |
+|  | Hero Shuugou!! Pinball Party | `740552ED` | — |
+|  | Hiden Inyou Kikouhou - Ca Da | `9234EEAB` | — |
+|  | Higashio Osamu Kanshuu Pro Yakyuu Stadium '91 | `420881AE` | — |
+|  | Higashio Osamu Kanshuu Pro Yakyuu Stadium '92 | `71559BA0` | — |
+|  | Hitori de Dekirumon! - Cooking Densetsu | `59DB5E75` | — |
+|  | Hon Shougi | `6C407EED` | — |
+|  | Hong Kong | `5AD83D68` | — |
+|  | Honmei Boy | `0D255D59` | — |
+|  | Honoo no Toukyuuji - Dodge Danpei | `BA595897` | — |
+|  | Hyper Black Bass '95 | `32A81A49` | — |
+|  | Ikari no Yousai 2 | `6D4FD9AA` | — |
+|  | Initial D Gaiden | `6CC56612` | — |
+|  | Ippatsu Gyakuten! DX Bakenou | `8F3E7F95` | — |
+|  | Ishida Yoshio Tsumego Paradise | `C97DAACA` | — |
+|  | Itsudemo! Nyan to Wonderful | `1C4D3665` | — |
+|  | J.League Big Wave Soccer | `CDD02F22` | — |
+|  | J.League Fighting Soccer - The King of Ace Strikers | `17608642` | — |
+|  | J.League Live 95 | `F0321342` | — |
+|  | J.League Winning Goal | `ADB46F9C` | — |
+|  | Jankenman | `37B3D081` | — |
+|  | Janshirou | `0530E1CC` | — |
+|  | Janshirou II - Sekai Saikyou no Janshi | `2812036B` | — |
+|  | Jantaku Boy | `04DAA03B` | — |
+|  | Jikuu Senki Mu | `435C4697` | — |
+|  | Jinsei Game | `09F53D55` | — |
+|  | Jinsei Game Densetsu | `590F4AFC` | — |
+|  | Jungle no Ouja Tar-chan | `96555E9A` | — |
+|  | Jungle Wars | `2AD46AC7` | — |
+|  | Kachiuma Yosou Keiba Kizoku | `A57E1AC1` | — |
+|  | Kachiuma Yosou Keiba Kizoku EX '94 | `D4319169` | — |
+|  | Kachiuma Yosou Keiba Kizoku EX '95 | `9C6A4918` | — |
+|  | Kaeru no Tame ni Kane wa Naru | `C18CD57A` | — |
+|  | Kaijuu Ou Gojira | `C529A96A` | — |
+|  | Kaisen Game - Navyblue 90 | `8CFEB2E2` | — |
+|  | Kamen Rider SD - Hashire! Mighty Riders | `71C804B3` | — |
+|  | Kandume Monsters | `82E03E10` | — |
+|  | Karakuri Kengou Den Musashi Lord | `01AEE24B` | — |
+|  | Karamuchou no Daijiken | `FA7EA8A0` | — |
+|  | Kaseki Sousei Reborn | `42E8BA89` `7C94197C` | — |
+|  | Kattobi Road | `EFBC23FC` | — |
+|  | Keitai Keiba Eight Special | `326273B7` | — |
+|  | Kenyuu Densetsu Yaiba | `CC19768E` | — |
+|  | Kidou Keisatsu Patlabor - Nerawareta Machi 1990 | `C7F7F0AC` | — |
+|  | Kikou Keisatsu Metal Jack | `F3CC5E62` | — |
+|  | Kingyo Chuuihou! - Wapiko no Wakuwaku Stamp Rally! | `E69A6F0A` | — |
+|  | Kingyo Chuuihou! 2 - Gyopi-chan o Sagase! | `F3CCADC3` | — |
+|  | Kinin Koumaroku Oni | `AAF6366C` `B7F48649` | — |
+| ✅ | **Kinnikuman - The Dream Match** | `48C2CD38` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
+|  | Kitchen Panic | `909937CB` | — |
+|  | Kiteretsu Daihyakka - Bouken Ooedo Juraki | `D53548B0` | — |
+|  | Kizuchi da Quiz da Gen-san da! | `74A52399` | — |
+|  | Klax | `B4955889` | — |
+|  | Koi wa Kakehiki | `F3E1E652` | — |
+|  | Konami GB Collection Vol.1 | `992CD78F` | — |
+|  | Konami GB Collection Vol.2 | `C3B318CD` | — |
+|  | Konami GB Collection Vol.3 | `1DE9CAF9` | — |
+|  | Konami GB Collection Vol.4 | `3A43EA33` | — |
+|  | Konchuu Hakase | `05753790` `F6B3E291` | — |
+|  | Koro Dice | `39608C31` | — |
+|  | Koukiatsu Boy | `53FF8041` | — |
+|  | Kuma no Puutarou - Takara Sagashi da Ooiri Game Battle! | `F01D0B87` | — |
+|  | Kuusou Kagaku Sekai Gulliver Boy - Kuusou Kagaku Puzzle Purittopon!! | `FB291E78` | — |
+|  | Legend - Ashita e no Tsubasa | `FC20EBF0` | — |
+|  | Little Master - Raikuban no Densetsu | `31CD9670` | — |
+|  | Little Master 2 - Raikou no Kishi | `187DE7F8` | — |
+|  | Lunar Lander | `030D2054` | — |
+|  | Mach Go Go Go | `016D230B` | — |
+|  | Maerchen Club | `CDFD660A` | — |
+|  | Magic Knight Rayearth | `94838A81` | — |
+|  | Magic Knight Rayearth 2nd. - The Missing Colors | `00202DFA` | — |
+|  | Magical Taruruuto-kun | `9C4F54F1` | — |
+|  | Magical Taruruuto-kun 2 - Raibaa Zone Panic!! | `0AAD5217` | — |
+|  | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | `2D439D0D` | — |
+|  | Makaimura Gaiden - The Demon Darkness | `CFA358DE` | — |
+|  | Marmalade Boy | `0F3FF7DA` | — |
+|  | Masakari Densetsu - Kintarou Action Hen | `7CB70D3D` | — |
+|  | Masakari Densetsu - Kintarou RPG Hen | `D8BAB8E0` | — |
+|  | Master Karateka | `4C0FB33E` | — |
+|  | Medarot - Kabuto Version | `12A3982D` `1BAB9900` | — |
+|  | Medarot - Kuwagata Version | `5E77E82E` `BC0588C4` | — |
+|  | Medarot - Parts Collection | `F4CAB596` | — |
+|  | Medarot - Parts Collection 2 | `89F94482` | — |
+|  | Megami Tensei Gaiden - Last Bible II | `F8E519D9` | — |
+|  | Meitantei Conan - Chika Yuuenchi Satsujin Jiken | `3945BC0D` | — |
+|  | Meitantei Conan - Giwaku no Gouka Ressha | `1DC5C31A` | — |
+|  | Midori no Makibaou | `1DD93D95` | — |
+|  | Mikeneko Holmes no Kishidou | `73B80B16` | — |
+|  | Minesweeper - Soukaitei | `5532B3D1` | — |
+|  | Mini 4 Boy | `0618E4B0` | — |
+|  | Mini 4 Boy II | `D6962241` | — |
+|  | Mini Yonku GB Let's & Go!! | `FC0C180B` | — |
+|  | Mini Yonku GB Let's & Go!! - All-Star Battle Max | `97EBD21D` | — |
+|  | Mini-Putt | `33CD7550` | — |
+|  | Miracle Adventure of Esparks - Ushinawareta Seiseki Perivron | `B3AD9B76` | — |
+|  | Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu | `85C984F2` | — |
+|  | Mogura de Pon! | `E1E3629F` | — |
+|  | Momoiro Zousan | `312C48A5` | — |
+|  | Momotarou Collection | `AD376905` | — |
+|  | Momotarou Collection 2 | `562C8F7F` | — |
+|  | Momotarou Dengeki | `F09B34AB` | — |
+|  | Momotarou Dengeki 2 | `3C1C5EB4` | — |
+|  | Momotarou Densetsu Gaiden | `BA5611EF` | — |
+|  | Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki | `218265B3` | — |
+|  | Money Idol Exchanger | `800226A9` | — |
+|  | Monster Maker | `725EE86C` | — |
+|  | Monster Maker - Barcode Saga | `56BA6A71` | — |
+|  | Monster Maker 2 - Uru no Hiken | `66E708FC` | — |
+|  | Monster Race | `C191BD66` | — |
+|  | Monster Race Okawari | `BD3039E5` | — |
+|  | Monster Truck | `ABF9B517` | — |
+|  | Mr. Go no Baken Tekichuu Jutsu | `EADAF1E7` | — |
+|  | Nada Asatarou & Kojima Takeo no Jissen Mahjong Kyoushitsu | `9D335162` | — |
+|  | Nada Asatarou no Powerful Mahjong - Tsugi no Itte 100 Dai | `B4DD8E6A` | — |
+|  | Nakajima Satoru - F-1 Hero GB - World Championship '91 | `E00EBC44` | — |
+|  | Namco Classic | `EC3257B3` | — |
+|  | Namco Gallery Vol.1 | `1902C6BD` | — |
+|  | Namco Gallery Vol.2 | `A69B9260` | — |
+|  | Namco Gallery Vol.3 | `7740341E` | — |
+|  | Nangoku Shounen Papuwa-kun - Ganmadan no Yabou | `798F324A` | — |
+|  | Nanonote | `3E30B63D` | — |
+|  | Navyblue 98 | `2CBE5381` | — |
+|  | Nectaris GB | `20BFD7EF` | — |
+|  | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | `7EAF671A` | — |
+|  | Nekketsu! Beach Volley Da yo Kunio-kun | `ABFB84DF` | — |
+|  | Nekojara Monogatari | `3D6D309B` | — |
+| ✅ | **Nettou Garou Densetsu 2 - Aratanaru Tatakai** | `AA98687F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
+|  | Nettou Real Bout Garou Densetsu Special | `F4031D4C` | — |
+| ✅ | **Nettou Samurai Spirits - Zankurou Musouken** | `995D0838` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
+|  | Nichibutsu Mahjong - Yoshimoto Gekijou | `D983FF48` | — |
+|  | Nihon Daihyou Team - Eikou no Eleven | `E497842E` | — |
+|  | Nihon Daihyou Team France de Ganbare! - J.League Supporter Soccer | `91E6BF74` | — |
+|  | Nikkan Berutomo Club | `AD3F851D` | — |
+|  | Ninku | `B50119EB` | — |
+|  | Ninku Dai-2-dan - Ninku Sensou Hen | `7F818772` | — |
+|  | Nintama Rantarou GB | `BD223184` | — |
+|  | Nintama Rantarou GB - Eawase Challenge Puzzle | `0E37E462` | — |
+|  | Nontan to Issho - Kurukuru Puzzle | `6CD63B0B` | — |
+|  | Noobow | `8BBCC8BB` | — |
+|  | Oni II - Oni Densetsu | `2F895DF5` | — |
+|  | Oni III - Kuro no Hakaishin | `6CD62FDB` | — |
+|  | Oni IV - Kijin no Ketsuzoku | `BEFF4F57` | — |
+|  | Oni V - Oni wo Tsugumono | `AF030940` | — |
+|  | Onigashima Pachinkoten | `F54EC8EB` | — |
+|  | Othello World | `64D13A6D` | — |
+|  | Otogibanashi Taisen | `98500521` | — |
+|  | Oyatsu Quiz Mogu Mogu Q | `79E05789` | — |
+|  | Pachi-Slot Hisshou Guide GB | `6EE0F7B9` | — |
+|  | Pachi-Slot Kids | `8C21A77D` | — |
+|  | Pachi-Slot Kids 2 | `DEACE430` | — |
+|  | Pachi-Slot Kids 3 | `40FC1186` | — |
+|  | Pachi-Slot World Cup '94 | `92C9141F` | — |
+|  | Pachinko CR Daiku no Gen-san GB | `69A5E681` | — |
+|  | Pachinko Data Card - Chou Ataru-kun | `955B25BA` | — |
+|  | Pachinko Kaguya Hime | `B6D9D6C4` | — |
+|  | Pachinko Monogatari Gaiden | `52ADB7F9` | — |
+|  | Pachinko Saiyuuki | `8F931831` | — |
+|  | Pachinko Time | `47658ADE` | — |
+|  | Pachio-kun | `9A3E2DC2` | — |
+|  | Pachio-kun - Puzzle Castle | `3690C99C` | — |
+|  | Pachio-kun 2 | `3E8D0AE9` | — |
+|  | Pachio-kun 3 | `C6DD7D92` | — |
+|  | Pachio-kun Game Gallery | `BE4718E8` | — |
+|  | Painter Momopie | `FB79EF58` | — |
+|  | Panel no Ninja Kesamaru | `12CAA1CA` | — |
+|  | Parasol Henbee | `AE97EC53` | — |
+|  | Peetan | `D0040F49` | — |
+|  | Peke to Poko no Daruman Busters | `A66F5C02` | — |
+|  | Penguin Land | `A9E62E88` | — |
+|  | Penta Dragon | `1E2EFAEE` | — |
+|  | Picross 2 | `F5AA5902` | — |
+|  | Pingu - Sekai de 1ban Genki na Penguin | `A8DD80C6` | — |
+|  | Pocket Bass Fishing | `2C88F996` | — |
+|  | Pocket Battle | `17114316` | — |
+|  | Pocket Densha | `845BB677` | — |
+|  | Pocket Family GB | `48993D4F` | — |
+|  | Pocket Golf | `755152BB` | — |
+|  | Pocket Kanjirou | `E18AEDAF` | — |
+|  | Pocket Kyoro-chan | `C034ECE1` | — |
+|  | Pocket Love | `D570A9DF` | — |
+|  | Pocket Love 2 | `9F8440B5` | — |
+|  | Pocket Mahjong | `90F026D4` | — |
+|  | Pocket Monsters - Ao | `E4468D14` | — |
+|  | Pocket Monsters - Midori | `37AE8DC4` `BAEACD2B` | — |
+|  | Pocket Puyo Puyo Tsuu | `43E47A81` `CAE8A317` | — |
+|  | Pocket Shougi | `2FA1BDE6` | — |
+|  | Pocket Sonar | `D68C9F79` | — |
+|  | Pocket Stadium | `C7BD9228` | — |
+|  | Pokonyan! - Yume no Daibouken | `61C34232` | — |
+|  | Ponta to Hinako no Chindouchuu - Yuujou Hen | `058B3DAB` | — |
+|  | Popeye | `2FB4DA21` | — |
+|  | Power Pro GB | `2E123F5B` `71BEA855` | — |
+|  | Pro Mahjong Kiwame GB | `6F5B6748` | — |
+|  | Purikura Pocket - Fukanzen Joshikousei Manual | `57E9C17D` `ACC589FC` | — |
+|  | Purikura Pocket 2 - Kareshi Kaizou Daisakusen | `D145EA23` | — |
+|  | Purikura Pocket 3 - Talent Debut Daisakusen | `458DD05D` `CEB62411` | — |
+|  | Puyo Puyo | `20E48285` `9E372D13` | — |
+|  | Puzzle Nintama Rantarou GB | `952920BA` | — |
+|  | Puzznic | `916E638D` | — |
+|  | Quiz Nihon Mukashibanashi - Athena no Hatena | `471C237B` | — |
+|  | Quiz Sekai wa Show by Shoubai!! | `D8C33DCD` | — |
+|  | Racing Damashii | `796FBB66` | — |
+|  | Ranma 1-2 | `4E05537E` | — |
+|  | Ranma 1-2 - Kakugeki Mondou!! | `613E657A` | — |
+|  | Ranma 1-2 - Netsuretsu Kakutou Hen | `D9D57151` | — |
+|  | Ray-Thunder | `A00A9468` | — |
+|  | Renju Club - Gomoku Narabe | `52F5E960` | — |
+|  | Rentaiou | `2350922B` | — |
+|  | Roadster | `04453E78` | — |
+|  | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | `857B4019` | — |
+|  | Rock'n! Monster!! | `630299C1` | — |
+|  | Saigo no Nindou | `B864A3B6` | — |
+|  | Sakigake!! Otoko Juku - Meioutou Kessen | `2F0F7F63` | — |
+|  | Same Game | `70393C0F` | — |
+|  | Sangokushi - Game Boy Ban | `83706E92` | — |
+|  | Sanrio Carnival | `48D8AB7A` | — |
+|  | Sanrio Carnival 2 | `758C7B2A` | — |
+|  | Sanrio Uranai Party | `0D4C02A7` `D0687D9F` | — |
+|  | Scotland Yard | `4A0F5972` | — |
+|  | SD Gundam - SD Sengokuden - Kunitori Monogatari | `016A0552` | — |
+|  | SD Gundam Gaiden - Lacroan' Heroes | `C9DBBA10` | — |
+|  | SD Hiryuu no Ken Gaiden | `C4D09768` | — |
+|  | SD Hiryuu no Ken Gaiden 2 | `10034D19` | — |
+|  | SD Lupin Sansei - Kinko Yaburi Daisakusen | `F0B73DB4` | — |
+|  | SD Sengokuden 2 - Tenka Touitsu Hen | `5B7C6FAA` | — |
+|  | SD Sengokuden 3 - Chijou Saikyou Hen | `7C61426C` | — |
+|  | Seisenshi - Saint Paradise - Saikyou no Senshitachi | `D6FE3C56` | — |
+|  | Shikinjou | `F8EC3A41` | — |
+|  | Shin Keiba Kizoku Pocket Jockey | `490F8C46` | — |
+|  | Shin Nihon Pro Wrestling - Toukon Sanjuushi | `A8A43013` | — |
+|  | Shin SD Gundam Gaiden - Knight Gundam Monogatari | `E5A78B9B` | — |
+|  | Shinri Game 2, The - Oosaka Hen | `47095204` | — |
+|  | Shinri Game, The | `FB2FE362` | — |
+|  | Shinseiki GPX - Cyber Formula | `72B42EA7` | — |
+|  | Shippuu! Iron Leaguer | `8E3C7E15` | — |
+|  | Shisenshou - Match-Mania | `0CDD8B04` | — |
+|  | Shougi | `4FB44CB4` | — |
+|  | Shougi Saikyou | `2F0F7C6E` `A074BF7E` | — |
+|  | Shounen Ashibe - Yuuenchi Panic | `B3063DB5` | — |
+|  | Shuyaku Sentai Irem Fighter | `ECD61F03` | — |
+|  | Snoopy no Hajimete no Otsukai | `8900A7C0` | — |
+|  | Soldam | `7C5AEC86` | — |
+|  | Space Invaders | `868B57B2` | — |
+|  | Sports Collection | `24DD09E0` | — |
+|  | Star Sweep | `D6FD967C` | — |
+|  | Super B-Daman - Fighting Phoenix | `239711EC` | — |
+|  | Super Bikkuriman - Densetsu no Sekiban | `C1E1A041` | — |
+|  | Super Black Bass Pocket 2 | `68A553B6` | — |
+| ✅ | **Super Chinese Fighter GB** | `B526A116` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
+|  | Super Chinese Land 1-2-3' | `7D1D8FDC` | — |
+|  | Super Chinese Land 3 | `E01CAF0B` | — |
+|  | Super Momotarou Dentetsu | `4CA6D91A` | — |
+|  | Super Momotarou Dentetsu II | `E8B4891F` | — |
+|  | Super Pachinko Taisen | `CDE0FF00` | — |
+|  | Super Robot Taisen | `7DD9D7D6` | — |
+|  | Super Street Basketball | `A269559F` | — |
+|  | Super Street Basketball 2 | `8090C9CC` | — |
+|  | Sutte Hakkun | `BEE3A291` | — |
+|  | Suzuki Aguri no F-1 Super Driving | `E82692D9` | — |
+|  | Taikyoku Renju | `62A31DE6` | — |
+|  | Taiyou no Tenshi Marlowe - Ohanabatake wa Dai-panic | `1132C6BB` | — |
+|  | Taiyou no Yuusha - Fighbird GB | `723EB882` | — |
+|  | Tekichuu Rush | `7B903A6F` | — |
+|  | Tekkyu Fight! - The Great Battle Gaiden | `B8DA8EB5` | — |
+|  | Tenchi o Kurau | `A9018354` | — |
+|  | Tokio Senki - Eiyuu Retsuden | `9DB7DCC3` | — |
+|  | Tokoro's Mahjong Jr. | `56AFCA4C` | — |
+|  | Tokyo Disneyland - Fantasy Tour | `28B85584` | — |
+|  | Tokyo Disneyland - Mickey no Cinderella-jou Mystery Tour | `77D69349` | — |
+|  | Tottemo! Lucky Man - Lucky Cookie Minna Daisuki!! | `8F9E28AD` | — |
+|  | Trump Boy | `FD16AC45` | — |
+|  | Trump Boy II | `39157849` | — |
+|  | Trump Collection GB | `8341BE0F` | — |
+|  | Tsumego Series 1 - Fujisawa Hideyuki Meiyo Kisei | `CEEE6A61` | — |
+|  | Tsumeshougi - Hyakuban Shoubu | `43E2A5C0` | — |
+|  | Tsumeshougi - Kanki Godan | `D5434C94` | — |
+|  | Tsumeshougi - Mondai Teikyou Shougi Sekai | `6403AF06` | — |
+|  | Tsuri Sensei | `DC324100` | — |
+|  | TV Champion | `18F64779` | — |
+|  | Twin | `2413ACAA` | — |
+|  | Uchuu no Kishi Tekkaman Blade | `22D8889E` | — |
+|  | Uchuu Senkan Yamato | `5BF747F8` | — |
+|  | Ultraman | `5944C3ED` | — |
+|  | Ultraman Ball | `468D1A2E` | — |
+|  | Ultraman Chou Toushi Gekiden | `B904230D` | — |
+|  | Ultraman Club - Tekikaijuu o Hakken seyo! | `91EDA860` | — |
+|  | Umi no Nushi Tsuri 2 | `19FF5B3E` | — |
+|  | Undercover Cops Gaiden - Hakaishin Garumaa | `B7AF37F5` | — |
+|  | Uno - Small World | `A37C022D` | — |
+|  | Uno 2 - Small World | `A7AD65EF` | — |
+|  | Urusei Yatsura - Miss Tomobiki o Sagase! | `56800C6B` | — |
+|  | Vattle Giuce | `956B603C` | — |
+| ✅ | **Versus Hero - Kakutou Ou e no Michi** | `449CF2E4` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) |
+|  | Volley Fire | `0D06EA32` | — |
+|  | Wedding Peach - Jamapii Panic | `9812A6C6` | — |
+|  | Welcome Nakayoshi Park | `F6E2BAAE` | — |
+|  | Wily & Right no Rockboard - That's Paradise | `AF84DC97` | — |
+|  | Winner's Horse | `14E91757` | — |
+|  | Wizardry Gaiden I - Joou no Junan | `4D640E73` | — |
+|  | Wizardry Gaiden II - Kodai Koutei no Noroi | `F6826D12` | — |
+|  | Wizardry Gaiden III - Yami no Seiten | `32C94538` | — |
+|  | World Ice Hockey | `4E345023` | — |
+|  | X | `75E1D268` | — |
+|  | Yakuman | `3134EA60` `90CB60C1` | — |
+|  | Yomihon Yumegoyomi - Tenjin Kaisen 2 | `211C4611` | — |
+|  | Yu Yu Hakusho | `7103B4AC` | — |
+|  | Yu Yu Hakusho Dai-2-dan - Ankoku Bujutsukai Hen | `6A6D7350` | — |
+|  | Yu Yu Hakusho Dai-3-dan - Makai no Tobira Hen | `25C618F6` | — |
+|  | Yu Yu Hakusho Dai-4-dan - Makai Touitsu Hen | `3E7C6B2B` | — |
+|  | Yu-Gi-Oh! Duel Monsters | `8875EC54` | — |
+|  | Zen-Nihon Pro Wrestling Jet | `119BCAD5` | — |
+|  | Zerd no Densetsu | `492EDB36` | — |
+|  | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | `A197BDB7` | — |
+|  | Zettai Muteki Raijin-Oh | `7D03727D` | — |
+|  | Zoids Densetsu | `C32DCA06` | — |
+
+## Game Boy Color (385 titles)
+
+| | Title | CRC32 | Translation patches |
+| :---: | --- | --- | --- |
+|  | Animal Breeder 3 | `C62A4C30` | — |
+|  | Animal Breeder 4 | `83D838C3` | — |
+|  | Animastar GB | `B14920F0` | — |
+|  | Aqualife | `E243FEB4` | — |
+|  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
+|  | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | `98F63BD4` | — |
+|  | B-Daman Bakugaiden - Victory e no Michi | `DDCE76D6` | — |
+|  | B-Daman Bakugaiden V - Final Mega Tune | `547A9A69` | — |
+|  | Bad Badtz-Maru Robo Battle | `4DD29B09` | — |
+|  | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | `5C95D5A2` | — |
+|  | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | `92C8B9B5` | — |
+|  | Bakuten Shoot Beyblade | `BC306EA4` | — |
+|  | Balloon Fight GB | `D2AF64CE` | — |
+|  | Barcode Taisen Bardigun | `DDFCF4B7` `F6D291A9` | — |
+|  | Battle Fishers | `C99CF3C5` | — |
+|  | Beatmania GB | `0D9CB195` | — |
+|  | Beatmania GB - Gotcha Mix 2 | `B92A6D16` | — |
+|  | Beatmania GB 2 - Gotcha Mix | `59BEB372` | — |
+|  | Beyblade - Fighting Tournament | `1EC9DB95` | — |
+|  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
+|  | Billiard Club | `210C4137` | — |
+|  | Black Onyx, The | `582FE338` | — |
+|  | Boku no Camp-jou | `C87120B5` | — |
+|  | Bomberman Max - Ain Version | `545E0DA2` | — |
+|  | Bouken! Dondoko Shima | `5FE759C7` | — |
+|  | Brave Saga - Shinshou Astaria | `5D5D294A` | — |
+|  | Burger Burger Pocket - Hamburger Simulation | `1ABCEDBE` | — |
+|  | Burger Paradise International | `9092B0EB` | — |
+|  | Cardcaptor Sakura - Itsumo Sakura-chan to Issho | `43F28E22` `7243E258` `89BA58ED` | — |
+|  | Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai | `F78F7998` | — |
+|  | Checkmate | `1AAB415D` | — |
+|  | Chee-Chai Alien | `9E988FFE` | — |
+|  | Chi to Ase to Namida no Koukou Yakyuu | `3C39BCAB` | — |
+|  | Chibi Maruko-chan - Go Chounai Minna de Game Da yo! | `20FAA0D1` | — |
+|  | Choro Q - Hyper Customable GB | `65610CA4` | — |
+|  | Columns GB - Tezuka Osamu Characters | `FBE5DE37` | — |
+|  | Command Master | `D10B5645` | — |
+|  | Cross Hunter - Monster Hunter Version | `48E1BA7D` | — |
+|  | Cross Hunter - Treasure Hunter Version | `623C1516` | — |
+|  | Cross Hunter - X Hunter Version | `858010E0` | — |
+|  | Cyborg Kuro-chan - Devil Fukkatsu | `392D630F` | — |
+|  | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | `E86BF12E` | — |
+|  | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | `F41BB392` | — |
+|  | Daikaijuu Monogatari - Poyon no Dungeon Room | `2F368DA6` | — |
+|  | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | `5E312730` | — |
+|  | Daikaijuu Monogatari - The Miracle of the Zone II | `692D6794` | — |
+|  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |
+|  | Dance Dance Revolution GB | `C64FF2B6` | — |
+|  | Dance Dance Revolution GB - Disney Mix | `B31A59BF` | — |
+|  | Dance Dance Revolution GB 2 | `565FEC36` | — |
+|  | Dance Dance Revolution GB 3 | `58F26F36` | — |
+|  | Dancing Furby | `3263F692` | — |
+|  | Data-Navi Pro Yakyuu | `C958AD75` | — |
+|  | Data-Navi Pro Yakyuu 2 | `96071AD0` | — |
+|  | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | `0FD34427` | — |
+|  | Dejiko no Mahjong Party | `C5501FCE` | — |
+|  | Densha de Go! | `14375072` | — |
+|  | Densha de Go! 2 | `B72603FC` | — |
+|  | Dino Breeder 3 - Gaia Fukkatsu | `D9F071BB` | — |
+|  | Dino Breeder 4 | `B0106777` | — |
+|  | Dokapon! - Millennium Quest | `4FE9E966` | — |
+|  | Doki x Doki Sasete!! | `19A73F60` | — |
+|  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
+|  | Donkey Kong GB - Dinky Kong & Dixie Kong | `28D7E8D3` | — |
+|  | Doraemon - Aruke Aruke Labyrinth | `F6D79A79` | — |
+|  | Doraemon - Kimi to Pet no Monogatari | `2FA46211` | — |
+|  | Doraemon Kart 2 | `CF1A2038` | — |
+|  | Doraemon Memories - Nobita no Omoide Daibouken | `D187CEC4` | — |
+|  | Doraemon no Quiz Boy | `3BBF9EA8` `915356E3` | — |
+|  | Doraemon no Quiz Boy 2 | `9E80199A` | — |
+|  | Doraemon no Study Boy - Gakushuu Kanji Game | `67413F65` | — |
+|  | Doraemon no Study Boy - Kanji Yomikaki Master | `70156DA7` | — |
+|  | Doraemon no Study Boy - Kuku Game | `A8A353D8` | — |
+|  | Dr. Rin ni Kiitemite! - Koi no Rin Fuusui | `EC168A61` | — |
+| ✅ | **DT - Lords of Genomes** | `42CEB854` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
+|  | Dungeon Savior | `2BCB5F78` | — |
+|  | DX Jinsei Game | `7E15B3DD` | — |
+|  | DX Monopoly GB | `3F1E076C` | — |
+|  | Elie no Atelier GB | `7967320E` | — |
+|  | Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou | `B59A51C4` `C4D3628F` | — |
+|  | Ferret Monogatari | `8B742FB5` | — |
+|  | From TV Animation One Piece - Maboroshi no Grand Line Boukenki! | `A7317BB8` | — |
+|  | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | `A4DDE805` `C693AA37` | — |
+|  | Front Row | `6EEA9243` | — |
+|  | Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou | `2C97E90F` `F3C20FBE` | — |
+|  | Gaiamaster Duel - Card Attackers | `78206460` | — |
+|  | Gakkyuu Ou Yamazaki | `EF2CFD99` | — |
+|  | Gambler Densetsu Tetsuya - Shinjuku Tenun Hen | `28356950` `91739DEF` | — |
+|  | Game Boy Wars 2 | `C69DC37B` | — |
+|  | Game Boy Wars 3 | `30C26262` | — |
+|  | Game Conveni 21 | `994314B3` | — |
+|  | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | `73311CFA` | — |
+|  | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | `2EA8D9D4` | — |
+| ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
+|  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
+|  | GB Harobots | `1C0368FA` | — |
+|  | GB Karan Koron Gakuen - Hanafuda Mahjong | `AABA1EA4` | — |
+|  | GB-Memory Multi Menu | `EC823CC1` | — |
+|  | Gekisou Dangun Racer - Onsoku Buster Dangun Dan | `06FCCEFC` | — |
+|  | Gensou Maden Saiyuuki - Sabaku no Shijin | `918A40E7` | — |
+|  | Get Chuu Club - Minna no Konchuu Daizukan | `9EBDB6C6` | — |
+|  | Get!! Loto Club | `910E6FDE` | — |
+|  | Gimmick Land | `228D0B0C` | — |
+|  | Golf Daisuki! | `80444A86` | — |
+|  | Golf Ou - The King of Golf | `634B2D43` | — |
+|  | Gonta no Okiraku Daibouken | `E45E99D2` | — |
+|  | Goraku Ou Tango! | `81FB43E1` | — |
+|  | Grand Casino | `8BA3988B` | — |
+|  | Grandia - Parallel Trippers | `23223670` | — |
+|  | Granduel - Shinki Dungeon no Hihou | `D589C501` | — |
+|  | Great Battle Pocket, The | `B471C095` | — |
+|  | Guruguru Garakutas | `7EAEEEAC` | — |
+|  | Guruguru Town Hanamaru-kun | `03FBFC9E` | — |
+|  | Gyouten Ningen Batseelor - Doctor Guy no Yabou | `B17DC263` | — |
+|  | Hajimari no Mori | `FECC8EE8` | — |
+|  | Hamster Club | `8A4D86A0` | — |
+|  | Hamster Club - Awasete Chuu | `D56D68FF` | — |
+|  | Hamster Club - Oshiema Chuu | `79CEEF4E` | — |
+|  | Hamster Club 2 | `2FB398F9` | — |
+|  | Hamster Monogatari GB + Magi Ham no Mahou Shoujo | `ABD59939` | — |
+|  | Hamster Paradise | `F520CB19` | — |
+|  | Hamster Paradise 2 | `542C78B6` `B9E1F3B0` | — |
+|  | Hamster Paradise 3 | `14CAC67C` | — |
+|  | Hamster Paradise 4 | `C460DC88` | — |
+|  | Hana Yori Dango - Another Love Story | `469F0284` | — |
+|  | Hanasaka Tenshi Tenten-kun no Beat Breaker | `6E988C07` | — |
+|  | Hello Kitty no Beads Factory | `12F74CD4` | — |
+|  | Hello Kitty no Happy House | `159FE5E7` | — |
+|  | Hello Kitty no Magical Museum | `F6768930` | — |
+|  | Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai | `45F4159B` | — |
+|  | Hello Kitty to Dear Daniel no Dream Adventure | `018EED29` | — |
+|  | Hero Hero-kun | `8CABDCA4` | — |
+| ✅ | **Hiryuu no Ken - Retsuden GB** | `BDAE91E8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
+|  | Hissatsu Pachinko Boy - CR Monster House | `70F10315` | — |
+|  | Honkaku Hanafuda GB | `05DCBD55` | — |
+|  | Honkaku Shougi - Shougi Ou | `3A96E868` | — |
+|  | Honkaku Taisen Shougi Ayumu | `89140949` | — |
+|  | Honkaku Yonin Uchi Mahjong - Mahjong Ou | `8ED4BBBA` | — |
+|  | Hunter x Hunter - Hunter no Keifu | `A1361642` | — |
+|  | Hunter x Hunter - Kindan no Hihou | `D23C6A75` | — |
+|  | Ide Yousuke no Mahjong Kyoushitsu GB | `61DF88CA` | — |
+|  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |
+|  | J.League Excite Stage GB | `B3F38F16` | — |
+|  | J.League Excite Stage Tactics | `558F4631` | — |
+|  | Jagainu-kun | `AEB634C5` | — |
+|  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
+|  | Jaguar Mishin Sashi Senyou Soft - Mario Family | `AB3F3CEF` | — |
+|  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
+|  | Jet de Go! - Let's Go by Airliner | `20C4CCF6` | — |
+| ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1) |
+|  | Jinsei Game - Tomodachi Takusan Tsukurou yo! | `C8D46E99` | — |
+|  | Jisedai Begoma Battle Beyblade | `9C56977E` | — |
+|  | Jissen ni Yakudatsu Tsumego | `55EFA05E` | — |
+|  | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | `9FA5CDB5` | — |
+|  | Juukou Senki Bullet Battlers | `4039C187` | — |
+|  | K.O. - The Pro Boxing | `69F08C89` | — |
+|  | Kaitei Densetsu!! Treasure World | `4C7258D9` | — |
+|  | Kakurenbo Battle - Monster Tactics | `9CFA76C3` | — |
+|  | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | `459A126B` | — |
+|  | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | `4FBEC464` | — |
+|  | Kanji Boy | `18CAA513` | — |
+|  | Kanji Boy 2 | `81FD8918` | — |
+|  | Kanji Boy 3 | `2D4D8597` | — |
+|  | Kanji de Puzzle | `25EFA1D7` | — |
+|  | Kanji Shishuu | `29A1932F` | — |
+|  | Kanzume Monsters Parfait | `6D5B59C0` | — |
+|  | Karamuchou wa Oosawagi! - Okawari! | `6C568E06` | — |
+|  | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | `DD948071` | — |
+|  | Kaseki Sousei Reborn II - Monster Digger | `BF80C897` | — |
+|  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
+|  | Kawaii Pet Shop Monogatari | `44767443` | — |
+|  | Kawaii Pet Shop Monogatari 2 | `3791DCA1` `6FCE1AD0` | — |
+|  | Keibajou e Ikou! Wide | `710286EA` | — |
+|  | Keitai Denjuu Telefang - Power Version | `8B61CFCC` | — |
+|  | Keitai Denjuu Telefang - Speed Version | `FB528F66` | — |
+|  | Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen | `72895639` | — |
+|  | Kidou Senkan Nadesico - Ruri Ruri Mahjong | `6427CD7A` | — |
+|  | Kikansha Thomas - Sodor-tou no Nakama-tachi | `223BB19C` | — |
+|  | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | `DE52FFDC` | — |
+|  | Kinniku Banzuke GB - Chousensha wa Kimida! | `E2E4328B` | — |
+|  | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | `42DE9092` | — |
+|  | Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! | `E2F6253E` | — |
+|  | Kisekae Series 2 - Oshare Nikki | `948F4A96` `E915337C` | — |
+|  | Kisekae Series 3 - Kisekae Hamster | `A29D862F` | — |
+|  | Koguru Guruguru - Guruguru to Nakayoshi | `D6050F64` | — |
+|  | Konchuu Fighters | `C6758B0B` | — |
+|  | Konchuu Hakase 2 | `B6381744` `D390430E` | — |
+|  | Konchuu Hakase 3 | `380F19ED` | — |
+|  | Koto Battle - Tengai no Moribito | `430EB1E1` | — |
+|  | Koushien Pocket | `6910FF3A` | — |
+|  | Little Magic | `CA38283D` | — |
+|  | Lode Runner - Domudomu Dan no Yabou | `ECEAB84E` | — |
+| ✅ | **Lodoss-tou Senki - Eiyuu Kishiden GB** | `66E166BB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+|  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou | `29E193C5` `D54D5836` | — |
+|  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou | `065A3BF5` `E078D9F8` | — |
+|  | Loppi Puzzle Magazine - Hirameku Puzzle Soukangou | `267B5253` `C0287CF2` | — |
+|  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou | `27AB2187` `D457CC6C` | — |
+|  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-3-gou | `3EF25533` `62D3F1E5` | — |
+|  | Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou | `094FFD1E` `88CE5C13` | — |
+|  | Love Hina Party | `034D2686` | — |
+|  | Love Hina Pocket | `1C877ABD` `55DD0BA6` | — |
+|  | Luca no Puzzle de Daibouken! | `3AEBFAD8` | — |
+|  | Macross 7 - Ginga no Heart o Furuwasero!! | `2B7ABBA4` | — |
+|  | Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e | `15E5D499` | — |
+|  | Mahjong Joou | `7D83A5E8` | — |
+|  | Mahjong Quest | `C870B88F` | — |
+|  | Majokko Mari-chan no Kisekae Monogatari | `0D16A545` `934F4B0A` | — |
+|  | Marie no Atelier GB | `6144FC66` | — |
+|  | McDonald's Monogatari - Honobono Tenchou Ikusei Game | `66328695` | — |
+|  | Medarot 2 - Kabuto Version | `BF6BD446` | — |
+|  | Medarot 2 - Kuwagata Version | `5B8FFD37` | — |
+|  | Medarot 2 - Parts Collection | `159673DB` | — |
+|  | Medarot 3 - Kabuto Version | `E655632C` | — |
+|  | Medarot 3 - Kuwagata Version | `BC617834` | — |
+|  | Medarot 3 - Parts Collection - Z kara no Chousenjou | `EE2D977F` | — |
+|  | Medarot 4 - Kabuto Version | `C192A368` | — |
+|  | Medarot 4 - Kuwagata Version | `6A29B9D8` | — |
+|  | Medarot 5 - Susutake Mura no Tenkousei - Kabuto | `A3C1756E` | — |
+|  | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | `014083A8` | — |
+|  | Medarot Cardrobottle - Kabuto Version | `4F03D80A` | — |
+|  | Medarot Cardrobottle - Kuwagata Version | `A3735F81` | — |
+|  | Megami Tensei Gaiden - Last Bible II | `9CAA00B5` | — |
+|  | Meitantei Conan - Karakuri Jiin Satsujin Jiken | `3B5F24FC` | — |
+|  | Meitantei Conan - Kigantou Hihou Densetsu | `E620FAE2` | — |
+|  | Meitantei Conan - Norowareta Kouro | `CABDD802` | — |
+|  | Metamode | `A76EED5B` | — |
+|  | Minna no Shougi - Shokyuu Hen | `5CB4FC8A` `F766015A` | — |
+|  | Minnie & Friends - Yume no Kuni o Sagashite | `D47AE577` | — |
+|  | Mizuki Shigeru no Shin Youkaiden | `FC1F100F` | — |
+|  | Mobile Golf | `35FC5B32` | — |
+|  | Mobile Trainer | `7226EAD0` | — |
+|  | Momotarou Densetsu 1-2 | `DA7FB08F` | — |
+|  | Monster Race 2 | `B985F0D8` | — |
+|  | Monster Traveler | `F60A376E` | — |
+|  | Muteki Ou Tri-Zenon | `0BAB7A61` | — |
+|  | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | `E5C9569A` | — |
+|  | Nakayoshi Cooking Series 2 - Oishii Panya-san | `B9FA3CE4` | — |
+|  | Nakayoshi Cooking Series 3 - Tanoshii Obentou | `DD7666CE` | — |
+|  | Nakayoshi Cooking Series 4 - Tanoshii Dessert | `7E5C8542` | — |
+|  | Nakayoshi Cooking Series 5 - Cake o Tsukurou | `C04539F8` | — |
+|  | Nakayoshi Pet Series 1 - Kawaii Hamster | `98D0FCB0` | — |
+|  | Nakayoshi Pet Series 2 - Kawaii Usagi | `866095C2` | — |
+|  | Nakayoshi Pet Series 3 - Kawaii Koinu | `FA4E9896` | — |
+|  | Nakayoshi Pet Series 4 - Kawaii Koneko | `1A382367` | — |
+|  | Nakayoshi Pet Series 5 - Kawaii Hamster 2 | `E5EC7BE5` | — |
+|  | Net de Get - Minigame @ 100 | `6E33D509` | — |
+|  | Network Boukenki Bugsite - Alpha Version | `D65C8BA1` | — |
+|  | Network Boukenki Bugsite - Beta Version | `56F52663` | — |
+|  | Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan | `4631D8BF` | — |
+|  | Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! | `2F7D62F3` | — |
+|  | Nobunaga no Yabou - Game Boy Ban 2 | `233862D0` | — |
+|  | Nushi Tsuri Adventure - Kite no Bouken | `AC52F6EF` | — |
+|  | Ohasuta Dance Dance Revolution GB | `E338C118` | — |
+|  | Ohasuta Yama-chan & Raymond | `840EF32F` | — |
+|  | Oide Rascal | `9E0799F4` | — |
+|  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
+|  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |
+|  | Othello Millennium | `C7800576` | — |
+|  | Ou Dorobou Jing - Angel Version | `D47C0DCF` | — |
+|  | Ou Dorobou Jing - Devil Version | `2A39A874` | — |
+|  | Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume | `3F635A4F` | — |
+|  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
+|  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
+|  | Pachipachi Pachisurou - New Pulsar Hen | `1E443D1B` | — |
+|  | Perfect Choro Q | `AFA1AAC3` | — |
+|  | Phantom Zona | `3E43F25F` | — |
+| ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
+|  | Pocket Billiards - Funk the 9 Ball | `3B46E7C9` | — |
+|  | Pocket Color Billiards | `911007E1` | — |
+|  | Pocket Color Mahjong | `08DC0AF4` | — |
+|  | Pocket Color Trump | `C73EB10E` | — |
+|  | Pocket Cooking | `F5AB554D` | — |
+|  | Pocket Densha 2 | `4D26E880` | — |
+|  | Pocket Family GB 2 | `2A273244` | — |
+|  | Pocket GI Stable | `C424874E` | — |
+| ✅ | **Pocket Hanafuda** | `AF0C51B8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
+|  | Pocket King | `DEE71D44` | — |
+|  | Pocket Lure Boy | `35A29628` | — |
+|  | Pocket no Naka no Oukoku | `1EED33C6` | — |
+|  | Pocket Pro Wrestling - Perfect Wrestler | `D4EBBA41` | — |
+|  | Pocket Pro Yakyuu | `2A6EF6A8` | — |
+|  | Pocket Puyo Puyo Sun | `45661EC3` | — |
+|  | Pocket Puyo Puyo-n | `573613D7` `870DB337` `C884037A` | — |
+|  | Pokemon Card GB 2 - GR Dan Sanjou! | `6C933A14` | — |
+|  | Pokemon Picross | `CF647F4B` | — |
+|  | Pop'n Music GB | `07E6CA95` | — |
+|  | Pop'n Music GB - Animation Melody | `9B2429A7` | — |
+|  | Pop'n Music GB - Disney Tunes | `48C3C6EF` | — |
+|  | Power Pro Kun Pocket | `145540D8` `894D88F2` | — |
+|  | Power Pro Kun Pocket 2 | `C2A4A3EB` | — |
+|  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
+|  | Pro Mahjong Tsuwamono GB | `1461D8D8` | — |
+|  | Pro Mahjong Tsuwamono GB 2 | `F03016F5` | — |
+|  | Puyo Puyo Gaiden - Puyo Wars | `67350BC9` | — |
+|  | Puzzle de Shoubuyo! - Wootama-chan | `73ED3042` | — |
+| ✅ | **Qui Qui** | `56D76BA2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
+|  | R-Type DX - Music Encore | `0F0001F7` | — |
+|  | Raku x Raku - Cut Shuu | `430CFCF3` | — |
+|  | Raku x Raku - Mishin | `0BA0711B` | — |
+|  | Raku x Raku - Moji | `ABE58A8B` | — |
+|  | Real Pro Yakyuu! - Central League Hen | `AFFF6BB9` | — |
+|  | Real Pro Yakyuu! - Pacific League Hen | `16B81C36` | — |
+|  | Robot Poncots - Comic Bom Bom Special Version | `4AA209CD` | — |
+|  | Robot Poncots - Moon Version | `87A29030` | — |
+|  | Robot Poncots - Star Version | `B28F32AC` | — |
+|  | Rokumon Tengai Mon-Colle-Knight GB | `E48ADF8D` | — |
+|  | RPG Tsukuru GB | `0B614307` | — |
+|  | Sakata Gorou Kudan no Renju Kyoushitsu | `B5412C6F` | — |
+|  | Sakura Taisen GB - Geki Hanagumi Nyuutai! | `EF503D50` | — |
+|  | Sakura Taisen GB 2 - Thunderbolt Sakusen | `47636A2C` | — |
+|  | Samurai Kid | `44A9DDFB` | — |
+|  | Sangokushi - Game Boy Ban 2 | `E787B44C` | — |
+| ✅ | **Sanrio Timenet - Kako Hen** | `458B579D` `6555B740` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
+|  | Sanrio Timenet - Mirai Hen | `179DA7F3` `EFE51E17` | — |
+|  | SD Hiryuu no Ken EX | `365BF43F` | — |
+|  | Sei Hai Densetsu | `8804F856` | — |
+|  | Seme COM Dungeon - Drururuaga | `0B1B928C` | — |
+|  | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | `23FA5F53` | — |
+|  | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | `EF10272E` | — |
+|  | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | `5730393D` | — |
+|  | Shin Megami Tensei Devil Children - Aka no Sho | `C1E27556` `F90C4977` | — |
+|  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
+|  | Shin Megami Tensei Devil Children - Shiro no Sho | `39A10855` | — |
+|  | Shin Megami Tensei Trading Card - Card Summoner | `85264877` | — |
+|  | Shinseiki Evangelion - Mahjong Hokan Keikaku | `5337FF55` | — |
+|  | Shougi 2 | `A7748D2B` | — |
+|  | Shougi 3 | `64B479FA` | — |
+|  | Shutokou Racing, The | `36E781CD` | — |
+|  | Snobow Champion | `846FEA2B` | — |
+|  | Soreike! Anpanman - 5-tsu no Tou no Ousama | `C9A25B0C` | — |
+|  | Soreike! Anpanman - Fushigina Nikoniko Album | `A80EEEAD` | — |
+|  | Soukoban Densetsu - Hikari to Yami no Kuni | `081D7FCB` | — |
+|  | Soul Getter - Houkago Bouken RPG | `3FFCD45B` | — |
+|  | Space-Net - Cosmo Blue | `F606D369` | — |
+|  | Space-Net - Cosmo Neo | `3A9D791B` | — |
+|  | Space-Net - Cosmo Red | `01F96353` | — |
+|  | Star Ocean - Blue Sphere | `8C7DDBDA` | — |
+|  | Super Black Bass - Real Fight | `B7F77B6A` | — |
+|  | Super Bombliss DX | `34C8A4A5` | — |
+|  | Super Chinese Fighter EX | `DCDAA333` | — |
+|  | Super Doll Licca-chan - Kisekae Daisakusen | `DF50473F` | — |
+|  | Super Gals! Kotobuki Ran | `90379C16` | — |
+|  | Super Gals! Kotobuki Ran 2 - Miracle Getting | `E77FA0F2` | — |
+|  | Super Me-Mail GB - Me-Mail Bear no Happy Mail Town | `315CAA18` | — |
+|  | Super Real Fishing | `00865161` | — |
+|  | Super Robot Pinball | `6E330FCD` | — |
+|  | Super Robot Taisen - Link Battler | `D24E592D` | — |
+|  | Survival Kids 2 - Dasshutsu!! Futago-jima! | `AB8B25D8` | — |
+|  | Sutte Hakkun GB | `E0386F84` | — |
+|  | Sweet Ange | `4BE9B159` | — |
+|  | Sylvanian Families - Otogi no Kuni no Pendant | `C6FE4497` | — |
+|  | Sylvanian Families 2 - Irozuku Mori no Fantasy | `F82D391F` | — |
+|  | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | `ABF32B8B` | — |
+|  | Sylvanian Melodies - Mori no Nakama to Odori Masho! | `6DD8AC91` | — |
+|  | Taisen Tsume Shougi | `95310C8B` | — |
+|  | Tales of Phantasia - Narikiri Dungeon | `725CF31C` | — |
+|  | Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku | `CE8AE58C` | — |
+| ✅ | **Tezhong budui A jihua - Final Fantasy VIII** | `C13653C5` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
+| ✅ | **Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody** | `4BE4A8ED` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1) |
+| ✅ | **Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph** | `78E14FA9` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1) |
+|  | Tokoro-san no Setagaya C.C. | `9139E307` | — |
+|  | Totsugeki! Papparatai | `0AEAE8FB` | — |
+|  | Tottoko Hamutarou - Tomodachi Daisakusen Dechu | `19EB4516` `D549E074` | — |
+|  | Trade & Battle Card Hero | `B18CBA2A` `D98A877D` | — |
+|  | Tsuri Sensei 2 | `1BE00A6E` | — |
+|  | Tsuriiko!! | `6F2CBD1D` | — |
+|  | Uchuujin Tanaka Tarou de - RPG Tsukuru GB 2 | `219E42E3` | — |
+|  | Warau Inu no Bouken - Silly Go Lucky! | `E93F1582` | — |
+|  | Watashi no Kitchen | `584669E4` `BC767B25` | — |
+|  | Watashi no Restaurant | `395003EF` | — |
+|  | Wizardry Empire | `7ADC90E1` `FA82620F` | — |
+|  | Wizardry Empire - Fukkatsu no Tsue | `1A10552B` | — |
+|  | Wizardry I - Proving Grounds of the Mad Overlord | `A99A33DC` | — |
+|  | Wizardry II - Llylgamyn no Isan | `DD727F1A` | — |
+|  | Wizardry III - Diamond no Kishi | `D44D3596` | — |
+| ✅ | **Yakouchuu GB** | `E0A06018` `AA05DAF1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+|  | Yu-Gi-Oh! - Monster Capsule GB | `1371E872` | — |
+|  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck | `298BD054` | — |
+|  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck | `A4D06001` | — |
+|  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck | `4D6105F6` | — |
+|  | Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories | `BA7182C3` | — |
+|  | Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! | `EFAD8B34` | — |
+|  | Zoids - Jashin Fukkatsu! Genobreaker Hen | `96461918` `F36C874D` | — |
+|  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
+|  | Zok Zok Heroes | `C09F9E1B` | — |

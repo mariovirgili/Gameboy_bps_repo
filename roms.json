@@ -1,0 +1,1504 @@
+{
+ "schema": 1,
+ "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
+ "by_crc32": {
+  "078E378D": {
+   "crc32": "078E378D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d721fd6ae887222e",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "078E378D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.0/goemon-tengu-en-1.0.bps",
+     "sha256": "d721fd6ae887222e0af44086078c450c54add8f84037de060f75633939c25b12",
+     "size": 119851,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
+     "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "0AA1E7F4": {
+   "crc32": "0AA1E7F4",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8ce4a19415bba774",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "0AA1E7F4",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0/kinnikuman-dream-match-en-1.0.bps",
+     "sha256": "8ce4a19415bba7742f7d80d72c925348dd9aefa54f3ab2b72e5f9b5fb9f1c436",
+     "size": 7046,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
+     "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+    }
+   ]
+  },
+  "0CFF5F29": {
+   "crc32": "0CFF5F29",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a108c0ea838fcb99",
+     "game": "Nettou Samurai Spirits: Zankurou Musouken",
+     "variant": "nettou-samurai-zankurou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "995D0838",
+     "target_crc32": "0CFF5F29",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.0/nettou-samurai-zankurou-en-1.0.bps",
+     "sha256": "a108c0ea838fcb9975872bfa492a2780e47e4666babd463e34e5f28d823621ea",
+     "size": 53892,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0",
+     "notes": "English translation patch v1.0 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). Apply nettou-samurai-zankurou-en-1.0.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 0CFF5F29, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
+    }
+   ]
+  },
+  "0FFB1EA1": {
+   "crc32": "0FFB1EA1",
+   "size": 4194304,
+   "sha1": "00c0c36948f580abb27c16272130d1c2ea215017",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d17669fad9dea3d0",
+     "game": "Welcome to Pia Carrot!! 2.2",
+     "variant": "pia-carrot-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2267360B",
+     "target_crc32": "0FFB1EA1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pia-carrot-v1.0/pia-carrot-en-debug-1.0.bps",
+     "sha256": "d17669fad9dea3d010188126e85d28e056191fc84108ac86d72a0dd9cae8616a",
+     "size": 927096,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
+     "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    }
+   ]
+  },
+  "123CE734": {
+   "crc32": "123CE734",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9ff5c8f812fd50bb",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "variant": "jibakukun-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "123CE734",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
+     "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
+     "size": 233394,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
+     "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  },
+  "1398D0CF": {
+   "crc32": "1398D0CF",
+   "size": 4194304,
+   "sha1": "ceb52a433965c1f8c3d7dcdd4bc2249b2d7811ca",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9fe46dbf5d27c429",
+     "game": "DT: Lords of Genomes",
+     "variant": "dt-lords-of-genomes-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42CEB854",
+     "target_crc32": "1398D0CF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0.1/dt-lords-of-genomes-en-1.0.1.bps",
+     "sha256": "9fe46dbf5d27c4292aa61fff1bd446320f7af0c4f6d17f2456650c7fecf61423",
+     "size": 2064714,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1",
+     "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0.1\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and …"
+    }
+   ]
+  },
+  "1D83E3EF": {
+   "crc32": "1D83E3EF",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2dfdf90c7015f3d5",
+     "game": "Yakouchuu GB",
+     "variant": "yakouchuu-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA05DAF1",
+     "target_crc32": "1D83E3EF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/yakouchuu-v1.0/yakouchuu-en-debug-1.0.bps",
+     "sha256": "2dfdf90c7015f3d528c9bc9bf201f457ae6339dba672a2d2b13bc9c6799f9029",
+     "size": 895628,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
+     "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "2267360B": {
+   "crc32": "2267360B",
+   "size": 4194304,
+   "sha1": "e18cd437c52ca37c6c13ba71e0bd50f1b517a8d6",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Pia Carrot e Youkoso!! 2.2 (Japan)",
+    "Pia Carrot e Youkoso!! 2.2"
+   ],
+   "patches": [
+    {
+     "id": "3319c5bfd7301598",
+     "game": "Welcome to Pia Carrot!! 2.2",
+     "variant": "pia-carrot-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2267360B",
+     "target_crc32": "7C4B929D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pia-carrot-v1.0/pia-carrot-en-1.0.bps",
+     "sha256": "3319c5bfd7301598a5610005675e1bb3c0e4e586a31ab8a3a4cc29128be7f662",
+     "size": 926114,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
+     "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    },
+    {
+     "id": "d17669fad9dea3d0",
+     "game": "Welcome to Pia Carrot!! 2.2",
+     "variant": "pia-carrot-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2267360B",
+     "target_crc32": "0FFB1EA1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pia-carrot-v1.0/pia-carrot-en-debug-1.0.bps",
+     "sha256": "d17669fad9dea3d010188126e85d28e056191fc84108ac86d72a0dd9cae8616a",
+     "size": 927096,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
+     "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    }
+   ],
+   "produced_by": []
+  },
+  "2B949068": {
+   "crc32": "2B949068",
+   "size": 1048576,
+   "sha1": "0b29e2e86ca71dcf735d5c010b5006c51686edda",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "820d7db528d3b34b",
+     "game": "Super Chinese Fighter GB English",
+     "variant": "super-chinese-fighter-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B526A116",
+     "target_crc32": "2B949068",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-fighter-gb-v1.0/super-chinese-fighter-gb-en-1.0.bps",
+     "sha256": "820d7db528d3b34b2199b6aa71bcccfcd1782d4f67e0ddffa69822c9f7b38cb3",
+     "size": 7031,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0",
+     "notes": "English translation patch for **Super Chinese Fighter GB** (Game Boy, Culture Brain 1996), a one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- All 60 move names (12 characters x 5 moves) on the move-select screen, with command kanji replaced by letters (N = near, J = jump, + = hold, R = rapid press)\n- All 12 endings with speaker tags, the 9-screen staff roll and the roulette line\n- Title logo redrawn as SUPER CHINESE FIGHTER GB; mode menu, Continue?, game over, roulette icon, copyright line and Super Game Boy border logos in English\n- Secret: hold Down + A and press Start on the title screen to equip all 5 moves\n\nApply `super-chinese-fighter-gb-en-1.0.bps` to `Super Chinese Fighter GB (Japan) (SGB Enhanced).gb` (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239). Result: CRC32 2B949068, SHA-1 0b29e2e86ca71dcf735d5c010b5006c51686edda.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-fighter-gb/README.md"
+    }
+   ]
+  },
+  "341D0438": {
+   "crc32": "341D0438",
+   "size": 8388608,
+   "sha1": "3d9b0cafc5ed5b7887d1f61688701cd0902da1c6",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "40fa379d7aa1c635",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "341D0438",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.0/tokimeki-sport-en-1.0.bps",
+     "sha256": "40fa379d7aa1c635842a0ea9e0dbbd216b5fa7f0e9a57d3a41058a4fc584714f",
+     "size": 768927,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.0",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.0\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    }
+   ]
+  },
+  "41624952": {
+   "crc32": "41624952",
+   "size": 1048576,
+   "sha1": "8842aaa3c66ea75685762e50273a8eaca644713a",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eb98291190ab3397",
+     "game": "Sanrio Timenet: Kako Hen",
+     "variant": "sanrio-timenet-kako-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "458B579D",
+     "target_crc32": "41624952",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sanrio-timenet-kako-v1.0/sanrio-timenet-kako-en-debug-1.0.bps",
+     "sha256": "eb98291190ab33976ad3fab0184a5ec52cafaa56cb030bc3edf4229f9df7a331",
+     "size": 180772,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0",
+     "notes": "# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0\n\n**Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, \"Sanrio Timenet: Past Edition\") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 3,022 strings. That covers every NPC and story line, the event scripts, the hints and rumours in the Data menu, the monster encyclopedia (every monster's …"
+    }
+   ]
+  },
+  "42CEB854": {
+   "crc32": "42CEB854",
+   "size": 4194304,
+   "sha1": "66988a201f77cd4c33fb0a9b3981ff5831206c9d",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: DT - Lords of Genomes (Japan)",
+    "DT - Lords of Genomes"
+   ],
+   "patches": [
+    {
+     "id": "9fe46dbf5d27c429",
+     "game": "DT: Lords of Genomes",
+     "variant": "dt-lords-of-genomes-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42CEB854",
+     "target_crc32": "1398D0CF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0.1/dt-lords-of-genomes-en-1.0.1.bps",
+     "sha256": "9fe46dbf5d27c4292aa61fff1bd446320f7af0c4f6d17f2456650c7fecf61423",
+     "size": 2064714,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1",
+     "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0.1\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and …"
+    },
+    {
+     "id": "5c027a3922f64c3d",
+     "game": "DT: Lords of Genomes",
+     "variant": "dt-lords-of-genomes-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42CEB854",
+     "target_crc32": "65067FDB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0/dt-lords-of-genomes-en-1.0.bps",
+     "sha256": "5c027a3922f64c3de0e161706e1693d2f3d23cd6ec4d14a56430f49d1527b25f",
+     "size": 2064714,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0",
+     "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and card …"
+    }
+   ],
+   "produced_by": []
+  },
+  "449CF2E4": {
+   "crc32": "449CF2E4",
+   "size": 131072,
+   "names": [
+    "Versus Hero - Kakutou Ou e no Michi",
+    "Versus Hero - Kakutou Ou e no Michi (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "1a921c61664d54fb",
+     "game": "Versus Hero: Kakutou Ou e no Michi",
+     "variant": "versus-hero-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "449CF2E4",
+     "target_crc32": "A4702690",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/versus-hero-v1.0/versus-hero-en-1.0.bps",
+     "sha256": "1a921c61664d54fb779f0acb0100949fd036fa08e475e72a82f9f2fdf6afec4f",
+     "size": 9549,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
+     "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "458B579D": {
+   "crc32": "458B579D",
+   "size": 1048576,
+   "sha1": "8421e0d0fc356b25df62cde1967e7775a91983c2",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Sanrio Timenet - Kako Hen (Japan)",
+    "Sanrio Timenet - Kako Hen"
+   ],
+   "patches": [
+    {
+     "id": "be84f5a8b574079c",
+     "game": "Sanrio Timenet: Kako Hen",
+     "variant": "sanrio-timenet-kako-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "458B579D",
+     "target_crc32": "BAF30CDC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sanrio-timenet-kako-v1.0/sanrio-timenet-kako-en-1.0.bps",
+     "sha256": "be84f5a8b574079cbb661663a870ac54e8fb0199aabf1337cbc60048b68828ff",
+     "size": 180755,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0",
+     "notes": "# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0\n\n**Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, \"Sanrio Timenet: Past Edition\") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 3,022 strings. That covers every NPC and story line, the event scripts, the hints and rumours in the Data menu, the monster encyclopedia (every monster's …"
+    },
+    {
+     "id": "eb98291190ab3397",
+     "game": "Sanrio Timenet: Kako Hen",
+     "variant": "sanrio-timenet-kako-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "458B579D",
+     "target_crc32": "41624952",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sanrio-timenet-kako-v1.0/sanrio-timenet-kako-en-debug-1.0.bps",
+     "sha256": "eb98291190ab33976ad3fab0184a5ec52cafaa56cb030bc3edf4229f9df7a331",
+     "size": 180772,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0",
+     "notes": "# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0\n\n**Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, \"Sanrio Timenet: Past Edition\") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 3,022 strings. That covers every NPC and story line, the event scripts, the hints and rumours in the Data menu, the monster encyclopedia (every monster's …"
+    }
+   ],
+   "produced_by": []
+  },
+  "48C2CD38": {
+   "crc32": "48C2CD38",
+   "size": 131072,
+   "names": [
+    "Kinnikuman - The Dream Match",
+    "Kinnikuman - The Dream Match (Japan).gb"
+   ],
+   "patches": [
+    {
+     "id": "8ce4a19415bba774",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "0AA1E7F4",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0/kinnikuman-dream-match-en-1.0.bps",
+     "sha256": "8ce4a19415bba7742f7d80d72c925348dd9aefa54f3ab2b72e5f9b5fb9f1c436",
+     "size": 7046,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
+     "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+    }
+   ],
+   "produced_by": []
+  },
+  "4BE4A8ED": {
+   "crc32": "4BE4A8ED",
+   "size": 4194304,
+   "sha1": "0f64c4afe74b6cfd693b6c65f0168dcb26224443",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody (Japan)",
+    "Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody"
+   ],
+   "patches": [
+    {
+     "id": "3f6f59d0861eb348",
+     "game": "Tokimeki Memorial Pocket: Culture Hen",
+     "variant": "tokimeki-culture-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4BE4A8ED",
+     "target_crc32": "BA678010",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-culture-v1.0.1/tokimeki-culture-en-1.0.1.bps",
+     "sha256": "3f6f59d0861eb3481c279baff851827541d0bfb23d508ee59ddb834711922123",
+     "size": 934246,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1",
+     "notes": "# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0.1\n\n**Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled \"Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Culture\" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings …"
+    },
+    {
+     "id": "5c990c90e9225918",
+     "game": "Tokimeki Memorial Pocket: Culture Hen",
+     "variant": "tokimeki-culture-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4BE4A8ED",
+     "target_crc32": "797CFF2B",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-culture-v1.0/tokimeki-culture-en-1.0.bps",
+     "sha256": "5c990c90e922591828fa4ba2b49f026aea2cb72b6f8560727447d01e21d6e366",
+     "size": 927256,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0",
+     "notes": "# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0\n\n**Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled \"Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Culture\" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings …"
+    }
+   ],
+   "produced_by": []
+  },
+  "5061E641": {
+   "crc32": "5061E641",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "42383b883c6f094a",
+     "game": "Special Forces Plan A (Final Fantasy VIII)",
+     "variant": "tezhong-budui-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C13653C5",
+     "target_crc32": "5061E641",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.0/tezhong-budui-en-1.0.bps",
+     "sha256": "42383b883c6f094ade10fb65831c56a2edb5a6ac577833d03b6e65bf32c31b06",
+     "size": 267044,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0",
+     "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English patch v1.0\n\n**Special Forces Plan A** is Waixing's unlicensed Chinese adaptation of Final Fantasy VIII. The original title screen reads 特种部队A计划. Squall wakes up at Balamb Garden and sets off with Quistis, but the handheld game has its own dialogue, battles and equipment rules. This standard edition preserves the original difficulty.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Use your own copy of the Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply the BPS patch with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Save the result as a new .gbc file.\n3. The English game is 2 MiB, CRC32 `5061E641`. Back up existing battery saves. Avoid loading emulator snapshots from a different version.\n\n**Download:** `tezhong-budui-en-1.0.bps` on the release page.\n\n**What's translated**\n\nThe English patch covers 1,668 dialogue and interaction entries and 198 menu entries. It retains 57 existing Latin labels. It also translates the publisher screen, title, equipment and battle graphics, …"
+    }
+   ]
+  },
+  "56D76BA2": {
+   "crc32": "56D76BA2",
+   "size": 1048576,
+   "sha1": "5617ca94d3c909beaccad4702e52ffaaa0279add",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Qui Qui (Japan)",
+    "Qui Qui"
+   ],
+   "patches": [
+    {
+     "id": "678bdc580668c6cb",
+     "game": "Qui Qui",
+     "variant": "qui-qui-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "56D76BA2",
+     "target_crc32": "C2C6ABE6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/qui-qui-v1.0/qui-qui-en-1.0.bps",
+     "sha256": "678bdc580668c6cb2b3669845e3b10c83a001460159285b2deeea0a3ca11db96",
+     "size": 108690,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
+     "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+    }
+   ],
+   "produced_by": []
+  },
+  "5E4ADBE1": {
+   "crc32": "5E4ADBE1",
+   "size": 8388608,
+   "sha1": "b490a4de689b1d114f6231353372305a929f7843",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bf112ac3db1f537f",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "5E4ADBE1",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.1/tokimeki-sport-en-1.1.bps",
+     "sha256": "bf112ac3db1f537f8f15c7a1b296936ca3dd4f05844440b0bb08eb6f79d3dfa4",
+     "size": 804438,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    }
+   ]
+  },
+  "63FD16D6": {
+   "crc32": "63FD16D6",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "87a3ba269a994c0a",
+     "game": "Lodoss-tou Senki: Eiyuu Kishiden GB",
+     "variant": "lodoss-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E166BB",
+     "target_crc32": "63FD16D6",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/lodoss-v1.0/lodoss-en-1.0.bps",
+     "sha256": "87a3ba269a994c0a41f008df8d8a2cd3605bcacf8c1a59b000c28f54f12d01f7",
+     "size": 90545,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0",
+     "notes": "# Lodoss-tou Senki: Eiyuu Kishiden GB (Game Boy Color) - AI English translation patch v1.0\n\n**Lodoss-tou Senki: Eiyuu Kishiden GB** (ロードス島戦記 英雄騎士伝GB, \"Record of Lodoss War: Chronicles of the Heroic Knight GB\") is Tomy's 1998 Game Boy Color strategy adventure, released only in Japan. You lead Spark, a young knight of Flaim, and his party across Lodoss over five stages: chase the dark elves who stole Flaim's Soul Crystal, sail to Kanon to help its Liberation Army, and finally storm Marmo, the Accursed Island. Parn, Deedlit, Slayn, Leylia and the rest of the original heroes join along the way. Each stage is a map you cross a set number of turns at a time; story scenes and illustrated battle-card fights play out in text.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All 660 of the game's text strings: the opening, every story scene, battle-card scenes and boss battles, map events, enemy and spirit names, stage and chapter titles, character profiles, the sound test, the ending and the staff credits.\n* Graphics: the title logo (Record of Lodoss War, Heroic Knight GB), the copyright lines, …"
+    }
+   ]
+  },
+  "65067FDB": {
+   "crc32": "65067FDB",
+   "size": 4194304,
+   "sha1": "b87e0d529d91bc8f5e566a397dc82bc6b409ad16",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5c027a3922f64c3d",
+     "game": "DT: Lords of Genomes",
+     "variant": "dt-lords-of-genomes-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42CEB854",
+     "target_crc32": "65067FDB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0/dt-lords-of-genomes-en-1.0.bps",
+     "sha256": "5c027a3922f64c3de0e161706e1693d2f3d23cd6ec4d14a56430f49d1527b25f",
+     "size": 2064714,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0",
+     "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and card …"
+    }
+   ]
+  },
+  "66E166BB": {
+   "crc32": "66E166BB",
+   "size": 1048576,
+   "sha1": "3431247ffae511b6c2a836759e5ed0545d11ba05",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Lodoss-tou Senki - Eiyuu Kishiden GB (Japan)",
+    "Lodoss-tou Senki - Eiyuu Kishiden GB"
+   ],
+   "patches": [
+    {
+     "id": "87a3ba269a994c0a",
+     "game": "Lodoss-tou Senki: Eiyuu Kishiden GB",
+     "variant": "lodoss-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E166BB",
+     "target_crc32": "63FD16D6",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/lodoss-v1.0/lodoss-en-1.0.bps",
+     "sha256": "87a3ba269a994c0a41f008df8d8a2cd3605bcacf8c1a59b000c28f54f12d01f7",
+     "size": 90545,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0",
+     "notes": "# Lodoss-tou Senki: Eiyuu Kishiden GB (Game Boy Color) - AI English translation patch v1.0\n\n**Lodoss-tou Senki: Eiyuu Kishiden GB** (ロードス島戦記 英雄騎士伝GB, \"Record of Lodoss War: Chronicles of the Heroic Knight GB\") is Tomy's 1998 Game Boy Color strategy adventure, released only in Japan. You lead Spark, a young knight of Flaim, and his party across Lodoss over five stages: chase the dark elves who stole Flaim's Soul Crystal, sail to Kanon to help its Liberation Army, and finally storm Marmo, the Accursed Island. Parn, Deedlit, Slayn, Leylia and the rest of the original heroes join along the way. Each stage is a map you cross a set number of turns at a time; story scenes and illustrated battle-card fights play out in text.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All 660 of the game's text strings: the opening, every story scene, battle-card scenes and boss battles, map events, enemy and spirit names, stage and chapter titles, character profiles, the sound test, the ending and the staff credits.\n* Graphics: the title logo (Record of Lodoss War, Heroic Knight GB), the copyright lines, …"
+    }
+   ],
+   "produced_by": []
+  },
+  "73250DD4": {
+   "crc32": "73250DD4",
+   "size": 2097152,
+   "sha1": "2e7be45099251239f06c0b4097f27721ecfd88f8",
+   "names": [
+    "Jibaku-kun - Rei no Itsuki no Kajitsu"
+   ],
+   "patches": [
+    {
+     "id": "9ff5c8f812fd50bb",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "variant": "jibakukun-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "123CE734",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
+     "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
+     "size": 233394,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
+     "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    },
+    {
+     "id": "f489ae8b6cf3ee7f",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "variant": "jibakukun-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "EC1AB27C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0/jibakukun-en-1.0.bps",
+     "sha256": "f489ae8b6cf3ee7f641d582d9c65c6b78b41cab719700f43e8c9508151fa40de",
+     "size": 232686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
+     "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ],
+   "produced_by": []
+  },
+  "78E14FA9": {
+   "crc32": "78E14FA9",
+   "size": 4194304,
+   "sha1": "ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph (Japan)",
+    "Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph"
+   ],
+   "patches": [
+    {
+     "id": "bf112ac3db1f537f",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "5E4ADBE1",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.1/tokimeki-sport-en-1.1.bps",
+     "sha256": "bf112ac3db1f537f8f15c7a1b296936ca3dd4f05844440b0bb08eb6f79d3dfa4",
+     "size": 804438,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    },
+    {
+     "id": "40fa379d7aa1c635",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "341D0438",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.0/tokimeki-sport-en-1.0.bps",
+     "sha256": "40fa379d7aa1c635842a0ea9e0dbbd216b5fa7f0e9a57d3a41058a4fc584714f",
+     "size": 768927,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.0",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.0\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    }
+   ],
+   "produced_by": []
+  },
+  "797CFF2B": {
+   "crc32": "797CFF2B",
+   "size": 8388608,
+   "sha1": "9b6f5e723a8a9399c2f3160feb1160299c2b2d87",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5c990c90e9225918",
+     "game": "Tokimeki Memorial Pocket: Culture Hen",
+     "variant": "tokimeki-culture-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4BE4A8ED",
+     "target_crc32": "797CFF2B",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-culture-v1.0/tokimeki-culture-en-1.0.bps",
+     "sha256": "5c990c90e922591828fa4ba2b49f026aea2cb72b6f8560727447d01e21d6e366",
+     "size": 927256,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0",
+     "notes": "# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0\n\n**Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled \"Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Culture\" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings …"
+    }
+   ]
+  },
+  "7C4B929D": {
+   "crc32": "7C4B929D",
+   "size": 4194304,
+   "sha1": "9b6ebc6d5c861411708ec258341db5d0f51fb736",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3319c5bfd7301598",
+     "game": "Welcome to Pia Carrot!! 2.2",
+     "variant": "pia-carrot-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2267360B",
+     "target_crc32": "7C4B929D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pia-carrot-v1.0/pia-carrot-en-1.0.bps",
+     "sha256": "3319c5bfd7301598a5610005675e1bb3c0e4e586a31ab8a3a4cc29128be7f662",
+     "size": 926114,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
+     "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    }
+   ]
+  },
+  "9392C3C9": {
+   "crc32": "9392C3C9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "76576cc2113cc1bb",
+     "game": "Special Forces Plan A (Final Fantasy VIII)",
+     "variant": "tezhong-budui-en-balanced-edition-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C13653C5",
+     "target_crc32": "9392C3C9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.1/tezhong-budui-en-balanced-edition-1.1.bps",
+     "sha256": "76576cc2113cc1bb2b9c9ecd2bb8c13b536d8af5d6b1cdae0df34fbe252d9e29",
+     "size": 268842,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1",
+     "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English v1.1\n\n**Choose your edition.** Standard keeps the original difficulty of Waixing’s unlicensed Chinese adaptation of Final Fantasy VIII (特种部队A计划). Balanced gives Squall and Quistis a better start, keeps the cast leveled through party changes and reworks several punishing battles. Both include the full English translation and the same story.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Start with your own clean Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply **one** BPS file to that original with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Do not stack the two patches. Save the result as a new 2 MiB `.gbc` file.\n3. Check the result. **Standard** has CRC32 `5061E641`. **Balanced Edition** has CRC32 `9392C3C9`. Standard is byte-for-byte identical to v1.0. If you already play Standard, there is nothing to update.\n4. **Start a new game for Balanced.** Give it a separate filename and back up your battery saves. Older saves retain their existing inventory, levels and EXP …"
+    }
+   ]
+  },
+  "995D0838": {
+   "crc32": "995D0838",
+   "size": 1048576,
+   "names": [
+    "Nettou Samurai Spirits - Zankurou Musouken",
+    "Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "a108c0ea838fcb99",
+     "game": "Nettou Samurai Spirits: Zankurou Musouken",
+     "variant": "nettou-samurai-zankurou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "995D0838",
+     "target_crc32": "0CFF5F29",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.0/nettou-samurai-zankurou-en-1.0.bps",
+     "sha256": "a108c0ea838fcb9975872bfa492a2780e47e4666babd463e34e5f28d823621ea",
+     "size": 53892,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0",
+     "notes": "English translation patch v1.0 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). Apply nettou-samurai-zankurou-en-1.0.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 0CFF5F29, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "A4702690": {
+   "crc32": "A4702690",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1a921c61664d54fb",
+     "game": "Versus Hero: Kakutou Ou e no Michi",
+     "variant": "versus-hero-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "449CF2E4",
+     "target_crc32": "A4702690",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/versus-hero-v1.0/versus-hero-en-1.0.bps",
+     "sha256": "1a921c61664d54fb779f0acb0100949fd036fa08e475e72a82f9f2fdf6afec4f",
+     "size": 9549,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
+     "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
+  "A58A6450": {
+   "crc32": "A58A6450",
+   "size": 1048576,
+   "sha1": "4d04e7eebdc1ff12954334df76202bd133c4d245",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e8441cc7237cf9ae",
+     "game": "Hiryuu no Ken Retsuden GB English",
+     "variant": "hiryuu-no-ken-retsuden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BDAE91E8",
+     "target_crc32": "A58A6450",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hiryuu-no-ken-retsuden-v1.0/hiryuu-no-ken-retsuden-en-1.0.bps",
+     "sha256": "e8441cc7237cf9aefe11a3c4f565f38b0861a7e87faac43cb38d7514d7ba1f49",
+     "size": 10351,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0",
+     "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
+    }
+   ]
+  },
+  "AA05DAF1": {
+   "crc32": "AA05DAF1",
+   "size": 2097152,
+   "names": [
+    "Yakouchuu GB",
+    "Yakouchuu GB (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9f84e753eca6ea39",
+     "game": "Yakouchuu GB",
+     "variant": "yakouchuu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA05DAF1",
+     "target_crc32": "DD135CF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/yakouchuu-v1.0/yakouchuu-en-1.0.bps",
+     "sha256": "9f84e753eca6ea39f955edd8bcc51651c9435d5bd75ed44552d36efb3aeb3e29",
+     "size": 886884,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
+     "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    },
+    {
+     "id": "2dfdf90c7015f3d5",
+     "game": "Yakouchuu GB",
+     "variant": "yakouchuu-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA05DAF1",
+     "target_crc32": "1D83E3EF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/yakouchuu-v1.0/yakouchuu-en-debug-1.0.bps",
+     "sha256": "2dfdf90c7015f3d528c9bc9bf201f457ae6339dba672a2d2b13bc9c6799f9029",
+     "size": 895628,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
+     "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "AA98687F": {
+   "crc32": "AA98687F",
+   "size": 524288,
+   "names": [
+    "Nettou Garou Densetsu 2 - Aratanaru Tatakai",
+    "Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb"
+   ],
+   "patches": [
+    {
+     "id": "4ebd88edcdad7eb1",
+     "game": "Nettou Garou Densetsu 2 English",
+     "variant": "nettou-garou-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA98687F",
+     "target_crc32": "DCFCEC31",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-garou-2-v1.0/nettou-garou-2-en-1.0.bps",
+     "sha256": "4ebd88edcdad7eb1a99c3fc1dd148b07df0196ee70804bc9851902e69aa00deb",
+     "size": 36681,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0",
+     "notes": "English translation patch for **Nettou Garou Densetsu 2: Aratanaru Tatakai** (Game Boy, Takara 1994; the Game Boy version of Fatal Fury 2). Made with AI (Claude); every judgement call was decided by a person.\n\n- All challenger and winner quotes, all 12 endings and the Congratulation page in English\n- All 36 move-name popups with SNK's official move names\n- Title logo redrawn as FATAL FURY 2, intro caption and subtitle in English\n- Hidden debug menu entries translated\n\nApply `nettou-garou-2-en-1.0.bps` to `Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb` (CRC32 AA98687F). Result: CRC32 DCFCEC31.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-garou-2/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "AF0C51B8": {
+   "crc32": "AF0C51B8",
+   "size": 262144,
+   "sha1": "339e97a223da844efe889e18eaced20756b0ba28",
+   "names": [
+    "Pocket Hanafuda",
+    "Pocket Hanafuda (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "6850a17fc6b611de",
+     "game": "Pocket Hanafuda",
+     "variant": "pocket-hanafuda-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF0C51B8",
+     "target_crc32": "BC4A428F",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-hanafuda-v1.0/pocket-hanafuda-en-1.0.bps",
+     "sha256": "6850a17fc6b611deb91752cdf9675ab4f74c7444866a20ed5973447de4ccb69c",
+     "size": 26704,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0",
+     "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.0\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four dealer lines (\"I'm the dealer!\", \"You're the dealer!\" and so on), each opponent with their own voice.\n* **Play:** every yaku popup (all 21 Hana-Awase and Koi-Koi yaku with their points), the round banners (Round 1 to Round 12), the Koi-Koi / Stop! choice and its banners, the score boxes (\"Total … pt\") and the captured-cards count (\"Chaff 5\").\n* Already in English in the original and left …"
+    }
+   ],
+   "produced_by": []
+  },
+  "B526A116": {
+   "crc32": "B526A116",
+   "size": 1048576,
+   "sha1": "081a6f607c4a07fc0bab2f86cf0d1adff1173239",
+   "names": [
+    "Super Chinese Fighter GB",
+    "Super Chinese Fighter GB (Japan) (SGB Enhanced).gb"
+   ],
+   "patches": [
+    {
+     "id": "820d7db528d3b34b",
+     "game": "Super Chinese Fighter GB English",
+     "variant": "super-chinese-fighter-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B526A116",
+     "target_crc32": "2B949068",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-fighter-gb-v1.0/super-chinese-fighter-gb-en-1.0.bps",
+     "sha256": "820d7db528d3b34b2199b6aa71bcccfcd1782d4f67e0ddffa69822c9f7b38cb3",
+     "size": 7031,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0",
+     "notes": "English translation patch for **Super Chinese Fighter GB** (Game Boy, Culture Brain 1996), a one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- All 60 move names (12 characters x 5 moves) on the move-select screen, with command kanji replaced by letters (N = near, J = jump, + = hold, R = rapid press)\n- All 12 endings with speaker tags, the 9-screen staff roll and the roulette line\n- Title logo redrawn as SUPER CHINESE FIGHTER GB; mode menu, Continue?, game over, roulette icon, copyright line and Super Game Boy border logos in English\n- Secret: hold Down + A and press Start on the title screen to equip all 5 moves\n\nApply `super-chinese-fighter-gb-en-1.0.bps` to `Super Chinese Fighter GB (Japan) (SGB Enhanced).gb` (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239). Result: CRC32 2B949068, SHA-1 0b29e2e86ca71dcf735d5c010b5006c51686edda.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-fighter-gb/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "BA678010": {
+   "crc32": "BA678010",
+   "size": 8388608,
+   "sha1": "aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3f6f59d0861eb348",
+     "game": "Tokimeki Memorial Pocket: Culture Hen",
+     "variant": "tokimeki-culture-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4BE4A8ED",
+     "target_crc32": "BA678010",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-culture-v1.0.1/tokimeki-culture-en-1.0.1.bps",
+     "sha256": "3f6f59d0861eb3481c279baff851827541d0bfb23d508ee59ddb834711922123",
+     "size": 934246,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1",
+     "notes": "# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0.1\n\n**Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled \"Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Culture\" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings …"
+    }
+   ]
+  },
+  "BAF30CDC": {
+   "crc32": "BAF30CDC",
+   "size": 1048576,
+   "sha1": "ff805d51ecee77912ebe5c665e67c75585b219aa",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "be84f5a8b574079c",
+     "game": "Sanrio Timenet: Kako Hen",
+     "variant": "sanrio-timenet-kako-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "458B579D",
+     "target_crc32": "BAF30CDC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sanrio-timenet-kako-v1.0/sanrio-timenet-kako-en-1.0.bps",
+     "sha256": "be84f5a8b574079cbb661663a870ac54e8fb0199aabf1337cbc60048b68828ff",
+     "size": 180755,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0",
+     "notes": "# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0\n\n**Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, \"Sanrio Timenet: Past Edition\") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 3,022 strings. That covers every NPC and story line, the event scripts, the hints and rumours in the Data menu, the monster encyclopedia (every monster's …"
+    }
+   ]
+  },
+  "BC4A428F": {
+   "crc32": "BC4A428F",
+   "size": 262144,
+   "sha1": "ad0c9fb994bd591dd24fffa7644d976d27d829fe",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6850a17fc6b611de",
+     "game": "Pocket Hanafuda",
+     "variant": "pocket-hanafuda-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF0C51B8",
+     "target_crc32": "BC4A428F",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-hanafuda-v1.0/pocket-hanafuda-en-1.0.bps",
+     "sha256": "6850a17fc6b611deb91752cdf9675ab4f74c7444866a20ed5973447de4ccb69c",
+     "size": 26704,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0",
+     "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.0\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four dealer lines (\"I'm the dealer!\", \"You're the dealer!\" and so on), each opponent with their own voice.\n* **Play:** every yaku popup (all 21 Hana-Awase and Koi-Koi yaku with their points), the round banners (Round 1 to Round 12), the Koi-Koi / Stop! choice and its banners, the score boxes (\"Total … pt\") and the captured-cards count (\"Chaff 5\").\n* Already in English in the original and left …"
+    }
+   ]
+  },
+  "BDAE91E8": {
+   "crc32": "BDAE91E8",
+   "size": 1048576,
+   "sha1": "75db7acdfa206e539c385b928da07c6b0c776308",
+   "names": [
+    "Hiryuu no Ken - Retsuden GB",
+    "Hiryuu no Ken - Retsuden GB (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "e8441cc7237cf9ae",
+     "game": "Hiryuu no Ken Retsuden GB English",
+     "variant": "hiryuu-no-ken-retsuden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BDAE91E8",
+     "target_crc32": "A58A6450",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hiryuu-no-ken-retsuden-v1.0/hiryuu-no-ken-retsuden-en-1.0.bps",
+     "sha256": "e8441cc7237cf9aefe11a3c4f565f38b0861a7e87faac43cb38d7514d7ba1f49",
+     "size": 10351,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0",
+     "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "C13653C5": {
+   "crc32": "C13653C5",
+   "size": 1048576,
+   "names": [
+    "Tezhong budui A jihua - Final Fantasy VIII"
+   ],
+   "patches": [
+    {
+     "id": "76576cc2113cc1bb",
+     "game": "Special Forces Plan A (Final Fantasy VIII)",
+     "variant": "tezhong-budui-en-balanced-edition-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C13653C5",
+     "target_crc32": "9392C3C9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.1/tezhong-budui-en-balanced-edition-1.1.bps",
+     "sha256": "76576cc2113cc1bb2b9c9ecd2bb8c13b536d8af5d6b1cdae0df34fbe252d9e29",
+     "size": 268842,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1",
+     "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English v1.1\n\n**Choose your edition.** Standard keeps the original difficulty of Waixing’s unlicensed Chinese adaptation of Final Fantasy VIII (特种部队A计划). Balanced gives Squall and Quistis a better start, keeps the cast leveled through party changes and reworks several punishing battles. Both include the full English translation and the same story.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Start with your own clean Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply **one** BPS file to that original with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Do not stack the two patches. Save the result as a new 2 MiB `.gbc` file.\n3. Check the result. **Standard** has CRC32 `5061E641`. **Balanced Edition** has CRC32 `9392C3C9`. Standard is byte-for-byte identical to v1.0. If you already play Standard, there is nothing to update.\n4. **Start a new game for Balanced.** Give it a separate filename and back up your battery saves. Older saves retain their existing inventory, levels and EXP …"
+    },
+    {
+     "id": "42383b883c6f094a",
+     "game": "Special Forces Plan A (Final Fantasy VIII)",
+     "variant": "tezhong-budui-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C13653C5",
+     "target_crc32": "5061E641",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.0/tezhong-budui-en-1.0.bps",
+     "sha256": "42383b883c6f094ade10fb65831c56a2edb5a6ac577833d03b6e65bf32c31b06",
+     "size": 267044,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0",
+     "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English patch v1.0\n\n**Special Forces Plan A** is Waixing's unlicensed Chinese adaptation of Final Fantasy VIII. The original title screen reads 特种部队A计划. Squall wakes up at Balamb Garden and sets off with Quistis, but the handheld game has its own dialogue, battles and equipment rules. This standard edition preserves the original difficulty.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Use your own copy of the Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply the BPS patch with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Save the result as a new .gbc file.\n3. The English game is 2 MiB, CRC32 `5061E641`. Back up existing battery saves. Avoid loading emulator snapshots from a different version.\n\n**Download:** `tezhong-budui-en-1.0.bps` on the release page.\n\n**What's translated**\n\nThe English patch covers 1,668 dialogue and interaction entries and 198 menu entries. It retains 57 existing Latin labels. It also translates the publisher screen, title, equipment and battle graphics, …"
+    }
+   ],
+   "produced_by": []
+  },
+  "C2C6ABE6": {
+   "crc32": "C2C6ABE6",
+   "size": 2097152,
+   "sha1": "20045d624e6c41c8514ae6086fb565497734ec4b",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "678bdc580668c6cb",
+     "game": "Qui Qui",
+     "variant": "qui-qui-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "56D76BA2",
+     "target_crc32": "C2C6ABE6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/qui-qui-v1.0/qui-qui-en-1.0.bps",
+     "sha256": "678bdc580668c6cb2b3669845e3b10c83a001460159285b2deeea0a3ca11db96",
+     "size": 108690,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
+     "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+    }
+   ]
+  },
+  "D829EB2F": {
+   "crc32": "D829EB2F",
+   "size": 1048576,
+   "names": [
+    "Ganbare Goemon - Tengutou no Gyakushuu",
+    "Ganbare Goemon - Tengutou no Gyakushuu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "d721fd6ae887222e",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "078E378D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.0/goemon-tengu-en-1.0.bps",
+     "sha256": "d721fd6ae887222e0af44086078c450c54add8f84037de060f75633939c25b12",
+     "size": 119851,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
+     "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "DCFCEC31": {
+   "crc32": "DCFCEC31",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4ebd88edcdad7eb1",
+     "game": "Nettou Garou Densetsu 2 English",
+     "variant": "nettou-garou-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA98687F",
+     "target_crc32": "DCFCEC31",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-garou-2-v1.0/nettou-garou-2-en-1.0.bps",
+     "sha256": "4ebd88edcdad7eb1a99c3fc1dd148b07df0196ee70804bc9851902e69aa00deb",
+     "size": 36681,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0",
+     "notes": "English translation patch for **Nettou Garou Densetsu 2: Aratanaru Tatakai** (Game Boy, Takara 1994; the Game Boy version of Fatal Fury 2). Made with AI (Claude); every judgement call was decided by a person.\n\n- All challenger and winner quotes, all 12 endings and the Congratulation page in English\n- All 36 move-name popups with SNK's official move names\n- Title logo redrawn as FATAL FURY 2, intro caption and subtitle in English\n- Hidden debug menu entries translated\n\nApply `nettou-garou-2-en-1.0.bps` to `Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb` (CRC32 AA98687F). Result: CRC32 DCFCEC31.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-garou-2/README.md"
+    }
+   ]
+  },
+  "DD135CF5": {
+   "crc32": "DD135CF5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9f84e753eca6ea39",
+     "game": "Yakouchuu GB",
+     "variant": "yakouchuu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA05DAF1",
+     "target_crc32": "DD135CF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/yakouchuu-v1.0/yakouchuu-en-1.0.bps",
+     "sha256": "9f84e753eca6ea39f955edd8bcc51651c9435d5bd75ed44552d36efb3aeb3e29",
+     "size": 886884,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
+     "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "EC1AB27C": {
+   "crc32": "EC1AB27C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f489ae8b6cf3ee7f",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "variant": "jibakukun-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "EC1AB27C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0/jibakukun-en-1.0.bps",
+     "sha256": "f489ae8b6cf3ee7f641d582d9c65c6b78b41cab719700f43e8c9508151fa40de",
+     "size": 232686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
+     "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  }
+ },
+ "by_md5": {},
+ "by_sha1": {
+  "00c0c36948f580abb27c16272130d1c2ea215017": "0FFB1EA1",
+  "081a6f607c4a07fc0bab2f86cf0d1adff1173239": "B526A116",
+  "0b29e2e86ca71dcf735d5c010b5006c51686edda": "2B949068",
+  "0f64c4afe74b6cfd693b6c65f0168dcb26224443": "4BE4A8ED",
+  "20045d624e6c41c8514ae6086fb565497734ec4b": "C2C6ABE6",
+  "2e7be45099251239f06c0b4097f27721ecfd88f8": "73250DD4",
+  "339e97a223da844efe889e18eaced20756b0ba28": "AF0C51B8",
+  "3431247ffae511b6c2a836759e5ed0545d11ba05": "66E166BB",
+  "3d9b0cafc5ed5b7887d1f61688701cd0902da1c6": "341D0438",
+  "4d04e7eebdc1ff12954334df76202bd133c4d245": "A58A6450",
+  "5617ca94d3c909beaccad4702e52ffaaa0279add": "56D76BA2",
+  "66988a201f77cd4c33fb0a9b3981ff5831206c9d": "42CEB854",
+  "75db7acdfa206e539c385b928da07c6b0c776308": "BDAE91E8",
+  "8421e0d0fc356b25df62cde1967e7775a91983c2": "458B579D",
+  "8842aaa3c66ea75685762e50273a8eaca644713a": "41624952",
+  "9b6ebc6d5c861411708ec258341db5d0f51fb736": "7C4B929D",
+  "9b6f5e723a8a9399c2f3160feb1160299c2b2d87": "797CFF2B",
+  "ad0c9fb994bd591dd24fffa7644d976d27d829fe": "BC4A428F",
+  "aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f": "BA678010",
+  "b490a4de689b1d114f6231353372305a929f7843": "5E4ADBE1",
+  "b87e0d529d91bc8f5e566a397dc82bc6b409ad16": "65067FDB",
+  "ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf": "78E14FA9",
+  "ceb52a433965c1f8c3d7dcdd4bc2249b2d7811ca": "1398D0CF",
+  "e18cd437c52ca37c6c13ba71e0bd50f1b517a8d6": "2267360B",
+  "ff805d51ecee77912ebe5c665e67c75585b219aa": "BAF30CDC"
+ },
+ "by_sha256": {}
+}

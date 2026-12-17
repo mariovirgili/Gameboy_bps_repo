@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "75db7acdfa206e539c385b928da07c6b0c776308"
+ },
+ "crc32": "BDAE91E8",
+ "size": 1048576,
+ "sha1": "75db7acdfa206e539c385b928da07c6b0c776308",
+ "names": [
+  "Hiryuu no Ken - Retsuden GB",
+  "Hiryuu no Ken - Retsuden GB (Japan).gbc"
+ ],
+ "patches": [
+  {
+   "id": "e8441cc7237cf9ae",
+   "game": "Hiryuu no Ken Retsuden GB English",
+   "variant": "hiryuu-no-ken-retsuden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BDAE91E8",
+   "target_crc32": "A58A6450",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hiryuu-no-ken-retsuden-v1.0/hiryuu-no-ken-retsuden-en-1.0.bps",
+   "sha256": "e8441cc7237cf9aefe11a3c4f565f38b0861a7e87faac43cb38d7514d7ba1f49",
+   "size": 10351,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0",
+   "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
+  }
+ ],
+ "produced_by": []
+}

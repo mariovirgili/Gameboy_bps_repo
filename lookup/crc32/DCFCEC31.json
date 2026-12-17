@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DCFCEC31"
+ },
+ "crc32": "DCFCEC31",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4ebd88edcdad7eb1",
+   "game": "Nettou Garou Densetsu 2 English",
+   "variant": "nettou-garou-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AA98687F",
+   "target_crc32": "DCFCEC31",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-garou-2-v1.0/nettou-garou-2-en-1.0.bps",
+   "sha256": "4ebd88edcdad7eb1a99c3fc1dd148b07df0196ee70804bc9851902e69aa00deb",
+   "size": 36681,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0",
+   "notes": "English translation patch for **Nettou Garou Densetsu 2: Aratanaru Tatakai** (Game Boy, Takara 1994; the Game Boy version of Fatal Fury 2). Made with AI (Claude); every judgement call was decided by a person.\n\n- All challenger and winner quotes, all 12 endings and the Congratulation page in English\n- All 36 move-name popups with SNK's official move names\n- Title logo redrawn as FATAL FURY 2, intro caption and subtitle in English\n- Hidden debug menu entries translated\n\nApply `nettou-garou-2-en-1.0.bps` to `Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb` (CRC32 AA98687F). Result: CRC32 DCFCEC31.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-garou-2/README.md"
+  }
+ ]
+}

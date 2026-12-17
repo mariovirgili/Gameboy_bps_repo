@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "995D0838"
+ },
+ "crc32": "995D0838",
+ "size": 1048576,
+ "names": [
+  "Nettou Samurai Spirits - Zankurou Musouken",
+  "Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)"
+ ],
+ "patches": [
+  {
+   "id": "a108c0ea838fcb99",
+   "game": "Nettou Samurai Spirits: Zankurou Musouken",
+   "variant": "nettou-samurai-zankurou-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "995D0838",
+   "target_crc32": "0CFF5F29",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.0/nettou-samurai-zankurou-en-1.0.bps",
+   "sha256": "a108c0ea838fcb9975872bfa492a2780e47e4666babd463e34e5f28d823621ea",
+   "size": 53892,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0",
+   "notes": "English translation patch v1.0 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). Apply nettou-samurai-zankurou-en-1.0.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 0CFF5F29, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
+  }
+ ],
+ "produced_by": []
+}

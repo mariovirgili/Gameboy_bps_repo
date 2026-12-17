@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "66988a201f77cd4c33fb0a9b3981ff5831206c9d"
+ },
+ "crc32": "42CEB854",
+ "size": 4194304,
+ "sha1": "66988a201f77cd4c33fb0a9b3981ff5831206c9d",
+ "names": [
+  "1. Get your own copy of the original Japanese ROM: DT - Lords of Genomes (Japan)",
+  "DT - Lords of Genomes"
+ ],
+ "patches": [
+  {
+   "id": "9fe46dbf5d27c429",
+   "game": "DT: Lords of Genomes",
+   "variant": "dt-lords-of-genomes-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42CEB854",
+   "target_crc32": "1398D0CF",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0.1/dt-lords-of-genomes-en-1.0.1.bps",
+   "sha256": "9fe46dbf5d27c4292aa61fff1bd446320f7af0c4f6d17f2456650c7fecf61423",
+   "size": 2064714,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1",
+   "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0.1\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and …"
+  },
+  {
+   "id": "5c027a3922f64c3d",
+   "game": "DT: Lords of Genomes",
+   "variant": "dt-lords-of-genomes-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42CEB854",
+   "target_crc32": "65067FDB",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dt-lords-of-genomes-v1.0/dt-lords-of-genomes-en-1.0.bps",
+   "sha256": "5c027a3922f64c3de0e161706e1693d2f3d23cd6ec4d14a56430f49d1527b25f",
+   "size": 2064714,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0",
+   "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and card …"
+  }
+ ],
+ "produced_by": []
+}

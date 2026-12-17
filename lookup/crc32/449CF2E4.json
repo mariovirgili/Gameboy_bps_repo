@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "449CF2E4"
+ },
+ "crc32": "449CF2E4",
+ "size": 131072,
+ "names": [
+  "Versus Hero - Kakutou Ou e no Michi",
+  "Versus Hero - Kakutou Ou e no Michi (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "1a921c61664d54fb",
+   "game": "Versus Hero: Kakutou Ou e no Michi",
+   "variant": "versus-hero-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "449CF2E4",
+   "target_crc32": "A4702690",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/versus-hero-v1.0/versus-hero-en-1.0.bps",
+   "sha256": "1a921c61664d54fb779f0acb0100949fd036fa08e475e72a82f9f2fdf6afec4f",
+   "size": 9549,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
+   "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+  }
+ ],
+ "produced_by": []
+}

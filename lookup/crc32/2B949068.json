@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2B949068"
+ },
+ "crc32": "2B949068",
+ "size": 1048576,
+ "sha1": "0b29e2e86ca71dcf735d5c010b5006c51686edda",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "820d7db528d3b34b",
+   "game": "Super Chinese Fighter GB English",
+   "variant": "super-chinese-fighter-gb-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B526A116",
+   "target_crc32": "2B949068",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-fighter-gb-v1.0/super-chinese-fighter-gb-en-1.0.bps",
+   "sha256": "820d7db528d3b34b2199b6aa71bcccfcd1782d4f67e0ddffa69822c9f7b38cb3",
+   "size": 7031,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0",
+   "notes": "English translation patch for **Super Chinese Fighter GB** (Game Boy, Culture Brain 1996), a one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- All 60 move names (12 characters x 5 moves) on the move-select screen, with command kanji replaced by letters (N = near, J = jump, + = hold, R = rapid press)\n- All 12 endings with speaker tags, the 9-screen staff roll and the roulette line\n- Title logo redrawn as SUPER CHINESE FIGHTER GB; mode menu, Continue?, game over, roulette icon, copyright line and Super Game Boy border logos in English\n- Secret: hold Down + A and press Start on the title screen to equip all 5 moves\n\nApply `super-chinese-fighter-gb-en-1.0.bps` to `Super Chinese Fighter GB (Japan) (SGB Enhanced).gb` (CRC32 B526A116, SHA-1 081a6f607c4a07fc0bab2f86cf0d1adff1173239). Result: CRC32 2B949068, SHA-1 0b29e2e86ca71dcf735d5c010b5006c51686edda.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-fighter-gb/README.md"
+  }
+ ]
+}

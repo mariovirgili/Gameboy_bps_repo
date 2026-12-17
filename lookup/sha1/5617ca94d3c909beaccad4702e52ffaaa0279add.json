@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "5617ca94d3c909beaccad4702e52ffaaa0279add"
+ },
+ "crc32": "56D76BA2",
+ "size": 1048576,
+ "sha1": "5617ca94d3c909beaccad4702e52ffaaa0279add",
+ "names": [
+  "1. Get your own copy of the original Japanese ROM: Qui Qui (Japan)",
+  "Qui Qui"
+ ],
+ "patches": [
+  {
+   "id": "678bdc580668c6cb",
+   "game": "Qui Qui",
+   "variant": "qui-qui-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "56D76BA2",
+   "target_crc32": "C2C6ABE6",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/qui-qui-v1.0/qui-qui-en-1.0.bps",
+   "sha256": "678bdc580668c6cb2b3669845e3b10c83a001460159285b2deeea0a3ca11db96",
+   "size": 108690,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
+   "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+  }
+ ],
+ "produced_by": []
+}

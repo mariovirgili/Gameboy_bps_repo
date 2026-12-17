@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5061E641"
+ },
+ "crc32": "5061E641",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "42383b883c6f094a",
+   "game": "Special Forces Plan A (Final Fantasy VIII)",
+   "variant": "tezhong-budui-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C13653C5",
+   "target_crc32": "5061E641",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tezhong-budui-v1.0/tezhong-budui-en-1.0.bps",
+   "sha256": "42383b883c6f094ade10fb65831c56a2edb5a6ac577833d03b6e65bf32c31b06",
+   "size": 267044,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0",
+   "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English patch v1.0\n\n**Special Forces Plan A** is Waixing's unlicensed Chinese adaptation of Final Fantasy VIII. The original title screen reads 特种部队A计划. Squall wakes up at Balamb Garden and sets off with Quistis, but the handheld game has its own dialogue, battles and equipment rules. This standard edition preserves the original difficulty.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Use your own copy of the Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply the BPS patch with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Save the result as a new .gbc file.\n3. The English game is 2 MiB, CRC32 `5061E641`. Back up existing battery saves. Avoid loading emulator snapshots from a different version.\n\n**Download:** `tezhong-budui-en-1.0.bps` on the release page.\n\n**What's translated**\n\nThe English patch covers 1,668 dialogue and interaction entries and 198 menu entries. It retains 57 existing Latin labels. It also translates the publisher screen, title, equipment and battle graphics, …"
+  }
+ ]
+}

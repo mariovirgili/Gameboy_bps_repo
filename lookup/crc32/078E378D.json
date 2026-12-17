@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "078E378D"
+ },
+ "crc32": "078E378D",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d721fd6ae887222e",
+   "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+   "variant": "goemon-tengu-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D829EB2F",
+   "target_crc32": "078E378D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.0/goemon-tengu-en-1.0.bps",
+   "sha256": "d721fd6ae887222e0af44086078c450c54add8f84037de060f75633939c25b12",
+   "size": 119851,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
+   "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+  }
+ ]
+}

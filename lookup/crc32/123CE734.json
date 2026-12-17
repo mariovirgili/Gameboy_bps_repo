@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "123CE734"
+ },
+ "crc32": "123CE734",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9ff5c8f812fd50bb",
+   "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+   "variant": "jibakukun-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73250DD4",
+   "target_crc32": "123CE734",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.1/jibakukun-en-1.0.1.bps",
+   "sha256": "9ff5c8f812fd50bbb923bae1d49f93943e19a3a1861774af72d5dd29c80fa306",
+   "size": 233394,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
+   "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+  }
+ ]
+}

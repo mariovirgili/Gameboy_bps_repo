@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "339e97a223da844efe889e18eaced20756b0ba28"
+ },
+ "crc32": "AF0C51B8",
+ "size": 262144,
+ "sha1": "339e97a223da844efe889e18eaced20756b0ba28",
+ "names": [
+  "Pocket Hanafuda",
+  "Pocket Hanafuda (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "6850a17fc6b611de",
+   "game": "Pocket Hanafuda",
+   "variant": "pocket-hanafuda-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AF0C51B8",
+   "target_crc32": "BC4A428F",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-hanafuda-v1.0/pocket-hanafuda-en-1.0.bps",
+   "sha256": "6850a17fc6b611deb91752cdf9675ab4f74c7444866a20ed5973447de4ccb69c",
+   "size": 26704,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0",
+   "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.0\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four dealer lines (\"I'm the dealer!\", \"You're the dealer!\" and so on), each opponent with their own voice.\n* **Play:** every yaku popup (all 21 Hana-Awase and Koi-Koi yaku with their points), the round banners (Round 1 to Round 12), the Koi-Koi / Stop! choice and its banners, the score boxes (\"Total … pt\") and the captured-cards count (\"Chaff 5\").\n* Already in English in the original and left …"
+  }
+ ],
+ "produced_by": []
+}
