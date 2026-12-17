@@ -123,7 +123,7 @@
    "produced_by": [
     {
      "id": "9ff5c8f812fd50bb",
-     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
      "variant": "jibakukun-en-1.0.1",
      "version": "1.0.1",
      "language": "en",
@@ -261,7 +261,7 @@
    "produced_by": [
     {
      "id": "820d7db528d3b34b",
-     "game": "Super Chinese Fighter GB English",
+     "game": "Super Chinese Fighter GB",
      "variant": "super-chinese-fighter-gb-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -474,6 +474,37 @@
    ],
    "produced_by": []
   },
+  "459A126B": {
+   "crc32": "459A126B",
+   "size": 1048576,
+   "names": [
+    "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen",
+    "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc"
+   ],
+   "patches": [
+    {
+     "id": "97fd3920835f96b6",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "459A126B",
+     "target_crc32": "F44599E3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5.bps",
+     "sha256": "97fd3920835f96b6cd113f4da416ba2d14219cb3b419a0ef99b80d4ca6f4c072",
+     "size": 81563,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "48C2CD38": {
    "crc32": "48C2CD38",
    "size": 131072,
@@ -557,6 +588,37 @@
    ],
    "produced_by": []
   },
+  "4FBEC464": {
+   "crc32": "4FBEC464",
+   "size": 1048576,
+   "names": [
+    "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen",
+    "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Japan) (SGB Enhanced) (GB Compatible).gbc"
+   ],
+   "patches": [
+    {
+     "id": "475c8691148e2200",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen",
+     "variant": "Bistro.Recipe.Bistgarm.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FBEC464",
+     "target_crc32": "5704E0DB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BistroBistgarmGBC_0.9/Bistro.Recipe.Bistgarm.GBC.EN.v0.9.bps",
+     "sha256": "475c8691148e22006e447d84b265a88df0df37f171bcc146a9ac829cbf05cddd",
+     "size": 97447,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. It is the sequel of *Gekitou Foodon Battle Hen*: Zen has freed his father Tsukiji from the mask of Crown, and now he must storm Bistgarm, the island fortress of Don Cook and his Bishokker, beat the Big Four in their tower, free the captured Bistras and find out what Don Cook is planning. Cook dishes, turn them into fighting Foodons, battle rival Bistras, learn their recipes, try the casino and the minigames of Yatai Land, and use Pitan's new Topping Studies.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*, and it uses the same names and terms as the English translation of *Gekitou Foodon Battle Hen*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 4FBEC464) with Floating IPS, beat or …"
+    }
+   ],
+   "produced_by": []
+  },
   "5061E641": {
    "crc32": "5061E641",
    "size": 2097152,
@@ -616,6 +678,34 @@
     }
    ],
    "produced_by": []
+  },
+  "5704E0DB": {
+   "crc32": "5704E0DB",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "475c8691148e2200",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen",
+     "variant": "Bistro.Recipe.Bistgarm.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FBEC464",
+     "target_crc32": "5704E0DB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BistroBistgarmGBC_0.9/Bistro.Recipe.Bistgarm.GBC.EN.v0.9.bps",
+     "sha256": "475c8691148e22006e447d84b265a88df0df37f171bcc146a9ac829cbf05cddd",
+     "size": 97447,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. It is the sequel of *Gekitou Foodon Battle Hen*: Zen has freed his father Tsukiji from the mask of Crown, and now he must storm Bistgarm, the island fortress of Don Cook and his Bishokker, beat the Big Four in their tower, free the captured Bistras and find out what Don Cook is planning. Cook dishes, turn them into fighting Foodons, battle rival Bistras, learn their recipes, try the casino and the minigames of Yatai Land, and use Pitan's new Topping Studies.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*, and it uses the same names and terms as the English translation of *Gekitou Foodon Battle Hen*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 4FBEC464) with Floating IPS, beat or …"
+    }
+   ]
   },
   "5E4ADBE1": {
    "crc32": "5E4ADBE1",
@@ -745,7 +835,7 @@
    "patches": [
     {
      "id": "9ff5c8f812fd50bb",
-     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
      "variant": "jibakukun-en-1.0.1",
      "version": "1.0.1",
      "language": "en",
@@ -765,7 +855,7 @@
     },
     {
      "id": "f489ae8b6cf3ee7f",
-     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
      "variant": "jibakukun-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -992,7 +1082,7 @@
    "produced_by": [
     {
      "id": "e8441cc7237cf9ae",
-     "game": "Hiryuu no Ken Retsuden GB English",
+     "game": "Hiryuu no Ken Retsuden GB",
      "variant": "hiryuu-no-ken-retsuden-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1073,7 +1163,7 @@
    "patches": [
     {
      "id": "4ebd88edcdad7eb1",
-     "game": "Nettou Garou Densetsu 2 English",
+     "game": "Nettou Garou Densetsu 2",
      "variant": "nettou-garou-2-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1137,7 +1227,7 @@
    "patches": [
     {
      "id": "820d7db528d3b34b",
-     "game": "Super Chinese Fighter GB English",
+     "game": "Super Chinese Fighter GB",
      "variant": "super-chinese-fighter-gb-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1256,7 +1346,7 @@
    "patches": [
     {
      "id": "e8441cc7237cf9ae",
-     "game": "Hiryuu no Ken Retsuden GB English",
+     "game": "Hiryuu no Ken Retsuden GB",
      "variant": "hiryuu-no-ken-retsuden-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1395,7 +1485,7 @@
    "produced_by": [
     {
      "id": "4ebd88edcdad7eb1",
-     "game": "Nettou Garou Densetsu 2 English",
+     "game": "Nettou Garou Densetsu 2",
      "variant": "nettou-garou-2-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1451,7 +1541,7 @@
    "produced_by": [
     {
      "id": "f489ae8b6cf3ee7f",
-     "game": "Jibaku-kun: Zero no Ki no Kajitsu English",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
      "variant": "jibakukun-en-1.0",
      "version": "1.0",
      "language": "en",
@@ -1468,6 +1558,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
      "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  },
+  "F44599E3": {
+   "crc32": "F44599E3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "97fd3920835f96b6",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "459A126B",
+     "target_crc32": "F44599E3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5.bps",
+     "sha256": "97fd3920835f96b6cd113f4da416ba2d14219cb3b419a0ef99b80d4ca6f4c072",
+     "size": 81563,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   }

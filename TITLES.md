@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 5 |
-| Game Boy Color | 385 | 13 |
+| Game Boy Color | 385 | 15 |
 
 Last change to the patch catalog: 2026-12-17.
 
-## Titles with translation patches (18)
+## Titles with translation patches (20)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -17,6 +17,8 @@ Last change to the patch catalog: 2026-12-17.
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1) |
+| ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
+| ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
@@ -682,8 +684,8 @@ Last change to the patch catalog: 2026-12-17.
 |  | K.O. - The Pro Boxing | `69F08C89` | — |
 |  | Kaitei Densetsu!! Treasure World | `4C7258D9` | — |
 |  | Kakurenbo Battle - Monster Tactics | `9CFA76C3` | — |
-|  | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | `459A126B` | — |
-|  | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | `4FBEC464` | — |
+| ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** | `459A126B` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
+| ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 |  | Kanji Boy | `18CAA513` | — |
 |  | Kanji Boy 2 | `81FD8918` | — |
 |  | Kanji Boy 3 | `2D4D8597` | — |
