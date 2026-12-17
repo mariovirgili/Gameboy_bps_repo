@@ -1,0 +1,8 @@
+{
+  "_comment": "Sources crawled daily by scripts/crawl.py. type=repo crawls one repository; type=user crawls every public, non-fork repository of a user. default_language is used when nothing in the names says otherwise. exclude_paths (optional, per source) is a regex of committed paths to skip; by default vendor/, fixtures/, tests/ and similar folders are skipped. platforms lists the platforms kept (gb = Game Boy, gbc = Game Boy Color, null = unknown); patches for other systems are listed under 'excluded' in index.json but not stored.",
+  "platforms": ["gb", "gbc", null],
+  "sources": [
+    { "type": "repo", "repo": "mariovirgili/Gameboy-AI_Translation", "default_language": "en" },
+    { "type": "repo", "repo": "PokemonGoDB/gameboy-english-patches", "default_language": "en" }
+  ]
+}

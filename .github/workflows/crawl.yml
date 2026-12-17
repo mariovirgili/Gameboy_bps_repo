@@ -1,0 +1,51 @@
+name: Crawl patches
+
+on:
+  schedule:
+    - cron: '47 4 * * *'   # every day at 04:47 UTC (05:47 / 06:47 in Italy)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'sources.json'
+      - 'overrides.json'
+      - '.github/workflows/crawl.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install 7z support
+        run: pip install py7zr==1.1.4
+      - name: Offline tests
+        run: python tests/test_crawl.py > /dev/null
+      - name: Crawl sources
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/crawl.py
+      - name: Commit changes
+        run: |
+          git add -A patches lookup index.json index.csv PATCHES.md state.json roms.json titles.json TITLES.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          count=$(python -c "import json;print(json.load(open('index.json'))['count'])")
+          git commit -q -m "Update patch catalog ($count patches)"
+          git push
