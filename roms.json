@@ -2,34 +2,6 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
-  "03EC822A": {
-   "crc32": "03EC822A",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "dc4ec3e24fa13b36",
-     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "692D6794",
-     "target_crc32": "03EC822A",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
-     "sha256": "dc4ec3e24fa13b3680f1562983e427337dcdebaf5d7b3bf3d93e8d89e3fe340f",
-     "size": 1056705,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
-    }
-   ]
-  },
   "061928FA": {
    "crc32": "061928FA",
    "size": 1048576,
@@ -1043,44 +1015,44 @@
    ],
    "patches": [
     {
-     "id": "dc4ec3e24fa13b36",
+     "id": "9a9bb6123db5cc3e",
      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "692D6794",
-     "target_crc32": "03EC822A",
+     "target_crc32": "DF65151E",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.bps",
-     "sha256": "dc4ec3e24fa13b3680f1562983e427337dcdebaf5d7b3bf3d93e8d89e3fe340f",
-     "size": 1056705,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps",
+     "sha256": "9a9bb6123db5cc3ef8f77c458d426eec3e222a141564f93fe46bf579456d2e4b",
+     "size": 1057304,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps` | mixed case | DF65151E |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps` …"
     },
     {
-     "id": "5c55f6a22e2fd54e",
+     "id": "9a8b21aa6d78f4dc",
      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "692D6794",
-     "target_crc32": "BBFC1DBE",
+     "target_crc32": "84580DF7",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5c55f6a22e2fd54e950bd00add5c2cf52e8a7055869016774892beb1134516d3",
-     "size": 1056283,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "9a8b21aa6d78f4dcb92fedb446596c85f4367066abd72365738a4885db41651a",
+     "size": 1056888,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps` | mixed case | DF65151E |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps` …"
     }
    ],
    "produced_by": []
@@ -1271,6 +1243,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0",
      "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
+    }
+   ]
+  },
+  "84580DF7": {
+   "crc32": "84580DF7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9a8b21aa6d78f4dc",
+     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "692D6794",
+     "target_crc32": "84580DF7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "9a8b21aa6d78f4dcb92fedb446596c85f4367066abd72365738a4885db41651a",
+     "size": 1056888,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps` | mixed case | DF65151E |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps` …"
     }
    ]
   },
@@ -1622,34 +1622,6 @@
     }
    ]
   },
-  "BBFC1DBE": {
-   "crc32": "BBFC1DBE",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "5c55f6a22e2fd54e",
-     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "692D6794",
-     "target_crc32": "BBFC1DBE",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5c55f6a22e2fd54e950bd00add5c2cf52e8a7055869016774892beb1134516d3",
-     "size": 1056283,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.bps` | mixed case | 03EC822A |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.ALL.CAPS.bps` | …"
-    }
-   ]
-  },
   "BC4A428F": {
    "crc32": "BC4A428F",
    "size": 262144,
@@ -1930,6 +1902,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "DF65151E": {
+   "crc32": "DF65151E",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9a9bb6123db5cc3e",
+     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "692D6794",
+     "target_crc32": "DF65151E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps",
+     "sha256": "9a9bb6123db5cc3ef8f77c458d426eec3e222a141564f93fe46bf579456d2e4b",
+     "size": 1057304,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps` | mixed case | DF65151E |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps` …"
     }
    ]
   },
