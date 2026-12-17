@@ -4,16 +4,17 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 5 |
+| Game Boy | 483 | 6 |
 | Game Boy Color | 385 | 17 |
 
 Last change to the patch catalog: 2026-12-17.
 
-## Titles with translation patches (22)
+## Titles with translation patches (23)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
+| ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
@@ -107,7 +108,7 @@ Last change to the patch catalog: 2026-12-17.
 |  | Cult Jump | `943059BA` | — |
 |  | Cult Master - Ultraman ni Miserarete | `C3EB82EF` | — |
 |  | Dai-2-ji Super Robot Taisen G | `DF8B2B20` | — |
-|  | Daikaijuu Monogatari - The Miracle of the Zone | `26D2D5C2` | — |
+| ✅ | **Daikaijuu Monogatari - The Miracle of the Zone** | `26D2D5C2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 |  | Daiku no Gen-san - Robot Teikoku no Yabou | `70819E03` | — |
 |  | Daisenryaku | `C8F80D90` | — |
 |  | Dino Breeder | `3F0AAFEC` `5B289AB4` | — |

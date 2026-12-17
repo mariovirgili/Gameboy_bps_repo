@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "26D2D5C2"
+ },
+ "crc32": "26D2D5C2",
+ "size": 524288,
+ "names": [
+  "Daikaijuu Monogatari - The Miracle of the Zone",
+  "Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb"
+ ],
+ "patches": [
+  {
+   "id": "e68a8ac9e2777b97",
+   "game": "Daikaijuu Monogatari - The Miracle of the Zone",
+   "variant": "Miracle.of.the.Zone.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "26D2D5C2",
+   "target_crc32": "DCA01036",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZoneGB_0.9/Miracle.of.the.Zone.GB.EN.v0.9.bps",
+   "sha256": "e68a8ac9e2777b9747533da6b4a935047cd0395a741b192b1186f58e6be5bc6c",
+   "size": 530880,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9",
+   "notes": "**Daikaijuu Monogatari - The Miracle of the Zone** is Hudson's 1998 Game Boy card battle RPG based on the MOZ card game, released only in Japan. On your birthday your parents give you a deck of Zone cards, and you set out to become the Zone Champion: duel the regulars at your dad's bar, enter local tournaments, travel the world to the Majors (Paris, London, Cairo, Sydney, New York and more) and earn an invitation to the King's Cup in Hawaii. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb* (No-Intro, 512 KB, CRC32 26D2D5C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 1 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.GB.EN.v0.9.bps` | mixed case | DCA01036 |\n| `Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 061928FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Miracle.of.the.Zone.GB.EN.v0.9.bps\" \"Daikaijuu …"
+  },
+  {
+   "id": "d8c8c36b99001ba0",
+   "game": "Daikaijuu Monogatari - The Miracle of the Zone",
+   "variant": "Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "26D2D5C2",
+   "target_crc32": "061928FA",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZoneGB_0.9/Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d8c8c36b99001ba0ea0557e648e3dac07885ab29ce0065c62f1e73b58f317e20",
+   "size": 530444,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9",
+   "notes": "**Daikaijuu Monogatari - The Miracle of the Zone** is Hudson's 1998 Game Boy card battle RPG based on the MOZ card game, released only in Japan. On your birthday your parents give you a deck of Zone cards, and you set out to become the Zone Champion: duel the regulars at your dad's bar, enter local tournaments, travel the world to the Majors (Paris, London, Cairo, Sydney, New York and more) and earn an invitation to the King's Cup in Hawaii. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb* (No-Intro, 512 KB, CRC32 26D2D5C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 1 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.GB.EN.v0.9.bps` | mixed case | DCA01036 |\n| `Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 061928FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Miracle.of.the.Zone.GB.EN.v0.9.bps\" \"Daikaijuu …"
+  }
+ ],
+ "produced_by": []
+}
