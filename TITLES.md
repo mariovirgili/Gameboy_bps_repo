@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 7 |
-| Game Boy Color | 385 | 18 |
+| Game Boy Color | 385 | 19 |
 
 Last change to the patch catalog: 2026-12-17.
 
-## Titles with translation patches (25)
+## Titles with translation patches (26)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -21,6 +21,7 @@ Last change to the patch catalog: 2026-12-17.
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
+| ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
@@ -679,7 +680,7 @@ Last change to the patch catalog: 2026-12-17.
 |  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
 |  | Jaguar Mishin Sashi Senyou Soft - Mario Family | `AB3F3CEF` | — |
 |  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
-|  | Jet de Go! - Let's Go by Airliner | `20C4CCF6` | — |
+| ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 |  | Jinsei Game - Tomodachi Takusan Tsukurou yo! | `C8D46E99` | — |
 |  | Jisedai Begoma Battle Beyblade | `9C56977E` | — |

@@ -2,6 +2,34 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
+  "02E22A36": {
+   "crc32": "02E22A36",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "07383df25b7d4832",
+     "game": "Jet de Go! - Let's Go by Airliner",
+     "variant": "Jet.de.Go.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "20C4CCF6",
+     "target_crc32": "02E22A36",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.bps",
+     "sha256": "07383df25b7d48324e975e4af473e108e0b74014baef3fcbaad4b0742dbe1f8c",
+     "size": 171303,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
+     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 02E22A36).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, …"
+    }
+   ]
+  },
   "061928FA": {
    "crc32": "061928FA",
    "size": 1048576,
@@ -278,6 +306,37 @@
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
+  },
+  "20C4CCF6": {
+   "crc32": "20C4CCF6",
+   "size": 2097152,
+   "names": [
+    "Jet de Go! - Let's Go by Airliner",
+    "Jet de Go! - Let's Go by Airliner (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "07383df25b7d4832",
+     "game": "Jet de Go! - Let's Go by Airliner",
+     "variant": "Jet.de.Go.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "20C4CCF6",
+     "target_crc32": "02E22A36",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.bps",
+     "sha256": "07383df25b7d48324e975e4af473e108e0b74014baef3fcbaad4b0742dbe1f8c",
+     "size": 171303,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
+     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 02E22A36).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, …"
+    }
+   ],
+   "produced_by": []
   },
   "2267360B": {
    "crc32": "2267360B",
