@@ -37,7 +37,7 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
-| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
@@ -805,7 +805,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
 |  | Pachipachi Pachisurou - New Pulsar Hen | `1E443D1B` | — |
-| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 |  | Phantom Zona | `3E43F25F` | — |
 | ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 |  | Pocket Billiards - Funk the 9 Ball | `3B46E7C9` | — |
