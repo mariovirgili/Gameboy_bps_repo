@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 7 |
-| Game Boy Color | 385 | 20 |
+| Game Boy Color | 385 | 21 |
 
 Last change to the patch catalog: 2026-12-18.
 
-## Titles with translation patches (27)
+## Titles with translation patches (28)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -28,6 +28,7 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+| ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
@@ -766,7 +767,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Mobile Trainer | `7226EAD0` | — |
 |  | Momotarou Densetsu 1-2 | `DA7FB08F` | — |
 |  | Monster Race 2 | `B985F0D8` | — |
-|  | Monster Traveler | `F60A376E` | — |
+| ✅ | **Monster Traveler** | `F60A376E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 |  | Muteki Ou Tri-Zenon | `0BAB7A61` | — |
 |  | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | `E5C9569A` | — |
 |  | Nakayoshi Cooking Series 2 - Oishii Panya-san | `B9FA3CE4` | — |
