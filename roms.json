@@ -1279,6 +1279,34 @@
    ],
    "produced_by": []
   },
+  "69A3B8D7": {
+   "crc32": "69A3B8D7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d496bcf4aa6531a6",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "69A3B8D7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.bps",
+     "sha256": "d496bcf4aa6531a6b71daac8d074d5ac0f261458ecea0c00141b85ba420e8ba6",
+     "size": 83004,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ]
+  },
   "6A10D9C8": {
    "crc32": "6A10D9C8",
    "size": 1048576,
@@ -2197,6 +2225,57 @@
     }
    ]
   },
+  "D23C6A75": {
+   "crc32": "D23C6A75",
+   "size": 1048576,
+   "names": [
+    "Hunter x Hunter - Kindan no Hihou",
+    "Hunter x Hunter - Kindan no Hihou (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "d496bcf4aa6531a6",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "69A3B8D7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.bps",
+     "sha256": "d496bcf4aa6531a6b71daac8d074d5ac0f261458ecea0c00141b85ba420e8ba6",
+     "size": 83004,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    },
+    {
+     "id": "227a8a8cba3ac27a",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "FD9B48AB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "227a8a8cba3ac27a8e4a3e0e66ff98b43279d79d79c783d395e15b1f0d809cff",
+     "size": 83008,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ],
+   "produced_by": []
+  },
   "D829EB2F": {
    "crc32": "D829EB2F",
    "size": 1048576,
@@ -2502,6 +2581,34 @@
     }
    ],
    "produced_by": []
+  },
+  "FD9B48AB": {
+   "crc32": "FD9B48AB",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "227a8a8cba3ac27a",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "FD9B48AB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "227a8a8cba3ac27a8e4a3e0e66ff98b43279d79d79c783d395e15b1f0d809cff",
+     "size": 83008,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ]
   }
  },
  "by_md5": {},
