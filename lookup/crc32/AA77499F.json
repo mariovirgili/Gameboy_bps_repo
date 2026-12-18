@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AA77499F"
+ },
+ "crc32": "AA77499F",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "82a20a7f71f9a2d6",
+   "game": "The Black Onyx",
+   "variant": "The.Black.Onyx.GBC.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "582FE338",
+   "target_crc32": "AA77499F",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BlackOnyxGBC_0.9/The.Black.Onyx.GBC.EN.v0.9.1.bps",
+   "sha256": "82a20a7f71f9a2d6406616e4b66a9d6e7badf589c15bd0845550be7c7b003d28",
+   "size": 35944,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9",
+   "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.1.bps` | mixed case | AA77499F |\n| `The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F808CBCA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide …"
+  }
+ ]
+}

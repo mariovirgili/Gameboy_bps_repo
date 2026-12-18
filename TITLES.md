@@ -13,9 +13,9 @@ Last change to the patch catalog: 2026-12-18.
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
-| ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
+| ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
-| ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
+| ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
@@ -34,9 +34,9 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
-| ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
+| ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
-| ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
+| ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
@@ -347,7 +347,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | `7EAF671A` | — |
 |  | Nekketsu! Beach Volley Da yo Kunio-kun | `ABFB84DF` | — |
 |  | Nekojara Monogatari | `3D6D309B` | — |
-| ✅ | **Nettou Garou Densetsu 2 - Aratanaru Tatakai** | `AA98687F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
+| ✅ | **Nettou Garou Densetsu 2 - Aratanaru Tatakai** | `AA98687F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 |  | Nettou Real Bout Garou Densetsu Special | `F4031D4C` | — |
 | ✅ | **Nettou Samurai Spirits - Zankurou Musouken** | `995D0838` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
 |  | Nichibutsu Mahjong - Yoshimoto Gekijou | `D983FF48` | — |
@@ -363,7 +363,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Oni II - Oni Densetsu | `2F895DF5` | — |
 |  | Oni III - Kuro no Hakaishin | `6CD62FDB` | — |
 |  | Oni IV - Kijin no Ketsuzoku | `BEFF4F57` | — |
-| ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
+| ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 |  | Onigashima Pachinkoten | `F54EC8EB` | — |
 |  | Othello World | `64D13A6D` | — |
 |  | Otogibanashi Taisen | `98500521` | — |
@@ -562,7 +562,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Beyblade - Fighting Tournament | `1EC9DB95` | — |
 |  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
 |  | Billiard Club | `210C4137` | — |
-| ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
+| ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 |  | Boku no Camp-jou | `C87120B5` | — |
 |  | Bomberman Max - Ain Version | `545E0DA2` | — |
 |  | Bouken! Dondoko Shima | `5FE759C7` | — |
@@ -586,7 +586,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | `F41BB392` | — |
 |  | Daikaijuu Monogatari - Poyon no Dungeon Room | `2F368DA6` | — |
 |  | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | `5E312730` | — |
-| ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
+| ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 |  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |
 |  | Dance Dance Revolution GB | `C64FF2B6` | — |
 |  | Dance Dance Revolution GB - Disney Mix | `B31A59BF` | — |
