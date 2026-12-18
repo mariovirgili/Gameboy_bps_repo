@@ -58,34 +58,6 @@
     }
    ]
   },
-  "09E00CD8": {
-   "crc32": "09E00CD8",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "7cc0e2ba49ff954b",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "09E00CD8",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.bps",
-     "sha256": "7cc0e2ba49ff954b0022c5d201f176aa6d5452710868ab41460e6d528e482a8e",
-     "size": 101291,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "0AA1E7F4": {
    "crc32": "0AA1E7F4",
    "size": 131072,
@@ -304,6 +276,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "20563DA9": {
+   "crc32": "20563DA9",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "556801e8008b387c",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "20563DA9",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "556801e8008b387c95587e3e476dba04e1f48ac28e79334ba77c9fc1f1e741c8",
+     "size": 66100,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.bps` | mixed case | B8AF1A25 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 20563DA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.1.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
@@ -603,6 +603,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
      "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+    }
+   ]
+  },
+  "39198DCF": {
+   "crc32": "39198DCF",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "de0af0905b51d223",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "39198DCF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.1.bps",
+     "sha256": "de0af0905b51d223d09361bb00b0bc9ccbbd0440a0625315ae781597763f0e09",
+     "size": 102190,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.1.bps` | mixed case | 39198DCF |\n| `Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 9E860C27 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -1870,34 +1898,6 @@
    ],
    "produced_by": []
   },
-  "8FEACC2D": {
-   "crc32": "8FEACC2D",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "6a925cf2b158d2cb",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "8FEACC2D",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "6a925cf2b158d2cb6c5c2959b25de0794b04d4b31d595d82853870aff654ab29",
-     "size": 61855,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
-    }
-   ]
-  },
   "9392C3C9": {
    "crc32": "9392C3C9",
    "size": 2097152,
@@ -1956,6 +1956,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9E860C27": {
+   "crc32": "9E860C27",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2baad98ede895cab",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "9E860C27",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2baad98ede895cab21c49b3baf994e81ce575199f757f11051f86625ed952471",
+     "size": 102190,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.1.bps` | mixed case | 39198DCF |\n| `Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 9E860C27 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ]
   },
   "A4702690": {
    "crc32": "A4702690",
@@ -2161,44 +2189,44 @@
    ],
    "patches": [
     {
-     "id": "7cc0e2ba49ff954b",
+     "id": "de0af0905b51d223",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9",
-     "version": "0.9",
+     "variant": "Oni.V.GB.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "09E00CD8",
+     "target_crc32": "39198DCF",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.bps",
-     "sha256": "7cc0e2ba49ff954b0022c5d201f176aa6d5452710868ab41460e6d528e482a8e",
-     "size": 101291,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.1.bps",
+     "sha256": "de0af0905b51d223d09361bb00b0bc9ccbbd0440a0625315ae781597763f0e09",
+     "size": 102190,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.1.bps` | mixed case | 39198DCF |\n| `Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 9E860C27 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     },
     {
-     "id": "febd3b70be054fb7",
+     "id": "2baad98ede895cab",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Oni.V.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "F1482CFB",
+     "target_crc32": "9E860C27",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "febd3b70be054fb79b06fd1b353640280cfe13ff6c6c06b4302abd5a294da92f",
-     "size": 101291,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2baad98ede895cab21c49b3baf994e81ce575199f757f11051f86625ed952471",
+     "size": 102190,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.1.bps` | mixed case | 39198DCF |\n| `Oni.V.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 9E860C27 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ],
    "produced_by": []
@@ -2244,44 +2272,44 @@
    ],
    "patches": [
     {
-     "id": "a1df665719f1f530",
+     "id": "030f08571f57f781",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "D615884A",
+     "target_crc32": "B8AF1A25",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.bps",
-     "sha256": "a1df665719f1f5305aaa5abed57209b068eaedf030b86bae0eb27b67dc76f890",
-     "size": 62140,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.1.bps",
+     "sha256": "030f08571f57f781e8196e591cd1aa61bdc351ff315090d989dbc1b854d4b6fa",
+     "size": 66385,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.bps` | mixed case | B8AF1A25 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 20563DA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.1.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     },
     {
-     "id": "6a925cf2b158d2cb",
+     "id": "556801e8008b387c",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "8FEACC2D",
+     "target_crc32": "20563DA9",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "6a925cf2b158d2cb6c5c2959b25de0794b04d4b31d595d82853870aff654ab29",
-     "size": 61855,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "556801e8008b387c95587e3e476dba04e1f48ac28e79334ba77c9fc1f1e741c8",
+     "size": 66100,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.bps` | mixed case | B8AF1A25 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 20563DA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.1.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ],
    "produced_by": []
@@ -2317,6 +2345,34 @@
     }
    ],
    "produced_by": []
+  },
+  "B8AF1A25": {
+   "crc32": "B8AF1A25",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "030f08571f57f781",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "B8AF1A25",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.1.bps",
+     "sha256": "030f08571f57f781e8196e591cd1aa61bdc351ff315090d989dbc1b854d4b6fa",
+     "size": 66385,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.bps` | mixed case | B8AF1A25 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 20563DA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.1.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
   },
   "BA678010": {
    "crc32": "BA678010",
@@ -2679,34 +2735,6 @@
    ],
    "produced_by": []
   },
-  "D615884A": {
-   "crc32": "D615884A",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "a1df665719f1f530",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "D615884A",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.bps",
-     "sha256": "a1df665719f1f5305aaa5abed57209b068eaedf030b86bae0eb27b67dc76f890",
-     "size": 62140,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
-    }
-   ]
-  },
   "D829EB2F": {
    "crc32": "D829EB2F",
    "size": 1048576,
@@ -2931,34 +2959,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
      "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 F1200242).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the browser …"
-    }
-   ]
-  },
-  "F1482CFB": {
-   "crc32": "F1482CFB",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "febd3b70be054fb7",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "F1482CFB",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "febd3b70be054fb79b06fd1b353640280cfe13ff6c6c06b4302abd5a294da92f",
-     "size": 101291,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },
