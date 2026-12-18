@@ -18,7 +18,7 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
-| ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
+| ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
@@ -147,7 +147,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Dragon Slayer Gaiden - Nemuri no Oukan | `10DCBDC3` | — |
 |  | Dragon Slayer I | `308A2465` | — |
 |  | Druaga no Tou | `F924BDB1` | — |
-| ✅ | **Dungeon Land** | `11BE4B45` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
+| ✅ | **Dungeon Land** | `11BE4B45` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 |  | DX Bakenou Z | `3EF2E823` `FADFD0F6` | — |
 |  | Family Jockey | `D6EF1450` | — |
 |  | Family Jockey 2 - Meiba no Kettou | `0325E729` | — |

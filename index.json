@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-18T23:15:43+00:00",
+  "generated_at": "2026-12-18T23:50:14+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -450,10 +450,10 @@
       "first_seen": "2026-12-17"
     },
     {
-      "id": "5a2ec0be2eb8075d",
+      "id": "e720f638a7e77879",
       "game": "Dungeon Land",
-      "variant": "Dungeon.Land.GB.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gb",
       "latest": true,
@@ -463,7 +463,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "11BE4B45",
-      "target_crc32": "43DF0F13",
+      "target_crc32": "B78C2C91",
       "source_rom": {
         "crc32": "11BE4B45",
         "size": 131072,
@@ -471,19 +471,19 @@
         "name": "Dungeon Land (Japan).gb"
       },
       "target_rom": {
-        "crc32": "43DF0F13",
+        "crc32": "B78C2C91",
         "size": 262144,
         "crc32_from": "bps"
       },
-      "file_name": "Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
-      "size": 139466,
-      "sha256": "5a2ec0be2eb8075d47b2cc7001fd134c6e534a2ce3ebc1716fbeee75c0f16baa",
+      "file_name": "Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 139509,
+      "sha256": "e720f638a7e77879faf4e8156d71532e1fd670dbc781c43fdff919c3fd20eaf3",
       "patch_crc32": "2144DF1C",
       "source_size": 131072,
       "target_size": 262144,
-      "patch_crc32_footer": "B12706DC",
+      "patch_crc32_footer": "6775F34B",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -491,23 +491,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "DungeonLandGB_0.9",
-        "release_name": "[GB Release] Dungeon Land (Game Boy) - English v0.9",
+        "release_name": "[GB Release] Dungeon Land (Game Boy) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
         "published_at": "2026-12-17T20:26:02Z",
         "prerelease": false,
-        "asset_name": "Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:897679859:2026-12-17T20:25:11Z:139466",
-        "release_notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:903584576:2026-12-18T23:49:23Z:139509",
+        "release_notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 7E209D01 |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | B78C2C91 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
-      "id": "782c75b0dc3a6c0e",
+      "id": "c40b17ddeb91aa19",
       "game": "Dungeon Land",
-      "variant": "Dungeon.Land.GB.EN.v0.9",
-      "version": "0.9",
+      "variant": "Dungeon.Land.GB.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gb",
       "latest": true,
@@ -517,7 +517,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "11BE4B45",
-      "target_crc32": "3810AC35",
+      "target_crc32": "7E209D01",
       "source_rom": {
         "crc32": "11BE4B45",
         "size": 131072,
@@ -525,19 +525,19 @@
         "name": "Dungeon Land (Japan).gb"
       },
       "target_rom": {
-        "crc32": "3810AC35",
+        "crc32": "7E209D01",
         "size": 262144,
         "crc32_from": "bps"
       },
-      "file_name": "Dungeon.Land.GB.EN.v0.9.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.bps",
-      "size": 139458,
-      "sha256": "782c75b0dc3a6c0e37ea4f247762f3bc331339de98be3c62707f5437ac92beba",
+      "file_name": "Dungeon.Land.GB.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.bps",
+      "size": 139501,
+      "sha256": "c40b17ddeb91aa193c3be40dc269f8da1321a3f0b89c60c950ad2e1be853a10f",
       "patch_crc32": "2144DF1C",
       "source_size": 131072,
       "target_size": 262144,
-      "patch_crc32_footer": "ADE2382D",
+      "patch_crc32_footer": "F986AFBC",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -545,17 +545,17 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "DungeonLandGB_0.9",
-        "release_name": "[GB Release] Dungeon Land (Game Boy) - English v0.9",
+        "release_name": "[GB Release] Dungeon Land (Game Boy) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
         "published_at": "2026-12-17T20:26:02Z",
         "prerelease": false,
-        "asset_name": "Dungeon.Land.GB.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.bps",
+        "asset_name": "Dungeon.Land.GB.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:897679771:2026-12-17T20:25:10Z:139458",
-        "release_notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.bps` | mixed case | 3810AC35 |\n| `Dungeon.Land.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43DF0F13 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.bps\" \"Dungeon Land …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:903584520:2026-12-18T23:49:22Z:139501",
+        "release_notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 7E209D01 |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | B78C2C91 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
       "id": "990490c7ab05c7c3",
