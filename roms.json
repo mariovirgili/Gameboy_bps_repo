@@ -466,7 +466,7 @@
      "size": 198960,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
-     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the …"
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\n**English title edition:** `Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps` is the same translation …"
     }
    ]
   },
@@ -575,6 +575,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9",
      "notes": "**Game Boy Wars Turbo - Famitsu Version** is a 1997 Game Boy turn-based war game by Hudson Soft, released only in Japan. It is a special version of Game Boy Wars Turbo, given away by the Weekly Famitsu magazine, with a set of maps sent in by the magazine's readers. Red Star and White Moon fight over island maps: you build units in factories, capture cities, airports and ports, supply your troops and take the enemy HQ. There are 24 units (infantry, tanks, artillery, aircraft, ships and submarines), animated battle scenes, a computer opponent with two IQ levels, a fog of war mode, and three save slots.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to the original Japanese ROM of *Game Boy Wars Turbo - Famitsu Version* (256 KB, CRC32 86D04BFB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. The patched ROM has the same size.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps` | 3550EB24 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps\" \"Game Boy Wars Turbo - Famitsu Version (Japan).gb\" \"Game Boy Wars Turbo Famitsu (EN v0.9).gb\"\n\nYou must provide your own copy of the …"
+    }
+   ]
+  },
+  "37B06933": {
+   "crc32": "37B06933",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4bea94f2c2a61ff9",
+     "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
+     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73311CFA",
+     "target_crc32": "37B06933",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps",
+     "sha256": "4bea94f2c2a61ff958cff825f6c958b19fe929d2021c6780a63d0a84cf3ba862",
+     "size": 203052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\n**English title edition:** `Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps` is the same translation …"
     }
    ]
   },
@@ -1376,7 +1404,27 @@
      "size": 198960,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
-     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the …"
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\n**English title edition:** `Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps` is the same translation …"
+    },
+    {
+     "id": "4bea94f2c2a61ff9",
+     "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
+     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73311CFA",
+     "target_crc32": "37B06933",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps",
+     "sha256": "4bea94f2c2a61ff958cff825f6c958b19fe929d2021c6780a63d0a84cf3ba862",
+     "size": 203052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 2D351847).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9).gbc\"\n\n**English title edition:** `Goemon.Mononoke.Douchuu.GBC.EN.v0.9.English.Title.bps` is the same translation …"
     }
    ],
    "produced_by": []
