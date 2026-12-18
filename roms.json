@@ -58,6 +58,34 @@
     }
    ]
   },
+  "09E00CD8": {
+   "crc32": "09E00CD8",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7cc0e2ba49ff954b",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "09E00CD8",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.bps",
+     "sha256": "7cc0e2ba49ff954b0022c5d201f176aa6d5452710868ab41460e6d528e482a8e",
+     "size": 101291,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "0AA1E7F4": {
    "crc32": "0AA1E7F4",
    "size": 131072,
@@ -801,6 +829,34 @@
    ],
    "produced_by": []
   },
+  "45E9A1F0": {
+   "crc32": "45E9A1F0",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18c74f0c74b3dfe1",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "45E9A1F0",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.bps",
+     "sha256": "18c74f0c74b3dfe15540060e5584d8c75577b01f16d8b965cae2b08543990e1d",
+     "size": 69250,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "48C2CD38": {
    "crc32": "48C2CD38",
    "size": 131072,
@@ -1247,6 +1303,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0",
      "notes": "# Lodoss-tou Senki: Eiyuu Kishiden GB (Game Boy Color) - AI English translation patch v1.0\n\n**Lodoss-tou Senki: Eiyuu Kishiden GB** (ロードス島戦記 英雄騎士伝GB, \"Record of Lodoss War: Chronicles of the Heroic Knight GB\") is Tomy's 1998 Game Boy Color strategy adventure, released only in Japan. You lead Spark, a young knight of Flaim, and his party across Lodoss over five stages: chase the dark elves who stole Flaim's Soul Crystal, sail to Kanon to help its Liberation Army, and finally storm Marmo, the Accursed Island. Parn, Deedlit, Slayn, Leylia and the rest of the original heroes join along the way. Each stage is a map you cross a set number of turns at a time; story scenes and illustrated battle-card fights play out in text.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All 660 of the game's text strings: the opening, every story scene, battle-card scenes and boss battles, map events, enemy and spirit names, stage and chapter titles, character profiles, the sound test, the ending and the staff credits.\n* Graphics: the title logo (Record of Lodoss War, Heroic Knight GB), the copyright lines, …"
+    }
+   ],
+   "produced_by": []
+  },
+  "66E708FC": {
+   "crc32": "66E708FC",
+   "size": 262144,
+   "names": [
+    "Monster Maker 2 - Uru no Hiken",
+    "Monster Maker 2 - Uru no Hiken (Japan).gb"
+   ],
+   "patches": [
+    {
+     "id": "18c74f0c74b3dfe1",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "45E9A1F0",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.bps",
+     "sha256": "18c74f0c74b3dfe15540060e5584d8c75577b01f16d8b965cae2b08543990e1d",
+     "size": 69250,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "a58ad4c3ed37d9ff",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "F7166441",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "a58ad4c3ed37d9ffdaa360248f741d2068e27ddca1594896eda27b176bb6910e",
+     "size": 69245,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -1763,6 +1870,34 @@
    ],
    "produced_by": []
   },
+  "8FEACC2D": {
+   "crc32": "8FEACC2D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6a925cf2b158d2cb",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "8FEACC2D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6a925cf2b158d2cb6c5c2959b25de0794b04d4b31d595d82853870aff654ab29",
+     "size": 61855,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
+    }
+   ]
+  },
   "9392C3C9": {
    "crc32": "9392C3C9",
    "size": 2097152,
@@ -2017,6 +2152,57 @@
     }
    ]
   },
+  "AF030940": {
+   "crc32": "AF030940",
+   "size": 262144,
+   "names": [
+    "Oni V - Innin wo Tsugumono (Japan).gb",
+    "Oni V - Oni wo Tsugumono"
+   ],
+   "patches": [
+    {
+     "id": "7cc0e2ba49ff954b",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "09E00CD8",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.bps",
+     "sha256": "7cc0e2ba49ff954b0022c5d201f176aa6d5452710868ab41460e6d528e482a8e",
+     "size": 101291,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "febd3b70be054fb7",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "F1482CFB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "febd3b70be054fb79b06fd1b353640280cfe13ff6c6c06b4302abd5a294da92f",
+     "size": 101291,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "AF0C51B8": {
    "crc32": "AF0C51B8",
    "size": 262144,
@@ -2045,6 +2231,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0",
      "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.0\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four dealer lines (\"I'm the dealer!\", \"You're the dealer!\" and so on), each opponent with their own voice.\n* **Play:** every yaku popup (all 21 Hana-Awase and Koi-Koi yaku with their points), the round banners (Round 1 to Round 12), the Koi-Koi / Stop! choice and its banners, the score boxes (\"Total … pt\") and the captured-cards count (\"Chaff 5\").\n* Already in English in the original and left …"
+    }
+   ],
+   "produced_by": []
+  },
+  "AFA1AAC3": {
+   "crc32": "AFA1AAC3",
+   "size": 2097152,
+   "names": [
+    "Perfect Choro Q",
+    "Perfect Choro Q (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "a1df665719f1f530",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "D615884A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.bps",
+     "sha256": "a1df665719f1f5305aaa5abed57209b068eaedf030b86bae0eb27b67dc76f890",
+     "size": 62140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
+    },
+    {
+     "id": "6a925cf2b158d2cb",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "8FEACC2D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6a925cf2b158d2cb6c5c2959b25de0794b04d4b31d595d82853870aff654ab29",
+     "size": 61855,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
     }
    ],
    "produced_by": []
@@ -2442,6 +2679,34 @@
    ],
    "produced_by": []
   },
+  "D615884A": {
+   "crc32": "D615884A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a1df665719f1f530",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "D615884A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.bps",
+     "sha256": "a1df665719f1f5305aaa5abed57209b068eaedf030b86bae0eb27b67dc76f890",
+     "size": 62140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.bps` | mixed case | D615884A |\n| `Perfect.Choro.Q.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FEACC2D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect Choro Q …"
+    }
+   ]
+  },
   "D829EB2F": {
    "crc32": "D829EB2F",
    "size": 1048576,
@@ -2669,6 +2934,34 @@
     }
    ]
   },
+  "F1482CFB": {
+   "crc32": "F1482CFB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "febd3b70be054fb7",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "F1482CFB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "febd3b70be054fb79b06fd1b353640280cfe13ff6c6c06b4302abd5a294da92f",
+     "size": 101291,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.bps` | mixed case | 09E00CD8 |\n| `Oni.V.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F1482CFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "F44599E3": {
    "crc32": "F44599E3",
    "size": 2097152,
@@ -2747,6 +3040,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F7166441": {
+   "crc32": "F7166441",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a58ad4c3ed37d9ff",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "F7166441",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "a58ad4c3ed37d9ffdaa360248f741d2068e27ddca1594896eda27b176bb6910e",
+     "size": 69245,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "FD9B48AB": {
    "crc32": "FD9B48AB",
