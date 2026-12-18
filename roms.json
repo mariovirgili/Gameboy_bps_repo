@@ -994,6 +994,34 @@
     }
    ]
   },
+  "56101068": {
+   "crc32": "56101068",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "11c6f5c692d23342",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "56101068",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.bps",
+     "sha256": "11c6f5c692d23342fec8f5a7f074b56abada9e1c92c02d1506fb70558fc973ec",
+     "size": 21399,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "56D76BA2": {
    "crc32": "56D76BA2",
    "size": 1048576,
@@ -1302,6 +1330,34 @@
     }
    ]
   },
+  "69C9C37B": {
+   "crc32": "69C9C37B",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8b21febe567b6625",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "69C9C37B",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8b21febe567b6625c7fbbe34f547a132bd211b9035f9f92c10ff1f91c6573fc9",
+     "size": 21392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "6A10D9C8": {
    "crc32": "6A10D9C8",
    "size": 1048576,
@@ -1329,6 +1385,57 @@
      "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.bps` | mixed case | D039DDF2 |\n| `The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6A10D9C8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
     }
    ]
+  },
+  "725EE86C": {
+   "crc32": "725EE86C",
+   "size": 131072,
+   "names": [
+    "Monster Maker",
+    "Monster Maker (Japan).gb"
+   ],
+   "patches": [
+    {
+     "id": "11c6f5c692d23342",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "56101068",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.bps",
+     "sha256": "11c6f5c692d23342fec8f5a7f074b56abada9e1c92c02d1506fb70558fc973ec",
+     "size": 21399,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "8b21febe567b6625",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "69C9C37B",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8b21febe567b6625c7fbbe34f547a132bd211b9035f9f92c10ff1f91c6573fc9",
+     "size": 21392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "73250DD4": {
    "crc32": "73250DD4",

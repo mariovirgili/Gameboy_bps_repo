@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 8 |
+| Game Boy | 483 | 9 |
 | Game Boy Color | 385 | 23 |
 
 Last change to the patch catalog: 2026-12-18.
 
-## Titles with translation patches (31)
+## Titles with translation patches (32)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -31,6 +31,7 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+| ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
@@ -322,7 +323,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Momotarou Densetsu Gaiden | `BA5611EF` | — |
 |  | Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki | `218265B3` | — |
 |  | Money Idol Exchanger | `800226A9` | — |
-|  | Monster Maker | `725EE86C` | — |
+| ✅ | **Monster Maker** | `725EE86C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 |  | Monster Maker - Barcode Saga | `56BA6A71` | — |
 |  | Monster Maker 2 - Uru no Hiken | `66E708FC` | — |
 |  | Monster Race | `C191BD66` | — |
