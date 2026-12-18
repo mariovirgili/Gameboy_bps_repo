@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-18T14:14:50+00:00",
+  "generated_at": "2026-12-18T14:57:54+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -611,7 +611,7 @@
       "first_seen": "2026-12-18"
     },
     {
-      "id": "5099454646a162ef",
+      "id": "5db4f9b48fb61fcd",
       "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
       "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1",
       "version": "0.9.1",
@@ -624,7 +624,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "73311CFA",
-      "target_crc32": "47DE1EFE",
+      "target_crc32": "C71D1BEE",
       "source_rom": {
         "crc32": "73311CFA",
         "size": 2097152,
@@ -632,19 +632,19 @@
         "name": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc"
       },
       "target_rom": {
-        "crc32": "47DE1EFE",
+        "crc32": "C71D1BEE",
         "size": 2097152,
         "crc32_from": "bps"
       },
       "file_name": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
       "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
       "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
-      "size": 203072,
-      "sha256": "5099454646a162ef2677fde8804c3b8ae57bb803426b32f08721b944b33c3353",
+      "size": 203050,
+      "sha256": "5db4f9b48fb61fcd1df343496b1c303c6583a05736349bfdcf56822107bd6a10",
       "patch_crc32": "2144DF1C",
       "source_size": 2097152,
       "target_size": 2097152,
-      "patch_crc32_footer": "73ED16AE",
+      "patch_crc32_footer": "8B9A1297",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -659,16 +659,16 @@
         "asset_name": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
         "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:901410986:2026-12-18T14:13:07Z:203072",
-        "release_notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 47DE1EFE).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.1).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT!, JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:901441544:2026-12-18T14:20:48Z:203050",
+        "release_notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C71D1BEE).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.1).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
       },
       "first_seen": "2026-12-18"
     },
     {
-      "id": "fa64a8b702f7f9ad",
+      "id": "36dad070b4e87bca",
       "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -678,7 +678,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "2EA8D9D4",
-      "target_crc32": "A296857E",
+      "target_crc32": "C471D1AB",
       "source_rom": {
         "crc32": "2EA8D9D4",
         "size": 1048576,
@@ -686,19 +686,19 @@
         "name": "Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc"
       },
       "target_rom": {
-        "crc32": "A296857E",
+        "crc32": "C471D1AB",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
-      "size": 51514,
-      "sha256": "fa64a8b702f7f9adc3072d5c744dc0870d93ef4d6dae0d2f2ab9ce92eb3e245e",
+      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 52500,
+      "sha256": "36dad070b4e87bca6755f87da92d76da266d6223387115e1a1994bccb0dffe9f",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "B0F2FE63",
+      "patch_crc32_footer": "EA1042A1",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -706,23 +706,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "GoemonDynamitesGBC_0.9",
-        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9",
+        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
         "published_at": "2026-12-17T07:33:43Z",
         "prerelease": false,
-        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:894609251:2026-12-17T07:33:32Z:51514",
-        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps` | mixed case | E93613B8 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A296857E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Seikuushi Dynamites …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:901591715:2026-12-18T14:56:14Z:52500",
+        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
-      "id": "cf885cac2e00bb4d",
+      "id": "d9090742790f5439",
       "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9",
-      "version": "0.9",
+      "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -732,7 +732,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "2EA8D9D4",
-      "target_crc32": "E93613B8",
+      "target_crc32": "E7471194",
       "source_rom": {
         "crc32": "2EA8D9D4",
         "size": 1048576,
@@ -740,19 +740,19 @@
         "name": "Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc"
       },
       "target_rom": {
-        "crc32": "E93613B8",
+        "crc32": "E7471194",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
-      "size": 51453,
-      "sha256": "cf885cac2e00bb4d84e54c9cd3a3c8c484458c330d31aa3f73434d770a6d4966",
+      "file_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
+      "size": 52439,
+      "sha256": "d9090742790f543944a8263ce12c86fa95ec21dc3fde84a154acbf0b4111b58a",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "178D4548",
+      "patch_crc32_footer": "BEBA1022",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -760,17 +760,17 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "GoemonDynamitesGBC_0.9",
-        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9",
+        "release_name": "[GBC Release] Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Game Boy Color) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
         "published_at": "2026-12-17T07:33:43Z",
         "prerelease": false,
-        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps",
+        "asset_name": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:894609198:2026-12-17T07:33:31Z:51453",
-        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps` | mixed case | E93613B8 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A296857E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.bps\" \"Ganbare Goemon - Seikuushi Dynamites …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:901591414:2026-12-18T14:56:09Z:52439",
+        "release_notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
       },
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-18"
     },
     {
       "id": "d721fd6ae887222e",
