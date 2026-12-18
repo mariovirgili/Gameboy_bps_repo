@@ -550,6 +550,34 @@
     }
    ]
   },
+  "3550EB24": {
+   "crc32": "3550EB24",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "990490c7ab05c7c3",
+     "game": "Game Boy Wars Turbo",
+     "variant": "Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "86D04BFB",
+     "target_crc32": "3550EB24",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameBoyWarsTurboGB_0.9/Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps",
+     "sha256": "990490c7ab05c7c342952fb72c90b15c21a517d693771fa7eaddf022cb250881",
+     "size": 10199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9",
+     "notes": "**Game Boy Wars Turbo - Famitsu Version** is a 1997 Game Boy turn-based war game by Hudson Soft, released only in Japan. It is a special version of Game Boy Wars Turbo, given away by the Weekly Famitsu magazine, with a set of maps sent in by the magazine's readers. Red Star and White Moon fight over island maps: you build units in factories, capture cities, airports and ports, supply your troops and take the enemy HQ. There are 24 units (infantry, tanks, artillery, aircraft, ships and submarines), animated battle scenes, a computer opponent with two IQ levels, a fog of war mode, and three save slots.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to the original Japanese ROM of *Game Boy Wars Turbo - Famitsu Version* (256 KB, CRC32 86D04BFB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. The patched ROM has the same size.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps` | 3550EB24 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps\" \"Game Boy Wars Turbo - Famitsu Version (Japan).gb\" \"Game Boy Wars Turbo Famitsu (EN v0.9).gb\"\n\nYou must provide your own copy of the …"
+    }
+   ]
+  },
   "3810AC35": {
    "crc32": "3810AC35",
    "size": 262144,
@@ -1546,6 +1574,36 @@
      "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.bps` | mixed case | DF65151E |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.1.ALL.CAPS.bps` …"
     }
    ]
+  },
+  "86D04BFB": {
+   "crc32": "86D04BFB",
+   "size": 262144,
+   "names": [
+    "Game Boy Wars Turbo - Famitsu Version"
+   ],
+   "patches": [
+    {
+     "id": "990490c7ab05c7c3",
+     "game": "Game Boy Wars Turbo",
+     "variant": "Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "86D04BFB",
+     "target_crc32": "3550EB24",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameBoyWarsTurboGB_0.9/Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps",
+     "sha256": "990490c7ab05c7c342952fb72c90b15c21a517d693771fa7eaddf022cb250881",
+     "size": 10199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9",
+     "notes": "**Game Boy Wars Turbo - Famitsu Version** is a 1997 Game Boy turn-based war game by Hudson Soft, released only in Japan. It is a special version of Game Boy Wars Turbo, given away by the Weekly Famitsu magazine, with a set of maps sent in by the magazine's readers. Red Star and White Moon fight over island maps: you build units in factories, capture cities, airports and ports, supply your troops and take the enemy HQ. There are 24 units (infantry, tanks, artillery, aircraft, ships and submarines), animated battle scenes, a computer opponent with two IQ levels, a fog of war mode, and three save slots.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to the original Japanese ROM of *Game Boy Wars Turbo - Famitsu Version* (256 KB, CRC32 86D04BFB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. The patched ROM has the same size.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps` | 3550EB24 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps\" \"Game Boy Wars Turbo - Famitsu Version (Japan).gb\" \"Game Boy Wars Turbo Famitsu (EN v0.9).gb\"\n\nYou must provide your own copy of the …"
+    }
+   ],
+   "produced_by": []
   },
   "9392C3C9": {
    "crc32": "9392C3C9",

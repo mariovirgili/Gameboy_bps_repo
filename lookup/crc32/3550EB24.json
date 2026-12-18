@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3550EB24"
+ },
+ "crc32": "3550EB24",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "990490c7ab05c7c3",
+   "game": "Game Boy Wars Turbo",
+   "variant": "Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "86D04BFB",
+   "target_crc32": "3550EB24",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameBoyWarsTurboGB_0.9/Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps",
+   "sha256": "990490c7ab05c7c342952fb72c90b15c21a517d693771fa7eaddf022cb250881",
+   "size": 10199,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9",
+   "notes": "**Game Boy Wars Turbo - Famitsu Version** is a 1997 Game Boy turn-based war game by Hudson Soft, released only in Japan. It is a special version of Game Boy Wars Turbo, given away by the Weekly Famitsu magazine, with a set of maps sent in by the magazine's readers. Red Star and White Moon fight over island maps: you build units in factories, capture cities, airports and ports, supply your troops and take the enemy HQ. There are 24 units (infantry, tanks, artillery, aircraft, ships and submarines), animated battle scenes, a computer opponent with two IQ levels, a fog of war mode, and three save slots.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to the original Japanese ROM of *Game Boy Wars Turbo - Famitsu Version* (256 KB, CRC32 86D04BFB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. The patched ROM has the same size.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps` | 3550EB24 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps\" \"Game Boy Wars Turbo - Famitsu Version (Japan).gb\" \"Game Boy Wars Turbo Famitsu (EN v0.9).gb\"\n\nYou must provide your own copy of the …"
+  }
+ ]
+}

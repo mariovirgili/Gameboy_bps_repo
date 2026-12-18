@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 7 |
+| Game Boy | 483 | 8 |
 | Game Boy Color | 385 | 21 |
 
 Last change to the patch catalog: 2026-12-18.
 
-## Titles with translation patches (28)
+## Titles with translation patches (29)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -18,6 +18,7 @@ Last change to the patch catalog: 2026-12-18.
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
+| ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0) |
@@ -158,7 +159,7 @@ Last change to the patch catalog: 2026-12-18.
 |  | Game Boy Controller Kensa Cartridge | `F5657FCE` | — |
 |  | Game Boy Wars | `F5D364DB` | — |
 |  | Game Boy Wars Turbo | `94563424` | — |
-|  | Game Boy Wars Turbo - Famitsu Version | `86D04BFB` | — |
+| ✅ | **Game Boy Wars Turbo - Famitsu Version** | `86D04BFB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 |  | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | `9694D69D` | — |
 |  | Game de Hakken!! Tamagotchi 2 | `19889C43` | — |
 |  | Gamera - Daikaijuu Kuuchuu Kessen | `62769EC1` | — |
