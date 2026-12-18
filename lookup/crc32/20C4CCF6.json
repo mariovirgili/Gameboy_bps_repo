@@ -11,24 +11,24 @@
  ],
  "patches": [
   {
-   "id": "07383df25b7d4832",
+   "id": "1846cdb68fc7866b",
    "game": "Jet de Go! - Let's Go by Airliner",
-   "variant": "Jet.de.Go.GBC.EN.v0.9",
-   "version": "0.9",
+   "variant": "Jet.de.Go.GBC.EN.v0.9.1",
+   "version": "0.9.1",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "20C4CCF6",
-   "target_crc32": "02E22A36",
+   "target_crc32": "A906423D",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.bps",
-   "sha256": "07383df25b7d48324e975e4af473e108e0b74014baef3fcbaad4b0742dbe1f8c",
-   "size": 171303,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.1.bps",
+   "sha256": "1846cdb68fc7866bfb54396b4b2bcec14abed109f20dffb5535358ae0676d0f2",
+   "size": 168131,
    "source": "mariovirgili/Gameboy-AI_Translation",
    "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
-   "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 02E22A36).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, …"
+   "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 A906423D).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.1.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery …"
   }
  ],
  "produced_by": []
