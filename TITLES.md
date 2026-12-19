@@ -7,7 +7,7 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | Game Boy | 483 | 11 |
 | Game Boy Color | 385 | 24 |
 
-Last change to the patch catalog: 2026-12-18.
+Last change to the patch catalog: 2026-12-19.
 
 ## Titles with translation patches (35)
 
