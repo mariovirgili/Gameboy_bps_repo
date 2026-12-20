@@ -980,10 +980,50 @@
    ],
    "patches": [
     {
+     "id": "60070637e5983d15",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "98486C15",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps",
+     "sha256": "60070637e5983d15469cadba47a7e868f7d4e1e38bff0dfca60ca079dccbefe7",
+     "size": 83510,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+    },
+    {
+     "id": "0079a366ef21a7c5",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "C272E085",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "0079a366ef21a7c557fb5d023d07bc8e6d5a5d63534fdb994d0043d8de0b4c45",
+     "size": 83505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+    },
+    {
      "id": "101f639f642b3a7c",
      "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
@@ -992,32 +1032,12 @@
      "source_crc32": "4FE9E966",
      "target_crc32": "AAFB927E",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.bps",
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title.bps",
      "sha256": "101f639f642b3a7c6d105d48a5bb71a1cc65e55f8a685b40af40f00e20af19d6",
      "size": 81067,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.bps` | mixed case | AAFB927E |\n| …"
-    },
-    {
-     "id": "5d9ea8e386c789b4",
-     "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4FE9E966",
-     "target_crc32": "C56AB708",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5d9ea8e386c789b4c9a27be0572b4c732d9f40c0feea8e7b4a6c846fa0140175",
-     "size": 81062,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.bps` | mixed case | AAFB927E |\n| …"
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
     }
    ],
    "produced_by": []
@@ -1870,6 +1890,34 @@
     }
    ]
   },
+  "98486C15": {
+   "crc32": "98486C15",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "60070637e5983d15",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "98486C15",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps",
+     "sha256": "60070637e5983d15469cadba47a7e868f7d4e1e38bff0dfca60ca079dccbefe7",
+     "size": 83510,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+    }
+   ]
+  },
   "987D1B07": {
    "crc32": "987D1B07",
    "size": 4194304,
@@ -2181,8 +2229,8 @@
     {
      "id": "101f639f642b3a7c",
      "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
@@ -2191,12 +2239,12 @@
      "source_crc32": "4FE9E966",
      "target_crc32": "AAFB927E",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.bps",
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title.bps",
      "sha256": "101f639f642b3a7c6d105d48a5bb71a1cc65e55f8a685b40af40f00e20af19d6",
      "size": 81067,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.bps` | mixed case | AAFB927E |\n| …"
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
     }
    ]
   },
@@ -2591,6 +2639,34 @@
    ],
    "produced_by": []
   },
+  "C272E085": {
+   "crc32": "C272E085",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0079a366ef21a7c5",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "C272E085",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "0079a366ef21a7c557fb5d023d07bc8e6d5a5d63534fdb994d0043d8de0b4c45",
+     "size": 83505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+    }
+   ]
+  },
   "C2C6ABE6": {
    "crc32": "C2C6ABE6",
    "size": 2097152,
@@ -2645,34 +2721,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
      "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
-    }
-   ]
-  },
-  "C56AB708": {
-   "crc32": "C56AB708",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "5d9ea8e386c789b4",
-     "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4FE9E966",
-     "target_crc32": "C56AB708",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5d9ea8e386c789b4c9a27be0572b4c732d9f40c0feea8e7b4a6c846fa0140175",
-     "size": 81062,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.bps` | mixed case | AAFB927E |\n| …"
     }
    ]
   },
