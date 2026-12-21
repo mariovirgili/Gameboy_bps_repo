@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5AB8D233"
+ },
+ "crc32": "5AB8D233",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ca927e3eaa30319c",
+   "game": "Oni V - Innin wo Tsugumono",
+   "variant": "Oni.V.GB.EN.v0.9.4",
+   "version": "0.9.4",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AF030940",
+   "target_crc32": "5AB8D233",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.4.bps",
+   "sha256": "ca927e3eaa30319c693e7818e66a476c0c1ef648e044af5b422fc5748610bedc",
+   "size": 104191,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+   "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
+  }
+ ]
+}

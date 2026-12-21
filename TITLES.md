@@ -23,7 +23,7 @@ Last change to the patch catalog: 2026-12-21.
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
-| ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1) |
+| ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
@@ -33,11 +33,11 @@ Last change to the patch catalog: 2026-12-21.
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
-| ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
+| ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
-| ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
+| ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
@@ -330,7 +330,7 @@ Last change to the patch catalog: 2026-12-21.
 |  | Money Idol Exchanger | `800226A9` | — |
 | ✅ | **Monster Maker** | `725EE86C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 |  | Monster Maker - Barcode Saga | `56BA6A71` | — |
-| ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
+| ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 |  | Monster Race | `C191BD66` | — |
 |  | Monster Race Okawari | `BD3039E5` | — |
 |  | Monster Truck | `ABF9B517` | — |
@@ -365,7 +365,7 @@ Last change to the patch catalog: 2026-12-21.
 |  | Oni II - Oni Densetsu | `2F895DF5` | — |
 |  | Oni III - Kuro no Hakaishin | `6CD62FDB` | — |
 |  | Oni IV - Kijin no Ketsuzoku | `BEFF4F57` | — |
-| ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
+| ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 |  | Onigashima Pachinkoten | `F54EC8EB` | — |
 |  | Othello World | `64D13A6D` | — |
 |  | Otogibanashi Taisen | `98500521` | — |
@@ -636,7 +636,7 @@ Last change to the patch catalog: 2026-12-21.
 |  | Game Conveni 21 | `994314B3` | — |
 | ✅ | **Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!** | `73311CFA` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
-| ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1) |
+| ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2) |
 |  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
 |  | GB Harobots | `1C0368FA` | — |
 |  | GB Karan Koron Gakuen - Hanafuda Mahjong | `AABA1EA4` | — |

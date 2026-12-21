@@ -497,6 +497,34 @@
    ],
    "produced_by": []
   },
+  "28D4B4F3": {
+   "crc32": "28D4B4F3",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "818e1e579bdcd88d",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "28D4B4F3",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.bps",
+     "sha256": "818e1e579bdcd88d0bf89d0bace4c1d65be915fb0eb4e4138dea9918693d3a87",
+     "size": 74297,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "2A35DF79": {
    "crc32": "2A35DF79",
    "size": 1048576,
@@ -634,6 +662,34 @@
     }
    ],
    "produced_by": []
+  },
+  "32906C8B": {
+   "crc32": "32906C8B",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f2b5cc86dbf86993",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.4.ALL.CAPS",
+     "version": "0.9.4",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "32906C8B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps",
+     "sha256": "f2b5cc86dbf8699327ca76a62a1681f745d336f779cefa17fff0514a7ca109d8",
+     "size": 104199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ]
   },
   "335DE81D": {
    "crc32": "335DE81D",
@@ -942,34 +998,6 @@
     }
    ],
    "produced_by": []
-  },
-  "46521FA1": {
-   "crc32": "46521FA1",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "10217772f523c287",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.3",
-     "version": "0.9.3",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "46521FA1",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.bps",
-     "sha256": "10217772f523c2877098a70664aa064d855e476634105dfb5515d6c24d17c738",
-     "size": 103485,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
-    }
-   ]
   },
   "48C2CD38": {
    "crc32": "48C2CD38",
@@ -1351,31 +1379,31 @@
    ],
    "produced_by": []
   },
-  "5CC63C03": {
-   "crc32": "5CC63C03",
+  "5AB8D233": {
+   "crc32": "5AB8D233",
    "size": 524288,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "26b31d9327d6e575",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "id": "ca927e3eaa30319c",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.4",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "5CC63C03",
+     "source_crc32": "AF030940",
+     "target_crc32": "5AB8D233",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "26b31d9327d6e575e1e6131e5030c5130d0af267f4c01348a1d6a1168cb3cdee",
-     "size": 71234,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.4.bps",
+     "sha256": "ca927e3eaa30319c693e7818e66a476c0c1ef648e044af5b422fc5748610bedc",
+     "size": 104191,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -1405,34 +1433,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1",
      "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
-    }
-   ]
-  },
-  "63A94B17": {
-   "crc32": "63A94B17",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "8570756d4ee0b5f7",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.3.ALL.CAPS",
-     "version": "0.9.3",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "63A94B17",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps",
-     "sha256": "8570756d4ee0b5f744683536c43be7f12bf7d64cdfc7615bcdabdda9f2cce7b2",
-     "size": 103493,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -1534,44 +1534,44 @@
    ],
    "patches": [
     {
-     "id": "8dd68ae1cd7b066c",
+     "id": "818e1e579bdcd88d",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "FBF56B2C",
+     "target_crc32": "28D4B4F3",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.bps",
-     "sha256": "8dd68ae1cd7b066c01867a8d7f859c42c58b354702fab39165906e302cd93f49",
-     "size": 71239,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.bps",
+     "sha256": "818e1e579bdcd88d0bf89d0bace4c1d65be915fb0eb4e4138dea9918693d3a87",
+     "size": 74297,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "26b31d9327d6e575",
+     "id": "127f0e3cedec4eaf",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "5CC63C03",
+     "target_crc32": "A4D76491",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "26b31d9327d6e575e1e6131e5030c5130d0af267f4c01348a1d6a1168cb3cdee",
-     "size": 71234,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "127f0e3cedec4eaf7d851cf7912546f356d90e5b0b488e4220c8ae8d574e732a",
+     "size": 74292,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -2147,6 +2147,34 @@
     }
    ]
   },
+  "A4D76491": {
+   "crc32": "A4D76491",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "127f0e3cedec4eaf",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "A4D76491",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "127f0e3cedec4eaf7d851cf7912546f356d90e5b0b488e4220c8ae8d574e732a",
+     "size": 74292,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "A58A6450": {
    "crc32": "A58A6450",
    "size": 1048576,
@@ -2343,44 +2371,44 @@
    ],
    "patches": [
     {
-     "id": "10217772f523c287",
+     "id": "ca927e3eaa30319c",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.3",
-     "version": "0.9.3",
+     "variant": "Oni.V.GB.EN.v0.9.4",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "46521FA1",
+     "target_crc32": "5AB8D233",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.bps",
-     "sha256": "10217772f523c2877098a70664aa064d855e476634105dfb5515d6c24d17c738",
-     "size": 103485,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.4.bps",
+     "sha256": "ca927e3eaa30319c693e7818e66a476c0c1ef648e044af5b422fc5748610bedc",
+     "size": 104191,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
     },
     {
-     "id": "8570756d4ee0b5f7",
+     "id": "f2b5cc86dbf86993",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.3.ALL.CAPS",
-     "version": "0.9.3",
+     "variant": "Oni.V.GB.EN.v0.9.4.ALL.CAPS",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "63A94B17",
+     "target_crc32": "32906C8B",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps",
-     "sha256": "8570756d4ee0b5f744683536c43be7f12bf7d64cdfc7615bcdabdda9f2cce7b2",
-     "size": 103493,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps",
+     "sha256": "f2b5cc86dbf8699327ca76a62a1681f745d336f779cefa17fff0514a7ca109d8",
+     "size": 104199,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ],
    "produced_by": []
@@ -2782,6 +2810,34 @@
     }
    ]
   },
+  "CDB7EAC5": {
+   "crc32": "CDB7EAC5",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e90cadc33a30bb06",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "CDB7EAC5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.2/goemon-tengu-en-1.2.bps",
+     "sha256": "e90cadc33a30bb06d997b91064a4d7e939a2cb18af15b0e3ae198f1c08b7198e",
+     "size": 120781,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2",
+     "notes": "Fixes from a second round of checks: the Ebisumaru name is readable in narrow boxes, menu headers stay inside their frames, several move, item and teahouse lines no longer need an extra button press, and a few lines are reworded. Saves carry over; patch a clean original ROM (CRC32 D829EB2F). Patched CRC32: CDB7EAC5."
+    }
+   ]
+  },
   "CE46C70D": {
    "crc32": "CE46C70D",
    "size": 4194304,
@@ -2899,13 +2955,33 @@
    ],
    "patches": [
     {
+     "id": "e90cadc33a30bb06",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "CDB7EAC5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.2/goemon-tengu-en-1.2.bps",
+     "sha256": "e90cadc33a30bb06d997b91064a4d7e939a2cb18af15b0e3ae198f1c08b7198e",
+     "size": 120781,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2",
+     "notes": "Fixes from a second round of checks: the Ebisumaru name is readable in narrow boxes, menu headers stay inside their frames, several move, item and teahouse lines no longer need an extra button press, and a few lines are reworded. Saves carry over; patch a clean original ROM (CRC32 D829EB2F). Patched CRC32: CDB7EAC5."
+    },
+    {
      "id": "799a6f242533e7c2",
      "game": "Ganbare Goemon: Tengutou no Gyakushuu",
      "variant": "goemon-tengu-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D829EB2F",
@@ -3244,34 +3320,6 @@
     }
    ]
   },
-  "FBF56B2C": {
-   "crc32": "FBF56B2C",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "8dd68ae1cd7b066c",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "FBF56B2C",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.bps",
-     "sha256": "8dd68ae1cd7b066c01867a8d7f859c42c58b354702fab39165906e302cd93f49",
-     "size": 71239,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "FD16AC45": {
    "crc32": "FD16AC45",
    "size": 32768,
@@ -3343,7 +3391,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D829EB2F",
