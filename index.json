@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-21T23:30:13+00:00",
+  "generated_at": "2026-12-21T23:35:35+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -3659,5 +3659,57 @@
       "first_seen": "2026-12-17"
     }
   ],
-  "excluded": []
+  "excluded": [
+    {
+      "id": "2a292eb947af256d",
+      "game": "Magical Vacation",
+      "variant": "Magical.Vacation.GBA.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gba",
+      "superseded": false,
+      "format": "bps",
+      "source_crc32": "59CBE914",
+      "target_crc32": "1B0AC87E",
+      "source_rom": {
+        "crc32": "59CBE914",
+        "size": 8388608,
+        "crc32_from": "bps",
+        "name": "Magical Vacation (Japan).gb"
+      },
+      "target_rom": {
+        "crc32": "1B0AC87E",
+        "size": 16777216,
+        "crc32_from": "bps"
+      },
+      "file_name": "Magical.Vacation.GBA.EN.v0.9.bps",
+      "path": null,
+      "url": null,
+      "size": 1373379,
+      "sha256": "2a292eb947af256d77a3cf863eb05684122b8efdd324f62f1b29b8ce7ecd4f14",
+      "patch_crc32": "2144DF1C",
+      "source_size": 8388608,
+      "target_size": 16777216,
+      "patch_crc32_footer": "37C642D5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MagicalVacationGBA_0.9",
+        "release_name": "[GBA Release] Magical Vacation (Game Boy Advance) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalVacationGBA_0.9",
+        "published_at": "2026-12-21T23:33:30Z",
+        "prerelease": false,
+        "asset_name": "Magical.Vacation.GBA.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MagicalVacationGBA_0.9/Magical.Vacation.GBA.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:918455963:2026-12-21T23:33:07Z:1373379",
+        "release_notes": "**Magical Vacation** (マジカルバケーション) is the first game of Brownie Brown, the studio founded by the people behind Seiken Densetsu 3 and Legend of Mana, released by Nintendo for the Game Boy Advance only in Japan on 7 December 2001. The students of the Will-o'-Wisp magic school go to the sea for their yearly camp. On the first night monsters called Enigmas attack the beach, the whole class is scattered over other worlds, and only the hero is left to find them all. It is a turn-based RPG with sixteen magic elements, spirits to befriend and fifteen classmates, each with their own voice and secrets. Its DS sequel came out in the West as Magical Starsign.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Magical.Vacation.GBA.EN.v0.9.bps` to **Magical Vacation (Japan).gba** (No-Intro, 8 MB, CRC32 `59CBE914`) with Floating IPS, beat or ROM Patcher JS. Always apply it to the original Japanese ROM. The patched ROM is 16 MB, because the English script and the new font live in the second half.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Magical.Vacation.GBA.EN.v0.9.bps` | `1B0AC87E` |\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Magical.Vacation.GBA.EN.v0.9.bps\" \"Magical Vacation (Japan).gba\" \"Magical …"
+      },
+      "first_seen": "2026-12-21",
+      "excluded": "platform gba"
+    }
+  ]
 }
