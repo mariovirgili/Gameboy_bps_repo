@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "b35c25ae2a621748abb68a7c2fc7a3c7927467e8"
+ },
+ "crc32": "9F8440B5",
+ "size": 1048576,
+ "sha1": "b35c25ae2a621748abb68a7c2fc7a3c7927467e8",
+ "names": [
+  "1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan)",
+  "Pocket Love 2"
+ ],
+ "patches": [
+  {
+   "id": "6e30c0516c4b1373",
+   "game": "Pocket Love 2",
+   "variant": "pocket-love-2-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9F8440B5",
+   "target_crc32": "489BD5D2",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.1/pocket-love-2-en-1.0.1.bps",
+   "sha256": "6e30c0516c4b1373f29676f744059158680ca4ef12634601fe38e697a8e022e9",
+   "size": 561512,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1",
+   "notes": "v1.0.1 fixes a rare fault in v1.0 that could garble a word of the English text while it was being drawn. Saves from v1.0 work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the …"
+  },
+  {
+   "id": "ad2d1366fa7ea674",
+   "game": "Pocket Love 2",
+   "variant": "pocket-love-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9F8440B5",
+   "target_crc32": "EE7F86E8",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0/pocket-love-2-en-1.0.bps",
+   "sha256": "ad2d1366fa7ea6740ee32562e84b1f3adbf29bf5dc64a9bb22a5114537adb39f",
+   "size": 561506,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
+   "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+  }
+ ],
+ "produced_by": []
+}

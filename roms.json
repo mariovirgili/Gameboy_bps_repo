@@ -279,6 +279,37 @@
     }
    ]
   },
+  "14375072": {
+   "crc32": "14375072",
+   "size": 4194304,
+   "names": [
+    "Densha de Go!",
+    "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "adfed2ad0de37e7f",
+     "game": "Densha de Go!",
+     "variant": "densha-de-go-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14375072",
+     "target_crc32": "7240D959",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.0/densha-de-go-en-1.0.bps",
+     "sha256": "adfed2ad0de37e7fcd189ae4a83975de436b40b3e1a12088a4d590427194dadc",
+     "size": 108847,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 7240D959. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "1D83E3EF": {
    "crc32": "1D83E3EF",
    "size": 4194304,
@@ -496,34 +527,6 @@
     }
    ],
    "produced_by": []
-  },
-  "28D4B4F3": {
-   "crc32": "28D4B4F3",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "818e1e579bdcd88d",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "28D4B4F3",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.bps",
-     "sha256": "818e1e579bdcd88d0bf89d0bace4c1d65be915fb0eb4e4138dea9918693d3a87",
-     "size": 74297,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
   },
   "2A35DF79": {
    "crc32": "2A35DF79",
@@ -776,6 +779,34 @@
     }
    ]
   },
+  "39B2D265": {
+   "crc32": "39B2D265",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f6b623776a03e57f",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "39B2D265",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.bps",
+     "sha256": "f6b623776a03e57f2975dfd651bf3a29126f1282cdba6ba738821059406fba42",
+     "size": 74472,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "41624952": {
    "crc32": "41624952",
    "size": 1048576,
@@ -998,6 +1029,35 @@
     }
    ],
    "produced_by": []
+  },
+  "489BD5D2": {
+   "crc32": "489BD5D2",
+   "size": 2097152,
+   "sha1": "501f8bb3cdf8423d22a8f4741998bd2c39fcf38b",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6e30c0516c4b1373",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "489BD5D2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.1/pocket-love-2-en-1.0.1.bps",
+     "sha256": "6e30c0516c4b1373f29676f744059158680ca4ef12634601fe38e697a8e022e9",
+     "size": 561512,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1",
+     "notes": "v1.0.1 fixes a rare fault in v1.0 that could garble a word of the English text while it was being drawn. Saves from v1.0 work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the …"
+    }
+   ]
   },
   "48C2CD38": {
    "crc32": "48C2CD38",
@@ -1436,6 +1496,34 @@
     }
    ]
   },
+  "63DBA7C9": {
+   "crc32": "63DBA7C9",
+   "size": 65536,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9ff213e2a29a5f23",
+     "game": "Othello World",
+     "variant": "othello-world-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64D13A6D",
+     "target_crc32": "63DBA7C9",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/othello-world-v1.0/othello-world-en-1.0.bps",
+     "sha256": "9ff213e2a29a5f23a93af0830a8a79abbce38b7b19848e0996e26e3b68b21d29",
+     "size": 7751,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0",
+     "notes": "First English release of Tsukuda Original's 1994 Game Boy game Othello World.\n\nApply `othello-world-en-1.0.bps` to \"Othello World (Japan)\" (CRC32 64D13A6D). The result is CRC32 63DBA7C9.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
   "63FD16D6": {
    "crc32": "63FD16D6",
    "size": 1048576,
@@ -1463,6 +1551,37 @@
      "notes": "# Lodoss-tou Senki: Eiyuu Kishiden GB (Game Boy Color) - AI English translation patch v1.0\n\n**Lodoss-tou Senki: Eiyuu Kishiden GB** (ロードス島戦記 英雄騎士伝GB, \"Record of Lodoss War: Chronicles of the Heroic Knight GB\") is Tomy's 1998 Game Boy Color strategy adventure, released only in Japan. You lead Spark, a young knight of Flaim, and his party across Lodoss over five stages: chase the dark elves who stole Flaim's Soul Crystal, sail to Kanon to help its Liberation Army, and finally storm Marmo, the Accursed Island. Parn, Deedlit, Slayn, Leylia and the rest of the original heroes join along the way. Each stage is a map you cross a set number of turns at a time; story scenes and illustrated battle-card fights play out in text.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All 660 of the game's text strings: the opening, every story scene, battle-card scenes and boss battles, map events, enemy and spirit names, stage and chapter titles, character profiles, the sound test, the ending and the staff credits.\n* Graphics: the title logo (Record of Lodoss War, Heroic Knight GB), the copyright lines, …"
     }
    ]
+  },
+  "64D13A6D": {
+   "crc32": "64D13A6D",
+   "size": 65536,
+   "names": [
+    "Othello World",
+    "Othello World (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9ff213e2a29a5f23",
+     "game": "Othello World",
+     "variant": "othello-world-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64D13A6D",
+     "target_crc32": "63DBA7C9",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/othello-world-v1.0/othello-world-en-1.0.bps",
+     "sha256": "9ff213e2a29a5f23a93af0830a8a79abbce38b7b19848e0996e26e3b68b21d29",
+     "size": 7751,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0",
+     "notes": "First English release of Tsukuda Original's 1994 Game Boy game Othello World.\n\nApply `othello-world-en-1.0.bps` to \"Othello World (Japan)\" (CRC32 64D13A6D). The result is CRC32 63DBA7C9.\n\nDetails, screenshots and known issues: game page."
+    }
+   ],
+   "produced_by": []
   },
   "65067FDB": {
    "crc32": "65067FDB",
@@ -1534,44 +1653,44 @@
    ],
    "patches": [
     {
-     "id": "818e1e579bdcd88d",
+     "id": "f6b623776a03e57f",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "28D4B4F3",
+     "target_crc32": "39B2D265",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.bps",
-     "sha256": "818e1e579bdcd88d0bf89d0bace4c1d65be915fb0eb4e4138dea9918693d3a87",
-     "size": 74297,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.bps",
+     "sha256": "f6b623776a03e57f2975dfd651bf3a29126f1282cdba6ba738821059406fba42",
+     "size": 74472,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "127f0e3cedec4eaf",
+     "id": "95b556444b9e9aab",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "A4D76491",
+     "target_crc32": "C592AD5B",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "127f0e3cedec4eaf7d851cf7912546f356d90e5b0b488e4220c8ae8d574e732a",
-     "size": 74292,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "95b556444b9e9aab4b6a7093d7561231f25f68013f5ba79463abd9662eda1c42",
+     "size": 74467,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -1652,6 +1771,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
      "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ]
+  },
+  "7240D959": {
+   "crc32": "7240D959",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "adfed2ad0de37e7f",
+     "game": "Densha de Go!",
+     "variant": "densha-de-go-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14375072",
+     "target_crc32": "7240D959",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.0/densha-de-go-en-1.0.bps",
+     "sha256": "adfed2ad0de37e7fcd189ae4a83975de436b40b3e1a12088a4d590427194dadc",
+     "size": 108847,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 7240D959. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
     }
    ]
   },
@@ -2119,6 +2266,58 @@
    ],
    "produced_by": []
   },
+  "9F8440B5": {
+   "crc32": "9F8440B5",
+   "size": 1048576,
+   "sha1": "b35c25ae2a621748abb68a7c2fc7a3c7927467e8",
+   "names": [
+    "1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan)",
+    "Pocket Love 2"
+   ],
+   "patches": [
+    {
+     "id": "6e30c0516c4b1373",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "489BD5D2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.1/pocket-love-2-en-1.0.1.bps",
+     "sha256": "6e30c0516c4b1373f29676f744059158680ca4ef12634601fe38e697a8e022e9",
+     "size": 561512,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1",
+     "notes": "v1.0.1 fixes a rare fault in v1.0 that could garble a word of the English text while it was being drawn. Saves from v1.0 work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the …"
+    },
+    {
+     "id": "ad2d1366fa7ea674",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "EE7F86E8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0/pocket-love-2-en-1.0.bps",
+     "sha256": "ad2d1366fa7ea6740ee32562e84b1f3adbf29bf5dc64a9bb22a5114537adb39f",
+     "size": 561506,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
+     "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+    }
+   ],
+   "produced_by": []
+  },
   "A4702690": {
    "crc32": "A4702690",
    "size": 131072,
@@ -2144,34 +2343,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
      "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
-    }
-   ]
-  },
-  "A4D76491": {
-   "crc32": "A4D76491",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "127f0e3cedec4eaf",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "A4D76491",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "127f0e3cedec4eaf7d851cf7912546f356d90e5b0b488e4220c8ae8d574e732a",
-     "size": 74292,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.2.bps` | mixed case | 28D4B4F3 |\n| `Monster.Maker.2.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | A4D76491 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },
@@ -2754,6 +2925,34 @@
     }
    ]
   },
+  "C592AD5B": {
+   "crc32": "C592AD5B",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "95b556444b9e9aab",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "C592AD5B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "95b556444b9e9aab4b6a7093d7561231f25f68013f5ba79463abd9662eda1c42",
+     "size": 74467,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "C79F683A": {
    "crc32": "C79F683A",
    "size": 2097152,
@@ -3157,6 +3356,35 @@
     }
    ]
   },
+  "EE7F86E8": {
+   "crc32": "EE7F86E8",
+   "size": 2097152,
+   "sha1": "c6798e4e0b649d4e30f12058d30dcc0a9754963d",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ad2d1366fa7ea674",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "EE7F86E8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0/pocket-love-2-en-1.0.bps",
+     "sha256": "ad2d1366fa7ea6740ee32562e84b1f3adbf29bf5dc64a9bb22a5114537adb39f",
+     "size": 561506,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
+     "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+    }
+   ]
+  },
   "F1E250D3": {
    "crc32": "F1E250D3",
    "size": 4194304,
@@ -3419,6 +3647,7 @@
   "3431247ffae511b6c2a836759e5ed0545d11ba05": "66E166BB",
   "3d9b0cafc5ed5b7887d1f61688701cd0902da1c6": "341D0438",
   "4d04e7eebdc1ff12954334df76202bd133c4d245": "A58A6450",
+  "501f8bb3cdf8423d22a8f4741998bd2c39fcf38b": "489BD5D2",
   "5617ca94d3c909beaccad4702e52ffaaa0279add": "56D76BA2",
   "66988a201f77cd4c33fb0a9b3981ff5831206c9d": "42CEB854",
   "75db7acdfa206e539c385b928da07c6b0c776308": "BDAE91E8",
@@ -3428,8 +3657,10 @@
   "9b6f5e723a8a9399c2f3160feb1160299c2b2d87": "797CFF2B",
   "ad0c9fb994bd591dd24fffa7644d976d27d829fe": "BC4A428F",
   "aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f": "BA678010",
+  "b35c25ae2a621748abb68a7c2fc7a3c7927467e8": "9F8440B5",
   "b490a4de689b1d114f6231353372305a929f7843": "5E4ADBE1",
   "b87e0d529d91bc8f5e566a397dc82bc6b409ad16": "65067FDB",
+  "c6798e4e0b649d4e30f12058d30dcc0a9754963d": "EE7F86E8",
   "ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf": "78E14FA9",
   "ceb52a433965c1f8c3d7dcdd4bc2249b2d7811ca": "1398D0CF",
   "e18cd437c52ca37c6c13ba71e0bd50f1b517a8d6": "2267360B",
