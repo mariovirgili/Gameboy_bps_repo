@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C567A50A"
+ },
+ "crc32": "C567A50A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f430980743d51422",
+   "game": "Monster Race 2",
+   "variant": "Monster.Race.2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B985F0D8",
+   "target_crc32": "C567A50A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterRace2GBC_0.9/Monster.Race.2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "f430980743d51422bdefedba8cd7be3181eeee2d0bf072aba1bee5f9dd8430fe",
+   "size": 264709,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9",
+   "notes": "**Monster Race 2** is KOEI's 1999 Game Boy Color sequel to Monster Race, released only in Japan. Instead of fighting, your monsters race: you catch them, train them, mix them and build a relay team that suits the terrain of each course (grass, sand, rock, snow, water, fire and more), swapping runners and using skills and items during the race. You travel from town to town to win the cups, deal with the S Gang and the Yokoshimaya Group, and get a Referral for the Very Best Cup, where the King himself is waiting.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Race 2 (Japan).gbc* (No-Intro, 2 MB, CRC32 B985F0D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Race.2.GBC.EN.v0.9.bps` | mixed case | 1165A4CB |\n| `Monster.Race.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C567A50A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Monster.Race.2.GBC.EN.v0.9.bps\" \"Monster Race 2 (Japan).gbc\" \"Monster Race 2 (EN v0.9).gbc\"\n    flips --apply \"Monster.Race.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Monster Race 2 (Japan).gbc\" …"
+  }
+ ]
+}
