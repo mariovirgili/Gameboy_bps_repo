@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DC0A00D3"
+ },
+ "crc32": "DC0A00D3",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4b7c47844e32ee81",
+   "game": "Monster Traveler",
+   "variant": "Monster.Traveler.GBC.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F60A376E",
+   "target_crc32": "DC0A00D3",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.bps",
+   "sha256": "4b7c47844e32ee81ca16a217b718a8694fedc93b84988c16b5d8a11dd7bbfbd6",
+   "size": 319895,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
+   "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+  }
+ ]
+}

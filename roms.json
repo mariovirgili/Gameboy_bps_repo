@@ -2,34 +2,6 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
-  "03BA7440": {
-   "crc32": "03BA7440",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "b10185d470a7902f",
-     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "692D6794",
-     "target_crc32": "03BA7440",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "b10185d470a7902f39d6d149638c8ad7daff47b375c03c3bb5ca581403690f7a",
-     "size": 1056939,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps` | mixed case | 72B2EF83 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps` …"
-    }
-   ]
-  },
   "061928FA": {
    "crc32": "061928FA",
    "size": 1048576,
@@ -71,7 +43,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D829EB2F",
@@ -83,6 +55,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
      "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "09031F46": {
+   "crc32": "09031F46",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "22b4233caa631a5f",
+     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2EA8D9D4",
+     "target_crc32": "09031F46",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps",
+     "sha256": "22b4233caa631a5f4d4f51ea4acfe252ac366a25f9dcc6ddf1996caca834950d",
+     "size": 51993,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ]
   },
@@ -180,44 +180,44 @@
    ],
    "patches": [
     {
-     "id": "59193a799e478307",
+     "id": "fde08b3e2e34e21d",
      "game": "Dungeon Land",
-     "variant": "Dungeon.Land.GB.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Dungeon.Land.GB.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "11BE4B45",
-     "target_crc32": "2976A7CA",
+     "target_crc32": "C82D6438",
      "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.bps",
-     "sha256": "59193a799e478307b0f07c44108370f14d7f537758aff7f129145c8fb0597f7c",
-     "size": 139642,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.2.bps",
+     "sha256": "fde08b3e2e34e21d294846b254845a40a429f2d56a58ea4c32f86e76f3d23954",
+     "size": 139606,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
-     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 2976A7CA |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F5C8B128 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
     },
     {
-     "id": "262717c43c386bfb",
+     "id": "0cb4cfaaf1ab2831",
      "game": "Dungeon Land",
-     "variant": "Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "11BE4B45",
-     "target_crc32": "F5C8B128",
+     "target_crc32": "74401AA9",
      "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "262717c43c386bfb3bf12e6de9bc01df36f8e38296f41a4dd315c50be10f5b5f",
-     "size": 139650,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "0cb4cfaaf1ab283139d05334505bc7f68e1a7eca38b31d2a7f5b96e7cae2ca27",
+     "size": 139618,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
-     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 2976A7CA |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F5C8B128 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
     }
    ],
    "produced_by": []
@@ -390,6 +390,62 @@
    ],
    "produced_by": []
   },
+  "22A69230": {
+   "crc32": "22A69230",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "89df95703f313047",
+     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "692D6794",
+     "target_crc32": "22A69230",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "89df95703f3130476dfe3f2015b80f14a00c7c3ccbe2c0c0b0be6c9959f9b032",
+     "size": 1057092,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps` | mixed case | 521362B3 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps` …"
+    }
+   ]
+  },
+  "25B72B64": {
+   "crc32": "25B72B64",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6b9c95cb92e9166a",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "25B72B64",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.1.bps",
+     "sha256": "6b9c95cb92e9166ad06438f41a1a99c2031c6a3682f816f90097dbff3601b238",
+     "size": 21449,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "26D2D5C2": {
    "crc32": "26D2D5C2",
    "size": 524288,
@@ -441,31 +497,31 @@
    ],
    "produced_by": []
   },
-  "2976A7CA": {
-   "crc32": "2976A7CA",
-   "size": 262144,
+  "2A35DF79": {
+   "crc32": "2A35DF79",
+   "size": 1048576,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "59193a799e478307",
-     "game": "Dungeon Land",
-     "variant": "Dungeon.Land.GB.EN.v0.9.1",
-     "version": "0.9.1",
+     "id": "5d633e1e6c77cae7",
+     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
-     "platform": "gb",
+     "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "11BE4B45",
-     "target_crc32": "2976A7CA",
-     "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.bps",
-     "sha256": "59193a799e478307b0f07c44108370f14d7f537758aff7f129145c8fb0597f7c",
-     "size": 139642,
+     "source_crc32": "2EA8D9D4",
+     "target_crc32": "2A35DF79",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "5d633e1e6c77cae75e5e1711a09e035d213e43d9745dc3c99ea3a1471f8a970d",
+     "size": 52054,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
-     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 2976A7CA |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F5C8B128 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ]
   },
@@ -498,6 +554,36 @@
     }
    ]
   },
+  "2BCB5F78": {
+   "crc32": "2BCB5F78",
+   "size": 4194304,
+   "names": [
+    "Dungeon Savior"
+   ],
+   "patches": [
+    {
+     "id": "040c5279c4f10b83",
+     "game": "Dungeon Savior",
+     "variant": "dungeon-savior-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2BCB5F78",
+     "target_crc32": "335DE81D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dungeon-savior-v1.0/dungeon-savior-en-1.0.bps",
+     "sha256": "040c5279c4f10b83fe874d02677a78875483404f8395631a243df5c694643b69",
+     "size": 370745,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0",
+     "notes": "Choose one of 12 Guardians and defend your dungeon in J-Wing’s Game Boy Color strategy RPG. This English patch covers the story, all six paired endings, menus, battle text, graphics, and the Archive. Press **A** to advance through longer Archive entries before the Print prompt.\n\n### Applying the patch\n\n1. Back up your save and make a copy of your Japanese Dungeon Savior ROM (4 MiB, CRC32 `2BCB5F78`).\n2. Apply `dungeon-savior-en-1.0.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `335DE81D`. Only the patch is included.\n\n### Hidden opening\n\n**Be careful with the D-pad. Up + Select + B + A erases all saves without confirmation.**\n\nTo see the translated secret opening, hold **Down + Select + B + A** during the J-Wing logo until it fades out. Press **Start** to skip the slideshow.\n\n### Translation and testing\n\nGemini translated the game, and Codex reviewed and corrected the English text and rendering. The project owner made the naming and editorial decisions. This is an AI-assisted hobby translation. Please don’t repost it on ROM hacking sites.\n\nEmulator testing used debugger shortcuts to reach the endings with all 12 Guardians and checked all 1,009 Archive pages. Some names and commands are abbreviated to fit the original menus. Testing did not include uninterrupted campaigns, completed multiplayer matches or trades, or physical accessories."
+    }
+   ],
+   "produced_by": []
+  },
   "2EA8D9D4": {
    "crc32": "2EA8D9D4",
    "size": 1048576,
@@ -507,47 +593,75 @@
    ],
    "patches": [
     {
-     "id": "d9090742790f5439",
+     "id": "22b4233caa631a5f",
      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2EA8D9D4",
-     "target_crc32": "E7471194",
+     "target_crc32": "09031F46",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
-     "sha256": "d9090742790f543944a8263ce12c86fa95ec21dc3fde84a154acbf0b4111b58a",
-     "size": 52439,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps",
+     "sha256": "22b4233caa631a5f4d4f51ea4acfe252ac366a25f9dcc6ddf1996caca834950d",
+     "size": 51993,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
     },
     {
-     "id": "36dad070b4e87bca",
+     "id": "5d633e1e6c77cae7",
      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2EA8D9D4",
-     "target_crc32": "C471D1AB",
+     "target_crc32": "2A35DF79",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "36dad070b4e87bca6755f87da92d76da266d6223387115e1a1994bccb0dffe9f",
-     "size": 52500,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "5d633e1e6c77cae75e5e1711a09e035d213e43d9745dc3c99ea3a1471f8a970d",
+     "size": 52054,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ],
    "produced_by": []
+  },
+  "335DE81D": {
+   "crc32": "335DE81D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "040c5279c4f10b83",
+     "game": "Dungeon Savior",
+     "variant": "dungeon-savior-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2BCB5F78",
+     "target_crc32": "335DE81D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dungeon-savior-v1.0/dungeon-savior-en-1.0.bps",
+     "sha256": "040c5279c4f10b83fe874d02677a78875483404f8395631a243df5c694643b69",
+     "size": 370745,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0",
+     "notes": "Choose one of 12 Guardians and defend your dungeon in J-Wing’s Game Boy Color strategy RPG. This English patch covers the story, all six paired endings, menus, battle text, graphics, and the Archive. Press **A** to advance through longer Archive entries before the Print prompt.\n\n### Applying the patch\n\n1. Back up your save and make a copy of your Japanese Dungeon Savior ROM (4 MiB, CRC32 `2BCB5F78`).\n2. Apply `dungeon-savior-en-1.0.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `335DE81D`. Only the patch is included.\n\n### Hidden opening\n\n**Be careful with the D-pad. Up + Select + B + A erases all saves without confirmation.**\n\nTo see the translated secret opening, hold **Down + Select + B + A** during the J-Wing logo until it fades out. Press **Start** to skip the slideshow.\n\n### Translation and testing\n\nGemini translated the game, and Codex reviewed and corrected the English text and rendering. The project owner made the naming and editorial decisions. This is an AI-assisted hobby translation. Please don’t repost it on ROM hacking sites.\n\nEmulator testing used debugger shortcuts to reach the endings with all 12 Guardians and checked all 1,009 Archive pages. Some names and commands are abbreviated to fit the original menus. Testing did not include uninterrupted campaigns, completed multiplayer matches or trades, or physical accessories."
+    }
+   ]
   },
   "341D0438": {
    "crc32": "341D0438",
@@ -829,31 +943,31 @@
    ],
    "produced_by": []
   },
-  "45E9A1F0": {
-   "crc32": "45E9A1F0",
+  "46521FA1": {
+   "crc32": "46521FA1",
    "size": 524288,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "18c74f0c74b3dfe1",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9",
-     "version": "0.9",
+     "id": "10217772f523c287",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "45E9A1F0",
+     "source_crc32": "AF030940",
+     "target_crc32": "46521FA1",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.bps",
-     "sha256": "18c74f0c74b3dfe15540060e5584d8c75577b01f16d8b965cae2b08543990e1d",
-     "size": 69250,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.bps",
+     "sha256": "10217772f523c2877098a70664aa064d855e476634105dfb5515d6c24d17c738",
+     "size": 103485,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -980,64 +1094,64 @@
    ],
    "patches": [
     {
-     "id": "60070637e5983d15",
+     "id": "c784ad6b0f81d674",
      "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4FE9E966",
-     "target_crc32": "98486C15",
+     "target_crc32": "824EFC6A",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps",
-     "sha256": "60070637e5983d15469cadba47a7e868f7d4e1e38bff0dfca60ca079dccbefe7",
-     "size": 83510,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps",
+     "sha256": "c784ad6b0f81d674edf3b791e3af29b20c83cded6446dd9078b622306b2f973e",
+     "size": 83957,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     },
     {
-     "id": "0079a366ef21a7c5",
+     "id": "d05181ff8d7682d4",
      "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4FE9E966",
-     "target_crc32": "C272E085",
+     "target_crc32": "CE46C70D",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "0079a366ef21a7c557fb5d023d07bc8e6d5a5d63534fdb994d0043d8de0b4c45",
-     "size": 83505,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "d05181ff8d7682d43fffe992dd4c074dc026b35a8c0a0a10dff8d198c529c7ad",
+     "size": 83952,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     },
     {
-     "id": "101f639f642b3a7c",
+     "id": "4405cbdf2b27a92e",
      "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title",
-     "version": "0.9.1",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2.JP.Title",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4FE9E966",
-     "target_crc32": "AAFB927E",
+     "target_crc32": "F1E250D3",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title.bps",
-     "sha256": "101f639f642b3a7c6d105d48a5bb71a1cc65e55f8a685b40af40f00e20af19d6",
-     "size": 81067,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.JP.Title.bps",
+     "sha256": "4405cbdf2b27a92ea7fc29f8ea9c67b18a9e2a5279560d9da67ab67f817c757f",
+     "size": 81514,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     }
    ],
    "produced_by": []
@@ -1070,31 +1184,59 @@
     }
    ]
   },
-  "56101068": {
-   "crc32": "56101068",
-   "size": 262144,
+  "51647950": {
+   "crc32": "51647950",
+   "size": 4194304,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "11c6f5c692d23342",
-     "game": "Monster Maker",
-     "variant": "Monster.Maker.GB.EN.v0.9",
-     "version": "0.9",
+     "id": "1b9c36579ccb9ed3",
+     "game": "Monster Traveler",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
-     "platform": "gb",
+     "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "725EE86C",
-     "target_crc32": "56101068",
-     "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.bps",
-     "sha256": "11c6f5c692d23342fec8f5a7f074b56abada9e1c92c02d1506fb70558fc973ec",
-     "size": 21399,
+     "source_crc32": "F60A376E",
+     "target_crc32": "51647950",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1b9c36579ccb9ed3f96ab5631869384f38b1b7bb296099498bf72289748c8603",
+     "size": 319892,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
-     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+    }
+   ]
+  },
+  "521362B3": {
+   "crc32": "521362B3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "750ae58e5d319577",
+     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "692D6794",
+     "target_crc32": "521362B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps",
+     "sha256": "750ae58e5d3195771c3f232acdefa68ef970f7a7096935c74aad687896b34ac4",
+     "size": 1057508,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps` | mixed case | 521362B3 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps` …"
     }
    ]
   },
@@ -1209,6 +1351,34 @@
    ],
    "produced_by": []
   },
+  "5CC63C03": {
+   "crc32": "5CC63C03",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "26b31d9327d6e575",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "5CC63C03",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "26b31d9327d6e575e1e6131e5030c5130d0af267f4c01348a1d6a1168cb3cdee",
+     "size": 71234,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "5E4ADBE1": {
    "crc32": "5E4ADBE1",
    "size": 8388608,
@@ -1235,6 +1405,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1",
      "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    }
+   ]
+  },
+  "63A94B17": {
+   "crc32": "63A94B17",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8570756d4ee0b5f7",
+     "game": "Oni V - Innin wo Tsugumono",
+     "variant": "Oni.V.GB.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AF030940",
+     "target_crc32": "63A94B17",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "8570756d4ee0b5f744683536c43be7f12bf7d64cdfc7615bcdabdda9f2cce7b2",
+     "size": 103493,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -1336,44 +1534,44 @@
    ],
    "patches": [
     {
-     "id": "18c74f0c74b3dfe1",
+     "id": "8dd68ae1cd7b066c",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9",
-     "version": "0.9",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "45E9A1F0",
+     "target_crc32": "FBF56B2C",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.bps",
-     "sha256": "18c74f0c74b3dfe15540060e5584d8c75577b01f16d8b965cae2b08543990e1d",
-     "size": 69250,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.bps",
+     "sha256": "8dd68ae1cd7b066c01867a8d7f859c42c58b354702fab39165906e302cd93f49",
+     "size": 71239,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "a58ad4c3ed37d9ff",
+     "id": "26b31d9327d6e575",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "F7166441",
+     "target_crc32": "5CC63C03",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "a58ad4c3ed37d9ffdaa360248f741d2068e27ddca1594896eda27b176bb6910e",
-     "size": 69245,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "26b31d9327d6e575e1e6131e5030c5130d0af267f4c01348a1d6a1168cb3cdee",
+     "size": 71234,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -1387,44 +1585,44 @@
    ],
    "patches": [
     {
-     "id": "22a0e5a7e3badaf9",
+     "id": "750ae58e5d319577",
      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "692D6794",
-     "target_crc32": "72B2EF83",
+     "target_crc32": "521362B3",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps",
-     "sha256": "22a0e5a7e3badaf9b08d054a4d0e1269733bab632d3f31bdeb2e569ba49b25ed",
-     "size": 1057355,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps",
+     "sha256": "750ae58e5d3195771c3f232acdefa68ef970f7a7096935c74aad687896b34ac4",
+     "size": 1057508,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps` | mixed case | 72B2EF83 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps` …"
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps` | mixed case | 521362B3 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps` …"
     },
     {
-     "id": "b10185d470a7902f",
+     "id": "89df95703f313047",
      "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
+     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "692D6794",
-     "target_crc32": "03BA7440",
+     "target_crc32": "22A69230",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "b10185d470a7902f39d6d149638c8ad7daff47b375c03c3bb5ca581403690f7a",
-     "size": 1056939,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "89df95703f3130476dfe3f2015b80f14a00c7c3ccbe2c0c0b0be6c9959f9b032",
+     "size": 1057092,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps` | mixed case | 72B2EF83 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps` …"
+     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps` | mixed case | 521362B3 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps` …"
     }
    ],
    "produced_by": []
@@ -1457,34 +1655,6 @@
     }
    ]
   },
-  "69C9C37B": {
-   "crc32": "69C9C37B",
-   "size": 262144,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "8b21febe567b6625",
-     "game": "Monster Maker",
-     "variant": "Monster.Maker.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "725EE86C",
-     "target_crc32": "69C9C37B",
-     "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "8b21febe567b6625c7fbbe34f547a132bd211b9035f9f92c10ff1f91c6573fc9",
-     "size": 21392,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
-     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "725EE86C": {
    "crc32": "725EE86C",
    "size": 131072,
@@ -1494,75 +1664,47 @@
    ],
    "patches": [
     {
-     "id": "11c6f5c692d23342",
+     "id": "6b9c95cb92e9166a",
      "game": "Monster Maker",
-     "variant": "Monster.Maker.GB.EN.v0.9",
-     "version": "0.9",
+     "variant": "Monster.Maker.GB.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "725EE86C",
-     "target_crc32": "56101068",
+     "target_crc32": "25B72B64",
      "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.bps",
-     "sha256": "11c6f5c692d23342fec8f5a7f074b56abada9e1c92c02d1506fb70558fc973ec",
-     "size": 21399,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.1.bps",
+     "sha256": "6b9c95cb92e9166ad06438f41a1a99c2031c6a3682f816f90097dbff3601b238",
+     "size": 21449,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
-     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "8b21febe567b6625",
+     "id": "99760158ebf483c0",
      "game": "Monster Maker",
-     "variant": "Monster.Maker.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Monster.Maker.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "725EE86C",
-     "target_crc32": "69C9C37B",
+     "target_crc32": "D8282AC3",
      "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "8b21febe567b6625c7fbbe34f547a132bd211b9035f9f92c10ff1f91c6573fc9",
-     "size": 21392,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "99760158ebf483c0e9bda2d0f2b493efca396abab76cdcf6097904c8b40b4cf1",
+     "size": 21442,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
-     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.bps` | mixed case | 56101068 |\n| `Monster.Maker.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69C9C37B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
-  },
-  "72B2EF83": {
-   "crc32": "72B2EF83",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "22a0e5a7e3badaf9",
-     "game": "Daikaijuu Monogatari - The Miracle of the Zone II",
-     "variant": "Miracle.of.the.Zone.II.GBC.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "692D6794",
-     "target_crc32": "72B2EF83",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MiracleZone2GBC_0.9/Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps",
-     "sha256": "22a0e5a7e3badaf9b08d054a4d0e1269733bab632d3f31bdeb2e569ba49b25ed",
-     "size": 1057355,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
-     "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.bps` | mixed case | 72B2EF83 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.2.ALL.CAPS.bps` …"
-    }
-   ]
   },
   "73250DD4": {
    "crc32": "73250DD4",
@@ -1644,27 +1786,55 @@
    ],
    "patches": [
     {
-     "id": "5db4f9b48fb61fcd",
+     "id": "b93f653fd1598e3a",
      "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
-     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73311CFA",
-     "target_crc32": "C71D1BEE",
+     "target_crc32": "C79F683A",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
-     "sha256": "5db4f9b48fb61fcd1df343496b1c303c6583a05736349bfdcf56822107bd6a10",
-     "size": 203050,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2.bps",
+     "sha256": "b93f653fd1598e3ada066b208d9e88f26f62530d671b26eccf65f232388ff9d8",
+     "size": 203041,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
-     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C71D1BEE).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.1).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C79F683A).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.2).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
     }
    ],
    "produced_by": []
+  },
+  "74401AA9": {
+   "crc32": "74401AA9",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0cb4cfaaf1ab2831",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "74401AA9",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "0cb4cfaaf1ab283139d05334505bc7f68e1a7eca38b31d2a7f5b96e7cae2ca27",
+     "size": 139618,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
+    }
+   ]
   },
   "78E14FA9": {
    "crc32": "78E14FA9",
@@ -1776,34 +1946,6 @@
     }
    ]
   },
-  "7E0AF0FA": {
-   "crc32": "7E0AF0FA",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "857630d3da4cc109",
-     "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F60A376E",
-     "target_crc32": "7E0AF0FA",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "857630d3da4cc1090df2994f4144e770d0c135ad39da60c435be503c909a2d03",
-     "size": 319668,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 F1200242).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the browser …"
-    }
-   ]
-  },
   "8080CD1B": {
    "crc32": "8080CD1B",
    "size": 2097152,
@@ -1829,6 +1971,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
      "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
+    }
+   ]
+  },
+  "824EFC6A": {
+   "crc32": "824EFC6A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c784ad6b0f81d674",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "824EFC6A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps",
+     "sha256": "c784ad6b0f81d674edf3b791e3af29b20c83cded6446dd9078b622306b2f973e",
+     "size": 83957,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     }
    ]
   },
@@ -1890,34 +2060,6 @@
     }
    ]
   },
-  "98486C15": {
-   "crc32": "98486C15",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "60070637e5983d15",
-     "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4FE9E966",
-     "target_crc32": "98486C15",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps",
-     "sha256": "60070637e5983d15469cadba47a7e868f7d4e1e38bff0dfca60ca079dccbefe7",
-     "size": 83510,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
-    }
-   ]
-  },
   "987D1B07": {
    "crc32": "987D1B07",
    "size": 4194304,
@@ -1976,34 +2118,6 @@
     }
    ],
    "produced_by": []
-  },
-  "9AE01A96": {
-   "crc32": "9AE01A96",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "2c641ca0b2b5f1a6",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "9AE01A96",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "2c641ca0b2b5f1a6e98cc15c26b08bf2240d45c947442d8c38f8b3bc50824462",
-     "size": 103447,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.2.bps` | mixed case | BF1B4E20 |\n| `Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 9AE01A96 |\n\nWith Floating IPS on the command line:\n\n    flips …"
-    }
-   ]
   },
   "A4702690": {
    "crc32": "A4702690",
@@ -2220,34 +2334,6 @@
    ],
    "produced_by": []
   },
-  "AAFB927E": {
-   "crc32": "AAFB927E",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "101f639f642b3a7c",
-     "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4FE9E966",
-     "target_crc32": "AAFB927E",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.JP.Title.bps",
-     "sha256": "101f639f642b3a7c6d105d48a5bb71a1cc65e55f8a685b40af40f00e20af19d6",
-     "size": 81067,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
-    }
-   ]
-  },
   "AF030940": {
    "crc32": "AF030940",
    "size": 262144,
@@ -2257,44 +2343,44 @@
    ],
    "patches": [
     {
-     "id": "b68a8f09be016f21",
+     "id": "10217772f523c287",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Oni.V.GB.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "BF1B4E20",
+     "target_crc32": "46521FA1",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.2.bps",
-     "sha256": "b68a8f09be016f21eed4e44552db2c62a5777b04dcfec4a90d0f7b4fd1f7ce14",
-     "size": 103439,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.bps",
+     "sha256": "10217772f523c2877098a70664aa064d855e476634105dfb5515d6c24d17c738",
+     "size": 103485,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.2.bps` | mixed case | BF1B4E20 |\n| `Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 9AE01A96 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     },
     {
-     "id": "2c641ca0b2b5f1a6",
+     "id": "8570756d4ee0b5f7",
      "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
+     "variant": "Oni.V.GB.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AF030940",
-     "target_crc32": "9AE01A96",
+     "target_crc32": "63A94B17",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "2c641ca0b2b5f1a6e98cc15c26b08bf2240d45c947442d8c38f8b3bc50824462",
-     "size": 103447,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "8570756d4ee0b5f744683536c43be7f12bf7d64cdfc7615bcdabdda9f2cce7b2",
+     "size": 103493,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.2.bps` | mixed case | BF1B4E20 |\n| `Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 9AE01A96 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.3.bps` | mixed case | 46521FA1 |\n| `Oni.V.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 63A94B17 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ],
    "produced_by": []
@@ -2561,34 +2647,6 @@
    ],
    "produced_by": []
   },
-  "BF1B4E20": {
-   "crc32": "BF1B4E20",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "b68a8f09be016f21",
-     "game": "Oni V - Innin wo Tsugumono",
-     "variant": "Oni.V.GB.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AF030940",
-     "target_crc32": "BF1B4E20",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OniVGB_0.9/Oni.V.GB.EN.v0.9.2.bps",
-     "sha256": "b68a8f09be016f21eed4e44552db2c62a5777b04dcfec4a90d0f7b4fd1f7ce14",
-     "size": 103439,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
-     "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.2.bps` | mixed case | BF1B4E20 |\n| `Oni.V.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 9AE01A96 |\n\nWith Floating IPS on the command line:\n\n    flips …"
-    }
-   ]
-  },
   "C13653C5": {
    "crc32": "C13653C5",
    "size": 1048576,
@@ -2639,34 +2697,6 @@
    ],
    "produced_by": []
   },
-  "C272E085": {
-   "crc32": "C272E085",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "0079a366ef21a7c5",
-     "game": "Dokapon?! - Millennium Quest",
-     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4FE9E966",
-     "target_crc32": "C272E085",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "0079a366ef21a7c557fb5d023d07bc8e6d5a5d63534fdb994d0043d8de0b4c45",
-     "size": 83505,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
-     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.1.bps` | mixed case, English title logo | 98486C15 |\n| …"
-    }
-   ]
-  },
   "C2C6ABE6": {
    "crc32": "C2C6ABE6",
    "size": 2097152,
@@ -2696,59 +2726,87 @@
     }
    ]
   },
-  "C471D1AB": {
-   "crc32": "C471D1AB",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "36dad070b4e87bca",
-     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "2EA8D9D4",
-     "target_crc32": "C471D1AB",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "36dad070b4e87bca6755f87da92d76da266d6223387115e1a1994bccb0dffe9f",
-     "size": 52500,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
-    }
-   ]
-  },
-  "C71D1BEE": {
-   "crc32": "C71D1BEE",
+  "C79F683A": {
+   "crc32": "C79F683A",
    "size": 2097152,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "5db4f9b48fb61fcd",
+     "id": "b93f653fd1598e3a",
      "game": "Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!",
-     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73311CFA",
-     "target_crc32": "C71D1BEE",
+     "target_crc32": "C79F683A",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps",
-     "sha256": "5db4f9b48fb61fcd1df343496b1c303c6583a05736349bfdcf56822107bd6a10",
-     "size": 203050,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonMononokeGBC_0.9/Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2.bps",
+     "sha256": "b93f653fd1598e3ada066b208d9e88f26f62530d671b26eccf65f232388ff9d8",
+     "size": 203041,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9",
-     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C71D1BEE).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.1).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
+     "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C79F683A).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.2).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
+    }
+   ]
+  },
+  "C82D6438": {
+   "crc32": "C82D6438",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fde08b3e2e34e21d",
+     "game": "Dungeon Land",
+     "variant": "Dungeon.Land.GB.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "11BE4B45",
+     "target_crc32": "C82D6438",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.2.bps",
+     "sha256": "fde08b3e2e34e21d294846b254845a40a429f2d56a58ea4c32f86e76f3d23954",
+     "size": 139606,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
+     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
+    }
+   ]
+  },
+  "CE46C70D": {
+   "crc32": "CE46C70D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d05181ff8d7682d4",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "CE46C70D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "d05181ff8d7682d43fffe992dd4c074dc026b35a8c0a0a10dff8d198c529c7ad",
+     "size": 83952,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     }
    ]
   },
@@ -2803,14 +2861,63 @@
    ],
    "produced_by": []
   },
+  "D8282AC3": {
+   "crc32": "D8282AC3",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "99760158ebf483c0",
+     "game": "Monster Maker",
+     "variant": "Monster.Maker.GB.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "725EE86C",
+     "target_crc32": "D8282AC3",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "99760158ebf483c0e9bda2d0f2b493efca396abab76cdcf6097904c8b40b4cf1",
+     "size": 21442,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+     "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "D829EB2F": {
    "crc32": "D829EB2F",
    "size": 1048576,
    "names": [
     "Ganbare Goemon - Tengutou no Gyakushuu",
-    "Ganbare Goemon - Tengutou no Gyakushuu (Japan)"
+    "Ganbare Goemon - Tengutou no Gyakushuu (Japan)",
+    "to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan)"
    ],
    "patches": [
+    {
+     "id": "799a6f242533e7c2",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "FEF872CD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.1/goemon-tengu-en-1.1.bps",
+     "sha256": "799a6f242533e7c2cb5b9427b2cd3c339ef397e562763a97348e1f013df7286d",
+     "size": 120931,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1",
+     "notes": "Playtest fixes for the **Ganbare Goemon: Tengutou no Gyakushuu** English patch.\n\n* Text that ran out of menus and battle boxes now fits, including with Ebisumaru or another long name in front.\n* The shop (Buy / Sell / Exit), teahouse (Dine / Leave), yes/no and prayer choices are now in English.\n* Items and moves have one name in every list, so what you pick up matches what the menu shows.\n* The Special gauge in the text box no longer draws as a black block.\n\nApply `goemon-tengu-en-1.1.bps` to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `FEF872CD`. Saves from v1.0 carry over; emulator save states may not.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    },
     {
      "id": "d721fd6ae887222e",
      "game": "Ganbare Goemon: Tengutou no Gyakushuu",
@@ -2818,7 +2925,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D829EB2F",
@@ -2833,6 +2940,34 @@
     }
    ],
    "produced_by": []
+  },
+  "DC0A00D3": {
+   "crc32": "DC0A00D3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4b7c47844e32ee81",
+     "game": "Monster Traveler",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F60A376E",
+     "target_crc32": "DC0A00D3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.bps",
+     "sha256": "4b7c47844e32ee81ca16a217b718a8694fedc93b84988c16b5d8a11dd7bbfbd6",
+     "size": 319895,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+    }
+   ]
   },
   "DCA01036": {
    "crc32": "DCA01036",
@@ -2918,34 +3053,6 @@
     }
    ]
   },
-  "E7471194": {
-   "crc32": "E7471194",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "d9090742790f5439",
-     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "2EA8D9D4",
-     "target_crc32": "E7471194",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps",
-     "sha256": "d9090742790f543944a8263ce12c86fa95ec21dc3fde84a154acbf0b4111b58a",
-     "size": 52439,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps` | mixed case | E7471194 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C471D1AB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.1.bps\" \"Ganbare Goemon - Seikuushi …"
-    }
-   ]
-  },
   "EC1AB27C": {
    "crc32": "EC1AB27C",
    "size": 2097152,
@@ -2974,31 +3081,31 @@
     }
    ]
   },
-  "F1200242": {
-   "crc32": "F1200242",
+  "F1E250D3": {
+   "crc32": "F1E250D3",
    "size": 4194304,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "bb4f8bcedc93c327",
-     "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9",
-     "version": "0.9",
+     "id": "4405cbdf2b27a92e",
+     "game": "Dokapon?! - Millennium Quest",
+     "variant": "Dokapon.Millennium.Quest.GBC.EN.v0.9.2.JP.Title",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "F60A376E",
-     "target_crc32": "F1200242",
+     "source_crc32": "4FE9E966",
+     "target_crc32": "F1E250D3",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.bps",
-     "sha256": "bb4f8bcedc93c3275ebfe6ca93934adb45735c6f831745cd8541584f12691cf0",
-     "size": 319670,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokaponMillenniumQuestGBC_0.9/Dokapon.Millennium.Quest.GBC.EN.v0.9.2.JP.Title.bps",
+     "sha256": "4405cbdf2b27a92ea7fc29f8ea9c67b18a9e2a5279560d9da67ab67f817c757f",
+     "size": 81514,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 F1200242).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the browser …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
+     "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
     }
    ]
   },
@@ -3030,34 +3137,6 @@
     }
    ]
   },
-  "F5C8B128": {
-   "crc32": "F5C8B128",
-   "size": 262144,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "262717c43c386bfb",
-     "game": "Dungeon Land",
-     "variant": "Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "11BE4B45",
-     "target_crc32": "F5C8B128",
-     "target_size": 262144,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DungeonLandGB_0.9/Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "262717c43c386bfb3bf12e6de9bc01df36f8e38296f41a4dd315c50be10f5b5f",
-     "size": 139650,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9",
-     "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.1.bps` | mixed case | 2976A7CA |\n| `Dungeon.Land.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F5C8B128 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.1.bps\" \"Dungeon Land …"
-    }
-   ]
-  },
   "F60A376E": {
    "crc32": "F60A376E",
    "size": 4194304,
@@ -3067,73 +3146,73 @@
    ],
    "patches": [
     {
-     "id": "bb4f8bcedc93c327",
+     "id": "4b7c47844e32ee81",
      "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F60A376E",
-     "target_crc32": "F1200242",
+     "target_crc32": "DC0A00D3",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.bps",
-     "sha256": "bb4f8bcedc93c3275ebfe6ca93934adb45735c6f831745cd8541584f12691cf0",
-     "size": 319670,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.bps",
+     "sha256": "4b7c47844e32ee81ca16a217b718a8694fedc93b84988c16b5d8a11dd7bbfbd6",
+     "size": 319895,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 F1200242).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the browser …"
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
     },
     {
-     "id": "857630d3da4cc109",
+     "id": "1b9c36579ccb9ed3",
      "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F60A376E",
-     "target_crc32": "7E0AF0FA",
+     "target_crc32": "51647950",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "857630d3da4cc1090df2994f4144e770d0c135ad39da60c435be503c909a2d03",
-     "size": 319668,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1b9c36579ccb9ed3f96ab5631869384f38b1b7bb296099498bf72289748c8603",
+     "size": 319892,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 F1200242).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the browser …"
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
     }
    ],
    "produced_by": []
   },
-  "F7166441": {
-   "crc32": "F7166441",
-   "size": 524288,
+  "F635C6BB": {
+   "crc32": "F635C6BB",
+   "size": 32768,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "a58ad4c3ed37d9ff",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "id": "71394b40d6fa302f",
+     "game": "Trump Boy English -rc1",
+     "variant": "trump-boy-en-1.0-rc1",
+     "version": "1.0",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "F7166441",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "a58ad4c3ed37d9ffdaa360248f741d2068e27ddca1594896eda27b176bb6910e",
-     "size": 69245,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.bps` | mixed case | 45E9A1F0 |\n| `Monster.Maker.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F7166441 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "source_crc32": "FD16AC45",
+     "target_crc32": "F635C6BB",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-boy-v1.0-rc1/trump-boy-en-1.0-rc1.bps",
+     "sha256": "71394b40d6fa302f57df0f39f4568ba736c93bbcca7f8c412971aed6f4a06d3b",
+     "size": 2697,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
+     "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
     }
    ]
   },
@@ -3165,6 +3244,64 @@
     }
    ]
   },
+  "FBF56B2C": {
+   "crc32": "FBF56B2C",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8dd68ae1cd7b066c",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "FBF56B2C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.1.bps",
+     "sha256": "8dd68ae1cd7b066c01867a8d7f859c42c58b354702fab39165906e302cd93f49",
+     "size": 71239,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.1.bps` | mixed case | FBF56B2C |\n| `Monster.Maker.2.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 5CC63C03 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "FD16AC45": {
+   "crc32": "FD16AC45",
+   "size": 32768,
+   "names": [
+    "Trump Boy"
+   ],
+   "patches": [
+    {
+     "id": "71394b40d6fa302f",
+     "game": "Trump Boy English -rc1",
+     "variant": "trump-boy-en-1.0-rc1",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FD16AC45",
+     "target_crc32": "F635C6BB",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-boy-v1.0-rc1/trump-boy-en-1.0-rc1.bps",
+     "sha256": "71394b40d6fa302f57df0f39f4568ba736c93bbcca7f8c412971aed6f4a06d3b",
+     "size": 2697,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
+     "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
+    }
+   ],
+   "produced_by": []
+  },
   "FD9B48AB": {
    "crc32": "FD9B48AB",
    "size": 2097152,
@@ -3190,6 +3327,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
      "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ]
+  },
+  "FEF872CD": {
+   "crc32": "FEF872CD",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "799a6f242533e7c2",
+     "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+     "variant": "goemon-tengu-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D829EB2F",
+     "target_crc32": "FEF872CD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.1/goemon-tengu-en-1.1.bps",
+     "sha256": "799a6f242533e7c2cb5b9427b2cd3c339ef397e562763a97348e1f013df7286d",
+     "size": 120931,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1",
+     "notes": "Playtest fixes for the **Ganbare Goemon: Tengutou no Gyakushuu** English patch.\n\n* Text that ran out of menus and battle boxes now fits, including with Ebisumaru or another long name in front.\n* The shop (Buy / Sell / Exit), teahouse (Dine / Leave), yes/no and prayer choices are now in English.\n* Items and moves have one name in every list, so what you pick up matches what the menu shows.\n* The Special gauge in the text box no longer draws as a black block.\n\nApply `goemon-tengu-en-1.1.bps` to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `FEF872CD`. Saves from v1.0 carry over; emulator save states may not.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
   }

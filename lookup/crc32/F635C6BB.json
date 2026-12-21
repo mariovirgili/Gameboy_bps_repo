@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F635C6BB"
+ },
+ "crc32": "F635C6BB",
+ "size": 32768,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "71394b40d6fa302f",
+   "game": "Trump Boy English -rc1",
+   "variant": "trump-boy-en-1.0-rc1",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FD16AC45",
+   "target_crc32": "F635C6BB",
+   "target_size": 32768,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-boy-v1.0-rc1/trump-boy-en-1.0-rc1.bps",
+   "sha256": "71394b40d6fa302f57df0f39f4568ba736c93bbcca7f8c412971aed6f4a06d3b",
+   "size": 2697,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
+   "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
+  }
+ ]
+}

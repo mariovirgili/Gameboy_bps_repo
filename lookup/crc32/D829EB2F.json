@@ -7,9 +7,30 @@
  "size": 1048576,
  "names": [
   "Ganbare Goemon - Tengutou no Gyakushuu",
-  "Ganbare Goemon - Tengutou no Gyakushuu (Japan)"
+  "Ganbare Goemon - Tengutou no Gyakushuu (Japan)",
+  "to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan)"
  ],
  "patches": [
+  {
+   "id": "799a6f242533e7c2",
+   "game": "Ganbare Goemon: Tengutou no Gyakushuu",
+   "variant": "goemon-tengu-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D829EB2F",
+   "target_crc32": "FEF872CD",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/goemon-tengu-v1.1/goemon-tengu-en-1.1.bps",
+   "sha256": "799a6f242533e7c2cb5b9427b2cd3c339ef397e562763a97348e1f013df7286d",
+   "size": 120931,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.1",
+   "notes": "Playtest fixes for the **Ganbare Goemon: Tengutou no Gyakushuu** English patch.\n\n* Text that ran out of menus and battle boxes now fits, including with Ebisumaru or another long name in front.\n* The shop (Buy / Sell / Exit), teahouse (Dine / Leave), yes/no and prayer choices are now in English.\n* Items and moves have one name in every list, so what you pick up matches what the menu shows.\n* The Special gauge in the text box no longer draws as a black block.\n\nApply `goemon-tengu-en-1.1.bps` to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `FEF872CD`. Saves from v1.0 carry over; emulator save states may not.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+  },
   {
    "id": "d721fd6ae887222e",
    "game": "Ganbare Goemon: Tengutou no Gyakushuu",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "D829EB2F",

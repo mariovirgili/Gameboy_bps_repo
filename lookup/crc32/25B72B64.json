@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "25B72B64"
+ },
+ "crc32": "25B72B64",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6b9c95cb92e9166a",
+   "game": "Monster Maker",
+   "variant": "Monster.Maker.GB.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "725EE86C",
+   "target_crc32": "25B72B64",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerGB_0.9/Monster.Maker.GB.EN.v0.9.1.bps",
+   "sha256": "6b9c95cb92e9166ad06438f41a1a99c2031c6a3682f816f90097dbff3601b238",
+   "size": 21449,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9",
+   "notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}
