@@ -4,19 +4,23 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 14 |
-| Game Boy Color | 385 | 27 |
+| Game Boy | 483 | 17 |
+| Game Boy Color | 385 | 29 |
 
-Last change to the patch catalog: 2026-12-21.
+Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (41)
+## Titles with translation patches (46)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
+| ✅ | 3-pun Yosou - Umaban Club | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.0) |
+| ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0) |
+| ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.0) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0) |
+| ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
@@ -33,6 +37,7 @@ Last change to the patch catalog: 2026-12-21.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+| ✅ | Medarot 2 - Parts Collection | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Race 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
@@ -60,7 +65,7 @@ Last change to the patch catalog: 2026-12-21.
 | | Title | CRC32 | Translation patches |
 | :---: | --- | --- | --- |
 |  | 3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!! | `B61CD120` | — |
-|  | 3-pun Yosou - Umaban Club | `CAFE0D2B` | — |
+| ✅ | **3-pun Yosou - Umaban Club** | `CAFE0D2B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.0) |
 |  | Aa Harimanada | `5BFFCC28` | — |
 |  | After Burst | `C0049D77` | — |
 |  | Akazukin Chacha | `898609B4` | — |
@@ -74,8 +79,8 @@ Last change to the patch catalog: 2026-12-21.
 |  | Another Bible | `4A486435` | — |
 |  | Aoki Densetsu Shoot! | `08727760` | — |
 |  | Aretha | `1DB65649` | — |
-|  | Aretha II | `086E4FC5` | — |
-|  | Aretha III | `430D3D6B` | — |
+| ✅ | **Aretha II** | `086E4FC5` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0) |
+| ✅ | **Aretha III** | `430D3D6B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.0) |
 |  | Asmik-kun World 2 | `CAAE6B11` | — |
 |  | Astro Rabby | `61E48EEF` | — |
 |  | Ayakashi no Shiro | `DA90F5FC` | — |
@@ -604,7 +609,7 @@ Last change to the patch catalog: 2026-12-21.
 |  | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | `0FD34427` | — |
 |  | Dejiko no Mahjong Party | `C5501FCE` | — |
 | ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0) |
-|  | Densha de Go! 2 | `B72603FC` | — |
+| ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0) |
 |  | Dino Breeder 3 - Gaia Fukkatsu | `D9F071BB` | — |
 |  | Dino Breeder 4 | `B0106777` | — |
 | ✅ | **Dokapon! - Millennium Quest** | `4FE9E966` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
@@ -758,7 +763,7 @@ Last change to the patch catalog: 2026-12-21.
 |  | McDonald's Monogatari - Honobono Tenchou Ikusei Game | `66328695` | — |
 |  | Medarot 2 - Kabuto Version | `BF6BD446` | — |
 |  | Medarot 2 - Kuwagata Version | `5B8FFD37` | — |
-|  | Medarot 2 - Parts Collection | `159673DB` | — |
+| ✅ | **Medarot 2 - Parts Collection** | `159673DB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 |  | Medarot 3 - Kabuto Version | `E655632C` | — |
 |  | Medarot 3 - Kuwagata Version | `BC617834` | — |
 |  | Medarot 3 - Parts Collection - Z kara no Chousenjou | `EE2D977F` | — |
