@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 25 |
-| Game Boy Color | 385 | 41 |
+| Game Boy Color | 385 | 43 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (66)
+## Titles with translation patches (68)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -70,6 +70,8 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1) |
 | ✅ | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1) |
 | ✅ | Sanrio Timenet - Kako Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
+| ✅ | SD Hiryuu no Ken EX | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.0) |
+| ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0) |
@@ -886,7 +888,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Sangokushi - Game Boy Ban 2 | `E787B44C` | — |
 | ✅ | **Sanrio Timenet - Kako Hen** | `458B579D` `6555B740` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
 |  | Sanrio Timenet - Mirai Hen | `179DA7F3` `EFE51E17` | — |
-|  | SD Hiryuu no Ken EX | `365BF43F` | — |
+| ✅ | **SD Hiryuu no Ken EX** | `365BF43F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.0) |
 |  | Sei Hai Densetsu | `8804F856` | — |
 |  | Seme COM Dungeon - Drururuaga | `0B1B928C` | — |
 |  | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | `23FA5F53` | — |
@@ -895,7 +897,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Shin Megami Tensei Devil Children - Aka no Sho | `C1E27556` `F90C4977` | — |
 |  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
 |  | Shin Megami Tensei Devil Children - Shiro no Sho | `39A10855` | — |
-|  | Shin Megami Tensei Trading Card - Card Summoner | `85264877` | — |
+| ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | `5337FF55` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1) |
 |  | Shougi 2 | `A7748D2B` | — |
 |  | Shougi 3 | `64B479FA` | — |

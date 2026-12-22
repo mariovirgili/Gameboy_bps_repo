@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "365BF43F"
+ },
+ "crc32": "365BF43F",
+ "size": 1048576,
+ "names": [
+  "SD Hiryuu no Ken EX",
+  "SD Hiryuu no Ken EX (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "3abe5d1d0ccfe005",
+   "game": "SD Hiryuu no Ken EX",
+   "variant": "sd-hiryuu-ex-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "365BF43F",
+   "target_crc32": "5ABEB73A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-ex-v1.0/sd-hiryuu-ex-en-1.0.bps",
+   "sha256": "3abe5d1d0ccfe0050af9717bc672eb72d8db5f5827c410149ad42dc9f6e47a0e",
+   "size": 65011,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.0",
+   "notes": "First English patch for SD Hiryuu no Ken EX (Game Boy Color). Apply sd-hiryuu-ex-en-1.0.bps to the Japanese ROM \"SD Hiryuu no Ken EX (Japan)\" (CRC32 365BF43F). Result: CRC32 5ABEB73A. Details and screenshots: games/sd-hiryuu-ex/README.md"
+  }
+ ],
+ "produced_by": []
+}
