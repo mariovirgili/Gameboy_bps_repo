@@ -1350,31 +1350,31 @@
     }
    ]
   },
-  "39B2D265": {
-   "crc32": "39B2D265",
+  "3ABC3276": {
+   "crc32": "3ABC3276",
    "size": 524288,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "f6b623776a03e57f",
+     "id": "c45f51ebd34d4f66",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.3",
-     "version": "0.9.3",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.4",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "39B2D265",
+     "target_crc32": "3ABC3276",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.bps",
-     "sha256": "f6b623776a03e57f2975dfd651bf3a29126f1282cdba6ba738821059406fba42",
-     "size": 74472,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.bps",
+     "sha256": "c45f51ebd34d4f664c65a69b8442a13acb0b41d18f2d8d9e7d23894869bda4f0",
+     "size": 74739,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },
@@ -2519,44 +2519,44 @@
    ],
    "patches": [
     {
-     "id": "f6b623776a03e57f",
+     "id": "c45f51ebd34d4f66",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.3",
-     "version": "0.9.3",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.4",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "39B2D265",
+     "target_crc32": "3ABC3276",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.bps",
-     "sha256": "f6b623776a03e57f2975dfd651bf3a29126f1282cdba6ba738821059406fba42",
-     "size": 74472,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.bps",
+     "sha256": "c45f51ebd34d4f664c65a69b8442a13acb0b41d18f2d8d9e7d23894869bda4f0",
+     "size": 74739,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "95b556444b9e9aab",
+     "id": "6fd30dad006dfb06",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS",
-     "version": "0.9.3",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS",
+     "version": "0.9.4",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "C592AD5B",
+     "target_crc32": "B058AA1E",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps",
-     "sha256": "95b556444b9e9aab4b6a7093d7561231f25f68013f5ba79463abd9662eda1c42",
-     "size": 74467,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps",
+     "sha256": "6fd30dad006dfb06e68966cbbd45207ff9fee8c269da02c8f3c370a79733d422",
+     "size": 74734,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -4019,6 +4019,34 @@
    ],
    "produced_by": []
   },
+  "B058AA1E": {
+   "crc32": "B058AA1E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6fd30dad006dfb06",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS",
+     "version": "0.9.4",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "B058AA1E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps",
+     "sha256": "6fd30dad006dfb06e68966cbbd45207ff9fee8c269da02c8f3c370a79733d422",
+     "size": 74734,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "B28F32AC": {
    "crc32": "B28F32AC",
    "size": 1048576,
@@ -4581,34 +4609,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9",
      "notes": "**Monster Race 2** is KOEI's 1999 Game Boy Color sequel to Monster Race, released only in Japan. Instead of fighting, your monsters race: you catch them, train them, mix them and build a relay team that suits the terrain of each course (grass, sand, rock, snow, water, fire and more), swapping runners and using skills and items during the race. You travel from town to town to win the cups, deal with the S Gang and the Yokoshimaya Group, and get a Referral for the Very Best Cup, where the King himself is waiting.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Race 2 (Japan).gbc* (No-Intro, 2 MB, CRC32 B985F0D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Race.2.GBC.EN.v0.9.bps` | mixed case | 1165A4CB |\n| `Monster.Race.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C567A50A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Monster.Race.2.GBC.EN.v0.9.bps\" \"Monster Race 2 (Japan).gbc\" \"Monster Race 2 (EN v0.9).gbc\"\n    flips --apply \"Monster.Race.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Monster Race 2 (Japan).gbc\" …"
-    }
-   ]
-  },
-  "C592AD5B": {
-   "crc32": "C592AD5B",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "95b556444b9e9aab",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS",
-     "version": "0.9.3",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "C592AD5B",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps",
-     "sha256": "95b556444b9e9aab4b6a7093d7561231f25f68013f5ba79463abd9662eda1c42",
-     "size": 74467,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.3.bps` | mixed case | 39B2D265 |\n| `Monster.Maker.2.GB.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C592AD5B |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },

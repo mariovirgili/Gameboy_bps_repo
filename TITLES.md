@@ -49,7 +49,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
-| ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
+| ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Race | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0) |
 | ✅ | Monster Race 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
@@ -356,7 +356,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Money Idol Exchanger | `800226A9` | — |
 | ✅ | **Monster Maker** | `725EE86C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 |  | Monster Maker - Barcode Saga | `56BA6A71` | — |
-| ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
+| ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | **Monster Race** | `C191BD66` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0) |
 |  | Monster Race Okawari | `BD3039E5` | — |
 |  | Monster Truck | `ABF9B517` | — |
