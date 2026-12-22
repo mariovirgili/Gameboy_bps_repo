@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 25 |
-| Game Boy Color | 385 | 43 |
+| Game Boy | 483 | 27 |
+| Game Boy Color | 385 | 47 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (68)
+## Titles with translation patches (74)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -47,6 +47,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
+| ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1) |
 | ✅ | Medarot 2 - Parts Collection | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 | ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
@@ -65,12 +66,16 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0) |
+| ✅ | Power Pro Kun Pocket 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.0) |
+| ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 | ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0) |
 | ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1) |
 | ✅ | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1) |
 | ✅ | Sanrio Timenet - Kako Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
 | ✅ | SD Hiryuu no Ken EX | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.0) |
+| ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0) |
+| ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.0) |
 | ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
@@ -79,6 +84,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.1) |
 | ✅ | Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1) |
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
+| ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.0) |
 | ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) |
 | ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
 
@@ -335,7 +341,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Master Karateka | `4C0FB33E` | — |
 |  | Medarot - Kabuto Version | `12A3982D` `1BAB9900` | — |
 |  | Medarot - Kuwagata Version | `5E77E82E` `BC0588C4` | — |
-|  | Medarot - Parts Collection | `F4CAB596` | — |
+| ✅ | **Medarot - Parts Collection** | `F4CAB596` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1) |
 |  | Medarot - Parts Collection 2 | `89F94482` | — |
 |  | Megami Tensei Gaiden - Last Bible II | `F8E519D9` | — |
 |  | Meitantei Conan - Chika Yuuenchi Satsujin Jiken | `3945BC0D` | — |
@@ -540,7 +546,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Ultraman Ball | `468D1A2E` | — |
 |  | Ultraman Chou Toushi Gekiden | `B904230D` | — |
 |  | Ultraman Club - Tekikaijuu o Hakken seyo! | `91EDA860` | — |
-|  | Umi no Nushi Tsuri 2 | `19FF5B3E` | — |
+| ✅ | **Umi no Nushi Tsuri 2** | `19FF5B3E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.0) |
 |  | Undercover Cops Gaiden - Hakaishin Garumaa | `B7AF37F5` | — |
 |  | Uno - Small World | `A37C022D` | — |
 |  | Uno 2 - Small World | `A7AD65EF` | — |
@@ -863,11 +869,11 @@ Last change to the patch catalog: 2026-12-22.
 |  | Pop'n Music GB - Animation Melody | `9B2429A7` | — |
 |  | Pop'n Music GB - Disney Tunes | `48C3C6EF` | — |
 | ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0) |
-|  | Power Pro Kun Pocket 2 | `C2A4A3EB` | — |
+| ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.0) |
 |  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
 |  | Pro Mahjong Tsuwamono GB | `1461D8D8` | — |
 |  | Pro Mahjong Tsuwamono GB 2 | `F03016F5` | — |
-|  | Puyo Puyo Gaiden - Puyo Wars | `67350BC9` | — |
+| ✅ | **Puyo Puyo Gaiden - Puyo Wars** | `67350BC9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 |  | Puzzle de Shoubuyo! - Wootama-chan | `73ED3042` | — |
 | ✅ | **Qui Qui** | `56D76BA2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 |  | R-Type DX - Music Encore | `0F0001F7` | — |
@@ -894,9 +900,9 @@ Last change to the patch catalog: 2026-12-22.
 |  | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | `23FA5F53` | — |
 |  | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | `EF10272E` | — |
 |  | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | `5730393D` | — |
-|  | Shin Megami Tensei Devil Children - Aka no Sho | `C1E27556` `F90C4977` | — |
+| ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0) |
 |  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
-|  | Shin Megami Tensei Devil Children - Shiro no Sho | `39A10855` | — |
+| ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.0) |
 | ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | `5337FF55` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1) |
 |  | Shougi 2 | `A7748D2B` | — |

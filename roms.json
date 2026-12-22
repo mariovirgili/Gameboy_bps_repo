@@ -114,6 +114,34 @@
     }
    ]
   },
+  "07BA8799": {
+   "crc32": "07BA8799",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ab21b6cad11318c3",
+     "game": "Puyo Puyo Gaiden: Puyo Wars (GBC)",
+     "variant": "Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67350BC9",
+     "target_crc32": "07BA8799",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuyoWarsGBC_0.9/Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ab21b6cad11318c3064ce390a935d777b4d979851e6bac334c9cfd6be2a5515c",
+     "size": 153440,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9",
+     "notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
+    }
+   ]
+  },
   "086E4FC5": {
    "crc32": "086E4FC5",
    "size": 262144,
@@ -770,6 +798,36 @@
      "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
     }
    ]
+  },
+  "19FF5B3E": {
+   "crc32": "19FF5B3E",
+   "size": 524288,
+   "names": [
+    "Umi no Nushi Tsuri 2"
+   ],
+   "patches": [
+    {
+     "id": "a03688c54364c004",
+     "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
+     "variant": "umi-no-nushi-tsuri-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19FF5B3E",
+     "target_crc32": "AA63AEA5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/umi-no-nushi-tsuri-2-v1.0/umi-no-nushi-tsuri-2-en-1.0.bps",
+     "sha256": "a03688c54364c004a3891a766b06fd44a49ef80d9260a658f2a27636ba40fbef",
+     "size": 145944,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.0",
+     "notes": "First release of the English translation of **Umi no Nushi Tsuri 2** (Game Boy, Japan, 1998).\n\nApply `umi-no-nushi-tsuri-2-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `19FF5B3E`, 512 KB). The patched ROM is 1 MB with CRC32 `AA63AEA5`.\n\n**Start a new file.** Saves made on the Japanese game load, but the names in them show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ],
+   "produced_by": []
   },
   "1C0368FA": {
    "crc32": "1C0368FA",
@@ -1485,6 +1543,36 @@
    ],
    "produced_by": []
   },
+  "39A10855": {
+   "crc32": "39A10855",
+   "size": 2097152,
+   "names": [
+    "Shin Megami Tensei Devil Children - Shiro no Sho"
+   ],
+   "patches": [
+    {
+     "id": "0b6a73905e2fb870",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "462371AD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.0/devil-children-white-en-1.0.bps",
+     "sha256": "0b6a73905e2fb870b19f0a9816b9fd20a12154a396c2fbd60f84e91a84491a6f",
+     "size": 237176,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.0",
+     "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-white-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `462371AD`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ],
+   "produced_by": []
+  },
   "3ABC3276": {
    "crc32": "3ABC3276",
    "size": 524288,
@@ -1510,6 +1598,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
      "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "3E510337": {
+   "crc32": "3E510337",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "303bacb9f5b7aaed",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "3E510337",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.0/power-pro-kun-pocket-2-en-1.0.bps",
+     "sha256": "303bacb9f5b7aaed5606d833bece185220df015333776c2350e883141d5ae195",
+     "size": 831638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.0",
+     "notes": "First release. Apply to Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`. Patched ROM CRC32 `3E510337`. See games/power-pro-kun-pocket-2/README.md for instructions."
     }
    ]
   },
@@ -1766,6 +1882,34 @@
     }
    ],
    "produced_by": []
+  },
+  "462371AD": {
+   "crc32": "462371AD",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0b6a73905e2fb870",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "462371AD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.0/devil-children-white-en-1.0.bps",
+     "sha256": "0b6a73905e2fb870b19f0a9816b9fd20a12154a396c2fbd60f84e91a84491a6f",
+     "size": 237176,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.0",
+     "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-white-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `462371AD`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ]
   },
   "489BD5D2": {
    "crc32": "489BD5D2",
@@ -2252,6 +2396,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9",
      "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. It is the sequel of *Gekitou Foodon Battle Hen*: Zen has freed his father Tsukiji from the mask of Crown, and now he must storm Bistgarm, the island fortress of Don Cook and his Bishokker, beat the Big Four in their tower, free the captured Bistras and find out what Don Cook is planning. Cook dishes, turn them into fighting Foodons, battle rival Bistras, learn their recipes, try the casino and the minigames of Yatai Land, and use Pitan's new Topping Studies.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*, and it uses the same names and terms as the English translation of *Gekitou Foodon Battle Hen*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 4FBEC464) with Floating IPS, beat or …"
+    }
+   ]
+  },
+  "576E4932": {
+   "crc32": "576E4932",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0dd746044119d6ac",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "576E4932",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0.1/medarot-pc-en-1.0.1.bps",
+     "sha256": "0dd746044119d6aced1cfbb56eadbe0413572e9bd172628c096ef32a13bbebae",
+     "size": 121807,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1",
+     "notes": "The standard edition's Super Game Boy border now says MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 576E4932 (medarot-pc-en-1.0.1.bps), C07957C7 (medarot-pc-en-medarot-names-1.0.1.bps). See games/medarot-pc/README.md."
     }
    ]
   },
@@ -2831,6 +3003,57 @@
    ],
    "produced_by": []
   },
+  "67350BC9": {
+   "crc32": "67350BC9",
+   "size": 1048576,
+   "names": [
+    "Puyo Puyo Gaiden - Puyo Wars",
+    "Puyo Puyo Gaiden - Puyo Wars (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "b41eebfd1fb18c14",
+     "game": "Puyo Puyo Gaiden: Puyo Wars (GBC)",
+     "variant": "Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67350BC9",
+     "target_crc32": "67BCA137",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuyoWarsGBC_0.9/Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps",
+     "sha256": "b41eebfd1fb18c141157f5eff660bbd6ee96ad323cbdf1945aec029b33ab2b25",
+     "size": 153041,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9",
+     "notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
+    },
+    {
+     "id": "ab21b6cad11318c3",
+     "game": "Puyo Puyo Gaiden: Puyo Wars (GBC)",
+     "variant": "Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67350BC9",
+     "target_crc32": "07BA8799",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuyoWarsGBC_0.9/Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ab21b6cad11318c3064ce390a935d777b4d979851e6bac334c9cfd6be2a5515c",
+     "size": 153440,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9",
+     "notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
+    }
+   ],
+   "produced_by": []
+  },
   "67894B21": {
    "crc32": "67894B21",
    "size": 4194304,
@@ -2856,6 +3079,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    }
+   ]
+  },
+  "67BCA137": {
+   "crc32": "67BCA137",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b41eebfd1fb18c14",
+     "game": "Puyo Puyo Gaiden: Puyo Wars (GBC)",
+     "variant": "Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67350BC9",
+     "target_crc32": "67BCA137",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuyoWarsGBC_0.9/Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps",
+     "sha256": "b41eebfd1fb18c141157f5eff660bbd6ee96ad323cbdf1945aec029b33ab2b25",
+     "size": 153041,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9",
+     "notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
     }
    ]
   },
@@ -2911,7 +3162,7 @@
      "size": 158015,
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
-     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. See the game page for how to patch and known issues."
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for how to patch and known issues."
     }
    ]
   },
@@ -3574,6 +3825,7 @@
    "size": 1048576,
    "names": [
     "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan)",
+    "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan)",
     "Robot Ponkots - Sun Version - Comic Bom Bom Special Version"
    ],
    "patches": [
@@ -3595,7 +3847,7 @@
      "size": 158015,
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
-     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. See the game page for how to patch and known issues."
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for how to patch and known issues."
     },
     {
      "id": "d656a2cca86dcc26",
@@ -4158,6 +4410,34 @@
    ],
    "produced_by": []
   },
+  "AA63AEA5": {
+   "crc32": "AA63AEA5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a03688c54364c004",
+     "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
+     "variant": "umi-no-nushi-tsuri-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19FF5B3E",
+     "target_crc32": "AA63AEA5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/umi-no-nushi-tsuri-2-v1.0/umi-no-nushi-tsuri-2-en-1.0.bps",
+     "sha256": "a03688c54364c004a3891a766b06fd44a49ef80d9260a658f2a27636ba40fbef",
+     "size": 145944,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.0",
+     "notes": "First release of the English translation of **Umi no Nushi Tsuri 2** (Game Boy, Japan, 1998).\n\nApply `umi-no-nushi-tsuri-2-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `19FF5B3E`, 512 KB). The patched ROM is 1 MB with CRC32 `AA63AEA5`.\n\n**Start a new file.** Saves made on the Japanese game load, but the names in them show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ]
+  },
   "AA77499F": {
    "crc32": "AA77499F",
    "size": 1048576,
@@ -4597,6 +4877,34 @@
    ],
    "produced_by": []
   },
+  "B9715AC9": {
+   "crc32": "B9715AC9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "950cfae1e3d36d88",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "B9715AC9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0/medarot-pc-en-1.0.bps",
+     "sha256": "950cfae1e3d36d88997e03d35b9f629a58b4e95199854443a81189e1ef36e01e",
+     "size": 121383,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
+     "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+    }
+   ]
+  },
   "B985F0D8": {
    "crc32": "B985F0D8",
    "size": 2097152,
@@ -4846,6 +5154,34 @@
     }
    ]
   },
+  "C07957C7": {
+   "crc32": "C07957C7",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "745823b17b0b1c88",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "C07957C7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0/medarot-pc-en-medarot-names-1.0.bps",
+     "sha256": "745823b17b0b1c8814df410a72e24f9d5caffe50e582f0cc44b2752167a3da4d",
+     "size": 121221,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
+     "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+    }
+   ]
+  },
   "C13653C5": {
    "crc32": "C13653C5",
    "size": 1048576,
@@ -4923,6 +5259,37 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0",
      "notes": "First release. Apply to Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66. The patched ROM's CRC32 is 9AB0AC67. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "C2A4A3EB": {
+   "crc32": "C2A4A3EB",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to Power Pro Kun Pocket 2 (Japan)",
+    "Power Pro Kun Pocket 2"
+   ],
+   "patches": [
+    {
+     "id": "303bacb9f5b7aaed",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "3E510337",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.0/power-pro-kun-pocket-2-en-1.0.bps",
+     "sha256": "303bacb9f5b7aaed5606d833bece185220df015333776c2350e883141d5ae195",
+     "size": 831638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.0",
+     "notes": "First release. Apply to Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`. Patched ROM CRC32 `3E510337`. See games/power-pro-kun-pocket-2/README.md for instructions."
     }
    ],
    "produced_by": []
@@ -5239,6 +5606,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
      "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
+    }
+   ]
+  },
+  "CFFD8847": {
+   "crc32": "CFFD8847",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8711809ebfc8613e",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-red-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F90C4977",
+     "target_crc32": "CFFD8847",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.0/devil-children-red-en-1.0.bps",
+     "sha256": "8711809ebfc8613e350e0f640e9467306517ee7e2c9e108c41bb4233b5b26026",
+     "size": 223420,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0",
+     "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-red-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `CFFD8847`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
     }
    ]
   },
@@ -6012,6 +6407,78 @@
     }
    ]
   },
+  "F4CAB596": {
+   "crc32": "F4CAB596",
+   "size": 524288,
+   "names": [
+    "First release. Apply one patch to Medarot - Parts Collection (Japan)",
+    "Medarot - Parts Collection",
+    "s MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "0dd746044119d6ac",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "576E4932",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0.1/medarot-pc-en-1.0.1.bps",
+     "sha256": "0dd746044119d6aced1cfbb56eadbe0413572e9bd172628c096ef32a13bbebae",
+     "size": 121807,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1",
+     "notes": "The standard edition's Super Game Boy border now says MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 576E4932 (medarot-pc-en-1.0.1.bps), C07957C7 (medarot-pc-en-medarot-names-1.0.1.bps). See games/medarot-pc/README.md."
+    },
+    {
+     "id": "950cfae1e3d36d88",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "B9715AC9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0/medarot-pc-en-1.0.bps",
+     "sha256": "950cfae1e3d36d88997e03d35b9f629a58b4e95199854443a81189e1ef36e01e",
+     "size": 121383,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
+     "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+    },
+    {
+     "id": "745823b17b0b1c88",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "C07957C7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0/medarot-pc-en-medarot-names-1.0.bps",
+     "sha256": "745823b17b0b1c8814df410a72e24f9d5caffe50e582f0cc44b2752167a3da4d",
+     "size": 121221,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
+     "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+    }
+   ],
+   "produced_by": []
+  },
   "F60A376E": {
    "crc32": "F60A376E",
    "size": 4194304,
@@ -6118,6 +6585,36 @@
      "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.1.bps` | mixed case | AA77499F |\n| `The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F808CBCA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide …"
     }
    ]
+  },
+  "F90C4977": {
+   "crc32": "F90C4977",
+   "size": 2097152,
+   "names": [
+    "Shin Megami Tensei Devil Children - Aka no Sho"
+   ],
+   "patches": [
+    {
+     "id": "8711809ebfc8613e",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-red-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F90C4977",
+     "target_crc32": "CFFD8847",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.0/devil-children-red-en-1.0.bps",
+     "sha256": "8711809ebfc8613e350e0f640e9467306517ee7e2c9e108c41bb4233b5b26026",
+     "size": 223420,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0",
+     "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-red-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `CFFD8847`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ],
+   "produced_by": []
   },
   "FD16AC45": {
    "crc32": "FD16AC45",

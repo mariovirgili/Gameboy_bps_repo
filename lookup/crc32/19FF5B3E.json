@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "19FF5B3E"
+ },
+ "crc32": "19FF5B3E",
+ "size": 524288,
+ "names": [
+  "Umi no Nushi Tsuri 2"
+ ],
+ "patches": [
+  {
+   "id": "a03688c54364c004",
+   "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
+   "variant": "umi-no-nushi-tsuri-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "19FF5B3E",
+   "target_crc32": "AA63AEA5",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/umi-no-nushi-tsuri-2-v1.0/umi-no-nushi-tsuri-2-en-1.0.bps",
+   "sha256": "a03688c54364c004a3891a766b06fd44a49ef80d9260a658f2a27636ba40fbef",
+   "size": 145944,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.0",
+   "notes": "First release of the English translation of **Umi no Nushi Tsuri 2** (Game Boy, Japan, 1998).\n\nApply `umi-no-nushi-tsuri-2-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `19FF5B3E`, 512 KB). The patched ROM is 1 MB with CRC32 `AA63AEA5`.\n\n**Start a new file.** Saves made on the Japanese game load, but the names in them show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+  }
+ ],
+ "produced_by": []
+}

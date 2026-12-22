@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CFFD8847"
+ },
+ "crc32": "CFFD8847",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8711809ebfc8613e",
+   "game": "Shin Megami Tensei: Devil Children",
+   "variant": "devil-children-red-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F90C4977",
+   "target_crc32": "CFFD8847",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.0/devil-children-red-en-1.0.bps",
+   "sha256": "8711809ebfc8613e350e0f640e9467306517ee7e2c9e108c41bb4233b5b26026",
+   "size": 223420,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0",
+   "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-red-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `CFFD8847`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "67BCA137"
+ },
+ "crc32": "67BCA137",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b41eebfd1fb18c14",
+   "game": "Puyo Puyo Gaiden: Puyo Wars (GBC)",
+   "variant": "Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "67350BC9",
+   "target_crc32": "67BCA137",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuyoWarsGBC_0.9/Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps",
+   "sha256": "b41eebfd1fb18c141157f5eff660bbd6ee96ad323cbdf1945aec029b33ab2b25",
+   "size": 153041,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9",
+   "notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
+  }
+ ]
+}

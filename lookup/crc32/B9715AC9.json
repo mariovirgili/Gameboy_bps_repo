@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B9715AC9"
+ },
+ "crc32": "B9715AC9",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "950cfae1e3d36d88",
+   "game": "Medarot: Parts Collection",
+   "variant": "medarot-pc-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F4CAB596",
+   "target_crc32": "B9715AC9",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0/medarot-pc-en-1.0.bps",
+   "sha256": "950cfae1e3d36d88997e03d35b9f629a58b4e95199854443a81189e1ef36e01e",
+   "size": 121383,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
+   "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+  }
+ ]
+}
