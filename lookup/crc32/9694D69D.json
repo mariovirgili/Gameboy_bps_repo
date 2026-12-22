@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9694D69D"
+ },
+ "crc32": "9694D69D",
+ "size": 524288,
+ "names": [
+  "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
+  "Game de Hakken!! Tamagotchi - Osutchi to Mesutchi"
+ ],
+ "patches": [
+  {
+   "id": "6798fa5d2dde7c8f",
+   "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+   "variant": "tama-osumesu-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9694D69D",
+   "target_crc32": "D505EE63",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.0/tama-osumesu-en-1.0.bps",
+   "sha256": "6798fa5d2dde7c8f38dae98cf596ea8c6a540948fce0d0c27da2c2f2049d9a9e",
+   "size": 86983,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0",
+   "notes": "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 D505EE63. Apply with Floating IPS, beat or ROM Patcher JS. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
+  }
+ ],
+ "produced_by": []
+}

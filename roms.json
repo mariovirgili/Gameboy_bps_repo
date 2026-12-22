@@ -382,7 +382,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78206460",
@@ -679,6 +679,34 @@
     }
    ]
   },
+  "13680DB5": {
+   "crc32": "13680DB5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "512226897a50ec55",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "13680DB5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0/medarot-pc-2-en-1.0.bps",
+     "sha256": "512226897a50ec5575f1d901a001ab8183d2c2957ee33e79d49f0dbde08495ff",
+     "size": 119994,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
+     "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
   "1398D0CF": {
    "crc32": "1398D0CF",
    "size": 4194304,
@@ -938,6 +966,34 @@
     }
    ],
    "produced_by": []
+  },
+  "1C4B126C": {
+   "crc32": "1C4B126C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ba2b1399fec69730",
+     "game": "Bullet Battlers (GBC)",
+     "variant": "Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4039C187",
+     "target_crc32": "1C4B126C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BulletBattlersGBC_0.9/Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ba2b1399fec6973082ef563af5552ca7b78292528ca77101aca72fa6bcece9a6",
+     "size": 250422,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
+     "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+    }
+   ]
   },
   "1D83E3EF": {
    "crc32": "1D83E3EF",
@@ -1268,6 +1324,34 @@
     }
    ],
    "produced_by": []
+  },
+  "291638AB": {
+   "crc32": "291638AB",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ba36518cc72f1966",
+     "game": "Bullet Battlers (GBC)",
+     "variant": "Bullet.Battlers.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4039C187",
+     "target_crc32": "291638AB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BulletBattlersGBC_0.9/Bullet.Battlers.GBC.EN.v0.9.bps",
+     "sha256": "ba36518cc72f19662474b51ccb3f483d1300625118b9951f05128e97c29aedfa",
+     "size": 248276,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
+     "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+    }
+   ]
   },
   "2A35DF79": {
    "crc32": "2A35DF79",
@@ -1716,6 +1800,57 @@
     }
    ]
   },
+  "4039C187": {
+   "crc32": "4039C187",
+   "size": 2097152,
+   "names": [
+    "Juukou Senki Bullet Battlers",
+    "Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc"
+   ],
+   "patches": [
+    {
+     "id": "ba36518cc72f1966",
+     "game": "Bullet Battlers (GBC)",
+     "variant": "Bullet.Battlers.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4039C187",
+     "target_crc32": "291638AB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BulletBattlersGBC_0.9/Bullet.Battlers.GBC.EN.v0.9.bps",
+     "sha256": "ba36518cc72f19662474b51ccb3f483d1300625118b9951f05128e97c29aedfa",
+     "size": 248276,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
+     "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+    },
+    {
+     "id": "ba2b1399fec69730",
+     "game": "Bullet Battlers (GBC)",
+     "variant": "Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4039C187",
+     "target_crc32": "1C4B126C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BulletBattlersGBC_0.9/Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ba2b1399fec6973082ef563af5552ca7b78292528ca77101aca72fa6bcece9a6",
+     "size": 250422,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
+     "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+    }
+   ],
+   "produced_by": []
+  },
   "41624952": {
    "crc32": "41624952",
    "size": 1048576,
@@ -1742,6 +1877,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0",
      "notes": "# Sanrio Timenet: Kako Hen (Game Boy Color) - AI English translation patch v1.0\n\n**Sanrio Timenet: Kako Hen** (サンリオタイムネット 過去編, \"Sanrio Timenet: Past Edition\") is Imagineer's 1998 Game Boy Color monster-collecting RPG, released only in Japan. The Pillar of Time, which keeps past, present and future flowing in the computer world Timenet, has been smashed, and the world has split in two. The Old Man of Time e-mails you and sends you into the past to gather the Time Fragments. You catch monsters with Get Cards (and later a digital camera), raise your party, race a rival of the other gender, and meet Hello Kitty, My Melody, Keroppi, Pochacco, Badtz-Maru, Pekkle, Kiki and Lala and many more Sanrio characters along the way. The future half of the story is the separate Mirai Hen cartridge.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 3,022 strings. That covers every NPC and story line, the event scripts, the hints and rumours in the Data menu, the monster encyclopedia (every monster's …"
+    }
+   ]
+  },
+  "41D3EB58": {
+   "crc32": "41D3EB58",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "87de5ddf306e940f",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "41D3EB58",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0.1/gaiamaster-duel-en-1.0.1.bps",
+     "sha256": "87de5ddf306e940f7eacb88573b930d9fe90408ee4f00718c9bda387c3362b98",
+     "size": 230511,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1",
+     "notes": "Fixes leftover letters from the previous message showing in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a v1.0 patched ROM. The patched ROM's CRC32 is 41D3EB58."
     }
    ]
   },
@@ -2527,7 +2690,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -3633,9 +3796,30 @@
    "size": 2097152,
    "names": [
     "First release. Apply to Gaiamaster Duel - Card Attackers (Japan)",
-    "Gaiamaster Duel - Card Attackers"
+    "Gaiamaster Duel - Card Attackers",
+    "ng in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan)"
    ],
    "patches": [
+    {
+     "id": "87de5ddf306e940f",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "41D3EB58",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0.1/gaiamaster-duel-en-1.0.1.bps",
+     "sha256": "87de5ddf306e940f7eacb88573b930d9fe90408ee4f00718c9bda387c3362b98",
+     "size": 230511,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1",
+     "notes": "Fixes leftover letters from the previous message showing in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a v1.0 patched ROM. The patched ROM's CRC32 is 41D3EB58."
+    },
     {
      "id": "30eaa266810b24e1",
      "game": "Gaiamaster Duel: Card Attackers",
@@ -3643,7 +3827,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78206460",
@@ -3737,6 +3921,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0",
      "notes": "# Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody (Game Boy Color) - AI English translation patch v1.0\n\n**Tokimeki Memorial Pocket: Culture Hen - Komorebi no Melody** (ときめきメモリアルPocket カルチャー編 木漏れ日のメロディ, here titled \"Heartthrob Memorial Pocket: Culture Chapter - Melody of Sunlight Through the Leaves\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Culture\" half of the Pocket pair centres on the arts, literature and brass-band crowd: Shiori Fujisaki, Mio Kisaragi, Yuina Himoo, Ayako Katagiri, Mira Kagami and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 8,349 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, all nine confession endings and the bad ending) and 668 menu and system strings …"
+    }
+   ]
+  },
+  "7B053793": {
+   "crc32": "7B053793",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "48d7b087c87f5776",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "7B053793",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1/medarot-pc-en-1.1.bps",
+     "sha256": "48d7b087c87f577616bf2f18fff9da26d4751302f5a42bd9f2aa1ce026a1446d",
+     "size": 121971,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
+     "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
     }
    ]
   },
@@ -4008,6 +4220,34 @@
    ],
    "produced_by": []
   },
+  "85842C8F": {
+   "crc32": "85842C8F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "27e38b0b1c99fc59",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "85842C8F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1/medarot-pc-en-medarot-names-1.1.bps",
+     "sha256": "27e38b0b1c99fc596dd45ae3a9381a03f504129a599069dc1b6a378828eb5932",
+     "size": 121365,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
+     "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
   "86D04BFB": {
    "crc32": "86D04BFB",
    "size": 262144,
@@ -4096,6 +4336,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0",
      "notes": "First release. Apply to Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 C8103EC0. See games/power-pro-kun-pocket/README.md for instructions."
+    }
+   ],
+   "produced_by": []
+  },
+  "89F94482": {
+   "crc32": "89F94482",
+   "size": 524288,
+   "names": [
+    "Medarot - Parts Collection 2",
+    "RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "512226897a50ec55",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "13680DB5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0/medarot-pc-2-en-1.0.bps",
+     "sha256": "512226897a50ec5575f1d901a001ab8183d2c2957ee33e79d49f0dbde08495ff",
+     "size": 119994,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
+     "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+    },
+    {
+     "id": "4876f9bf01ca5dd8",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "F78FAD70",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0/medarot-pc-2-en-medarot-names-1.0.bps",
+     "sha256": "4876f9bf01ca5dd84d501579690ee69193b4e763e2bdffc4497549ffd2cc9b05",
+     "size": 119305,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
+     "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
     }
    ],
    "produced_by": []
@@ -4214,6 +4505,37 @@
      "notes": "First release. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 959A07E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
     }
    ]
+  },
+  "9694D69D": {
+   "crc32": "9694D69D",
+   "size": 524288,
+   "names": [
+    "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
+    "Game de Hakken!! Tamagotchi - Osutchi to Mesutchi"
+   ],
+   "patches": [
+    {
+     "id": "6798fa5d2dde7c8f",
+     "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+     "variant": "tama-osumesu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9694D69D",
+     "target_crc32": "D505EE63",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.0/tama-osumesu-en-1.0.bps",
+     "sha256": "6798fa5d2dde7c8f38dae98cf596ea8c6a540948fce0d0c27da2c2f2049d9a9e",
+     "size": 86983,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0",
+     "notes": "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 D505EE63. Apply with Floating IPS, beat or ROM Patcher JS. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "987D1B07": {
    "crc32": "987D1B07",
@@ -5911,6 +6233,34 @@
     }
    ]
   },
+  "D505EE63": {
+   "crc32": "D505EE63",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6798fa5d2dde7c8f",
+     "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+     "variant": "tama-osumesu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9694D69D",
+     "target_crc32": "D505EE63",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.0/tama-osumesu-en-1.0.bps",
+     "sha256": "6798fa5d2dde7c8f38dae98cf596ea8c6a540948fce0d0c27da2c2f2049d9a9e",
+     "size": 86983,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0",
+     "notes": "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 D505EE63. Apply with Floating IPS, beat or ROM Patcher JS. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
+    }
+   ]
+  },
   "D8282AC3": {
    "crc32": "D8282AC3",
    "size": 262144,
@@ -6746,28 +7096,49 @@
    "names": [
     "First release. Apply one patch to Medarot - Parts Collection (Japan)",
     "Medarot - Parts Collection",
+    "les always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan)",
     "s MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan)"
    ],
    "patches": [
     {
-     "id": "0dd746044119d6ac",
+     "id": "48d7b087c87f5776",
      "game": "Medarot: Parts Collection",
-     "variant": "medarot-pc-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-pc-en-1.1",
+     "version": "1.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
-     "target_crc32": "576E4932",
+     "target_crc32": "7B053793",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0.1/medarot-pc-en-1.0.1.bps",
-     "sha256": "0dd746044119d6aced1cfbb56eadbe0413572e9bd172628c096ef32a13bbebae",
-     "size": 121807,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1/medarot-pc-en-1.1.bps",
+     "sha256": "48d7b087c87f577616bf2f18fff9da26d4751302f5a42bd9f2aa1ce026a1446d",
+     "size": 121971,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1",
-     "notes": "The standard edition's Super Game Boy border now says MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 576E4932 (medarot-pc-en-1.0.1.bps), C07957C7 (medarot-pc-en-medarot-names-1.0.1.bps). See games/medarot-pc/README.md."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
+     "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
+    },
+    {
+     "id": "27e38b0b1c99fc59",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "85842C8F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1/medarot-pc-en-medarot-names-1.1.bps",
+     "sha256": "27e38b0b1c99fc596dd45ae3a9381a03f504129a599069dc1b6a378828eb5932",
+     "size": 121365,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
+     "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
     },
     {
      "id": "950cfae1e3d36d88",
@@ -6808,6 +7179,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0",
      "notes": "First release. Apply one patch to Medarot - Parts Collection (Japan), CRC32 F4CAB596. medarot-pc-en-1.0.bps uses the Medabots names (patched CRC32 B9715AC9); medarot-pc-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 C07957C7). See games/medarot-pc/README.md for instructions."
+    },
+    {
+     "id": "0dd746044119d6ac",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "576E4932",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.0.1/medarot-pc-en-1.0.1.bps",
+     "sha256": "0dd746044119d6aced1cfbb56eadbe0413572e9bd172628c096ef32a13bbebae",
+     "size": 121807,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1",
+     "notes": "The standard edition's Super Game Boy border now says MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 576E4932 (medarot-pc-en-1.0.1.bps), C07957C7 (medarot-pc-en-medarot-names-1.0.1.bps). See games/medarot-pc/README.md."
     }
    ],
    "produced_by": []
@@ -6888,6 +7279,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
      "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
+    }
+   ]
+  },
+  "F78FAD70": {
+   "crc32": "F78FAD70",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4876f9bf01ca5dd8",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "F78FAD70",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0/medarot-pc-2-en-medarot-names-1.0.bps",
+     "sha256": "4876f9bf01ca5dd84d501579690ee69193b4e763e2bdffc4497549ffd2cc9b05",
+     "size": 119305,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
+     "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
     }
    ]
   },

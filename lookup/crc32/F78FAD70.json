@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F78FAD70"
+ },
+ "crc32": "F78FAD70",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4876f9bf01ca5dd8",
+   "game": "Medarot: Parts Collection 2",
+   "variant": "medarot-pc-2-en-medarot-names-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "89F94482",
+   "target_crc32": "F78FAD70",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0/medarot-pc-2-en-medarot-names-1.0.bps",
+   "sha256": "4876f9bf01ca5dd84d501579690ee69193b4e763e2bdffc4497549ffd2cc9b05",
+   "size": 119305,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
+   "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+  }
+ ]
+}

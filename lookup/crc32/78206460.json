@@ -7,9 +7,30 @@
  "size": 2097152,
  "names": [
   "First release. Apply to Gaiamaster Duel - Card Attackers (Japan)",
-  "Gaiamaster Duel - Card Attackers"
+  "Gaiamaster Duel - Card Attackers",
+  "ng in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan)"
  ],
  "patches": [
+  {
+   "id": "87de5ddf306e940f",
+   "game": "Gaiamaster Duel: Card Attackers",
+   "variant": "gaiamaster-duel-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "78206460",
+   "target_crc32": "41D3EB58",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0.1/gaiamaster-duel-en-1.0.1.bps",
+   "sha256": "87de5ddf306e940f7eacb88573b930d9fe90408ee4f00718c9bda387c3362b98",
+   "size": 230511,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1",
+   "notes": "Fixes leftover letters from the previous message showing in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a v1.0 patched ROM. The patched ROM's CRC32 is 41D3EB58."
+  },
   {
    "id": "30eaa266810b24e1",
    "game": "Gaiamaster Duel: Card Attackers",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "78206460",

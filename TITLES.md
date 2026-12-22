@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 29 |
-| Game Boy Color | 385 | 49 |
+| Game Boy | 483 | 31 |
+| Game Boy Color | 385 | 50 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (78)
+## Titles with translation patches (81)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -29,10 +29,11 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 | ✅ | Dungeon Savior | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0) |
-| ✅ | Gaiamaster Duel - Card Attackers | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0) |
+| ✅ | Gaiamaster Duel - Card Attackers | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1) |
 | ✅ | Game Boy Wars 3 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1) |
 | ✅ | Game Boy Wars Turbo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0) |
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
+| ✅ | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2) |
@@ -42,13 +43,15 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0) |
+| ✅ | Juukou Senki Bullet Battlers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
-| ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1) |
+| ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1) |
+| ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0) |
 | ✅ | Medarot 2 - Parts Collection | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 | ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
@@ -209,7 +212,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Game Boy Wars | `F5D364DB` | — |
 | ✅ | **Game Boy Wars Turbo** | `94563424` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0) |
 | ✅ | **Game Boy Wars Turbo - Famitsu Version** | `86D04BFB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
-|  | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | `9694D69D` | — |
+| ✅ | **Game de Hakken!! Tamagotchi - Osutchi to Mesutchi** | `9694D69D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.0) |
 |  | Game de Hakken!! Tamagotchi 2 | `19889C43` | — |
 |  | Gamera - Daikaijuu Kuuchuu Kessen | `62769EC1` | — |
 |  | Ganso!! Yancha Maru | `004443E6` | — |
@@ -345,8 +348,8 @@ Last change to the patch catalog: 2026-12-22.
 |  | Master Karateka | `4C0FB33E` | — |
 |  | Medarot - Kabuto Version | `12A3982D` `1BAB9900` | — |
 |  | Medarot - Kuwagata Version | `5E77E82E` `BC0588C4` | — |
-| ✅ | **Medarot - Parts Collection** | `F4CAB596` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.0.1) |
-|  | Medarot - Parts Collection 2 | `89F94482` | — |
+| ✅ | **Medarot - Parts Collection** | `F4CAB596` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1) |
+| ✅ | **Medarot - Parts Collection 2** | `89F94482` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0) |
 |  | Megami Tensei Gaiden - Last Bible II | `F8E519D9` | — |
 |  | Meitantei Conan - Chika Yuuenchi Satsujin Jiken | `3945BC0D` | — |
 |  | Meitantei Conan - Giwaku no Gouka Ressha | `1DC5C31A` | — |
@@ -669,7 +672,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | `A4DDE805` `C693AA37` | — |
 |  | Front Row | `6EEA9243` | — |
 |  | Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou | `2C97E90F` `F3C20FBE` | — |
-| ✅ | **Gaiamaster Duel - Card Attackers** | `78206460` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0) |
+| ✅ | **Gaiamaster Duel - Card Attackers** | `78206460` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1) |
 |  | Gakkyuu Ou Yamazaki | `EF2CFD99` | — |
 |  | Gambler Densetsu Tetsuya - Shinjuku Tenun Hen | `28356950` `91739DEF` | — |
 |  | Game Boy Wars 2 | `C69DC37B` | — |
@@ -738,7 +741,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Jisedai Begoma Battle Beyblade | `9C56977E` | — |
 |  | Jissen ni Yakudatsu Tsumego | `55EFA05E` | — |
 |  | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | `9FA5CDB5` | — |
-|  | Juukou Senki Bullet Battlers | `4039C187` | — |
+| ✅ | **Juukou Senki Bullet Battlers** | `4039C187` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 |  | K.O. - The Pro Boxing | `69F08C89` | — |
 |  | Kaitei Densetsu!! Treasure World | `4C7258D9` | — |
 |  | Kakurenbo Battle - Monster Tactics | `9CFA76C3` | — |

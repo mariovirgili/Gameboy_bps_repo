@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1C4B126C"
+ },
+ "crc32": "1C4B126C",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ba2b1399fec69730",
+   "game": "Bullet Battlers (GBC)",
+   "variant": "Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4039C187",
+   "target_crc32": "1C4B126C",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BulletBattlersGBC_0.9/Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "ba2b1399fec6973082ef563af5552ca7b78292528ca77101aca72fa6bcece9a6",
+   "size": 250422,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
+   "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7B053793"
+ },
+ "crc32": "7B053793",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "48d7b087c87f5776",
+   "game": "Medarot: Parts Collection",
+   "variant": "medarot-pc-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F4CAB596",
+   "target_crc32": "7B053793",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1/medarot-pc-en-1.1.bps",
+   "sha256": "48d7b087c87f577616bf2f18fff9da26d4751302f5a42bd9f2aa1ce026a1446d",
+   "size": 121971,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
+   "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
+  }
+ ]
+}
