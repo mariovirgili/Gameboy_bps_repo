@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 25 |
-| Game Boy Color | 385 | 39 |
+| Game Boy Color | 385 | 41 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (64)
+## Titles with translation patches (66)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -43,6 +43,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
+| ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
@@ -63,6 +64,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.0) |
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0) |
+| ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 | ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0) |
 | ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1) |
@@ -738,7 +740,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Kanzume Monsters Parfait | `6D5B59C0` | — |
 |  | Karamuchou wa Oosawagi! - Okawari! | `6C568E06` | — |
 |  | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | `DD948071` | — |
-|  | Kaseki Sousei Reborn II - Monster Digger | `BF80C897` | — |
+| ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 |  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
 |  | Kawaii Pet Shop Monogatari | `44767443` | — |
 |  | Kawaii Pet Shop Monogatari 2 | `3791DCA1` `6FCE1AD0` | — |
@@ -858,7 +860,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Pop'n Music GB | `07E6CA95` | — |
 |  | Pop'n Music GB - Animation Melody | `9B2429A7` | — |
 |  | Pop'n Music GB - Disney Tunes | `48C3C6EF` | — |
-|  | Power Pro Kun Pocket | `145540D8` `894D88F2` | — |
+| ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0) |
 |  | Power Pro Kun Pocket 2 | `C2A4A3EB` | — |
 |  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
 |  | Pro Mahjong Tsuwamono GB | `1461D8D8` | — |

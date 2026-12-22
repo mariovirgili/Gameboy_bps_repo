@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-22T08:45:54+00:00",
+  "generated_at": "2026-12-22T10:47:48+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 108,
+  "count": 111,
   "entries": [
     {
       "id": "7977a5bb03737d27",
@@ -2605,6 +2605,114 @@
       "first_seen": "2026-12-17"
     },
     {
+      "id": "82d537280b3c7ea4",
+      "game": "Kaseki Sousei Reborn II",
+      "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BF80C897",
+      "target_crc32": "21E73E8A",
+      "source_rom": {
+        "crc32": "BF80C897",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Kaseki Sousei Reborn II - Monster Digger (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "21E73E8A",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 79823,
+      "sha256": "82d537280b3c7ea4a2aaf132578c1482a17480660faae490fc4157565b3aaaab",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "2C13E42B",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MonsterDiggerGBC_0.9",
+        "release_name": "Kaseki Sousei Reborn II - Monster Digger (GBC) English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
+        "published_at": "2026-12-22T10:46:37Z",
+        "prerelease": false,
+        "asset_name": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:921058579:2026-12-22T10:46:18Z:79823",
+        "release_notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "a5b2152deca4f950",
+      "game": "Kaseki Sousei Reborn II",
+      "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BF80C897",
+      "target_crc32": "050FE201",
+      "source_rom": {
+        "crc32": "BF80C897",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Kaseki Sousei Reborn II - Monster Digger (Japan).gbc"
+      },
+      "target_rom": {
+        "crc32": "050FE201",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
+      "size": 79541,
+      "sha256": "a5b2152deca4f950f6bd89d5706926892e636d08ebd3118e21f3625fd3c60d2c",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "FE218576",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MonsterDiggerGBC_0.9",
+        "release_name": "Kaseki Sousei Reborn II - Monster Digger (GBC) English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
+        "published_at": "2026-12-22T10:46:37Z",
+        "prerelease": false,
+        "asset_name": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:921058490:2026-12-22T10:46:17Z:79541",
+        "release_notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "791acbea2ffb2a2d",
       "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
       "variant": "nadesico-en-1.0",
@@ -4497,6 +4605,60 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:919446650:2026-12-22T04:03:53Z:58516",
         "release_notes": "First release. Apply to Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 8FF84A77. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+      },
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "22633b4e1f813a0a",
+      "game": "Power Pro Kun Pocket",
+      "variant": "power-pro-kun-pocket-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "894D88F2",
+      "target_crc32": "C8103EC0",
+      "source_rom": {
+        "crc32": "894D88F2",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "First release. Apply to Power Pro Kun Pocket (Japan) (Rev 1)"
+      },
+      "target_rom": {
+        "crc32": "C8103EC0",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "power-pro-kun-pocket-en-1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.0/power-pro-kun-pocket-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.0/power-pro-kun-pocket-en-1.0.bps",
+      "size": 629097,
+      "sha256": "22633b4e1f813a0a57894aa11f9c6fd93b8d047b6bca4c2d498f2d40818c4234",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "60F7D34B",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "power-pro-kun-pocket-v1.0",
+        "release_name": "Power Pro Kun Pocket v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.0",
+        "published_at": "2026-12-22T10:42:31Z",
+        "prerelease": false,
+        "asset_name": "power-pro-kun-pocket-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/power-pro-kun-pocket-v1.0/power-pro-kun-pocket-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:921041626:2026-12-22T10:42:30Z:629097",
+        "release_notes": "First release. Apply to Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 C8103EC0. See games/power-pro-kun-pocket/README.md for instructions."
       },
       "first_seen": "2026-12-22"
     },
