@@ -5,17 +5,18 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 25 |
-| Game Boy Color | 385 | 38 |
+| Game Boy Color | 385 | 39 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (63)
+## Titles with translation patches (64)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
 | ✅ | 3-pun Yosou - Umaban Club | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.0) |
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.0) |
+| ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
@@ -28,7 +29,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 | ✅ | Dungeon Savior | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0) |
 | ✅ | Gaiamaster Duel - Card Attackers | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0) |
-| ✅ | Game Boy Wars 3 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0) |
+| ✅ | Game Boy Wars 3 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1) |
 | ✅ | Game Boy Wars Turbo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0) |
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
@@ -576,7 +577,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
 |  | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | `98F63BD4` | — |
 |  | B-Daman Bakugaiden - Victory e no Michi | `DDCE76D6` | — |
-|  | B-Daman Bakugaiden V - Final Mega Tune | `547A9A69` | — |
+| ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 |  | Bad Badtz-Maru Robo Battle | `4DD29B09` | — |
 |  | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | `5C95D5A2` | — |
 |  | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | `92C8B9B5` | — |
@@ -658,7 +659,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Gakkyuu Ou Yamazaki | `EF2CFD99` | — |
 |  | Gambler Densetsu Tetsuya - Shinjuku Tenun Hen | `28356950` `91739DEF` | — |
 |  | Game Boy Wars 2 | `C69DC37B` | — |
-| ✅ | **Game Boy Wars 3** | `30C26262` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0) |
+| ✅ | **Game Boy Wars 3** | `30C26262` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1) |
 |  | Game Conveni 21 | `994314B3` | — |
 | ✅ | **Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!** | `73311CFA` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |

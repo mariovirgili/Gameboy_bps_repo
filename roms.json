@@ -313,6 +313,34 @@
     }
    ]
   },
+  "0EA94032": {
+   "crc32": "0EA94032",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c3c3684d61b994ee",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "0EA94032",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
+     "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
+     "size": 91722,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
+     "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
+    }
+   ]
+  },
   "0FCF4433": {
    "crc32": "0FCF4433",
    "size": 4194304,
@@ -1187,13 +1215,33 @@
    ],
    "patches": [
     {
+     "id": "c3c3684d61b994ee",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "0EA94032",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
+     "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
+     "size": 91722,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
+     "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
+    },
+    {
      "id": "252c59d2438bdcca",
      "game": "Game Boy Wars 3",
      "variant": "game-boy-wars-3-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "30C26262",
@@ -1335,7 +1383,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "30C26262",
@@ -1981,6 +2029,57 @@
    ],
    "produced_by": []
   },
+  "547A9A69": {
+   "crc32": "547A9A69",
+   "size": 2097152,
+   "names": [
+    "B-Daman Bakugaiden V - Final Mega Tune",
+    "B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "647e49f78c8f9e91",
+     "game": "B-Daman Bakugaiden V - Final Mega Tune",
+     "variant": "B-Daman.Bakugaiden.V.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "547A9A69",
+     "target_crc32": "614C9F8B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BDamanBakugaidenVGBC_0.9/B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps",
+     "sha256": "647e49f78c8f9e91e2a39f4fa2d65915d9d07fa2ad523b07f3bb7639b14b192a",
+     "size": 353054,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9",
+     "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
+    },
+    {
+     "id": "5c8e575d93ff7c42",
+     "game": "B-Daman Bakugaiden V - Final Mega Tune",
+     "variant": "B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "547A9A69",
+     "target_crc32": "F348776F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BDamanBakugaidenVGBC_0.9/B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5c8e575d93ff7c42155cd1c2bcbc9d96414b66e10c259093f4a0d8b8acff2269",
+     "size": 352475,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9",
+     "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
+    }
+   ],
+   "produced_by": []
+  },
   "56D76BA2": {
    "crc32": "56D76BA2",
    "size": 1048576,
@@ -2261,6 +2360,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "614C9F8B": {
+   "crc32": "614C9F8B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "647e49f78c8f9e91",
+     "game": "B-Daman Bakugaiden V - Final Mega Tune",
+     "variant": "B-Daman.Bakugaiden.V.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "547A9A69",
+     "target_crc32": "614C9F8B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BDamanBakugaidenVGBC_0.9/B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps",
+     "sha256": "647e49f78c8f9e91e2a39f4fa2d65915d9d07fa2ad523b07f3bb7639b14b192a",
+     "size": 353054,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9",
+     "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
     }
    ]
   },
@@ -5466,6 +5593,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "F348776F": {
+   "crc32": "F348776F",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5c8e575d93ff7c42",
+     "game": "B-Daman Bakugaiden V - Final Mega Tune",
+     "variant": "B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "547A9A69",
+     "target_crc32": "F348776F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BDamanBakugaidenVGBC_0.9/B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5c8e575d93ff7c42155cd1c2bcbc9d96414b66e10c259093f4a0d8b8acff2269",
+     "size": 352475,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9",
+     "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
     }
    ]
   },
