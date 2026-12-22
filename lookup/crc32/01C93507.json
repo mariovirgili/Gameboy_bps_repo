@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "01C93507"
+ },
+ "crc32": "01C93507",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5880504c9e121faf",
+   "game": "Pocket Color Trump",
+   "variant": "pocket-color-trump-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C73EB10E",
+   "target_crc32": "01C93507",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-color-trump-v1.0/pocket-color-trump-en-v1.0.bps",
+   "sha256": "5880504c9e121faf097a2309e78d94f10ffcdeb2396883447d64940236e41828",
+   "size": 48188,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0",
+   "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
+  }
+ ]
+}

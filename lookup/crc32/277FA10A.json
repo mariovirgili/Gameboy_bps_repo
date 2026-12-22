@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "277FA10A"
+ },
+ "crc32": "277FA10A",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "05715062a368fa91",
+   "game": "Medarot: Parts Collection",
+   "variant": "medarot-pc-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F4CAB596",
+   "target_crc32": "277FA10A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.2/medarot-pc-en-1.2.bps",
+   "sha256": "05715062a368fa91a8a63ae590510f50845e36af7aac0e45a0b93433c02d231c",
+   "size": 122689,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
+   "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
+  }
+ ]
+}

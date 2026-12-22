@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B67BE082"
+ },
+ "crc32": "B67BE082",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1bb24d50eb57f9ff",
+   "game": "Medarot 3: Kuwagata Version",
+   "variant": "medarot-3-kuwagata-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BC617834",
+   "target_crc32": "B67BE082",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0.1/medarot-3-kuwagata-en-1.0.1.bps",
+   "sha256": "1bb24d50eb57f9ff712c2aecbb9673003b8a6007261448da451942afd05f4fb7",
+   "size": 474602,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
+   "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+  }
+ ]
+}

@@ -7,9 +7,30 @@
  "size": 262144,
  "names": [
   "Aretha III",
-  "English translation patch v1.0 (made with AI). Apply to Aretha III (Japan)"
+  "English translation patch v1.0 (made with AI). Apply to Aretha III (Japan)",
+  "room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan)"
  ],
  "patches": [
+  {
+   "id": "f14e8a1045edafc1",
+   "game": "Aretha III",
+   "variant": "aretha-3-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "430D3D6B",
+   "target_crc32": "24D360CA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-3-v1.1/aretha-3-en-1.1.bps",
+   "sha256": "f14e8a1045edafc1186e35a22b657bd91184002b04dcf3bb12c1aff557dc4523",
+   "size": 105972,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1",
+   "notes": "Using a MachoVite healing drug no longer freezes the game, and after a story fight the rest of the scene now plays. The character in the first room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan), CRC32 430D3D6B; the patched ROM's CRC32 is 24D360CA. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-3/README.md"
+  },
   {
    "id": "5412e272b81f39e6",
    "game": "Aretha III",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "430D3D6B",

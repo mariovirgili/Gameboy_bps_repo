@@ -5,8 +5,32 @@
  },
  "crc32": "C8E70385",
  "size": 8388608,
- "names": [],
- "patches": [],
+ "names": [
+  "Densha de Go! (Japan).gbc"
+ ],
+ "patches": [
+  {
+   "id": "e1f23e8dfae01d6c",
+   "game": "Densha de Go! 1 and 2",
+   "variant": "Densha.de.Go.2.GBC.EN.title.logo.v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "requires_patched_rom": true,
+   "source_crc32": "C8E70385",
+   "target_crc32": "AD6FF006",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DenshaDeGoLogosGBC_1.0/Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps",
+   "sha256": "e1f23e8dfae01d6c7bea218afb2bf99d9672566717c4ba2bf3eba145f731c9cd",
+   "size": 1030,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
+   "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+  }
+ ],
  "produced_by": [
   {
    "id": "158db85bf69ba708",

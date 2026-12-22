@@ -121,6 +121,34 @@
    ],
    "produced_by": []
   },
+  "01C93507": {
+   "crc32": "01C93507",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5880504c9e121faf",
+     "game": "Pocket Color Trump",
+     "variant": "pocket-color-trump-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C73EB10E",
+     "target_crc32": "01C93507",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-color-trump-v1.0/pocket-color-trump-en-v1.0.bps",
+     "sha256": "5880504c9e121faf097a2309e78d94f10ffcdeb2396883447d64940236e41828",
+     "size": 48188,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0",
+     "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
+    }
+   ]
+  },
   "026215A8": {
    "crc32": "026215A8",
    "size": 4194304,
@@ -230,6 +258,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9",
      "notes": "**Daikaijuu Monogatari - The Miracle of the Zone** is Hudson's 1998 Game Boy card battle RPG based on the MOZ card game, released only in Japan. On your birthday your parents give you a deck of Zone cards, and you set out to become the Zone Champion: duel the regulars at your dad's bar, enter local tournaments, travel the world to the Majors (Paris, London, Cairo, Sydney, New York and more) and earn an invitation to the King's Cup in Hawaii. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb* (No-Intro, 512 KB, CRC32 26D2D5C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 1 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.GB.EN.v0.9.bps` | mixed case | DCA01036 |\n| `Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 061928FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Miracle.of.the.Zone.GB.EN.v0.9.bps\" \"Daikaijuu …"
+    }
+   ]
+  },
+  "063EB22C": {
+   "crc32": "063EB22C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "11f8bb961506b56a",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C191BD66",
+     "target_crc32": "063EB22C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.1/monster-race-en-1.1.bps",
+     "sha256": "11f8bb961506b56a3b429ce1734f32c99963da2fae818fb220be59668729bdfe",
+     "size": 183441,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.1",
+     "notes": "A monster's stats and species pages could now and then appear with scrambled labels; that is fixed. The two empty cells on the name screen could change the last letter of a name; they now do nothing. The save command is now called \"Save\". Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with v1.0. The patched ROM's CRC32 is 063EB22C. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
     }
    ]
   },
@@ -763,6 +819,34 @@
    ],
    "produced_by": []
   },
+  "11BFA8A6": {
+   "crc32": "11BFA8A6",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d52ed51746f0c1be",
+     "game": "Power Pro GB",
+     "variant": "power-pro-gb-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "71BEA855",
+     "target_crc32": "11BFA8A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-gb-v1.1/power-pro-gb-en-1.1.bps",
+     "sha256": "d52ed51746f0c1be9e8545fe13d16e3184589d7f78b93bd4abadb3be7287b4f8",
+     "size": 58468,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1",
+     "notes": "Fixes the two pitch names that were cut off under the mound (now \"Fork\" and \"Palm\"), spells the Chiba Lotte batter Carreon correctly, and gives the name entry heading and the two-player menu entry more room. Apply to the original Japanese ROM, Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 11BFA8A6. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+    }
+   ]
+  },
   "11D95D7A": {
    "crc32": "11D95D7A",
    "size": 4194304,
@@ -927,6 +1011,34 @@
     }
    ],
    "produced_by": []
+  },
+  "146E88A7": {
+   "crc32": "146E88A7",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "137a2bfbf1875735",
+     "game": "Trump Boy II",
+     "variant": "trump-boy-2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39157849",
+     "target_crc32": "146E88A7",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-boy-2-v1.0/trump-boy-2-en-v1.0.bps",
+     "sha256": "137a2bfbf1875735d3a3580f7a135a7e4aba88d426dc066e81bd69164c6b1887",
+     "size": 11704,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0",
+     "notes": "English translation of Trump Boy II (Game Boy, Japan), CRC32 `39157849`. Patched ROM CRC32 `146E88A7`. See the game page for how to patch."
+    }
+   ]
   },
   "154D35AC": {
    "crc32": "154D35AC",
@@ -1397,7 +1509,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4AA209CD",
@@ -1477,7 +1589,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "430D3D6B",
@@ -1517,6 +1629,90 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9",
      "notes": "**Daikaijuu Monogatari - The Miracle of the Zone II** is Hudson's 1999 Game Boy Color sequel to the MOZ card battle RPG, released only in Japan. You grow up at Dango-ya Zoon, your dad's dango shop in Shibamata, Tokyo. On your birthday you get your first deck and set out to become a true Champion: beat the locals and your rival Yuma, enter the Local Cups, travel the world (Beijing, Siberia, Paris, London, Cairo, Nairobi, Sydney, Rio, New York, Alaska, Hollywood, Hawaii) to qualify for the Majors, and face the Zone Masters and the Zone Queen. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 692D6794) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 2 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.bps` | mixed case | 521362B3 |\n| `Miracle.of.the.Zone.II.GBC.EN.v0.9.3.ALL.CAPS.bps` …"
+    }
+   ]
+  },
+  "2376F369": {
+   "crc32": "2376F369",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "54c9dbd0c1c79b7c",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "2376F369",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0/medarot-3-kuwagata-en-1.0.bps",
+     "sha256": "54c9dbd0c1c79b7cd9bebd1cca49a9a61aa5bf67302327efae7e4d720a8dd661",
+     "size": 474576,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ]
+  },
+  "23D59091": {
+   "crc32": "23D59091",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d1927fa96b81d786",
+     "game": "Pocket Color Trump",
+     "variant": "pocket-color-trump-en-special-edition-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C73EB10E",
+     "target_crc32": "23D59091",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-color-trump-v1.0/pocket-color-trump-en-special-edition-1.0.bps",
+     "sha256": "d1927fa96b81d7867258b5d6a53d44a99f14945dab7a746f4edc9c4416c48247",
+     "size": 48884,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0",
+     "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
+    }
+   ]
+  },
+  "24D360CA": {
+   "crc32": "24D360CA",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f14e8a1045edafc1",
+     "game": "Aretha III",
+     "variant": "aretha-3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430D3D6B",
+     "target_crc32": "24D360CA",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-3-v1.1/aretha-3-en-1.1.bps",
+     "sha256": "f14e8a1045edafc1186e35a22b657bd91184002b04dcf3bb12c1aff557dc4523",
+     "size": 105972,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1",
+     "notes": "Using a MachoVite healing drug no longer freezes the game, and after a story fight the rest of the scene now plays. The character in the first room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan), CRC32 430D3D6B; the patched ROM's CRC32 is 24D360CA. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-3/README.md"
     }
    ]
   },
@@ -1627,6 +1823,34 @@
    ],
    "produced_by": []
   },
+  "277FA10A": {
+   "crc32": "277FA10A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "05715062a368fa91",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "277FA10A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.2/medarot-pc-en-1.2.bps",
+     "sha256": "05715062a368fa91a8a63ae590510f50845e36af7aac0e45a0b93433c02d231c",
+     "size": 122689,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
   "28687BB6": {
    "crc32": "28687BB6",
    "size": 4194304,
@@ -1688,7 +1912,7 @@
      "version": "1.1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -1731,6 +1955,34 @@
     }
    ]
   },
+  "2A0B2EC7": {
+   "crc32": "2A0B2EC7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "121715c121e2e0f5",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "2A0B2EC7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.1/nadesico-en-debug-1.1.bps",
+     "sha256": "121715c121e2e0f50cceb3e972a5d95ce4f99b605adb799748c0a0b2dd0f5077",
+     "size": 186659,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
+     "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+    }
+   ]
+  },
   "2A35DF79": {
    "crc32": "2A35DF79",
    "size": 1048576,
@@ -1756,6 +2008,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
      "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
+    }
+   ]
+  },
+  "2AAB438B": {
+   "crc32": "2AAB438B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "24acf12f8b611eed",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "2AAB438B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.3/robopon-bombom-gbc-en-1.0.3.bps",
+     "sha256": "24acf12f8b611eedb4d9272053fa87f0e040cec4f85f5340afc79013075aaa5a",
+     "size": 183372,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), the Game Boy Color edition, CRC32 4AA209CD. Patched ROM CRC32 2AAB438B. v1.0.3 matches the wording of the other Robopon patches. See the game page for the full list, how to patch and known issues."
     }
    ]
   },
@@ -2120,6 +2400,36 @@
    ],
    "produced_by": []
   },
+  "39157849": {
+   "crc32": "39157849",
+   "size": 65536,
+   "names": [
+    "Trump Boy II"
+   ],
+   "patches": [
+    {
+     "id": "137a2bfbf1875735",
+     "game": "Trump Boy II",
+     "variant": "trump-boy-2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39157849",
+     "target_crc32": "146E88A7",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-boy-2-v1.0/trump-boy-2-en-v1.0.bps",
+     "sha256": "137a2bfbf1875735d3a3580f7a135a7e4aba88d426dc066e81bd69164c6b1887",
+     "size": 11704,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0",
+     "notes": "English translation of Trump Boy II (Game Boy, Japan), CRC32 `39157849`. Patched ROM CRC32 `146E88A7`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
+  },
   "39A10855": {
    "crc32": "39A10855",
    "size": 2097152,
@@ -2169,6 +2479,34 @@
     }
    ],
    "produced_by": []
+  },
+  "3A56E4F2": {
+   "crc32": "3A56E4F2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6231e994d269651c",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "3A56E4F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0.1/medarot-3-kabuto-en-1.0.1.bps",
+     "sha256": "6231e994d269651c4ba5db7c8f951332cdf2d2ac4cb8b2e8956cec83dd114624",
+     "size": 474182,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    }
+   ]
   },
   "3E510337": {
    "crc32": "3E510337",
@@ -2419,9 +2757,30 @@
    "size": 262144,
    "names": [
     "Aretha III",
-    "English translation patch v1.0 (made with AI). Apply to Aretha III (Japan)"
+    "English translation patch v1.0 (made with AI). Apply to Aretha III (Japan)",
+    "room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan)"
    ],
    "patches": [
+    {
+     "id": "f14e8a1045edafc1",
+     "game": "Aretha III",
+     "variant": "aretha-3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430D3D6B",
+     "target_crc32": "24D360CA",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-3-v1.1/aretha-3-en-1.1.bps",
+     "sha256": "f14e8a1045edafc1186e35a22b657bd91184002b04dcf3bb12c1aff557dc4523",
+     "size": 105972,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1",
+     "notes": "Using a MachoVite healing drug no longer freezes the game, and after a story fight the rest of the scene now plays. The character in the first room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan), CRC32 430D3D6B; the patched ROM's CRC32 is 24D360CA. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-3/README.md"
+    },
     {
      "id": "5412e272b81f39e6",
      "game": "Aretha III",
@@ -2429,7 +2788,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "430D3D6B",
@@ -2531,6 +2890,35 @@
     }
    ],
    "produced_by": []
+  },
+  "451476D2": {
+   "crc32": "451476D2",
+   "size": 2097152,
+   "sha1": "02844270bc05c469abf2d4872af356fd057d973a",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "804486917cf7785a",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "451476D2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.2/pocket-love-2-en-1.0.2.bps",
+     "sha256": "804486917cf7785ab26daf76eeaccbe63e22276ce3b74798fdbcceafd5330d88",
+     "size": 561697,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.2",
+     "notes": "v1.0.2 shows your whole last name on phone calls (it was cut to four letters), and fixes the map that opens a date: the line reads \"Today with ...\" without a stray letter, and the figure marking the place is back on the map. Saves from earlier versions work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.2\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday …"
+    }
+   ]
   },
   "4557B18A": {
    "crc32": "4557B18A",
@@ -2733,7 +3121,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9F8440B5",
@@ -2811,24 +3199,24 @@
    ],
    "patches": [
     {
-     "id": "5188124d2de67eed",
+     "id": "24acf12f8b611eed",
      "game": "Robopon: Comic Bom Bom Special Version",
-     "variant": "robopon-bombom-gbc-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "robopon-bombom-gbc-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4AA209CD",
-     "target_crc32": "22091ED2",
+     "target_crc32": "2AAB438B",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.2/robopon-bombom-gbc-en-1.0.2.bps",
-     "sha256": "5188124d2de67eedd6d60fea13e3a8c826114fc53ad9016c6bc99bf0662d2eb6",
-     "size": 183320,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.3/robopon-bombom-gbc-en-1.0.3.bps",
+     "sha256": "24acf12f8b611eedb4d9272053fa87f0e040cec4f85f5340afc79013075aaa5a",
+     "size": 183372,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.2",
-     "notes": "Fixes the level-up box, a stray digit in the software list, a speed value shown with an extra zero, a failed-capture message and battle swap lines, and two shout lines. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 22091ED2. See the game page."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), the Game Boy Color edition, CRC32 4AA209CD. Patched ROM CRC32 2AAB438B. v1.0.3 matches the wording of the other Robopon patches. See the game page for the full list, how to patch and known issues."
     },
     {
      "id": "11c380bb2597091c",
@@ -2849,6 +3237,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 CDC1D5DC. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "5188124d2de67eed",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "22091ED2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.2/robopon-bombom-gbc-en-1.0.2.bps",
+     "sha256": "5188124d2de67eedd6d60fea13e3a8c826114fc53ad9016c6bc99bf0662d2eb6",
+     "size": 183320,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.2",
+     "notes": "Fixes the level-up box, a stray digit in the software list, a speed value shown with an extra zero, a failed-capture message and battle swap lines, and two shout lines. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 22091ED2. See the game page."
     },
     {
      "id": "3f335639d0b11595",
@@ -2872,6 +3280,34 @@
     }
    ],
    "produced_by": []
+  },
+  "4AAC667C": {
+   "crc32": "4AAC667C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "68c0ab13ed32e2d5",
+     "game": "Medarot Cardrobottle: Kuwagata Version",
+     "variant": "medarot-cardrobottle-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3735F81",
+     "target_crc32": "4AAC667C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-cardrobottle-kuwagata-v1.0/medarot-cardrobottle-kuwagata-en-1.0.bps",
+     "sha256": "68c0ab13ed32e2d59fa1cd240d56b5398a47f1d829081c475948563a40624cf8",
+     "size": 228284,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
+    }
+   ]
   },
   "4BE4A8ED": {
    "crc32": "4BE4A8ED",
@@ -3215,6 +3651,37 @@
     }
    ]
   },
+  "52F5E960": {
+   "crc32": "52F5E960",
+   "size": 32768,
+   "names": [
+    "First release. Apply to the original Renju Club - Gomoku Narabe (Japan)",
+    "Renju Club - Gomoku Narabe"
+   ],
+   "patches": [
+    {
+     "id": "969ff2ef42640e19",
+     "game": "Renju Club",
+     "variant": "renju-club-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "52F5E960",
+     "target_crc32": "7ADA148B",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/renju-club-v1.0/renju-club-en-1.0.bps",
+     "sha256": "969ff2ef42640e194f404db953c4735ca6e8cdbde721179d75d228a7d944494d",
+     "size": 5638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0",
+     "notes": "First release. Apply to the original Renju Club - Gomoku Narabe (Japan), CRC32 52F5E960. Patched CRC32: 7ADA148B. See games/renju-club/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "5337FF55": {
    "crc32": "5337FF55",
    "size": 2097152,
@@ -3316,6 +3783,34 @@
     }
    ],
    "produced_by": []
+  },
+  "5645197B": {
+   "crc32": "5645197B",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "938a912ce4b8a589",
+     "game": "Columns GB: Tezuka Osamu Characters",
+     "variant": "columns-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FBE5DE37",
+     "target_crc32": "5645197B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/columns-gb-v1.0/columns-gb-en-1.0.bps",
+     "sha256": "938a912ce4b8a58926905abdddb7acbe7a610977333eaf2abeb76383c4b8e145",
+     "size": 14368,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0",
+     "notes": "First release. Apply to the original Columns GB - Tezuka Osamu Characters (Japan), CRC32 FBE5DE37. Patched CRC32: 5645197B. See games/columns-gb/README.md."
+    }
+   ]
   },
   "56D76BA2": {
    "crc32": "56D76BA2",
@@ -3490,8 +3985,32 @@
   "59F58744": {
    "crc32": "59F58744",
    "size": 4194304,
-   "names": [],
-   "patches": [],
+   "names": [
+    "Densha de Go! (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "fbfd9cf0cdd06d46",
+     "game": "Densha de Go! 1 and 2",
+     "variant": "Densha.de.Go.GBC.EN.title.logo.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "59F58744",
+     "target_crc32": "A0789587",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DenshaDeGoLogosGBC_1.0/Densha.de.Go.GBC.EN.title.logo.v1.0.bps",
+     "sha256": "fbfd9cf0cdd06d462320e328a326f707347b7dafec4976f87a0d4b4d63994042",
+     "size": 1159,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
+     "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ],
    "produced_by": [
     {
      "id": "4e67aae546148238",
@@ -3795,7 +4314,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "87A29030",
@@ -3807,6 +4326,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "609051F2": {
+   "crc32": "609051F2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "73af61b363ed02ec",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "609051F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0/medarot-3-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "73af61b363ed02ec8e0ce29621df4015974593c777284689f50f31b41c7d34ab",
+     "size": 473573,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
     }
    ]
   },
@@ -3851,7 +4398,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B28F32AC",
@@ -3958,13 +4505,53 @@
    ],
    "patches": [
     {
+     "id": "63b84cfdda6be224",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "AC7C5E38",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.1/nadesico-en-1.1.bps",
+     "sha256": "63b84cfdda6be2247f006eaf0ea2f632034e095be4502793a5d207f38e782311",
+     "size": 186628,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
+     "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+    },
+    {
+     "id": "121715c121e2e0f5",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "2A0B2EC7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.1/nadesico-en-debug-1.1.bps",
+     "sha256": "121715c121e2e0f50cceb3e972a5d95ce4f99b605adb799748c0a0b2dd0f5077",
+     "size": 186659,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
+     "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+    },
+    {
      "id": "791acbea2ffb2a2d",
      "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
      "variant": "nadesico-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -3984,7 +4571,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -3999,6 +4586,34 @@
     }
    ],
    "produced_by": []
+  },
+  "6474C057": {
+   "crc32": "6474C057",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "943a3f81e8d746c5",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "6474C057",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0/medarot-3-kabuto-en-medarot-names-1.0.bps",
+     "sha256": "943a3f81e8d746c51130922d83b40218b2fe81c3c74169c9536e1a734540623f",
+     "size": 473352,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 E655632C.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    }
+   ]
   },
   "64D13A6D": {
    "crc32": "64D13A6D",
@@ -4298,6 +4913,34 @@
     }
    ]
   },
+  "689E44A7": {
+   "crc32": "689E44A7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "49efc5a958be0231",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "689E44A7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.2/robopon-star-en-1.0.2.bps",
+     "sha256": "49efc5a958be0231a672358cc1dae367a2aed4d521a6864ec93e9a416b74ec95",
+     "size": 183237,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.2",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 689E44A7. v1.0.2 fixes the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
   "68CB9182": {
    "crc32": "68CB9182",
    "size": 1048576,
@@ -4311,7 +4954,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "857B4019",
@@ -4486,9 +5129,30 @@
    "size": 262144,
    "names": [
     "First release. Apply to Power Pro GB (Japan) (Rev 1)",
-    "Power Pro GB"
+    "Power Pro GB",
+    "d gives the name entry heading and the two-player menu entry more room. Apply to the original Japanese ROM, Power Pro GB (Japan) (Rev 1)"
    ],
    "patches": [
+    {
+     "id": "d52ed51746f0c1be",
+     "game": "Power Pro GB",
+     "variant": "power-pro-gb-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "71BEA855",
+     "target_crc32": "11BFA8A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-gb-v1.1/power-pro-gb-en-1.1.bps",
+     "sha256": "d52ed51746f0c1be9e8545fe13d16e3184589d7f78b93bd4abadb3be7287b4f8",
+     "size": 58468,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1",
+     "notes": "Fixes the two pitch names that were cut off under the mound (now \"Fork\" and \"Palm\"), spells the Chiba Lotte batter Carreon correctly, and gives the name entry heading and the two-player menu entry more room. Apply to the original Japanese ROM, Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 11BFA8A6. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+    },
     {
      "id": "2565e3d745555be2",
      "game": "Power Pro GB",
@@ -4496,7 +5160,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "71BEA855",
@@ -4979,6 +5643,34 @@
     }
    ]
   },
+  "7ADA148B": {
+   "crc32": "7ADA148B",
+   "size": 32768,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "969ff2ef42640e19",
+     "game": "Renju Club",
+     "variant": "renju-club-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "52F5E960",
+     "target_crc32": "7ADA148B",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/renju-club-v1.0/renju-club-en-1.0.bps",
+     "sha256": "969ff2ef42640e194f404db953c4735ca6e8cdbde721179d75d228a7d944494d",
+     "size": 5638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0",
+     "notes": "First release. Apply to the original Renju Club - Gomoku Narabe (Japan), CRC32 52F5E960. Patched CRC32: 7ADA148B. See games/renju-club/README.md."
+    }
+   ]
+  },
   "7B053793": {
    "crc32": "7B053793",
    "size": 1048576,
@@ -5035,6 +5727,36 @@
      "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
     }
    ]
+  },
+  "7C5AEC86": {
+   "crc32": "7C5AEC86",
+   "size": 131072,
+   "names": [
+    "Soldam"
+   ],
+   "patches": [
+    {
+     "id": "1e4f78c2cf475f58",
+     "game": "Soldam",
+     "variant": "soldam-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7C5AEC86",
+     "target_crc32": "897A2E66",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soldam-v1.0/soldam-en-1.0.bps",
+     "sha256": "1e4f78c2cf475f58865f9e7b66c68765ff0a03f285cb9e4aec33ba307c2712a1",
+     "size": 9933,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0",
+     "notes": "English translation of Soldam (Game Boy, Japan), CRC32 `7C5AEC86`. Patched ROM CRC32 `897A2E66`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
   },
   "7D1D8FDC": {
    "crc32": "7D1D8FDC",
@@ -5324,24 +6046,24 @@
    ],
    "patches": [
     {
-     "id": "c449ba0fdc6479ec",
-     "game": "Robopon: Comic Bom Bom Special Version",
-     "variant": "robopon-bombom-en-1.0.1",
-     "version": "1.0.1",
+     "id": "d00525644805e7c9",
+     "game": "Robopon: Sun Version",
+     "variant": "robopon-bombom-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "857B4019",
-     "target_crc32": "68CB9182",
+     "target_crc32": "94615099",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.1/robopon-bombom-en-1.0.1.bps",
-     "sha256": "c449ba0fdc6479ec17190a5a8cbc9b0cf941efc5beb789ec79ec38c7aea29df8",
-     "size": 158015,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.2/robopon-bombom-en-1.0.2.bps",
+     "sha256": "d00525644805e7c91b84a5c63c276bb6aaac58e7dd1b46c48ca803d97ec50b95",
+     "size": 158550,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
-     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
     },
     {
      "id": "d656a2cca86dcc26",
@@ -5362,6 +6084,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "c449ba0fdc6479ec",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "68CB9182",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.1/robopon-bombom-en-1.0.1.bps",
+     "sha256": "c449ba0fdc6479ec17190a5a8cbc9b0cf941efc5beb789ec79ec38c7aea29df8",
+     "size": 158015,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for how to patch and known issues."
     }
    ],
    "produced_by": []
@@ -5461,13 +6203,33 @@
    ],
    "patches": [
     {
+     "id": "34fb6820808f7927",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "CE27844A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
+     "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
+     "size": 183401,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+    },
+    {
      "id": "e6f03566945b7642",
      "game": "Robopon: Moon Version",
      "variant": "robopon-moon-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "87A29030",
@@ -5488,9 +6250,30 @@
    "size": 2097152,
    "names": [
     "First release. Apply to Power Pro Kun Pocket (Japan) (Rev 1)",
-    "Power Pro Kun Pocket"
+    "Power Pro Kun Pocket",
+    "Up screen says POW, and a few lines are reworded. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket (Japan) (Rev 1)"
    ],
    "patches": [
+    {
+     "id": "938b2ddb4850b772",
+     "game": "Power Pro Kun Pocket",
+     "variant": "power-pro-kun-pocket-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "894D88F2",
+     "target_crc32": "E74DCB23",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.1/power-pro-kun-pocket-en-1.1.bps",
+     "sha256": "938b2ddb4850b772cd978cddab314049f7a6878ef802dca4ec8c8e0d2b9a9089",
+     "size": 629016,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1",
+     "notes": "The line under THE END is now in English, the health bar is called HP (so \"Stamina\" means only the pitching ability), the Ability Up screen says POW, and a few lines are reworded. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 E74DCB23. See games/power-pro-kun-pocket/README.md for instructions."
+    },
     {
      "id": "22633b4e1f813a0a",
      "game": "Power Pro Kun Pocket",
@@ -5498,7 +6281,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "894D88F2",
@@ -5514,54 +6297,83 @@
    ],
    "produced_by": []
   },
+  "897A2E66": {
+   "crc32": "897A2E66",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1e4f78c2cf475f58",
+     "game": "Soldam",
+     "variant": "soldam-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7C5AEC86",
+     "target_crc32": "897A2E66",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soldam-v1.0/soldam-en-1.0.bps",
+     "sha256": "1e4f78c2cf475f58865f9e7b66c68765ff0a03f285cb9e4aec33ba307c2712a1",
+     "size": 9933,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0",
+     "notes": "English translation of Soldam (Game Boy, Japan), CRC32 `7C5AEC86`. Patched ROM CRC32 `897A2E66`. See the game page for how to patch."
+    }
+   ]
+  },
   "89F94482": {
    "crc32": "89F94482",
    "size": 524288,
    "names": [
     "Medarot - Parts Collection 2",
     "RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan)",
+    "es the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan)",
     "h a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan)"
    ],
    "patches": [
     {
-     "id": "817df91cc2e46762",
+     "id": "515142728f9ce463",
      "game": "Medarot: Parts Collection 2",
-     "variant": "medarot-pc-2-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-pc-2-en-1.1",
+     "version": "1.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
-     "target_crc32": "CE6F439A",
+     "target_crc32": "BB5839D9",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-1.0.1.bps",
-     "sha256": "817df91cc2e46762e8404e23414f45a19db7bb78dd17439ecb302a274051c951",
-     "size": 120014,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.1/medarot-pc-2-en-1.1.bps",
+     "sha256": "515142728f9ce46398e13cd4a589a75c1902c7173af78ea6a56e4eb8d223f250",
+     "size": 120709,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
-     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
     },
     {
-     "id": "a8ac0d7842504f1a",
+     "id": "35a518ac57ae5558",
      "game": "Medarot: Parts Collection 2",
-     "variant": "medarot-pc-2-en-medarot-names-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-pc-2-en-medarot-names-1.1",
+     "version": "1.1",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
-     "target_crc32": "CB919BE3",
+     "target_crc32": "CEA8C2F9",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-medarot-names-1.0.1.bps",
-     "sha256": "a8ac0d7842504f1abf59f9556016e752d501808b8d3496e3e6e82300223ec1b5",
-     "size": 119325,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.1/medarot-pc-2-en-medarot-names-1.1.bps",
+     "sha256": "35a518ac57ae5558826e972463a648fa9884b9c251a6034fd98ace98321ac2a5",
+     "size": 120020,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
-     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
     },
     {
      "id": "512226897a50ec55",
@@ -5602,9 +6414,77 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
      "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+    },
+    {
+     "id": "817df91cc2e46762",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CE6F439A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-1.0.1.bps",
+     "sha256": "817df91cc2e46762e8404e23414f45a19db7bb78dd17439ecb302a274051c951",
+     "size": 120014,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    },
+    {
+     "id": "a8ac0d7842504f1a",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CB919BE3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-medarot-names-1.0.1.bps",
+     "sha256": "a8ac0d7842504f1abf59f9556016e752d501808b8d3496e3e6e82300223ec1b5",
+     "size": 119325,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
     }
    ],
    "produced_by": []
+  },
+  "8AB86CBF": {
+   "crc32": "8AB86CBF",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "87ad1d601a6a3374",
+     "game": "Dejiko no Mahjong Party",
+     "variant": "dejiko-mahjong-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C5501FCE",
+     "target_crc32": "8AB86CBF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dejiko-mahjong-v1.1/dejiko-mahjong-en-1.1.bps",
+     "sha256": "87ad1d601a6a3374f755eac84ba8389a3e8f2f33489e2c29565d96e8049159a5",
+     "size": 429990,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1",
+     "notes": "Fixes: in the Gamers shop, buying another girl's goods or cards no longer shows a stray \"Could you be\". The item count in Item Mode reads properly. The hand cursor no longer covers \"Back to Menu\". Three shouts are now in English.\n\nApply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE (the original ROM, not a v1.0-patched one). The patched ROM's CRC32 is 8AB86CBF. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+    }
+   ]
   },
   "8FF84A77": {
    "crc32": "8FF84A77",
@@ -5619,7 +6499,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "71BEA855",
@@ -5631,6 +6511,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0",
      "notes": "First release. Apply to Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 8FF84A77. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+    }
+   ]
+  },
+  "9172F438": {
+   "crc32": "9172F438",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5fbd1015e80d3dfe",
+     "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+     "variant": "tama-osumesu-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9694D69D",
+     "target_crc32": "9172F438",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.1/tama-osumesu-en-1.1.bps",
+     "sha256": "5fbd1015e80d3dfed406b0573beb0087236cd5442f561f767b3c766740926e8c",
+     "size": 87090,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1",
+     "notes": "English translation patch v1.1 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 9172F438. Apply with Floating IPS, beat or ROM Patcher JS to the original Japanese ROM. Changes since v1.0: the status page reads \"Slow\" instead of \"Slo:t\" at the slow time speed, and the message screen shows the right characters after you change page. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
     }
    ]
   },
@@ -5721,6 +6629,34 @@
    ],
    "produced_by": []
   },
+  "94615099": {
+   "crc32": "94615099",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d00525644805e7c9",
+     "game": "Robopon: Sun Version",
+     "variant": "robopon-bombom-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "94615099",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.2/robopon-bombom-en-1.0.2.bps",
+     "sha256": "d00525644805e7c91b84a5c63c276bb6aaac58e7dd1b46c48ca803d97ec50b95",
+     "size": 158550,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
   "959A07E1": {
    "crc32": "959A07E1",
    "size": 262144,
@@ -5754,9 +6690,30 @@
    "size": 524288,
    "names": [
     "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
+    "English translation patch v1.1 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
     "Game de Hakken!! Tamagotchi - Osutchi to Mesutchi"
    ],
    "patches": [
+    {
+     "id": "5fbd1015e80d3dfe",
+     "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+     "variant": "tama-osumesu-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9694D69D",
+     "target_crc32": "9172F438",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.1/tama-osumesu-en-1.1.bps",
+     "sha256": "5fbd1015e80d3dfed406b0573beb0087236cd5442f561f767b3c766740926e8c",
+     "size": 87090,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1",
+     "notes": "English translation patch v1.1 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 9172F438. Apply with Floating IPS, beat or ROM Patcher JS to the original Japanese ROM. Changes since v1.0: the status page reads \"Slow\" instead of \"Slo:t\" at the slow time speed, and the message screen shows the right characters after you change page. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
+    },
     {
      "id": "6798fa5d2dde7c8f",
      "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
@@ -5764,7 +6721,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9694D69D",
@@ -5956,7 +6913,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C191BD66",
@@ -6066,24 +7023,24 @@
    ],
    "patches": [
     {
-     "id": "6e30c0516c4b1373",
+     "id": "804486917cf7785a",
      "game": "Pocket Love 2",
-     "variant": "pocket-love-2-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "pocket-love-2-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9F8440B5",
-     "target_crc32": "489BD5D2",
+     "target_crc32": "451476D2",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.1/pocket-love-2-en-1.0.1.bps",
-     "sha256": "6e30c0516c4b1373f29676f744059158680ca4ef12634601fe38e697a8e022e9",
-     "size": 561512,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.2/pocket-love-2-en-1.0.2.bps",
+     "sha256": "804486917cf7785ab26daf76eeaccbe63e22276ce3b74798fdbcceafd5330d88",
+     "size": 561697,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1",
-     "notes": "v1.0.1 fixes a rare fault in v1.0 that could garble a word of the English text while it was being drawn. Saves from v1.0 work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the …"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.2",
+     "notes": "v1.0.2 shows your whole last name on phone calls (it was cut to four letters), and fixes the map that opens a date: the line reads \"Today with ...\" without a stray letter, and the figure marking the place is back on the map. Saves from earlier versions work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.2\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday …"
     },
     {
      "id": "ad2d1366fa7ea674",
@@ -6104,6 +7061,106 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
      "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+    },
+    {
+     "id": "6e30c0516c4b1373",
+     "game": "Pocket Love 2",
+     "variant": "pocket-love-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F8440B5",
+     "target_crc32": "489BD5D2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.1/pocket-love-2-en-1.0.1.bps",
+     "sha256": "6e30c0516c4b1373f29676f744059158680ca4ef12634601fe38e697a8e022e9",
+     "size": 561512,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1",
+     "notes": "v1.0.1 fixes a rare fault in v1.0 that could garble a word of the English text while it was being drawn. Saves from v1.0 work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.1\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the …"
+    }
+   ],
+   "produced_by": []
+  },
+  "A0789587": {
+   "crc32": "A0789587",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fbfd9cf0cdd06d46",
+     "game": "Densha de Go! 1 and 2",
+     "variant": "Densha.de.Go.GBC.EN.title.logo.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "59F58744",
+     "target_crc32": "A0789587",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DenshaDeGoLogosGBC_1.0/Densha.de.Go.GBC.EN.title.logo.v1.0.bps",
+     "sha256": "fbfd9cf0cdd06d462320e328a326f707347b7dafec4976f87a0d4b4d63994042",
+     "size": 1159,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
+     "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ]
+  },
+  "A3735F81": {
+   "crc32": "A3735F81",
+   "size": 2097152,
+   "names": [
+    "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan)",
+    "Medarot Cardrobottle - Kuwagata Version"
+   ],
+   "patches": [
+    {
+     "id": "68c0ab13ed32e2d5",
+     "game": "Medarot Cardrobottle: Kuwagata Version",
+     "variant": "medarot-cardrobottle-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3735F81",
+     "target_crc32": "4AAC667C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-cardrobottle-kuwagata-v1.0/medarot-cardrobottle-kuwagata-en-1.0.bps",
+     "sha256": "68c0ab13ed32e2d59fa1cd240d56b5398a47f1d829081c475948563a40624cf8",
+     "size": 228284,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
+    },
+    {
+     "id": "5a53bed946218b5c",
+     "game": "Medarot Cardrobottle: Kuwagata Version",
+     "variant": "medarot-cardrobottle-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3735F81",
+     "target_crc32": "E8646421",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-cardrobottle-kuwagata-v1.0/medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "5a53bed946218b5c6fd3ece6b7eb14241b33a18fb9c5b5ae5c45526bea4dd660",
+     "size": 225070,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
     }
    ],
    "produced_by": []
@@ -6359,7 +7416,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -6666,6 +7723,63 @@
    ],
    "produced_by": []
   },
+  "AC7C5E38": {
+   "crc32": "AC7C5E38",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "63b84cfdda6be224",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "AC7C5E38",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.1/nadesico-en-1.1.bps",
+     "sha256": "63b84cfdda6be2247f006eaf0ea2f632034e095be4502793a5d207f38e782311",
+     "size": 186628,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
+     "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+    }
+   ]
+  },
+  "AD6FF006": {
+   "crc32": "AD6FF006",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e1f23e8dfae01d6c",
+     "game": "Densha de Go! 1 and 2",
+     "variant": "Densha.de.Go.2.GBC.EN.title.logo.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "C8E70385",
+     "target_crc32": "AD6FF006",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DenshaDeGoLogosGBC_1.0/Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps",
+     "sha256": "e1f23e8dfae01d6c7bea218afb2bf99d9672566717c4ba2bf3eba145f731c9cd",
+     "size": 1030,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
+     "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ]
+  },
   "AF030940": {
    "crc32": "AF030940",
    "size": 262144,
@@ -6837,24 +7951,24 @@
    ],
    "patches": [
     {
-     "id": "d0a881b271acd22b",
+     "id": "49efc5a958be0231",
      "game": "Robopon: Star Version",
-     "variant": "robopon-star-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "robopon-star-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B28F32AC",
-     "target_crc32": "63159ACF",
+     "target_crc32": "689E44A7",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.1/robopon-star-en-1.0.1.bps",
-     "sha256": "d0a881b271acd22bb00f315c246ca5f5826dc8810dcb778de756ca22c168bd89",
-     "size": 183133,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.2/robopon-star-en-1.0.2.bps",
+     "sha256": "49efc5a958be0231a672358cc1dae367a2aed4d521a6864ec93e9a416b74ec95",
+     "size": 183237,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
-     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.2",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 689E44A7. v1.0.2 fixes the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
     },
     {
      "id": "d257a7c51e2c6f0e",
@@ -6875,6 +7989,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "d0a881b271acd22b",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "63159ACF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.1/robopon-star-en-1.0.1.bps",
+     "sha256": "d0a881b271acd22bb00f315c246ca5f5826dc8810dcb778de756ca22c168bd89",
+     "size": 183133,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
     }
    ],
    "produced_by": []
@@ -7040,6 +8174,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0",
      "notes": "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is B53CE8E3.\n\n**Secret name codes** (both are in the Japanese game). Type one as your name on a new game, capital first letter:\n\n* `Horo` starts you with the Horo Plume in your bag.\n* `Dead` starts you with 65535 money, and enemies do no damage.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    }
+   ]
+  },
+  "B67BE082": {
+   "crc32": "B67BE082",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1bb24d50eb57f9ff",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "B67BE082",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0.1/medarot-3-kuwagata-en-1.0.1.bps",
+     "sha256": "1bb24d50eb57f9ff712c2aecbb9673003b8a6007261448da451942afd05f4fb7",
+     "size": 474602,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
     }
    ]
   },
@@ -7269,6 +8431,34 @@
     }
    ]
   },
+  "BB5839D9": {
+   "crc32": "BB5839D9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "515142728f9ce463",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "BB5839D9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.1/medarot-pc-2-en-1.1.bps",
+     "sha256": "515142728f9ce46398e13cd4a589a75c1902c7173af78ea6a56e4eb8d223f250",
+     "size": 120709,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
   "BC4A428F": {
    "crc32": "BC4A428F",
    "size": 262144,
@@ -7297,6 +8487,96 @@
      "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.0\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four dealer lines (\"I'm the dealer!\", \"You're the dealer!\" and so on), each opponent with their own voice.\n* **Play:** every yaku popup (all 21 Hana-Awase and Koi-Koi yaku with their points), the round banners (Round 1 to Round 12), the Koi-Koi / Stop! choice and its banners, the score boxes (\"Total … pt\") and the captured-cards count (\"Chaff 5\").\n* Already in English in the original and left …"
     }
    ]
+  },
+  "BC617834": {
+   "crc32": "BC617834",
+   "size": 4194304,
+   "names": [
+    "Medarot 3 - Kuwagata Version"
+   ],
+   "patches": [
+    {
+     "id": "1bb24d50eb57f9ff",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "B67BE082",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0.1/medarot-3-kuwagata-en-1.0.1.bps",
+     "sha256": "1bb24d50eb57f9ff712c2aecbb9673003b8a6007261448da451942afd05f4fb7",
+     "size": 474602,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    },
+    {
+     "id": "56e4117a254a464c",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "E800A41B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0.1/medarot-3-kuwagata-en-medarot-names-1.0.1.bps",
+     "sha256": "56e4117a254a464cecc27aa9c828edbb927200435d52a4ce7b14530b801bd9ae",
+     "size": 473600,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    },
+    {
+     "id": "54c9dbd0c1c79b7c",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "2376F369",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0/medarot-3-kuwagata-en-1.0.bps",
+     "sha256": "54c9dbd0c1c79b7cd9bebd1cca49a9a61aa5bf67302327efae7e4d720a8dd661",
+     "size": 474576,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    },
+    {
+     "id": "73af61b363ed02ec",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "609051F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0/medarot-3-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "73af61b363ed02ec8e0ce29621df4015974593c777284689f50f31b41c7d34ab",
+     "size": 473573,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "BDAE91E8": {
    "crc32": "BDAE91E8",
@@ -7565,14 +8845,63 @@
    ],
    "produced_by": []
   },
+  "C14E3066": {
+   "crc32": "C14E3066",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "970293246c1890aa",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "C14E3066",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0/medarot-3-kabuto-en-1.0.bps",
+     "sha256": "970293246c1890aad6ad62ae2f4305e57c20b60ce6aa92ce2458c5462a046158",
+     "size": 474153,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 E655632C.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    }
+   ]
+  },
   "C191BD66": {
    "crc32": "C191BD66",
    "size": 524288,
    "names": [
     "First release. Apply to Monster Race (Japan) (SGB Enhanced)",
-    "Monster Race"
+    "Monster Race",
+    "Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced)"
    ],
    "patches": [
+    {
+     "id": "11f8bb961506b56a",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C191BD66",
+     "target_crc32": "063EB22C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.1/monster-race-en-1.1.bps",
+     "sha256": "11f8bb961506b56a3b429ce1734f32c99963da2fae818fb220be59668729bdfe",
+     "size": 183441,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.1",
+     "notes": "A monster's stats and species pages could now and then appear with scrambled labels; that is fixed. The two empty cells on the name screen could change the last letter of a name; they now do nothing. The save command is now called \"Save\". Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with v1.0. The patched ROM's CRC32 is 063EB22C. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    },
     {
      "id": "f2eba6049e82f991",
      "game": "Monster Race",
@@ -7580,7 +8909,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C191BD66",
@@ -7691,10 +9020,31 @@
    "crc32": "C5501FCE",
    "size": 2097152,
    "names": [
+    "Apply to Dejiko no Mahjong Party (Japan)",
     "Dejiko no Mahjong Party",
     "First release. Apply to Dejiko no Mahjong Party (Japan)"
    ],
    "patches": [
+    {
+     "id": "87ad1d601a6a3374",
+     "game": "Dejiko no Mahjong Party",
+     "variant": "dejiko-mahjong-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C5501FCE",
+     "target_crc32": "8AB86CBF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dejiko-mahjong-v1.1/dejiko-mahjong-en-1.1.bps",
+     "sha256": "87ad1d601a6a3374f755eac84ba8389a3e8f2f33489e2c29565d96e8049159a5",
+     "size": 429990,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1",
+     "notes": "Fixes: in the Gamers shop, buying another girl's goods or cards no longer shows a stray \"Could you be\". The item count in Item Mode reads properly. The hand cursor no longer covers \"Back to Menu\". Three shouts are now in English.\n\nApply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE (the original ROM, not a v1.0-patched one). The patched ROM's CRC32 is 8AB86CBF. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+    },
     {
      "id": "3fc762f8ff8e74c1",
      "game": "Dejiko no Mahjong Party",
@@ -7702,7 +9052,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C5501FCE",
@@ -7797,6 +9147,56 @@
    ],
    "produced_by": []
   },
+  "C73EB10E": {
+   "crc32": "C73EB10E",
+   "size": 1048576,
+   "names": [
+    "Pocket Color Trump"
+   ],
+   "patches": [
+    {
+     "id": "d1927fa96b81d786",
+     "game": "Pocket Color Trump",
+     "variant": "pocket-color-trump-en-special-edition-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C73EB10E",
+     "target_crc32": "23D59091",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-color-trump-v1.0/pocket-color-trump-en-special-edition-1.0.bps",
+     "sha256": "d1927fa96b81d7867258b5d6a53d44a99f14945dab7a746f4edc9c4416c48247",
+     "size": 48884,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0",
+     "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
+    },
+    {
+     "id": "5880504c9e121faf",
+     "game": "Pocket Color Trump",
+     "variant": "pocket-color-trump-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C73EB10E",
+     "target_crc32": "01C93507",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-color-trump-v1.0/pocket-color-trump-en-v1.0.bps",
+     "sha256": "5880504c9e121faf097a2309e78d94f10ffcdeb2396883447d64940236e41828",
+     "size": 48188,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0",
+     "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
+    }
+   ],
+   "produced_by": []
+  },
   "C79F683A": {
    "crc32": "C79F683A",
    "size": 2097152,
@@ -7866,7 +9266,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "894D88F2",
@@ -7912,8 +9312,32 @@
   "C8E70385": {
    "crc32": "C8E70385",
    "size": 8388608,
-   "names": [],
-   "patches": [],
+   "names": [
+    "Densha de Go! (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "e1f23e8dfae01d6c",
+     "game": "Densha de Go! 1 and 2",
+     "variant": "Densha.de.Go.2.GBC.EN.title.logo.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "C8E70385",
+     "target_crc32": "AD6FF006",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DenshaDeGoLogosGBC_1.0/Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps",
+     "sha256": "e1f23e8dfae01d6c7bea218afb2bf99d9672566717c4ba2bf3eba145f731c9cd",
+     "size": 1030,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
+     "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ],
    "produced_by": [
     {
      "id": "158db85bf69ba708",
@@ -7934,6 +9358,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is C8E70385. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+    }
+   ]
+  },
+  "C9B49CEF": {
+   "crc32": "C9B49CEF",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "39346f3381426794",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "C9B49CEF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0.1/medarot-3-kabuto-en-medarot-names-1.0.1.bps",
+     "sha256": "39346f338142679466ba99a6e6ac8eebc0cd11a475c5c367a122cc284d75cf9b",
+     "size": 473374,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
     }
    ]
   },
@@ -7981,7 +9433,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -8108,6 +9560,34 @@
     }
    ]
   },
+  "CE27844A": {
+   "crc32": "CE27844A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "34fb6820808f7927",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "CE27844A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
+     "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
+     "size": 183401,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
   "CE46C70D": {
    "crc32": "CE46C70D",
    "size": 4194304,
@@ -8149,7 +9629,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -8161,6 +9641,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
      "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
+  "CEA8C2F9": {
+   "crc32": "CEA8C2F9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "35a518ac57ae5558",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CEA8C2F9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.1/medarot-pc-2-en-medarot-names-1.1.bps",
+     "sha256": "35a518ac57ae5558826e972463a648fa9884b9c251a6034fd98ace98321ac2a5",
+     "size": 120020,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
     }
    ]
   },
@@ -8256,7 +9764,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C5501FCE",
@@ -8332,7 +9840,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9694D69D",
@@ -8959,6 +10467,124 @@
     }
    ]
   },
+  "E655632C": {
+   "crc32": "E655632C",
+   "size": 4194304,
+   "names": [
+    "Medarot 3 - Kabuto Version"
+   ],
+   "patches": [
+    {
+     "id": "6231e994d269651c",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "3A56E4F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0.1/medarot-3-kabuto-en-1.0.1.bps",
+     "sha256": "6231e994d269651c4ba5db7c8f951332cdf2d2ac4cb8b2e8956cec83dd114624",
+     "size": 474182,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    },
+    {
+     "id": "39346f3381426794",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "C9B49CEF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0.1/medarot-3-kabuto-en-medarot-names-1.0.1.bps",
+     "sha256": "39346f338142679466ba99a6e6ac8eebc0cd11a475c5c367a122cc284d75cf9b",
+     "size": 473374,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    },
+    {
+     "id": "970293246c1890aa",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "C14E3066",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0/medarot-3-kabuto-en-1.0.bps",
+     "sha256": "970293246c1890aad6ad62ae2f4305e57c20b60ce6aa92ce2458c5462a046158",
+     "size": 474153,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 E655632C.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    },
+    {
+     "id": "943a3f81e8d746c5",
+     "game": "Medarot 3: Kabuto Version",
+     "variant": "medarot-3-kabuto-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E655632C",
+     "target_crc32": "6474C057",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0/medarot-3-kabuto-en-medarot-names-1.0.bps",
+     "sha256": "943a3f81e8d746c51130922d83b40218b2fe81c3c74169c9536e1a734540623f",
+     "size": 473352,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0",
+     "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 E655632C.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "E74DCB23": {
+   "crc32": "E74DCB23",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "938b2ddb4850b772",
+     "game": "Power Pro Kun Pocket",
+     "variant": "power-pro-kun-pocket-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "894D88F2",
+     "target_crc32": "E74DCB23",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.1/power-pro-kun-pocket-en-1.1.bps",
+     "sha256": "938b2ddb4850b772cd978cddab314049f7a6878ef802dca4ec8c8e0d2b9a9089",
+     "size": 629016,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1",
+     "notes": "The line under THE END is now in English, the health bar is called HP (so \"Stamina\" means only the pitching ability), the Ability Up screen says POW, and a few lines are reworded. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 E74DCB23. See games/power-pro-kun-pocket/README.md for instructions."
+    }
+   ]
+  },
   "E7530EF3": {
    "crc32": "E7530EF3",
    "size": 2097152,
@@ -8984,6 +10610,62 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "E800A41B": {
+   "crc32": "E800A41B",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "56e4117a254a464c",
+     "game": "Medarot 3: Kuwagata Version",
+     "variant": "medarot-3-kuwagata-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC617834",
+     "target_crc32": "E800A41B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kuwagata-v1.0.1/medarot-3-kuwagata-en-medarot-names-1.0.1.bps",
+     "sha256": "56e4117a254a464cecc27aa9c828edbb927200435d52a4ce7b14530b801bd9ae",
+     "size": 473600,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
+     "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ]
+  },
+  "E8646421": {
+   "crc32": "E8646421",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a53bed946218b5c",
+     "game": "Medarot Cardrobottle: Kuwagata Version",
+     "variant": "medarot-cardrobottle-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3735F81",
+     "target_crc32": "E8646421",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-cardrobottle-kuwagata-v1.0/medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "5a53bed946218b5c6fd3ece6b7eb14241b33a18fb9c5b5ae5c45526bea4dd660",
+     "size": 225070,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
     }
    ]
   },
@@ -9345,7 +11027,7 @@
      "version": "1.1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -9429,7 +11111,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -9450,50 +11132,51 @@
    "names": [
     "First release. Apply one patch to Medarot - Parts Collection (Japan)",
     "Medarot - Parts Collection",
+    "aces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan)",
     "les always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan)",
     "rs small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan)",
     "s MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan)"
    ],
    "patches": [
     {
-     "id": "940ac7addc75ddab",
+     "id": "05715062a368fa91",
      "game": "Medarot: Parts Collection",
-     "variant": "medarot-pc-en-1.1.1",
-     "version": "1.1.1",
+     "variant": "medarot-pc-en-1.2",
+     "version": "1.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
-     "target_crc32": "F2C309EE",
+     "target_crc32": "277FA10A",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-1.1.1.bps",
-     "sha256": "940ac7addc75ddab18a3075ee5b1ff0599c3577a8899b97853644e775ffa5e7f",
-     "size": 121991,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.2/medarot-pc-en-1.2.bps",
+     "sha256": "05715062a368fa91a8a63ae590510f50845e36af7aac0e45a0b93433c02d231c",
+     "size": 122689,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
-     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
     },
     {
-     "id": "2cd74364bbf65e9c",
+     "id": "1c9f2e3e3a5c602d",
      "game": "Medarot: Parts Collection",
-     "variant": "medarot-pc-en-medarot-names-1.1.1",
-     "version": "1.1.1",
+     "variant": "medarot-pc-en-medarot-names-1.2",
+     "version": "1.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
-     "target_crc32": "28E0E75E",
+     "target_crc32": "FF97B24E",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-medarot-names-1.1.1.bps",
-     "sha256": "2cd74364bbf65e9ca243b96985f0ccfe795e62569fae86d659dfda8fd6b9f3fc",
-     "size": 121385,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.2/medarot-pc-en-medarot-names-1.2.bps",
+     "sha256": "1c9f2e3e3a5c602dc5182f6867cf927805b39504a3de0e22bebd5b15e950122a",
+     "size": 122083,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
-     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
     },
     {
      "id": "48d7b087c87f5776",
@@ -9534,6 +11217,46 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
      "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
+    },
+    {
+     "id": "940ac7addc75ddab",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "F2C309EE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-1.1.1.bps",
+     "sha256": "940ac7addc75ddab18a3075ee5b1ff0599c3577a8899b97853644e775ffa5e7f",
+     "size": 121991,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    },
+    {
+     "id": "2cd74364bbf65e9c",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "28E0E75E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-medarot-names-1.1.1.bps",
+     "sha256": "2cd74364bbf65e9ca243b96985f0ccfe795e62569fae86d659dfda8fd6b9f3fc",
+     "size": 121385,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
     },
     {
      "id": "950cfae1e3d36d88",
@@ -9873,6 +11596,37 @@
    ],
    "produced_by": []
   },
+  "FBE5DE37": {
+   "crc32": "FBE5DE37",
+   "size": 524288,
+   "names": [
+    "Columns GB - Tezuka Osamu Characters",
+    "First release. Apply to the original Columns GB - Tezuka Osamu Characters (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "938a912ce4b8a589",
+     "game": "Columns GB: Tezuka Osamu Characters",
+     "variant": "columns-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FBE5DE37",
+     "target_crc32": "5645197B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/columns-gb-v1.0/columns-gb-en-1.0.bps",
+     "sha256": "938a912ce4b8a58926905abdddb7acbe7a610977333eaf2abeb76383c4b8e145",
+     "size": 14368,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0",
+     "notes": "First release. Apply to the original Columns GB - Tezuka Osamu Characters (Japan), CRC32 FBE5DE37. Patched CRC32: 5645197B. See games/columns-gb/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "FCF95CDE": {
    "crc32": "FCF95CDE",
    "size": 4194304,
@@ -9986,11 +11740,40 @@
      "notes": "Playtest fixes for the **Ganbare Goemon: Tengutou no Gyakushuu** English patch.\n\n* Text that ran out of menus and battle boxes now fits, including with Ebisumaru or another long name in front.\n* The shop (Buy / Sell / Exit), teahouse (Dine / Leave), yes/no and prayer choices are now in English.\n* Items and moves have one name in every list, so what you pick up matches what the menu shows.\n* The Special gauge in the text box no longer draws as a black block.\n\nApply `goemon-tengu-en-1.1.bps` to a clean original ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `FEF872CD`. Saves from v1.0 carry over; emulator save states may not.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
+  },
+  "FF97B24E": {
+   "crc32": "FF97B24E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1c9f2e3e3a5c602d",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "FF97B24E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.2/medarot-pc-en-medarot-names-1.2.bps",
+     "sha256": "1c9f2e3e3a5c602dc5182f6867cf927805b39504a3de0e22bebd5b15e950122a",
+     "size": 122083,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
+     "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
+    }
+   ]
   }
  },
  "by_md5": {},
  "by_sha1": {
   "00c0c36948f580abb27c16272130d1c2ea215017": "0FFB1EA1",
+  "02844270bc05c469abf2d4872af356fd057d973a": "451476D2",
   "081a6f607c4a07fc0bab2f86cf0d1adff1173239": "B526A116",
   "0b29e2e86ca71dcf735d5c010b5006c51686edda": "2B949068",
   "0f64c4afe74b6cfd693b6c65f0168dcb26224443": "4BE4A8ED",

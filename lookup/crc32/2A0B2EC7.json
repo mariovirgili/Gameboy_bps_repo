@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2A0B2EC7"
+ },
+ "crc32": "2A0B2EC7",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "121715c121e2e0f5",
+   "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+   "variant": "nadesico-en-debug-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6427CD7A",
+   "target_crc32": "2A0B2EC7",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.1/nadesico-en-debug-1.1.bps",
+   "sha256": "121715c121e2e0f50cceb3e972a5d95ce4f99b605adb799748c0a0b2dd0f5077",
+   "size": 186659,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
+   "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+  }
+ ]
+}

@@ -6,10 +6,31 @@
  "crc32": "C5501FCE",
  "size": 2097152,
  "names": [
+  "Apply to Dejiko no Mahjong Party (Japan)",
   "Dejiko no Mahjong Party",
   "First release. Apply to Dejiko no Mahjong Party (Japan)"
  ],
  "patches": [
+  {
+   "id": "87ad1d601a6a3374",
+   "game": "Dejiko no Mahjong Party",
+   "variant": "dejiko-mahjong-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C5501FCE",
+   "target_crc32": "8AB86CBF",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dejiko-mahjong-v1.1/dejiko-mahjong-en-1.1.bps",
+   "sha256": "87ad1d601a6a3374f755eac84ba8389a3e8f2f33489e2c29565d96e8049159a5",
+   "size": 429990,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1",
+   "notes": "Fixes: in the Gamers shop, buying another girl's goods or cards no longer shows a stray \"Could you be\". The item count in Item Mode reads properly. The hand cursor no longer covers \"Back to Menu\". Three shouts are now in English.\n\nApply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE (the original ROM, not a v1.0-patched one). The patched ROM's CRC32 is 8AB86CBF. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+  },
   {
    "id": "3fc762f8ff8e74c1",
    "game": "Dejiko no Mahjong Party",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "C5501FCE",

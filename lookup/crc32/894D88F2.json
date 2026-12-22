@@ -7,9 +7,30 @@
  "size": 2097152,
  "names": [
   "First release. Apply to Power Pro Kun Pocket (Japan) (Rev 1)",
-  "Power Pro Kun Pocket"
+  "Power Pro Kun Pocket",
+  "Up screen says POW, and a few lines are reworded. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket (Japan) (Rev 1)"
  ],
  "patches": [
+  {
+   "id": "938b2ddb4850b772",
+   "game": "Power Pro Kun Pocket",
+   "variant": "power-pro-kun-pocket-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "894D88F2",
+   "target_crc32": "E74DCB23",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.1/power-pro-kun-pocket-en-1.1.bps",
+   "sha256": "938b2ddb4850b772cd978cddab314049f7a6878ef802dca4ec8c8e0d2b9a9089",
+   "size": 629016,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1",
+   "notes": "The line under THE END is now in English, the health bar is called HP (so \"Stamina\" means only the pitching ability), the Ability Up screen says POW, and a few lines are reworded. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 E74DCB23. See games/power-pro-kun-pocket/README.md for instructions."
+  },
   {
    "id": "22633b4e1f813a0a",
    "game": "Power Pro Kun Pocket",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "894D88F2",

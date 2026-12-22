@@ -7,9 +7,30 @@
  "size": 524288,
  "names": [
   "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
+  "English translation patch v1.1 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced)",
   "Game de Hakken!! Tamagotchi - Osutchi to Mesutchi"
  ],
  "patches": [
+  {
+   "id": "5fbd1015e80d3dfe",
+   "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
+   "variant": "tama-osumesu-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9694D69D",
+   "target_crc32": "9172F438",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tama-osumesu-v1.1/tama-osumesu-en-1.1.bps",
+   "sha256": "5fbd1015e80d3dfed406b0573beb0087236cd5442f561f767b3c766740926e8c",
+   "size": 87090,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1",
+   "notes": "English translation patch v1.1 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 9172F438. Apply with Floating IPS, beat or ROM Patcher JS to the original Japanese ROM. Changes since v1.0: the status page reads \"Slow\" instead of \"Slo:t\" at the slow time speed, and the message screen shows the right characters after you change page. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
+  },
   {
    "id": "6798fa5d2dde7c8f",
    "game": "Game de Hakken!! Tamagotchi: Osutchi & Mesutchi",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "9694D69D",

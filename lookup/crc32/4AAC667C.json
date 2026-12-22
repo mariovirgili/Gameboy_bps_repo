@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4AAC667C"
+ },
+ "crc32": "4AAC667C",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "68c0ab13ed32e2d5",
+   "game": "Medarot Cardrobottle: Kuwagata Version",
+   "variant": "medarot-cardrobottle-kuwagata-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A3735F81",
+   "target_crc32": "4AAC667C",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-cardrobottle-kuwagata-v1.0/medarot-cardrobottle-kuwagata-en-1.0.bps",
+   "sha256": "68c0ab13ed32e2d59fa1cd240d56b5398a47f1d829081c475948563a40624cf8",
+   "size": 228284,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
+   "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
+  }
+ ]
+}
