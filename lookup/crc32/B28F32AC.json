@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B28F32AC"
+ },
+ "crc32": "B28F32AC",
+ "size": 1048576,
+ "names": [
+  "English translation patch for Robot Ponkottsu - Star Version (Japan)",
+  "Robot Poncots - Star Version"
+ ],
+ "patches": [
+  {
+   "id": "d0a881b271acd22b",
+   "game": "Robopon: Star Version",
+   "variant": "robopon-star-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B28F32AC",
+   "target_crc32": "63159ACF",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.1/robopon-star-en-1.0.1.bps",
+   "sha256": "d0a881b271acd22bb00f315c246ca5f5826dc8810dcb778de756ca22c168bd89",
+   "size": 183133,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
+   "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
+  },
+  {
+   "id": "d257a7c51e2c6f0e",
+   "game": "Robopon: Star Version",
+   "variant": "robopon-star-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B28F32AC",
+   "target_crc32": "E7530EF3",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0/robopon-star-en-1.0.bps",
+   "sha256": "d257a7c51e2c6f0ec0b1b0ce3dc7e9a7b2119fed163ebad98e6008b56bb33fd8",
+   "size": 183132,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
+   "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C191BD66"
+ },
+ "crc32": "C191BD66",
+ "size": 524288,
+ "names": [
+  "First release. Apply to Monster Race (Japan) (SGB Enhanced)",
+  "Monster Race"
+ ],
+ "patches": [
+  {
+   "id": "f2eba6049e82f991",
+   "game": "Monster Race",
+   "variant": "monster-race-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C191BD66",
+   "target_crc32": "9AB0AC67",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.0/monster-race-en-1.0.bps",
+   "sha256": "f2eba6049e82f991d684d192050eea61e7ff4c0dde181832c085967ed4901a5c",
+   "size": 183419,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0",
+   "notes": "First release. Apply to Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66. The patched ROM's CRC32 is 9AB0AC67. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+  }
+ ],
+ "produced_by": []
+}

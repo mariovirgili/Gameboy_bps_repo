@@ -2,6 +2,34 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
+  "026215A8": {
+   "crc32": "026215A8",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fb258973e3d60c11",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "026215A8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "fb258973e3d60c11e2f303ea164fb668bd3490a978b7af51e18dacf475f7f127",
+     "size": 272756,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    }
+   ]
+  },
   "061928FA": {
    "crc32": "061928FA",
    "size": 1048576,
@@ -89,6 +117,34 @@
    ],
    "produced_by": []
   },
+  "08CC49DF": {
+   "crc32": "08CC49DF",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "329e22f3d084f3a0",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "08CC49DF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps",
+     "sha256": "329e22f3d084f3a0087003d214df143e9b5e0742cb26f68facab83bc755e62c4",
+     "size": 472174,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ]
+  },
   "09031F46": {
    "crc32": "09031F46",
    "size": 1048576,
@@ -142,6 +198,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 0924D996. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+    }
+   ]
+  },
+  "0AA09F2F": {
+   "crc32": "0AA09F2F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18fd9fdaacc9ef39",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "0AA09F2F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "18fd9fdaacc9ef392904fc6885e6a2b217a62ba0143a89f7e949b9327e65baa8",
+     "size": 472028,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -201,6 +285,62 @@
     }
    ]
   },
+  "0D932847": {
+   "crc32": "0D932847",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "30eaa266810b24e1",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "0D932847",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0/gaiamaster-duel-en-1.0.bps",
+     "sha256": "30eaa266810b24e196ba8a2970bf954e88819df2b5a54c885f7dc88a327b7018",
+     "size": 230220,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0",
+     "notes": "First release. Apply to Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460. The patched ROM's CRC32 is 0D932847. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gaiamaster-duel/README.md"
+    }
+   ]
+  },
+  "0FCF4433": {
+   "crc32": "0FCF4433",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "395130264c8d7de5",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "0FCF4433",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "395130264c8d7de5f569c251c603117580c456075412d930628d9d09f006ccd2",
+     "size": 312443,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    }
+   ]
+  },
   "0FFB1EA1": {
    "crc32": "0FFB1EA1",
    "size": 4194304,
@@ -229,6 +369,37 @@
      "notes": "# Welcome to Pia Carrot!! 2.2 (Game Boy Color) - AI English translation patch v1.0\n\n**Welcome to Pia Carrot!! 2.2** (Piaキャロットへようこそ!! 2.2, *Pia Carrot e Youkoso!! 2.2*) is Cocktail Soft's 2000 Game Boy Color winter spin-off of *Pia Carrot 2*, released only in Japan. It is an all-ages version for the Game Boy Color. Koji Maeda, a high-school senior who can't decide what to do after graduation, goes back to the Pia Carrot family restaurant for one last part-time stint over the winter break, from December 21 to January 7. You plan his days (study, jogging, rest, phone calls, visits), work shifts in six minigames (Waiter, Cashier, Cooking, Sweeping, Dishwashing and Warehouse), and spend the holidays with the restaurant's staff and its three new mascot girls: the Christmas Eve event, a cosplay contest, New Year's Eve and the first shrine visit of the year.\n\n> **Please read:** this translation was made **with AI** (Google's Gemini and Anthropic's Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 16,010 strings. That covers the story and every …"
     }
    ]
+  },
+  "10DCBDC3": {
+   "crc32": "10DCBDC3",
+   "size": 131072,
+   "names": [
+    "Dragon Slayer Gaiden - Nemuri no Oukan",
+    "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "48e06bd6bdd0a898",
+     "game": "Dragon Slayer Gaiden",
+     "variant": "dragon-slayer-gaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "10DCBDC3",
+     "target_crc32": "B53CE8E3",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.0/dragon-slayer-gaiden-en-1.0.bps",
+     "sha256": "48e06bd6bdd0a8984943f2d133ec88595dbff7116e5a6329e094e78302227b91",
+     "size": 31826,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0",
+     "notes": "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is B53CE8E3.\n\n**Secret name codes** (both are in the Japanese game). Type one as your name on a new game, capital first letter:\n\n* `Horo` starts you with the Horo Plume in your bag.\n* `Dead` starts you with 65535 money, and enemies do no damage.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "1165A4CB": {
    "crc32": "1165A4CB",
@@ -308,6 +479,34 @@
     }
    ],
    "produced_by": []
+  },
+  "11D95D7A": {
+   "crc32": "11D95D7A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3940f00b9373f56a",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "11D95D7A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.bps",
+     "sha256": "3940f00b9373f56a47bf2339752f832c61edc02e5029c7e82d806c222574e5c1",
+     "size": 311978,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    }
+   ]
   },
   "123CE734": {
    "crc32": "123CE734",
@@ -406,44 +605,163 @@
    ],
    "patches": [
     {
-     "id": "c31637f78cb8c00e",
+     "id": "691b14b3ee9fa564",
      "game": "Medarot 2 Parts Collection",
-     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "159673DB",
-     "target_crc32": "5AB331E8",
+     "target_crc32": "829E085A",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.bps",
-     "sha256": "c31637f78cb8c00e448a70a215bc76fb5d7f41e5f9d90f51637f72f9b93d6286",
-     "size": 472048,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps",
+     "sha256": "691b14b3ee9fa564f495305f2a4422b909edad6e25dbbdfa7974aa1bd04c1e4a",
+     "size": 472150,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
-     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 5AB331E8 |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9A9A84BE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.bps\" \"Medarot 2 - Parts Collection (Japan).gbc\" \"Medarot 2 Parts Collection (EN v0.9).gbc\"\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     },
     {
-     "id": "048fbd330230a8da",
+     "id": "18fd9fdaacc9ef39",
      "game": "Medarot 2 Parts Collection",
-     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "159673DB",
-     "target_crc32": "9A9A84BE",
+     "target_crc32": "0AA09F2F",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "048fbd330230a8da5cc28f4bcee7670375c798ee4ec52cab3c214f1cd94f4458",
-     "size": 471925,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "18fd9fdaacc9ef392904fc6885e6a2b217a62ba0143a89f7e949b9327e65baa8",
+     "size": 472028,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
-     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 5AB331E8 |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9A9A84BE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.bps\" \"Medarot 2 - Parts Collection (Japan).gbc\" \"Medarot 2 Parts Collection (EN v0.9).gbc\"\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    },
+    {
+     "id": "d4a5a658d511d25a",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "5BE0FEE2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps",
+     "sha256": "d4a5a658d511d25a9bc678b2f265fcb8f595178330bd803d7ff21de7bc7b8e0f",
+     "size": 472052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    },
+    {
+     "id": "329e22f3d084f3a0",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "08CC49DF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps",
+     "sha256": "329e22f3d084f3a0087003d214df143e9b5e0742cb26f68facab83bc755e62c4",
+     "size": 472174,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ],
+   "produced_by": []
+  },
+  "17E5DF06": {
+   "crc32": "17E5DF06",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "521b59f1755ee1ef",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "17E5DF06",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
+     "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
+     "size": 305597,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
+     "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    }
+   ]
+  },
+  "1C0368FA": {
+   "crc32": "1C0368FA",
+   "size": 2097152,
+   "names": [
+    "GB Harobots",
+    "GB Harobots (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "3940f00b9373f56a",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "11D95D7A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.bps",
+     "sha256": "3940f00b9373f56a47bf2339752f832c61edc02e5029c7e82d806c222574e5c1",
+     "size": 311978,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    },
+    {
+     "id": "395130264c8d7de5",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "0FCF4433",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "395130264c8d7de5f569c251c603117580c456075412d930628d9d09f006ccd2",
+     "size": 312443,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ],
    "produced_by": []
@@ -643,6 +961,34 @@
     }
    ]
   },
+  "2673A803": {
+   "crc32": "2673A803",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c3c275e0f8826722",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "2673A803",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0/super-chinese-land-123-en-1.0.bps",
+     "sha256": "c3c275e0f8826722c471ed652600fd98e70254f380bd5872a01dfe61eef660eb",
+     "size": 100474,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC; the patched ROM's CRC32 is 2673A803. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    }
+   ]
+  },
   "26D2D5C2": {
    "crc32": "26D2D5C2",
    "size": 524288,
@@ -832,6 +1178,37 @@
    ],
    "produced_by": []
   },
+  "30C26262": {
+   "crc32": "30C26262",
+   "size": 1048576,
+   "names": [
+    "English patch for Game Boy Wars 3 (Japan)",
+    "Game Boy Wars 3"
+   ],
+   "patches": [
+    {
+     "id": "252c59d2438bdcca",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "360D8186",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0/game-boy-wars-3-en-1.0.bps",
+     "sha256": "252c59d2438bdcca8a00233edf91b93346ec37ccddeb146a499dd9affe79a6db",
+     "size": 91709,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0",
+     "notes": "English patch for Game Boy Wars 3 (Japan), CRC32 `30C26262`. Patched ROM CRC32 `360D8186`. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
   "32906C8B": {
    "crc32": "32906C8B",
    "size": 524288,
@@ -942,6 +1319,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9",
      "notes": "**Game Boy Wars Turbo - Famitsu Version** is a 1997 Game Boy turn-based war game by Hudson Soft, released only in Japan. It is a special version of Game Boy Wars Turbo, given away by the Weekly Famitsu magazine, with a set of maps sent in by the magazine's readers. Red Star and White Moon fight over island maps: you build units in factories, capture cities, airports and ports, supply your troops and take the enemy HQ. There are 24 units (infantry, tanks, artillery, aircraft, ships and submarines), animated battle scenes, a computer opponent with two IQ levels, a fog of war mode, and three save slots.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to the original Japanese ROM of *Game Boy Wars Turbo - Famitsu Version* (256 KB, CRC32 86D04BFB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. The patched ROM has the same size.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps` | 3550EB24 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.Boy.Wars.Turbo.Famitsu.GB.EN.v0.9.bps\" \"Game Boy Wars Turbo - Famitsu Version (Japan).gb\" \"Game Boy Wars Turbo Famitsu (EN v0.9).gb\"\n\nYou must provide your own copy of the …"
+    }
+   ]
+  },
+  "360D8186": {
+   "crc32": "360D8186",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "252c59d2438bdcca",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "360D8186",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0/game-boy-wars-3-en-1.0.bps",
+     "sha256": "252c59d2438bdcca8a00233edf91b93346ec37ccddeb146a499dd9affe79a6db",
+     "size": 91709,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0",
+     "notes": "English patch for Game Boy Wars 3 (Japan), CRC32 `30C26262`. Patched ROM CRC32 `360D8186`. Details: game page."
     }
    ]
   },
@@ -1525,6 +1930,57 @@
     }
    ]
   },
+  "5337FF55": {
+   "crc32": "5337FF55",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan)",
+    "Shinseiki Evangelion - Mahjong Hokan Keikaku"
+   ],
+   "patches": [
+    {
+     "id": "521b59f1755ee1ef",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "17E5DF06",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
+     "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
+     "size": 305597,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
+     "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    },
+    {
+     "id": "3855b23b00f03b7d",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "E5123F61",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0/evangelion-mahjong-en-1.0.bps",
+     "sha256": "3855b23b00f03b7d5e853e599e52f3300e6ea210d702a50edd8754ac7a50de7b",
+     "size": 305459,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
+     "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "56D76BA2": {
    "crc32": "56D76BA2",
    "size": 1048576,
@@ -1636,33 +2092,36 @@
    ],
    "produced_by": []
   },
-  "5AB331E8": {
-   "crc32": "5AB331E8",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
+  "590F4AFC": {
+   "crc32": "590F4AFC",
+   "size": 131072,
+   "names": [
+    "First release. Apply to Jinsei Game Densetsu (Japan)",
+    "Jinsei Game Densetsu"
+   ],
+   "patches": [
     {
-     "id": "c31637f78cb8c00e",
-     "game": "Medarot 2 Parts Collection",
-     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9",
-     "version": "0.9",
+     "id": "8bf8f18cc9555495",
+     "game": "Jinsei Game Densetsu",
+     "variant": "jinsei-game-densetsu-en-1.0",
+     "version": "1.0",
      "language": "en",
-     "platform": "gbc",
+     "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "159673DB",
-     "target_crc32": "5AB331E8",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.bps",
-     "sha256": "c31637f78cb8c00e448a70a215bc76fb5d7f41e5f9d90f51637f72f9b93d6286",
-     "size": 472048,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
-     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 5AB331E8 |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9A9A84BE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.bps\" \"Medarot 2 - Parts Collection (Japan).gbc\" \"Medarot 2 Parts Collection (EN v0.9).gbc\"\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+     "source_crc32": "590F4AFC",
+     "target_crc32": "959A07E1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jinsei-game-densetsu-v1.0/jinsei-game-densetsu-en-1.0.bps",
+     "sha256": "8bf8f18cc9555495da1bd1dc256162fae893ed7beb8430f845171cadda839370",
+     "size": 27661,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0",
+     "notes": "First release. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 959A07E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
     }
-   ]
+   ],
+   "produced_by": []
   },
   "5AB8D233": {
    "crc32": "5AB8D233",
@@ -1689,6 +2148,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9",
      "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ]
+  },
+  "5BE0FEE2": {
+   "crc32": "5BE0FEE2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d4a5a658d511d25a",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "5BE0FEE2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps",
+     "sha256": "d4a5a658d511d25a9bc678b2f265fcb8f595178330bd803d7ff21de7bc7b8e0f",
+     "size": 472052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
   },
@@ -1749,6 +2236,62 @@
     }
    ]
   },
+  "6089E905": {
+   "crc32": "6089E905",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e6f03566945b7642",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "6089E905",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0/robopon-moon-en-1.0.bps",
+     "sha256": "e6f03566945b76421445da17ef3a277e6086e4c5dda0dfcfe927673f76b64fd2",
+     "size": 183307,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
+     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "63159ACF": {
+   "crc32": "63159ACF",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d0a881b271acd22b",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "63159ACF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.1/robopon-star-en-1.0.1.bps",
+     "sha256": "d0a881b271acd22bb00f315c246ca5f5826dc8810dcb778de756ca22c168bd89",
+     "size": 183133,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
+    }
+   ]
+  },
   "63DBA7C9": {
    "crc32": "63DBA7C9",
    "size": 65536,
@@ -1762,7 +2305,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "64D13A6D",
@@ -1805,6 +2348,56 @@
     }
    ]
   },
+  "6427CD7A": {
+   "crc32": "6427CD7A",
+   "size": 2097152,
+   "names": [
+    "Kidou Senkan Nadesico - Ruri Ruri Mahjong"
+   ],
+   "patches": [
+    {
+     "id": "791acbea2ffb2a2d",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "A6D79898",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.0/nadesico-en-1.0.bps",
+     "sha256": "791acbea2ffb2a2d288ec4497bb2f7c379fdcab880a2943f38312aff5745261b",
+     "size": 186652,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0",
+     "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
+    },
+    {
+     "id": "f966f1173978a334",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "F49A2C81",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.0/nadesico-en-debug-1.0.bps",
+     "sha256": "f966f1173978a33423ae291febb4fe4eec19824ca627d47fa5dda0ad51d3cd3b",
+     "size": 186667,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0",
+     "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "64D13A6D": {
    "crc32": "64D13A6D",
    "size": 65536,
@@ -1814,13 +2407,33 @@
    ],
    "patches": [
     {
+     "id": "466be602416dbce4",
+     "game": "Othello World",
+     "variant": "othello-world-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64D13A6D",
+     "target_crc32": "DA2FCB5D",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/othello-world-v1.0.1/othello-world-en-1.0.1.bps",
+     "sha256": "466be602416dbce4fddb3d5cc79e06d958d520d38807d899d598f06ba351e932",
+     "size": 7618,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1",
+     "notes": "v1.0.1 has a new English title logo, closer to the Japanese one. Nothing else changed. Patch your original Japanese ROM again with this file.\n\nApply `othello-world-en-1.0.1.bps` to \"Othello World (Japan)\" (CRC32 64D13A6D). The result is CRC32 DA2FCB5D.\n\nDetails, screenshots and known issues: game page."
+    },
+    {
      "id": "9ff213e2a29a5f23",
      "game": "Othello World",
      "variant": "othello-world-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "64D13A6D",
@@ -1948,6 +2561,90 @@
    ],
    "produced_by": []
   },
+  "67894B21": {
+   "crc32": "67894B21",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9beb0b7441c28a2f",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "67894B21",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.bps",
+     "sha256": "9beb0b7441c28a2f506e68863b887b76a8ee7133aff0f5a9892bd4a2c4300b0a",
+     "size": 273090,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    }
+   ]
+  },
+  "68848B49": {
+   "crc32": "68848B49",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "88793f8052de21ef",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "68848B49",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.1/game-boy-wars-2-en-1.1.bps",
+     "sha256": "88793f8052de21ef8d818afad1779a8ffa3d692ff1b248db07d55958d4715191",
+     "size": 33443,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.1",
+     "notes": "Fixes the label under the picture shown when a building is attacked or a side surrenders, which v1.0 left in Japanese. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 68848B49."
+    }
+   ]
+  },
+  "68CB9182": {
+   "crc32": "68CB9182",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c449ba0fdc6479ec",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "68CB9182",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.1/robopon-bombom-en-1.0.1.bps",
+     "sha256": "c449ba0fdc6479ec17190a5a8cbc9b0cf941efc5beb789ec79ec38c7aea29df8",
+     "size": 158015,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. See the game page for how to patch and known issues."
+    }
+   ]
+  },
   "692D6794": {
    "crc32": "692D6794",
    "size": 1048576,
@@ -2026,6 +2723,65 @@
      "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
     }
    ]
+  },
+  "6D8794AE": {
+   "crc32": "6D8794AE",
+   "size": 65536,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9591cc99f1dc5fc1",
+     "game": "Mogura de Pon!",
+     "variant": "mogura-de-pon-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E1E3629F",
+     "target_crc32": "6D8794AE",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mogura-de-pon-v1.0/mogura-de-pon-en-1.0.bps",
+     "sha256": "9591cc99f1dc5fc170dba7cbd819fc2e2655ce78cb74cf89a3fe9035547e42b3",
+     "size": 10402,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0",
+     "notes": "First release. Apply to Mogura de Pon! (Japan), CRC32 E1E3629F. The patched ROM's CRC32 is 6D8794AE. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/mogura-de-pon/README.md"
+    }
+   ]
+  },
+  "71BEA855": {
+   "crc32": "71BEA855",
+   "size": 262144,
+   "names": [
+    "First release. Apply to Power Pro GB (Japan) (Rev 1)",
+    "Power Pro GB"
+   ],
+   "patches": [
+    {
+     "id": "2565e3d745555be2",
+     "game": "Power Pro GB",
+     "variant": "power-pro-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "71BEA855",
+     "target_crc32": "8FF84A77",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-gb-v1.0/power-pro-gb-en-1.0.bps",
+     "sha256": "2565e3d745555be2eb8a628843d6dfdc0a821ef5e8b9150f662ae344b17af9fc",
+     "size": 58516,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0",
+     "notes": "First release. Apply to Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 8FF84A77. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "7240D959": {
    "crc32": "7240D959",
@@ -2236,6 +2992,37 @@
     }
    ]
   },
+  "78206460": {
+   "crc32": "78206460",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to Gaiamaster Duel - Card Attackers (Japan)",
+    "Gaiamaster Duel - Card Attackers"
+   ],
+   "patches": [
+    {
+     "id": "30eaa266810b24e1",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "0D932847",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0/gaiamaster-duel-en-1.0.bps",
+     "sha256": "30eaa266810b24e196ba8a2970bf954e88819df2b5a54c885f7dc88a327b7018",
+     "size": 230220,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0",
+     "notes": "First release. Apply to Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460. The patched ROM's CRC32 is 0D932847. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gaiamaster-duel/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "78E14FA9": {
    "crc32": "78E14FA9",
    "size": 4194304,
@@ -2346,6 +3133,37 @@
     }
    ]
   },
+  "7D1D8FDC": {
+   "crc32": "7D1D8FDC",
+   "size": 1048576,
+   "names": [
+    "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan)",
+    "Super Chinese Land 1-2-3'"
+   ],
+   "patches": [
+    {
+     "id": "c3c275e0f8826722",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "2673A803",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0/super-chinese-land-123-en-1.0.bps",
+     "sha256": "c3c275e0f8826722c471ed652600fd98e70254f380bd5872a01dfe61eef660eb",
+     "size": 100474,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC; the patched ROM's CRC32 is 2673A803. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "8080CD1B": {
    "crc32": "8080CD1B",
    "size": 2097152,
@@ -2402,6 +3220,85 @@
     }
    ]
   },
+  "829E085A": {
+   "crc32": "829E085A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "691b14b3ee9fa564",
+     "game": "Medarot 2 Parts Collection",
+     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "159673DB",
+     "target_crc32": "829E085A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps",
+     "sha256": "691b14b3ee9fa564f495305f2a4422b909edad6e25dbbdfa7974aa1bd04c1e4a",
+     "size": 472150,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
+     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.bps` | mixed case | 829E085A |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0AA09F2F |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.DEBUG.bps` | mixed case, with the debug menu | 08CC49DF |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.1.ALL.CAPS.DEBUG.bps` | ALL CAPS, with the debug menu | 5BE0FEE2 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+    }
+   ]
+  },
+  "857B4019": {
+   "crc32": "857B4019",
+   "size": 1048576,
+   "names": [
+    "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan)",
+    "Robot Ponkots - Sun Version - Comic Bom Bom Special Version"
+   ],
+   "patches": [
+    {
+     "id": "c449ba0fdc6479ec",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "68CB9182",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.1/robopon-bombom-en-1.0.1.bps",
+     "sha256": "c449ba0fdc6479ec17190a5a8cbc9b0cf941efc5beb789ec79ec38c7aea29df8",
+     "size": 158015,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "d656a2cca86dcc26",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "F25D76BB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0/robopon-bombom-en-1.0.bps",
+     "sha256": "d656a2cca86dcc2686be61bd5029c0a7c0cd471e4d3fd5d3cf5f36f79f13a546",
+     "size": 158015,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    }
+   ],
+   "produced_by": []
+  },
   "86D04BFB": {
    "crc32": "86D04BFB",
    "size": 262144,
@@ -2432,6 +3329,65 @@
    ],
    "produced_by": []
   },
+  "87A29030": {
+   "crc32": "87A29030",
+   "size": 1048576,
+   "names": [
+    "English translation patch for Robot Ponkottsu - Moon Version (Japan)",
+    "Robot Poncots - Moon Version"
+   ],
+   "patches": [
+    {
+     "id": "e6f03566945b7642",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "6089E905",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0/robopon-moon-en-1.0.bps",
+     "sha256": "e6f03566945b76421445da17ef3a277e6086e4c5dda0dfcfe927673f76b64fd2",
+     "size": 183307,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
+     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+    }
+   ],
+   "produced_by": []
+  },
+  "8FF84A77": {
+   "crc32": "8FF84A77",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2565e3d745555be2",
+     "game": "Power Pro GB",
+     "variant": "power-pro-gb-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "71BEA855",
+     "target_crc32": "8FF84A77",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-gb-v1.0/power-pro-gb-en-1.0.bps",
+     "sha256": "2565e3d745555be2eb8a628843d6dfdc0a821ef5e8b9150f662ae344b17af9fc",
+     "size": 58516,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0",
+     "notes": "First release. Apply to Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 8FF84A77. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+    }
+   ]
+  },
   "9392C3C9": {
    "crc32": "9392C3C9",
    "size": 2097152,
@@ -2460,6 +3416,65 @@
     }
    ]
   },
+  "94563424": {
+   "crc32": "94563424",
+   "size": 524288,
+   "names": [
+    "First release. Apply to Game Boy Wars Turbo (Japan)",
+    "Game Boy Wars Turbo"
+   ],
+   "patches": [
+    {
+     "id": "e66f7146fd3dc4bc",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "98D2F4DA",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.0/game-boy-wars-turbo-en-1.0.bps",
+     "sha256": "e66f7146fd3dc4bc36f86b8af122c306ab83ba0535f57be298f5b429d315e18d",
+     "size": 19384,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0",
+     "notes": "First release. Apply to Game Boy Wars Turbo (Japan), CRC32 94563424. The patched ROM's CRC32 is 98D2F4DA. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/game-boy-wars-turbo/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "959A07E1": {
+   "crc32": "959A07E1",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8bf8f18cc9555495",
+     "game": "Jinsei Game Densetsu",
+     "variant": "jinsei-game-densetsu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "590F4AFC",
+     "target_crc32": "959A07E1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jinsei-game-densetsu-v1.0/jinsei-game-densetsu-en-1.0.bps",
+     "sha256": "8bf8f18cc9555495da1bd1dc256162fae893ed7beb8430f845171cadda839370",
+     "size": 27661,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0",
+     "notes": "First release. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 959A07E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
+    }
+   ]
+  },
   "987D1B07": {
    "crc32": "987D1B07",
    "size": 4194304,
@@ -2485,6 +3500,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
      "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
+  },
+  "98D2F4DA": {
+   "crc32": "98D2F4DA",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e66f7146fd3dc4bc",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "98D2F4DA",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.0/game-boy-wars-turbo-en-1.0.bps",
+     "sha256": "e66f7146fd3dc4bc36f86b8af122c306ab83ba0535f57be298f5b429d315e18d",
+     "size": 19384,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.0",
+     "notes": "First release. Apply to Game Boy Wars Turbo (Japan), CRC32 94563424. The patched ROM's CRC32 is 98D2F4DA. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/game-boy-wars-turbo/README.md"
     }
    ]
   },
@@ -2519,31 +3562,31 @@
    ],
    "produced_by": []
   },
-  "9A9A84BE": {
-   "crc32": "9A9A84BE",
-   "size": 4194304,
+  "9AB0AC67": {
+   "crc32": "9AB0AC67",
+   "size": 1048576,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "048fbd330230a8da",
-     "game": "Medarot 2 Parts Collection",
-     "variant": "Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "id": "f2eba6049e82f991",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.0",
+     "version": "1.0",
      "language": "en",
-     "platform": "gbc",
+     "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "159673DB",
-     "target_crc32": "9A9A84BE",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot2PartsCollectionGBC_0.9/Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "048fbd330230a8da5cc28f4bcee7670375c798ee4ec52cab3c214f1cd94f4458",
-     "size": 471925,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
-     "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, CRC32 159673DB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 5AB331E8 |\n| `Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9A9A84BE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.bps\" \"Medarot 2 - Parts Collection (Japan).gbc\" \"Medarot 2 Parts Collection (EN v0.9).gbc\"\n    flips --apply \"Medarot.2.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+     "source_crc32": "C191BD66",
+     "target_crc32": "9AB0AC67",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.0/monster-race-en-1.0.bps",
+     "sha256": "f2eba6049e82f991d684d192050eea61e7ff4c0dde181832c085967ed4901a5c",
+     "size": 183419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0",
+     "notes": "First release. Apply to Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66. The patched ROM's CRC32 is 9AB0AC67. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
     }
    ]
   },
@@ -2653,6 +3696,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0",
      "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
+    }
+   ]
+  },
+  "A6D79898": {
+   "crc32": "A6D79898",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "791acbea2ffb2a2d",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "A6D79898",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.0/nadesico-en-1.0.bps",
+     "sha256": "791acbea2ffb2a2d288ec4497bb2f7c379fdcab880a2943f38312aff5745261b",
+     "size": 186652,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0",
+     "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
     }
    ]
   },
@@ -2948,6 +4019,85 @@
    ],
    "produced_by": []
   },
+  "B28F32AC": {
+   "crc32": "B28F32AC",
+   "size": 1048576,
+   "names": [
+    "English translation patch for Robot Ponkottsu - Star Version (Japan)",
+    "Robot Poncots - Star Version"
+   ],
+   "patches": [
+    {
+     "id": "d0a881b271acd22b",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "63159ACF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.1/robopon-star-en-1.0.1.bps",
+     "sha256": "d0a881b271acd22bb00f315c246ca5f5826dc8810dcb778de756ca22c168bd89",
+     "size": 183133,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "d257a7c51e2c6f0e",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "E7530EF3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0/robopon-star-en-1.0.bps",
+     "sha256": "d257a7c51e2c6f0ec0b1b0ce3dc7e9a7b2119fed163ebad98e6008b56bb33fd8",
+     "size": 183132,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+    }
+   ],
+   "produced_by": []
+  },
+  "B2F0B60F": {
+   "crc32": "B2F0B60F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a45e551700c43fd",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "B2F0B60F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps",
+     "sha256": "5a45e551700c43fd49d97f84de459a80b8a793cf1f5ebc7d0845f87d65aa9624",
+     "size": 272850,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    }
+   ]
+  },
   "B31BE62D": {
    "crc32": "B31BE62D",
    "size": 4194304,
@@ -3007,6 +4157,34 @@
     }
    ],
    "produced_by": []
+  },
+  "B53CE8E3": {
+   "crc32": "B53CE8E3",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "48e06bd6bdd0a898",
+     "game": "Dragon Slayer Gaiden",
+     "variant": "dragon-slayer-gaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "10DCBDC3",
+     "target_crc32": "B53CE8E3",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.0/dragon-slayer-gaiden-en-1.0.bps",
+     "sha256": "48e06bd6bdd0a8984943f2d133ec88595dbff7116e5a6329e094e78302227b91",
+     "size": 31826,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0",
+     "notes": "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is B53CE8E3.\n\n**Secret name codes** (both are in the Japanese game). Type one as your name on a new game, capital first letter:\n\n* `Horo` starts you with the Horo Plume in your bag.\n* `Dead` starts you with 65535 money, and enemies do no damage.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    }
+   ]
   },
   "B72603FC": {
    "crc32": "B72603FC",
@@ -3209,6 +4387,34 @@
    ],
    "produced_by": []
   },
+  "BFAB12B4": {
+   "crc32": "BFAB12B4",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "47f0da489a2e3137",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "BFAB12B4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.0/game-boy-wars-2-en-1.0.bps",
+     "sha256": "47f0da489a2e3137eaa2766b63f4c100ab09eeb5c66e0673061e1364baf0c10c",
+     "size": 33063,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.0",
+     "notes": "First release. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 BFAB12B4."
+    }
+   ]
+  },
   "C13653C5": {
    "crc32": "C13653C5",
    "size": 1048576,
@@ -3259,6 +4465,37 @@
    ],
    "produced_by": []
   },
+  "C191BD66": {
+   "crc32": "C191BD66",
+   "size": 524288,
+   "names": [
+    "First release. Apply to Monster Race (Japan) (SGB Enhanced)",
+    "Monster Race"
+   ],
+   "patches": [
+    {
+     "id": "f2eba6049e82f991",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C191BD66",
+     "target_crc32": "9AB0AC67",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.0/monster-race-en-1.0.bps",
+     "sha256": "f2eba6049e82f991d684d192050eea61e7ff4c0dde181832c085967ed4901a5c",
+     "size": 183419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0",
+     "notes": "First release. Apply to Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66. The patched ROM's CRC32 is 9AB0AC67. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "C2C6ABE6": {
    "crc32": "C2C6ABE6",
    "size": 2097152,
@@ -3287,6 +4524,37 @@
      "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
     }
    ]
+  },
+  "C5501FCE": {
+   "crc32": "C5501FCE",
+   "size": 2097152,
+   "names": [
+    "Dejiko no Mahjong Party",
+    "First release. Apply to Dejiko no Mahjong Party (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "3fc762f8ff8e74c1",
+     "game": "Dejiko no Mahjong Party",
+     "variant": "dejiko-mahjong-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C5501FCE",
+     "target_crc32": "D33B15E5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dejiko-mahjong-v1.0/dejiko-mahjong-en-1.0.bps",
+     "sha256": "3fc762f8ff8e74c1cf4eaee80ce5d504e31f1864aa77c6e5e1023fcc8cba012a",
+     "size": 430112,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.0",
+     "notes": "First release. Apply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE. The patched ROM's CRC32 is D33B15E5. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "C567A50A": {
    "crc32": "C567A50A",
@@ -3566,6 +4834,34 @@
    ],
    "produced_by": []
   },
+  "D33B15E5": {
+   "crc32": "D33B15E5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3fc762f8ff8e74c1",
+     "game": "Dejiko no Mahjong Party",
+     "variant": "dejiko-mahjong-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C5501FCE",
+     "target_crc32": "D33B15E5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dejiko-mahjong-v1.0/dejiko-mahjong-en-1.0.bps",
+     "sha256": "3fc762f8ff8e74c1cf4eaee80ce5d504e31f1864aa77c6e5e1023fcc8cba012a",
+     "size": 430112,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.0",
+     "notes": "First release. Apply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE. The patched ROM's CRC32 is D33B15E5. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+    }
+   ]
+  },
   "D8282AC3": {
    "crc32": "D8282AC3",
    "size": 262144,
@@ -3666,6 +4962,34 @@
    ],
    "produced_by": []
   },
+  "DA2FCB5D": {
+   "crc32": "DA2FCB5D",
+   "size": 65536,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "466be602416dbce4",
+     "game": "Othello World",
+     "variant": "othello-world-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64D13A6D",
+     "target_crc32": "DA2FCB5D",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/othello-world-v1.0.1/othello-world-en-1.0.1.bps",
+     "sha256": "466be602416dbce4fddb3d5cc79e06d958d520d38807d899d598f06ba351e932",
+     "size": 7618,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1",
+     "notes": "v1.0.1 has a new English title logo, closer to the Japanese one. Nothing else changed. Patch your original Japanese ROM again with this file.\n\nApply `othello-world-en-1.0.1.bps` to \"Othello World (Japan)\" (CRC32 64D13A6D). The result is CRC32 DA2FCB5D.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
   "DC0A00D3": {
    "crc32": "DC0A00D3",
    "size": 4194304,
@@ -3719,6 +5043,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9",
      "notes": "**Daikaijuu Monogatari - The Miracle of the Zone** is Hudson's 1998 Game Boy card battle RPG based on the MOZ card game, released only in Japan. On your birthday your parents give you a deck of Zone cards, and you set out to become the Zone Champion: duel the regulars at your dad's bar, enter local tournaments, travel the world to the Majors (Paris, London, Cairo, Sydney, New York and more) and earn an invitation to the King's Cup in Hawaii. Line up five Summoners, call their kaiju, build combos and outscore your opponent.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Daikaijuu Monogatari - The Miracle of the Zone (Japan) (SGB Enhanced).gb* (No-Intro, 512 KB, CRC32 26D2D5C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 1 MB (the English text and graphics use new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Miracle.of.the.Zone.GB.EN.v0.9.bps` | mixed case | DCA01036 |\n| `Miracle.of.the.Zone.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 061928FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Miracle.of.the.Zone.GB.EN.v0.9.bps\" \"Daikaijuu …"
+    }
+   ]
+  },
+  "DCA82A9C": {
+   "crc32": "DCA82A9C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "429cd5558dd62701",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "DCA82A9C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps",
+     "sha256": "429cd5558dd627014448c5e3d4ed6023448edd8d78acfcfc45e1411d305f6a0f",
+     "size": 273184,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
     }
    ]
   },
@@ -3778,6 +5130,141 @@
     }
    ]
   },
+  "E1E3629F": {
+   "crc32": "E1E3629F",
+   "size": 32768,
+   "names": [
+    "First release. Apply to Mogura de Pon! (Japan)",
+    "Mogura de Pon!"
+   ],
+   "patches": [
+    {
+     "id": "9591cc99f1dc5fc1",
+     "game": "Mogura de Pon!",
+     "variant": "mogura-de-pon-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E1E3629F",
+     "target_crc32": "6D8794AE",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mogura-de-pon-v1.0/mogura-de-pon-en-1.0.bps",
+     "sha256": "9591cc99f1dc5fc170dba7cbd819fc2e2655ce78cb74cf89a3fe9035547e42b3",
+     "size": 10402,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0",
+     "notes": "First release. Apply to Mogura de Pon! (Japan), CRC32 E1E3629F. The patched ROM's CRC32 is 6D8794AE. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/mogura-de-pon/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "E3B0319E": {
+   "crc32": "E3B0319E",
+   "size": 1048576,
+   "names": [],
+   "patches": [
+    {
+     "id": "88793f8052de21ef",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "68848B49",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.1/game-boy-wars-2-en-1.1.bps",
+     "sha256": "88793f8052de21ef8d818afad1779a8ffa3d692ff1b248db07d55958d4715191",
+     "size": 33443,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.1",
+     "notes": "Fixes the label under the picture shown when a building is attacked or a side surrenders, which v1.0 left in Japanese. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 68848B49."
+    },
+    {
+     "id": "47f0da489a2e3137",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "BFAB12B4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.0/game-boy-wars-2-en-1.0.bps",
+     "sha256": "47f0da489a2e3137eaa2766b63f4c100ab09eeb5c66e0673061e1364baf0c10c",
+     "size": 33063,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.0",
+     "notes": "First release. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 BFAB12B4."
+    }
+   ],
+   "produced_by": []
+  },
+  "E5123F61": {
+   "crc32": "E5123F61",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3855b23b00f03b7d",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "E5123F61",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0/evangelion-mahjong-en-1.0.bps",
+     "sha256": "3855b23b00f03b7d5e853e599e52f3300e6ea210d702a50edd8754ac7a50de7b",
+     "size": 305459,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
+     "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    }
+   ]
+  },
+  "E7530EF3": {
+   "crc32": "E7530EF3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d257a7c51e2c6f0e",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "E7530EF3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0/robopon-star-en-1.0.bps",
+     "sha256": "d257a7c51e2c6f0ec0b1b0ce3dc7e9a7b2119fed163ebad98e6008b56bb33fd8",
+     "size": 183132,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+    }
+   ]
+  },
   "EC1AB27C": {
    "crc32": "EC1AB27C",
    "size": 2097152,
@@ -3805,6 +5292,97 @@
      "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
     }
    ]
+  },
+  "EE2D977F": {
+   "crc32": "EE2D977F",
+   "size": 2097152,
+   "names": [
+    "Medarot 3 - Parts Collection - Z kara no Chousenjou",
+    "Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "9beb0b7441c28a2f",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "67894B21",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.bps",
+     "sha256": "9beb0b7441c28a2f506e68863b887b76a8ee7133aff0f5a9892bd4a2c4300b0a",
+     "size": 273090,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    },
+    {
+     "id": "fb258973e3d60c11",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "026215A8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "fb258973e3d60c11e2f303ea164fb668bd3490a978b7af51e18dacf475f7f127",
+     "size": 272756,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    },
+    {
+     "id": "5a45e551700c43fd",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "B2F0B60F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps",
+     "sha256": "5a45e551700c43fd49d97f84de459a80b8a793cf1f5ebc7d0845f87d65aa9624",
+     "size": 272850,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    },
+    {
+     "id": "429cd5558dd62701",
+     "game": "Medarot 3 Parts Collection",
+     "variant": "Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EE2D977F",
+     "target_crc32": "DCA82A9C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Medarot3PartsCollectionGBC_0.9/Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps",
+     "sha256": "429cd5558dd627014448c5e3d4ed6023448edd8d78acfcfc45e1411d305f6a0f",
+     "size": 273184,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
+     "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
+    }
+   ],
+   "produced_by": []
   },
   "EE7F86E8": {
    "crc32": "EE7F86E8",
@@ -3863,6 +5441,34 @@
     }
    ]
   },
+  "F25D76BB": {
+   "crc32": "F25D76BB",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d656a2cca86dcc26",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "F25D76BB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0/robopon-bombom-en-1.0.bps",
+     "sha256": "d656a2cca86dcc2686be61bd5029c0a7c0cd471e4d3fd5d3cf5f36f79f13a546",
+     "size": 158015,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    }
+   ]
+  },
   "F44599E3": {
    "crc32": "F44599E3",
    "size": 2097152,
@@ -3888,6 +5494,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
      "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "F49A2C81": {
+   "crc32": "F49A2C81",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f966f1173978a334",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "F49A2C81",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.0/nadesico-en-debug-1.0.bps",
+     "sha256": "f966f1173978a33423ae291febb4fe4eec19824ca627d47fa5dda0ad51d3cd3b",
+     "size": 186667,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0",
+     "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
     }
    ]
   },

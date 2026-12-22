@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "10DCBDC3"
+ },
+ "crc32": "10DCBDC3",
+ "size": 131072,
+ "names": [
+  "Dragon Slayer Gaiden - Nemuri no Oukan",
+  "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "48e06bd6bdd0a898",
+   "game": "Dragon Slayer Gaiden",
+   "variant": "dragon-slayer-gaiden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "10DCBDC3",
+   "target_crc32": "B53CE8E3",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.0/dragon-slayer-gaiden-en-1.0.bps",
+   "sha256": "48e06bd6bdd0a8984943f2d133ec88595dbff7116e5a6329e094e78302227b91",
+   "size": 31826,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0",
+   "notes": "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is B53CE8E3.\n\n**Secret name codes** (both are in the Japanese game). Type one as your name on a new game, capital first letter:\n\n* `Horo` starts you with the Horo Plume in your bag.\n* `Dead` starts you with 65535 money, and enemies do no damage.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+  }
+ ],
+ "produced_by": []
+}

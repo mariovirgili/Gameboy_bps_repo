@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F49A2C81"
+ },
+ "crc32": "F49A2C81",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f966f1173978a334",
+   "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+   "variant": "nadesico-en-debug-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6427CD7A",
+   "target_crc32": "F49A2C81",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.0/nadesico-en-debug-1.0.bps",
+   "sha256": "f966f1173978a33423ae291febb4fe4eec19824ca627d47fa5dda0ad51d3cd3b",
+   "size": 186667,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0",
+   "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
+  }
+ ]
+}

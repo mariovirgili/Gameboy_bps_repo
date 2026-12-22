@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "30C26262"
+ },
+ "crc32": "30C26262",
+ "size": 1048576,
+ "names": [
+  "English patch for Game Boy Wars 3 (Japan)",
+  "Game Boy Wars 3"
+ ],
+ "patches": [
+  {
+   "id": "252c59d2438bdcca",
+   "game": "Game Boy Wars 3",
+   "variant": "game-boy-wars-3-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "30C26262",
+   "target_crc32": "360D8186",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0/game-boy-wars-3-en-1.0.bps",
+   "sha256": "252c59d2438bdcca8a00233edf91b93346ec37ccddeb146a499dd9affe79a6db",
+   "size": 91709,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0",
+   "notes": "English patch for Game Boy Wars 3 (Japan), CRC32 `30C26262`. Patched ROM CRC32 `360D8186`. Details: game page."
+  }
+ ],
+ "produced_by": []
+}

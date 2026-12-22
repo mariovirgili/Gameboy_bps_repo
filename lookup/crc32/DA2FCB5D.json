@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DA2FCB5D"
+ },
+ "crc32": "DA2FCB5D",
+ "size": 65536,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "466be602416dbce4",
+   "game": "Othello World",
+   "variant": "othello-world-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "64D13A6D",
+   "target_crc32": "DA2FCB5D",
+   "target_size": 65536,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/othello-world-v1.0.1/othello-world-en-1.0.1.bps",
+   "sha256": "466be602416dbce4fddb3d5cc79e06d958d520d38807d899d598f06ba351e932",
+   "size": 7618,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1",
+   "notes": "v1.0.1 has a new English title logo, closer to the Japanese one. Nothing else changed. Patch your original Japanese ROM again with this file.\n\nApply `othello-world-en-1.0.1.bps` to \"Othello World (Japan)\" (CRC32 64D13A6D). The result is CRC32 DA2FCB5D.\n\nDetails, screenshots and known issues: game page."
+  }
+ ]
+}

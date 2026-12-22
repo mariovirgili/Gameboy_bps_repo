@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "68848B49"
+ },
+ "crc32": "68848B49",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "88793f8052de21ef",
+   "game": "Game Boy Wars 2",
+   "variant": "game-boy-wars-2-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E3B0319E",
+   "target_crc32": "68848B49",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.1/game-boy-wars-2-en-1.1.bps",
+   "sha256": "88793f8052de21ef8d818afad1779a8ffa3d692ff1b248db07d55958d4715191",
+   "size": 33443,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.1",
+   "notes": "Fixes the label under the picture shown when a building is attacked or a side surrenders, which v1.0 left in Japanese. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 68848B49."
+  }
+ ]
+}

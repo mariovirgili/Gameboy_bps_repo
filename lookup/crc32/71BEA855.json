@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "71BEA855"
+ },
+ "crc32": "71BEA855",
+ "size": 262144,
+ "names": [
+  "First release. Apply to Power Pro GB (Japan) (Rev 1)",
+  "Power Pro GB"
+ ],
+ "patches": [
+  {
+   "id": "2565e3d745555be2",
+   "game": "Power Pro GB",
+   "variant": "power-pro-gb-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "71BEA855",
+   "target_crc32": "8FF84A77",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-gb-v1.0/power-pro-gb-en-1.0.bps",
+   "sha256": "2565e3d745555be2eb8a628843d6dfdc0a821ef5e8b9150f662ae344b17af9fc",
+   "size": 58516,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.0",
+   "notes": "First release. Apply to Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 8FF84A77. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
+  }
+ ],
+ "produced_by": []
+}

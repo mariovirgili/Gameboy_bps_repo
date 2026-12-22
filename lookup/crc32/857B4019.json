@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "857B4019"
+ },
+ "crc32": "857B4019",
+ "size": 1048576,
+ "names": [
+  "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan)",
+  "Robot Ponkots - Sun Version - Comic Bom Bom Special Version"
+ ],
+ "patches": [
+  {
+   "id": "c449ba0fdc6479ec",
+   "game": "Robopon: Comic Bom Bom Special Version",
+   "variant": "robopon-bombom-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "857B4019",
+   "target_crc32": "68CB9182",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.1/robopon-bombom-en-1.0.1.bps",
+   "sha256": "c449ba0fdc6479ec17190a5a8cbc9b0cf941efc5beb789ec79ec38c7aea29df8",
+   "size": 158015,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.1",
+   "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 68CB9182. v1.0.1 lines up the W and L headings on the battle record screen. See the game page for how to patch and known issues."
+  },
+  {
+   "id": "d656a2cca86dcc26",
+   "game": "Robopon: Comic Bom Bom Special Version",
+   "variant": "robopon-bombom-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "857B4019",
+   "target_crc32": "F25D76BB",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0/robopon-bombom-en-1.0.bps",
+   "sha256": "d656a2cca86dcc2686be61bd5029c0a7c0cd471e4d3fd5d3cf5f36f79f13a546",
+   "size": 158015,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
+   "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+  }
+ ],
+ "produced_by": []
+}

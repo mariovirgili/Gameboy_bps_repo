@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5337FF55"
+ },
+ "crc32": "5337FF55",
+ "size": 2097152,
+ "names": [
+  "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan)",
+  "Shinseiki Evangelion - Mahjong Hokan Keikaku"
+ ],
+ "patches": [
+  {
+   "id": "521b59f1755ee1ef",
+   "game": "Evangelion: Mahjong Instrumentality Project",
+   "variant": "evangelion-mahjong-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5337FF55",
+   "target_crc32": "17E5DF06",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
+   "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
+   "size": 305597,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
+   "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+  },
+  {
+   "id": "3855b23b00f03b7d",
+   "game": "Evangelion: Mahjong Instrumentality Project",
+   "variant": "evangelion-mahjong-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5337FF55",
+   "target_crc32": "E5123F61",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0/evangelion-mahjong-en-1.0.bps",
+   "sha256": "3855b23b00f03b7d5e853e599e52f3300e6ea210d702a50edd8754ac7a50de7b",
+   "size": 305459,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
+   "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+  }
+ ],
+ "produced_by": []
+}
