@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "448B11D2"
+ },
+ "crc32": "448B11D2",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3f3c481ed1b39ac3",
+   "game": "Tekkyu Fight! The Great Battle Gaiden",
+   "variant": "tekkyu-fight-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B8DA8EB5",
+   "target_crc32": "448B11D2",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tekkyu-fight-v1.0/tekkyu-fight-en-1.0.bps",
+   "sha256": "3f3c481ed1b39ac31469fc49b430d8905f74c9e34140e5ac4c9f96761969270c",
+   "size": 6142,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tekkyu-fight-v1.0",
+   "notes": "AI English translation of **Tekkyu Fight! The Great Battle Gaiden** (Game Boy, Banpresto, 1993): the whole story, stage cards, menus and a redrawn title logo.\n\nApply `tekkyu-fight-en-1.0.bps` to the Japanese ROM, CRC32 `B8DA8EB5`. The patched ROM's CRC32 is `448B11D2`.\n\nTested in an emulator only. Screenshots and details are on the game page."
+  }
+ ]
+}

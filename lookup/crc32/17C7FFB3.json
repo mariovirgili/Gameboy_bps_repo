@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "17C7FFB3"
+ },
+ "crc32": "17C7FFB3",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1f951ea3994e97e9",
+   "game": "Dragon Slayer Gaiden",
+   "variant": "dragon-slayer-gaiden-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "10DCBDC3",
+   "target_crc32": "17C7FFB3",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.1/dragon-slayer-gaiden-en-1.1.bps",
+   "sha256": "1f951ea3994e97e961176577787864fb15bb55724287314778effeb096e9f287",
+   "size": 31866,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1",
+   "notes": "Fixes for Dragon Slayer Gaiden. Apply to the original Japanese ROM (not to a v1.0 patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is 17C7FFB3. Saves made with v1.0 carry over.\n\n* Fixed a garbled, wrong message when using Fly while your hero was still stepping.\n* \"Continue / New Game\" now fits inside its box.\n* Tidied the field menu, the item list page number and the staff roll.\n* Cries and robot noises that were still in romanized Japanese are now English, and one villager's line about the north temple is corrected.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+  }
+ ]
+}

@@ -8,28 +8,29 @@
  "names": [
   "First release. Apply to Gaiamaster Duel - Card Attackers (Japan)",
   "Gaiamaster Duel - Card Attackers",
+  "e shouts that were left in romanized Japanese are now in English. Apply to the original Gaiamaster Duel - Card Attackers (Japan)",
   "ng in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan)"
  ],
  "patches": [
   {
-   "id": "87de5ddf306e940f",
+   "id": "330385abc4b605df",
    "game": "Gaiamaster Duel: Card Attackers",
-   "variant": "gaiamaster-duel-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "gaiamaster-duel-en-1.1",
+   "version": "1.1",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "78206460",
-   "target_crc32": "41D3EB58",
+   "target_crc32": "432E1717",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0.1/gaiamaster-duel-en-1.0.1.bps",
-   "sha256": "87de5ddf306e940f7eacb88573b930d9fe90408ee4f00718c9bda387c3362b98",
-   "size": 230511,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.1/gaiamaster-duel-en-1.1.bps",
+   "sha256": "330385abc4b605df3a8ab13afe3010de821389a8777b7fc61ca3a71b2b1e8494",
+   "size": 231840,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1",
-   "notes": "Fixes leftover letters from the previous message showing in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a v1.0 patched ROM. The patched ROM's CRC32 is 41D3EB58."
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.1",
+   "notes": "The deck editor's button bar and card pop-up, the page label on the deck view screen and the two card pack banners are now in English. The turn menu item that opens Save and Retire now says \"Save\" and fits its window. \"Son Goku\" in one list is now \"Sun Goku\", and battle shouts that were left in romanized Japanese are now in English. Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is 432E1717."
   },
   {
    "id": "30eaa266810b24e1",
@@ -50,6 +51,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0",
    "notes": "First release. Apply to Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460. The patched ROM's CRC32 is 0D932847. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gaiamaster-duel/README.md"
+  },
+  {
+   "id": "87de5ddf306e940f",
+   "game": "Gaiamaster Duel: Card Attackers",
+   "variant": "gaiamaster-duel-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "78206460",
+   "target_crc32": "41D3EB58",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.0.1/gaiamaster-duel-en-1.0.1.bps",
+   "sha256": "87de5ddf306e940f7eacb88573b930d9fe90408ee4f00718c9bda387c3362b98",
+   "size": 230511,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0.1",
+   "notes": "Fixes leftover letters from the previous message showing in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a v1.0 patched ROM. The patched ROM's CRC32 is 41D3EB58."
   }
  ],
  "produced_by": []

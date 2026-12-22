@@ -7,9 +7,30 @@
  "size": 4194304,
  "names": [
   "Densha de Go!",
-  "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan)"
+  "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan)",
+  "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan)"
  ],
  "patches": [
+  {
+   "id": "4e67aae546148238",
+   "game": "Densha de Go!",
+   "variant": "densha-de-go-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "14375072",
+   "target_crc32": "59F58744",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.1/densha-de-go-en-1.1.bps",
+   "sha256": "4e67aae546148238afea4eebbd8723498f2fd15faa233e6d45bd8a068dee935b",
+   "size": 108982,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.1",
+   "notes": "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 59F58744. Fixes: the Hard difficulty setting was labelled \"Easy\" and Easy was left in Japanese; \"sec\" no longer touches the numbers on the results screen; one staff name reading is corrected. Saves from v1.0 carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
+  },
   {
    "id": "adfed2ad0de37e7f",
    "game": "Densha de Go!",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "14375072",

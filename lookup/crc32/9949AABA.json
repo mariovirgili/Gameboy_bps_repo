@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9949AABA"
+ },
+ "crc32": "9949AABA",
+ "size": 131072,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "19fb7f9a9c8cd011",
+   "game": "SD Lupin the 3rd: Safecracking Caper",
+   "variant": "sd-lupin-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F0B73DB4",
+   "target_crc32": "9949AABA",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-lupin-v1.0/sd-lupin-en-1.0.bps",
+   "sha256": "19fb7f9a9c8cd011f364e69bc7e6ac6df75980a19bc83b4a6e69fa561397b386",
+   "size": 4770,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-lupin-v1.0",
+   "notes": "AI English translation of **SD Lupin Sansei: Kinko Yaburi Daisakusen** (Game Boy, Banpresto, 1989): the stage select, boss introductions, item menu, stage-clear message and a redrawn title logo.\n\nApply `sd-lupin-en-1.0.bps` to the Japanese ROM, CRC32 `F0B73DB4`. The patched ROM's CRC32 is `9949AABA`.\n\nTested in an emulator only. Screenshots and details are on the game page."
+  }
+ ]
+}

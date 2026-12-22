@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7EAF671A"
+ },
+ "crc32": "7EAF671A",
+ "size": 131072,
+ "names": [
+  "Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki"
+ ],
+ "patches": [
+  {
+   "id": "830f37e5efbbfcdb",
+   "game": "Nekketsu Koukou Dodgeball-bu",
+   "variant": "nekketsu-dodgeball-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7EAF671A",
+   "target_crc32": "4E8D7174",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nekketsu-dodgeball-v1.0/nekketsu-dodgeball-en-v1.0.bps",
+   "sha256": "830f37e5efbbfcdb1e9ff586161c6e190024be53119c3ca7bc6d738c871d9702",
+   "size": 37672,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0",
+   "notes": "English translation of Nekketsu Koukou Dodgeball-bu (Game Boy). Apply to the Japanese ROM, CRC32 7EAF671A; the result is CRC32 4E8D7174. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nekketsu-dodgeball/README.md"
+  }
+ ],
+ "produced_by": []
+}
