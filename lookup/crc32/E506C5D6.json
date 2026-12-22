@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E506C5D6"
+ },
+ "crc32": "E506C5D6",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b892b0ccba50fc9f",
+   "game": "SD Hiryuu no Ken Gaiden",
+   "variant": "sd-hiryuu-gaiden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C4D09768",
+   "target_crc32": "E506C5D6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-gaiden-v1.0/sd-hiryuu-gaiden-en-1.0.bps",
+   "sha256": "b892b0ccba50fc9ff59bd3258fd3b4a46528d969dc64ad4ef484c745919442c7",
+   "size": 30398,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.0",
+   "notes": "First English patch for SD Hiryuu no Ken Gaiden (Game Boy). Apply sd-hiryuu-gaiden-en-1.0.bps to the Japanese ROM \"SD Hiryuu no Ken Gaiden (Japan)\" (CRC32 C4D09768). Result: CRC32 E506C5D6. Details and screenshots: games/sd-hiryuu-gaiden/README.md"
+  }
+ ]
+}

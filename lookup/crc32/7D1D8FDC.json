@@ -7,9 +7,30 @@
  "size": 1048576,
  "names": [
   "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan)",
-  "Super Chinese Land 1-2-3'"
+  "Super Chinese Land 1-2-3'",
+  "ore games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan)"
  ],
  "patches": [
+  {
+   "id": "4aa1441c9a107d60",
+   "game": "Super Chinese Land 1-2-3'",
+   "variant": "super-chinese-land-123-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7D1D8FDC",
+   "target_crc32": "E3A5DDB8",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.1/super-chinese-land-123-en-1.0.1.bps",
+   "sha256": "4aa1441c9a107d6060f3e31d37d2ed9ec2918d19e211a0f5a1c8d517ff6ac506",
+   "size": 100571,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1",
+   "notes": "English translation patch v1.0.1 (made with AI). Fixes two lines that showed wrong letters: the Culture Brain card before games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to a v1.0 build); the patched ROM's CRC32 is E3A5DDB8. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+  },
   {
    "id": "c3c275e0f8826722",
    "game": "Super Chinese Land 1-2-3'",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "7D1D8FDC",

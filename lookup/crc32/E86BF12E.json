@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E86BF12E"
+ },
+ "crc32": "E86BF12E",
+ "size": 1048576,
+ "names": [
+  "Cyborg Kuro-chan 2 - White Woods no Gyakushuu",
+  "Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc"
+ ],
+ "patches": [
+  {
+   "id": "d9f58a0300f716b2",
+   "game": "Cyborg Kuro-chan 2: White Woods Strikes Back (GBC)",
+   "variant": "Cyborg.Kuro-chan.2.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E86BF12E",
+   "target_crc32": "AFCC0CB5",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochan2GBC_0.9/Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps",
+   "sha256": "d9f58a0300f716b27be9502d2eef04613ea1a3dc67ffd9698e675c2e18a32cc4",
+   "size": 288586,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9",
+   "notes": "**Cyborg Kuro-chan 2: White Woods Strikes Back** (*Cyborg Kuro-chan 2 - White Woods no Gyakushuu*) is a 2000 action game by Konami for the Game Boy Color, released only in Japan and based on the manga and anime by Naoki Yokouchi. White Woods is back, and the black cyborg cat Kuro-chan has to stop him, whether he likes it or not. Run, jump, shoot down half the scenery and collect 420 \"Kuropon\": gatling guns, missiles, giant swords, spears, shields, a bucket and a pair of woolen undies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc* (No-Intro, 1 MB, CRC32 E86BF12E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps` | mixed case | AFCC0CB5 |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F674DEE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps\" \"Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc\" \"Cyborg Kuro-chan 2 (EN v0.9).gbc\"\n    flips --apply …"
+  },
+  {
+   "id": "5b8dd24ffecef608",
+   "game": "Cyborg Kuro-chan 2: White Woods Strikes Back (GBC)",
+   "variant": "Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E86BF12E",
+   "target_crc32": "1F674DEE",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochan2GBC_0.9/Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "5b8dd24ffecef608c17b59117de19201fd1948588484c6b1341d8761afb9b844",
+   "size": 300310,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9",
+   "notes": "**Cyborg Kuro-chan 2: White Woods Strikes Back** (*Cyborg Kuro-chan 2 - White Woods no Gyakushuu*) is a 2000 action game by Konami for the Game Boy Color, released only in Japan and based on the manga and anime by Naoki Yokouchi. White Woods is back, and the black cyborg cat Kuro-chan has to stop him, whether he likes it or not. Run, jump, shoot down half the scenery and collect 420 \"Kuropon\": gatling guns, missiles, giant swords, spears, shields, a bucket and a pair of woolen undies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc* (No-Intro, 1 MB, CRC32 E86BF12E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps` | mixed case | AFCC0CB5 |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F674DEE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps\" \"Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc\" \"Cyborg Kuro-chan 2 (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}

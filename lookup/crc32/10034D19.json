@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "10034D19"
+ },
+ "crc32": "10034D19",
+ "size": 1048576,
+ "names": [
+  "SD Hiryuu no Ken Gaiden 2",
+  "SD Hiryuu no Ken Gaiden 2 (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "c1f20dab7c71915b",
+   "game": "SD Hiryuu no Ken Gaiden 2",
+   "variant": "sd-hiryuu-gaiden-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "10034D19",
+   "target_crc32": "4880B39A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-gaiden-2-v1.0/sd-hiryuu-gaiden-2-en-1.0.bps",
+   "sha256": "c1f20dab7c71915b09baf01dfb2859d7867a67e6a6eaed1bb661fcc5c7879dc0",
+   "size": 42824,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-2-v1.0",
+   "notes": "First English patch for SD Hiryuu no Ken Gaiden 2 (Game Boy). Apply sd-hiryuu-gaiden-2-en-1.0.bps to the Japanese ROM \"SD Hiryuu no Ken Gaiden 2 (Japan)\" (CRC32 10034D19). Result: CRC32 4880B39A. Details and screenshots: games/sd-hiryuu-gaiden-2/README.md"
+  }
+ ],
+ "produced_by": []
+}
