@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "ABFB84DF"
+ },
+ "crc32": "ABFB84DF",
+ "size": 262144,
+ "names": [
+  "Nekketsu! Beach Volley Da yo Kunio-kun"
+ ],
+ "patches": [
+  {
+   "id": "a1d1ec73fcd30491",
+   "game": "Nekketsu! Beach Volley Da yo Kunio-kun",
+   "variant": "beach-volley-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ABFB84DF",
+   "target_crc32": "0093A06E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beach-volley-v1.0/beach-volley-en-v1.0.bps",
+   "sha256": "a1d1ec73fcd304917d352ff0f1a5c0efba506d8a01cadeb029c2a4c6eaff3a05",
+   "size": 109055,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0",
+   "notes": "First release. Apply to the Japanese ROM (CRC32 ABFB84DF); the result is CRC32 0093A06E. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/beach-volley/README.md"
+  }
+ ],
+ "produced_by": []
+}

@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 34 |
-| Game Boy Color | 385 | 53 |
+| Game Boy | 483 | 35 |
+| Game Boy Color | 385 | 54 |
 
 Last change to the patch catalog: 2026-12-22.
 
-## Titles with translation patches (87)
+## Titles with translation patches (89)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -24,6 +24,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.0) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0) |
 | ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0) |
+| ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.0) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
@@ -48,7 +49,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.0) |
-| ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
+| ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1) |
 | ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1) |
@@ -64,6 +65,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | Monster Race | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0) |
 | ✅ | Monster Race 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
+| ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
@@ -321,7 +323,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Kingyo Chuuihou! - Wapiko no Wakuwaku Stamp Rally! | `E69A6F0A` | — |
 |  | Kingyo Chuuihou! 2 - Gyopi-chan o Sagase! | `F3CCADC3` | — |
 |  | Kinin Koumaroku Oni | `AAF6366C` `B7F48649` | — |
-| ✅ | **Kinnikuman - The Dream Match** | `48C2CD38` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0) |
+| ✅ | **Kinnikuman - The Dream Match** | `48C2CD38` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 |  | Kitchen Panic | `909937CB` | — |
 |  | Kiteretsu Daihyakka - Bouken Ooedo Juraki | `D53548B0` | — |
 |  | Kizuchi da Quiz da Gen-san da! | `74A52399` | — |
@@ -397,7 +399,7 @@ Last change to the patch catalog: 2026-12-22.
 |  | Navyblue 98 | `2CBE5381` | — |
 |  | Nectaris GB | `20BFD7EF` | — |
 |  | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | `7EAF671A` | — |
-|  | Nekketsu! Beach Volley Da yo Kunio-kun | `ABFB84DF` | — |
+| ✅ | **Nekketsu! Beach Volley Da yo Kunio-kun** | `ABFB84DF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 |  | Nekojara Monogatari | `3D6D309B` | — |
 | ✅ | **Nettou Garou Densetsu 2 - Aratanaru Tatakai** | `AA98687F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 |  | Nettou Real Bout Garou Densetsu Special | `F4031D4C` | — |
@@ -651,7 +653,7 @@ Last change to the patch catalog: 2026-12-22.
 | ✅ | **Dejiko no Mahjong Party** | `C5501FCE` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.0) |
 | ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.0) |
 | ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.0) |
-|  | Dino Breeder 3 - Gaia Fukkatsu | `D9F071BB` | — |
+| ✅ | **Dino Breeder 3 - Gaia Fukkatsu** | `D9F071BB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 |  | Dino Breeder 4 | `B0106777` | — |
 | ✅ | **Dokapon! - Millennium Quest** | `4FE9E966` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 |  | Doki x Doki Sasete!! | `19A73F60` | — |

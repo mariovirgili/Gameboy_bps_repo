@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6345B395"
+ },
+ "crc32": "6345B395",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d8efd33065d20d6b",
+   "game": "Dino Breeder 3 - Gaia Fukkatsu",
+   "variant": "Dino.Breeder.3.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D9F071BB",
+   "target_crc32": "6345B395",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder3GBC_0.9/Dino.Breeder.3.GBC.EN.v0.9.bps",
+   "sha256": "d8efd33065d20d6b74c5602e606d27a4d2ed5697d6b02d2f26162479ee396c5b",
+   "size": 116087,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9",
+   "notes": "**Dino Breeder 3: Gaia Returns** (*Dino Breeder 3: Gaia Fukkatsu*) is a 1999 dinosaur raising game by Digital Kids and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. You are the grandchild of the legendary breeder Zeus. With Dr. Matsunaga you travel to the Dino Breeding Zone, where clone dinosaurs have appeared and the old enemy Gaia is back. Hatch an egg, feed your dinosaur and look after it while it walks, win the battles you meet on the road, and mix its DNA in the Fusions to find new species. The road splits many times, and there are several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 D9F071BB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.3.GBC.EN.v0.9.bps` | mixed case | 6345B395 |\n| `Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B868FEFE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dino.Breeder.3.GBC.EN.v0.9.bps\" \"Dino Breeder 3 - Gaia Fukkatsu …"
+  }
+ ]
+}

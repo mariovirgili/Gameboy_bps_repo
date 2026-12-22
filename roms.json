@@ -2,6 +2,34 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
+  "0093A06E": {
+   "crc32": "0093A06E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a1d1ec73fcd30491",
+     "game": "Nekketsu! Beach Volley Da yo Kunio-kun",
+     "variant": "beach-volley-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABFB84DF",
+     "target_crc32": "0093A06E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beach-volley-v1.0/beach-volley-en-v1.0.bps",
+     "sha256": "a1d1ec73fcd304917d352ff0f1a5c0efba506d8a01cadeb029c2a4c6eaff3a05",
+     "size": 109055,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0",
+     "notes": "First release. Apply to the Japanese ROM (CRC32 ABFB84DF); the result is CRC32 0093A06E. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/beach-volley/README.md"
+    }
+   ]
+  },
   "014083A8": {
    "crc32": "014083A8",
    "size": 4194304,
@@ -377,7 +405,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "48C2CD38",
@@ -2350,9 +2378,30 @@
    "size": 131072,
    "names": [
     "Kinnikuman - The Dream Match",
+    "Kinnikuman - The Dream Match (Japan)",
     "Kinnikuman - The Dream Match (Japan).gb"
    ],
    "patches": [
+    {
+     "id": "b8be6e85ee76da9f",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "C7E20DA4",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.1/kinnikuman-dream-match-en-1.0.1.bps",
+     "sha256": "b8be6e85ee76da9fce9ce042c7a169302ef74db3431c4fcfdecb4c5d7848f0d7",
+     "size": 7065,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1",
+     "notes": "**Fixed in v1.0.1:** if the title screen was left idle, v1.0 turned white after the first demo fight and stayed white until Start was pressed. The demo now keeps cycling, as in the original. Nothing else changes.\n\nApply `kinnikuman-dream-match-en-1.0.1.bps` to the original Japanese ROM \"Kinnikuman - The Dream Match (Japan)\" (CRC32 48C2CD38), not to a ROM already patched with v1.0. Result: CRC32 C7E20DA4.\n\nFull notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/kinnikuman-dream-match/README.md"
+    },
     {
      "id": "8ce4a19415bba774",
      "game": "Kinnikuman: The Dream Match",
@@ -2360,7 +2409,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "48C2CD38",
@@ -3216,6 +3265,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.1",
      "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 63159ACF. Fixes the height and weight labels on the robot data pages and the W and L headings on the battle record screen, and rewords three robot descriptions. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "6345B395": {
+   "crc32": "6345B395",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d8efd33065d20d6b",
+     "game": "Dino Breeder 3 - Gaia Fukkatsu",
+     "variant": "Dino.Breeder.3.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9F071BB",
+     "target_crc32": "6345B395",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder3GBC_0.9/Dino.Breeder.3.GBC.EN.v0.9.bps",
+     "sha256": "d8efd33065d20d6b74c5602e606d27a4d2ed5697d6b02d2f26162479ee396c5b",
+     "size": 116087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9",
+     "notes": "**Dino Breeder 3: Gaia Returns** (*Dino Breeder 3: Gaia Fukkatsu*) is a 1999 dinosaur raising game by Digital Kids and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. You are the grandchild of the legendary breeder Zeus. With Dr. Matsunaga you travel to the Dino Breeding Zone, where clone dinosaurs have appeared and the old enemy Gaia is back. Hatch an egg, feed your dinosaur and look after it while it walks, win the battles you meet on the road, and mix its DNA in the Fusions to find new species. The road splits many times, and there are several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 D9F071BB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.3.GBC.EN.v0.9.bps` | mixed case | 6345B395 |\n| `Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B868FEFE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dino.Breeder.3.GBC.EN.v0.9.bps\" \"Dino Breeder 3 - Gaia Fukkatsu …"
     }
    ]
   },
@@ -5515,6 +5592,36 @@
     }
    ]
   },
+  "ABFB84DF": {
+   "crc32": "ABFB84DF",
+   "size": 262144,
+   "names": [
+    "Nekketsu! Beach Volley Da yo Kunio-kun"
+   ],
+   "patches": [
+    {
+     "id": "a1d1ec73fcd30491",
+     "game": "Nekketsu! Beach Volley Da yo Kunio-kun",
+     "variant": "beach-volley-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABFB84DF",
+     "target_crc32": "0093A06E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beach-volley-v1.0/beach-volley-en-v1.0.bps",
+     "sha256": "a1d1ec73fcd304917d352ff0f1a5c0efba506d8a01cadeb029c2a4c6eaff3a05",
+     "size": 109055,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0",
+     "notes": "First release. Apply to the Japanese ROM (CRC32 ABFB84DF); the result is CRC32 0093A06E. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/beach-volley/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "AF030940": {
    "crc32": "AF030940",
    "size": 262144,
@@ -5922,6 +6029,34 @@
     }
    ],
    "produced_by": []
+  },
+  "B868FEFE": {
+   "crc32": "B868FEFE",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "347b9f296f32cb85",
+     "game": "Dino Breeder 3 - Gaia Fukkatsu",
+     "variant": "Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9F071BB",
+     "target_crc32": "B868FEFE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder3GBC_0.9/Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "347b9f296f32cb85048c457c1b0fe39cc2f19e02892bf65b8bb106ee55c368c7",
+     "size": 116451,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9",
+     "notes": "**Dino Breeder 3: Gaia Returns** (*Dino Breeder 3: Gaia Fukkatsu*) is a 1999 dinosaur raising game by Digital Kids and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. You are the grandchild of the legendary breeder Zeus. With Dr. Matsunaga you travel to the Dino Breeding Zone, where clone dinosaurs have appeared and the old enemy Gaia is back. Hatch an egg, feed your dinosaur and look after it while it walks, win the battles you meet on the road, and mix its DNA in the Fusions to find new species. The road splits many times, and there are several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 D9F071BB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.3.GBC.EN.v0.9.bps` | mixed case | 6345B395 |\n| `Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B868FEFE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dino.Breeder.3.GBC.EN.v0.9.bps\" \"Dino Breeder 3 - Gaia Fukkatsu …"
+    }
+   ]
   },
   "B9715AC9": {
    "crc32": "B9715AC9",
@@ -6487,6 +6622,34 @@
     }
    ]
   },
+  "C7E20DA4": {
+   "crc32": "C7E20DA4",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b8be6e85ee76da9f",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "C7E20DA4",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.1/kinnikuman-dream-match-en-1.0.1.bps",
+     "sha256": "b8be6e85ee76da9fce9ce042c7a169302ef74db3431c4fcfdecb4c5d7848f0d7",
+     "size": 7065,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1",
+     "notes": "**Fixed in v1.0.1:** if the title screen was left idle, v1.0 turned white after the first demo fight and stayed white until Start was pressed. The demo now keeps cycling, as in the original. Nothing else changes.\n\nApply `kinnikuman-dream-match-en-1.0.1.bps` to the original Japanese ROM \"Kinnikuman - The Dream Match (Japan)\" (CRC32 48C2CD38), not to a ROM already patched with v1.0. Result: CRC32 C7E20DA4.\n\nFull notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/kinnikuman-dream-match/README.md"
+    }
+   ]
+  },
   "C8103EC0": {
    "crc32": "C8103EC0",
    "size": 4194304,
@@ -7032,6 +7195,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
      "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "D9F071BB": {
+   "crc32": "D9F071BB",
+   "size": 2097152,
+   "names": [
+    "Dino Breeder 3 - Gaia Fukkatsu",
+    "Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc"
+   ],
+   "patches": [
+    {
+     "id": "d8efd33065d20d6b",
+     "game": "Dino Breeder 3 - Gaia Fukkatsu",
+     "variant": "Dino.Breeder.3.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9F071BB",
+     "target_crc32": "6345B395",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder3GBC_0.9/Dino.Breeder.3.GBC.EN.v0.9.bps",
+     "sha256": "d8efd33065d20d6b74c5602e606d27a4d2ed5697d6b02d2f26162479ee396c5b",
+     "size": 116087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9",
+     "notes": "**Dino Breeder 3: Gaia Returns** (*Dino Breeder 3: Gaia Fukkatsu*) is a 1999 dinosaur raising game by Digital Kids and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. You are the grandchild of the legendary breeder Zeus. With Dr. Matsunaga you travel to the Dino Breeding Zone, where clone dinosaurs have appeared and the old enemy Gaia is back. Hatch an egg, feed your dinosaur and look after it while it walks, win the battles you meet on the road, and mix its DNA in the Fusions to find new species. The road splits many times, and there are several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 D9F071BB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.3.GBC.EN.v0.9.bps` | mixed case | 6345B395 |\n| `Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B868FEFE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dino.Breeder.3.GBC.EN.v0.9.bps\" \"Dino Breeder 3 - Gaia Fukkatsu …"
+    },
+    {
+     "id": "347b9f296f32cb85",
+     "game": "Dino Breeder 3 - Gaia Fukkatsu",
+     "variant": "Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9F071BB",
+     "target_crc32": "B868FEFE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder3GBC_0.9/Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "347b9f296f32cb85048c457c1b0fe39cc2f19e02892bf65b8bb106ee55c368c7",
+     "size": 116451,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9",
+     "notes": "**Dino Breeder 3: Gaia Returns** (*Dino Breeder 3: Gaia Fukkatsu*) is a 1999 dinosaur raising game by Digital Kids and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. You are the grandchild of the legendary breeder Zeus. With Dr. Matsunaga you travel to the Dino Breeding Zone, where clone dinosaurs have appeared and the old enemy Gaia is back. Hatch an egg, feed your dinosaur and look after it while it walks, win the battles you meet on the road, and mix its DNA in the Fusions to find new species. The road splits many times, and there are several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dino Breeder 3 - Gaia Fukkatsu (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 D9F071BB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.3.GBC.EN.v0.9.bps` | mixed case | 6345B395 |\n| `Dino.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B868FEFE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dino.Breeder.3.GBC.EN.v0.9.bps\" \"Dino Breeder 3 - Gaia Fukkatsu …"
     }
    ],
    "produced_by": []

@@ -7,9 +7,30 @@
  "size": 131072,
  "names": [
   "Kinnikuman - The Dream Match",
+  "Kinnikuman - The Dream Match (Japan)",
   "Kinnikuman - The Dream Match (Japan).gb"
  ],
  "patches": [
+  {
+   "id": "b8be6e85ee76da9f",
+   "game": "Kinnikuman: The Dream Match",
+   "variant": "kinnikuman-dream-match-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "48C2CD38",
+   "target_crc32": "C7E20DA4",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.1/kinnikuman-dream-match-en-1.0.1.bps",
+   "sha256": "b8be6e85ee76da9fce9ce042c7a169302ef74db3431c4fcfdecb4c5d7848f0d7",
+   "size": 7065,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1",
+   "notes": "**Fixed in v1.0.1:** if the title screen was left idle, v1.0 turned white after the first demo fight and stayed white until Start was pressed. The demo now keeps cycling, as in the original. Nothing else changes.\n\nApply `kinnikuman-dream-match-en-1.0.1.bps` to the original Japanese ROM \"Kinnikuman - The Dream Match (Japan)\" (CRC32 48C2CD38), not to a ROM already patched with v1.0. Result: CRC32 C7E20DA4.\n\nFull notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/kinnikuman-dream-match/README.md"
+  },
   {
    "id": "8ce4a19415bba774",
    "game": "Kinnikuman: The Dream Match",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "48C2CD38",
