@@ -2,6 +2,57 @@
  "schema": 1,
  "about": "ROM hash -> patches. by_crc32 is keyed by the CRC32 of the ROM a patch needs (patches) or produces (produced_by). by_md5 / by_sha1 / by_sha256 map those hashes to the CRC32 key.",
  "by_crc32": {
+  "014083A8": {
+   "crc32": "014083A8",
+   "size": 4194304,
+   "names": [
+    "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan)",
+    "Medarot 5 - Susutake Mura no Tenkousei - Kuwagata"
+   ],
+   "patches": [
+    {
+     "id": "a6d80769a5fc2baf",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "014083A8",
+     "target_crc32": "28687BB6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-1.0.bps",
+     "sha256": "a6d80769a5fc2baf766231429a29cba739c074b003ff97286d2cc7f0961d380f",
+     "size": 515033,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    },
+    {
+     "id": "18789fd3f98056d4",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "014083A8",
+     "target_crc32": "ABDD4282",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "18789fd3f98056d481b571ab2ea3f9b1948e26ffb77cbb5170de0081f989d3ab",
+     "size": 506839,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    }
+   ],
+   "produced_by": []
+  },
   "026215A8": {
    "crc32": "026215A8",
    "size": 4194304,
@@ -692,7 +743,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -1325,6 +1376,82 @@
    ],
    "produced_by": []
   },
+  "28687BB6": {
+   "crc32": "28687BB6",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a6d80769a5fc2baf",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "014083A8",
+     "target_crc32": "28687BB6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-1.0.bps",
+     "sha256": "a6d80769a5fc2baf766231429a29cba739c074b003ff97286d2cc7f0961d380f",
+     "size": 515033,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    },
+    {
+     "id": "7894e8e81e30626d",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-1.0-for-A6A7D206",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A6A7D206",
+     "target_crc32": "28687BB6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-1.0-for-A6A7D206.bps",
+     "sha256": "7894e8e81e30626d22e60437fbfc8a5d0bfa943eb437ac4949e9aee2dfda1fda",
+     "size": 515046,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    }
+   ]
+  },
+  "28E0E75E": {
+   "crc32": "28E0E75E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2cd74364bbf65e9c",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "28E0E75E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-medarot-names-1.1.1.bps",
+     "sha256": "2cd74364bbf65e9ca243b96985f0ccfe795e62569fae86d659dfda8fd6b9f3fc",
+     "size": 121385,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
   "291638AB": {
    "crc32": "291638AB",
    "size": 4194304,
@@ -1490,6 +1617,34 @@
     }
    ],
    "produced_by": []
+  },
+  "2FE5D3AF": {
+   "crc32": "2FE5D3AF",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "091b907c7626a8cb",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "2FE5D3AF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.5.bps",
+     "sha256": "091b907c7626a8cb6445e16d7b185e51c5eb01f6e27347c5f5cad4214ee702c8",
+     "size": 74748,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.5.bps` | mixed case | 2FE5D3AF |\n| `Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | AABAFDE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "30C26262": {
    "crc32": "30C26262",
@@ -1743,34 +1898,6 @@
     }
    ],
    "produced_by": []
-  },
-  "3ABC3276": {
-   "crc32": "3ABC3276",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "c45f51ebd34d4f66",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.4",
-     "version": "0.9.4",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "3ABC3276",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.bps",
-     "sha256": "c45f51ebd34d4f664c65a69b8442a13acb0b41d18f2d8d9e7d23894869bda4f0",
-     "size": 74739,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
   },
   "3E510337": {
    "crc32": "3E510337",
@@ -2245,6 +2372,58 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
      "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+    }
+   ],
+   "produced_by": []
+  },
+  "4AA209CD": {
+   "crc32": "4AA209CD",
+   "size": 1048576,
+   "names": [
+    "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan)",
+    "Robot Poncots - Comic Bom Bom Special Version",
+    "that showed the wrong English, and three symbols. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "3f335639d0b11595",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "5DD6D5E5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.1/robopon-bombom-gbc-en-1.0.1.bps",
+     "sha256": "3f335639d0b115953b46db4b96fe7736c8e840e812468de4f44e8f25d74d98e0",
+     "size": 183264,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.1",
+     "notes": "Fixes six short menu and message lines that showed the wrong English, and three symbols. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 5DD6D5E5. See the game page."
+    },
+    {
+     "id": "11c380bb2597091c",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "CDC1D5DC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0/robopon-bombom-gbc-en-1.0.bps",
+     "sha256": "11c380bb2597091cb5aaf19256b36d47856f36becf26d08c260bfb4594fd172d",
+     "size": 183257,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 CDC1D5DC. See the game page for how to patch and known issues."
     }
    ],
    "produced_by": []
@@ -2899,6 +3078,34 @@
     }
    ]
   },
+  "5DD6D5E5": {
+   "crc32": "5DD6D5E5",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3f335639d0b11595",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "5DD6D5E5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.1/robopon-bombom-gbc-en-1.0.1.bps",
+     "sha256": "3f335639d0b115953b46db4b96fe7736c8e840e812468de4f44e8f25d74d98e0",
+     "size": 183264,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.1",
+     "notes": "Fixes six short menu and message lines that showed the wrong English, and three symbols. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 5DD6D5E5. See the game page."
+    }
+   ]
+  },
   "5E4ADBE1": {
    "crc32": "5E4ADBE1",
    "size": 8388608,
@@ -3239,44 +3446,44 @@
    ],
    "patches": [
     {
-     "id": "c45f51ebd34d4f66",
+     "id": "091b907c7626a8cb",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.4",
-     "version": "0.9.4",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.5",
+     "version": "0.9.5",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "3ABC3276",
+     "target_crc32": "2FE5D3AF",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.bps",
-     "sha256": "c45f51ebd34d4f664c65a69b8442a13acb0b41d18f2d8d9e7d23894869bda4f0",
-     "size": 74739,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.5.bps",
+     "sha256": "091b907c7626a8cb6445e16d7b185e51c5eb01f6e27347c5f5cad4214ee702c8",
+     "size": 74748,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.5.bps` | mixed case | 2FE5D3AF |\n| `Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | AABAFDE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "6fd30dad006dfb06",
+     "id": "407617de7a015bab",
      "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS",
-     "version": "0.9.4",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS",
+     "version": "0.9.5",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "66E708FC",
-     "target_crc32": "B058AA1E",
+     "target_crc32": "AABAFDE6",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps",
-     "sha256": "6fd30dad006dfb06e68966cbbd45207ff9fee8c269da02c8f3c370a79733d422",
-     "size": 74734,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps",
+     "sha256": "407617de7a015babbbd70106969651cb6ed310aec17213ae5ab360b7a33b3f1c",
+     "size": 74743,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.5.bps` | mixed case | 2FE5D3AF |\n| `Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | AABAFDE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -3581,6 +3788,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7220F1B0": {
+   "crc32": "7220F1B0",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "948515cf49179ac6",
+     "game": "Money Idol Exchanger",
+     "variant": "money-idol-exchanger-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "800226A9",
+     "target_crc32": "7220F1B0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.0/money-idol-exchanger-en-1.0.bps",
+     "sha256": "948515cf49179ac637c22494060b755cdb5fd68314bd496c831e54da9540fb71",
+     "size": 11599,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0",
+     "notes": "First release. Apply to the original Money Idol Exchanger (Japan), CRC32 800226A9. Patched CRC32: 7220F1B0. See games/money-idol-exchanger/README.md."
+    }
+   ]
   },
   "7240D959": {
    "crc32": "7240D959",
@@ -3937,7 +4172,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -4029,6 +4264,37 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC; the patched ROM's CRC32 is 2673A803. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "800226A9": {
+   "crc32": "800226A9",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Money Idol Exchanger (Japan)",
+    "Money Idol Exchanger"
+   ],
+   "patches": [
+    {
+     "id": "948515cf49179ac6",
+     "game": "Money Idol Exchanger",
+     "variant": "money-idol-exchanger-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "800226A9",
+     "target_crc32": "7220F1B0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.0/money-idol-exchanger-en-1.0.bps",
+     "sha256": "948515cf49179ac637c22494060b755cdb5fd68314bd496c831e54da9540fb71",
+     "size": 11599,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0",
+     "notes": "First release. Apply to the original Money Idol Exchanger (Japan), CRC32 800226A9. Patched CRC32: 7220F1B0. See games/money-idol-exchanger/README.md."
     }
    ],
    "produced_by": []
@@ -4233,7 +4499,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -4245,6 +4511,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1",
      "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
+  "8603A231": {
+   "crc32": "8603A231",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bea263a240f80cef",
+     "game": "Star Sweep",
+     "variant": "star-sweep-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6FD967C",
+     "target_crc32": "8603A231",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/star-sweep-v1.0/star-sweep-en-1.0.bps",
+     "sha256": "bea263a240f80cef9b172ab0678b952b4763185d52963adec9e1bfc48650bca7",
+     "size": 26935,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.0",
+     "notes": "First release. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: 8603A231. See games/star-sweep/README.md."
     }
    ]
   },
@@ -4345,9 +4639,50 @@
    "size": 524288,
    "names": [
     "Medarot - Parts Collection 2",
-    "RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan)"
+    "RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan)",
+    "h a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "817df91cc2e46762",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CE6F439A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-1.0.1.bps",
+     "sha256": "817df91cc2e46762e8404e23414f45a19db7bb78dd17439ecb302a274051c951",
+     "size": 120014,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    },
+    {
+     "id": "a8ac0d7842504f1a",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CB919BE3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-medarot-names-1.0.1.bps",
+     "sha256": "a8ac0d7842504f1abf59f9556016e752d501808b8d3496e3e6e82300223ec1b5",
+     "size": 119325,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    },
     {
      "id": "512226897a50ec55",
      "game": "Medarot: Parts Collection 2",
@@ -4355,7 +4690,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -4375,7 +4710,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -4652,6 +4987,34 @@
     }
    ]
   },
+  "9B7955FC": {
+   "crc32": "9B7955FC",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3598378f1de72346",
+     "game": "Shuyaku Sentai Irem Fighter",
+     "variant": "irem-fighter-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECD61F03",
+     "target_crc32": "9B7955FC",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/irem-fighter-v1.0/irem-fighter-en-1.0.bps",
+     "sha256": "3598378f1de72346f0bd7b2ac49ecc75d79e85454c71ad941f71b764a64c9b5d",
+     "size": 16261,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0",
+     "notes": "English translation patch for Shuyaku Sentai Irem Fighter (Game Boy, Japan). Apply to the original ROM with CRC32 ECD61F03; the patched ROM is 9B7955FC. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/irem-fighter/README.md"
+    }
+   ]
+  },
   "9F8440B5": {
    "crc32": "9F8440B5",
    "size": 1048576,
@@ -4700,6 +5063,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
      "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+    }
+   ],
+   "produced_by": []
+  },
+  "A3C1756E": {
+   "crc32": "A3C1756E",
+   "size": 4194304,
+   "names": [
+    "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan)",
+    "Medarot 5 - Susutake Mura no Tenkousei - Kabuto"
+   ],
+   "patches": [
+    {
+     "id": "623fb3ca5ebd46f9",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3C1756E",
+     "target_crc32": "B4DADC12",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0.bps",
+     "sha256": "623fb3ca5ebd46f986719e617b55c6b0dc2b23a2520294f6a68ecb3f80e88c77",
+     "size": 514237,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    },
+    {
+     "id": "e15b93947fbf1884",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3C1756E",
+     "target_crc32": "E050C57D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-medarot-names-1.0.bps",
+     "sha256": "e15b93947fbf1884f4228f3cbede8026ec70334e1bc758ed92f239c495f67259",
+     "size": 505918,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
     }
    ],
    "produced_by": []
@@ -4760,6 +5174,56 @@
      "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
     }
    ]
+  },
+  "A6A7D206": {
+   "crc32": "A6A7D206",
+   "size": 4194304,
+   "names": [
+    "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "7894e8e81e30626d",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-1.0-for-A6A7D206",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A6A7D206",
+     "target_crc32": "28687BB6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-1.0-for-A6A7D206.bps",
+     "sha256": "7894e8e81e30626d22e60437fbfc8a5d0bfa943eb437ac4949e9aee2dfda1fda",
+     "size": 515046,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    },
+    {
+     "id": "08a9626f8b92cbcc",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A6A7D206",
+     "target_crc32": "ABDD4282",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206.bps",
+     "sha256": "08a9626f8b92cbcc282466e0f07fadce9077cb405ce5c2f5b5cf7d2fad5c1519",
+     "size": 506852,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    }
+   ],
+   "produced_by": []
   },
   "A6D79898": {
    "crc32": "A6D79898",
@@ -4975,6 +5439,82 @@
    ],
    "produced_by": []
   },
+  "AABAFDE6": {
+   "crc32": "AABAFDE6",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "407617de7a015bab",
+     "game": "Monster Maker 2 - Uru no Hiken",
+     "variant": "Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "66E708FC",
+     "target_crc32": "AABAFDE6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps",
+     "sha256": "407617de7a015babbbd70106969651cb6ed310aec17213ae5ab360b7a33b3f1c",
+     "size": 74743,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
+     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.5.bps` | mixed case | 2FE5D3AF |\n| `Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | AABAFDE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "ABDD4282": {
+   "crc32": "ABDD4282",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18789fd3f98056d4",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "014083A8",
+     "target_crc32": "ABDD4282",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-medarot-names-1.0.bps",
+     "sha256": "18789fd3f98056d481b571ab2ea3f9b1948e26ffb77cbb5170de0081f989d3ab",
+     "size": 506839,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    },
+    {
+     "id": "08a9626f8b92cbcc",
+     "game": "Medarot 5: Kuwagata Version",
+     "variant": "medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A6A7D206",
+     "target_crc32": "ABDD4282",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206.bps",
+     "sha256": "08a9626f8b92cbcc282466e0f07fadce9077cb405ce5c2f5b5cf7d2fad5c1519",
+     "size": 506852,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+    }
+   ]
+  },
   "AF030940": {
    "crc32": "AF030940",
    "size": 262144,
@@ -5137,34 +5677,6 @@
     }
    ]
   },
-  "B058AA1E": {
-   "crc32": "B058AA1E",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "6fd30dad006dfb06",
-     "game": "Monster Maker 2 - Uru no Hiken",
-     "variant": "Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS",
-     "version": "0.9.4",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "66E708FC",
-     "target_crc32": "B058AA1E",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMaker2GB_0.9/Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps",
-     "sha256": "6fd30dad006dfb06e68966cbbd45207ff9fee8c269da02c8f3c370a79733d422",
-     "size": 74734,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
-     "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.4.bps` | mixed case | 3ABC3276 |\n| `Monster.Maker.2.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | B058AA1E |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "B28F32AC": {
    "crc32": "B28F32AC",
    "size": 1048576,
@@ -5269,6 +5781,54 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
      "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
+  },
+  "B4DADC12": {
+   "crc32": "B4DADC12",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "623fb3ca5ebd46f9",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3C1756E",
+     "target_crc32": "B4DADC12",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0.bps",
+     "sha256": "623fb3ca5ebd46f986719e617b55c6b0dc2b23a2520294f6a68ecb3f80e88c77",
+     "size": 514237,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    },
+    {
+     "id": "8e256bc671ae2367",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-1.0-for-F8A6FEE2",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F8A6FEE2",
+     "target_crc32": "B4DADC12",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0-for-F8A6FEE2.bps",
+     "sha256": "8e256bc671ae2367e06212f673a3a61132bb922fde2b8c36ce51ea38c8b28e12",
+     "size": 514243,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
     }
    ]
   },
@@ -6042,6 +6602,34 @@
    ],
    "produced_by": []
   },
+  "CB919BE3": {
+   "crc32": "CB919BE3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a8ac0d7842504f1a",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CB919BE3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-medarot-names-1.0.1.bps",
+     "sha256": "a8ac0d7842504f1abf59f9556016e752d501808b8d3496e3e6e82300223ec1b5",
+     "size": 119325,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
   "CDB7EAC5": {
    "crc32": "CDB7EAC5",
    "size": 2097152,
@@ -6067,6 +6655,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.2",
      "notes": "Fixes from a second round of checks: the Ebisumaru name is readable in narrow boxes, menu headers stay inside their frames, several move, item and teahouse lines no longer need an extra button press, and a few lines are reworded. Saves carry over; patch a clean original ROM (CRC32 D829EB2F). Patched CRC32: CDB7EAC5."
+    }
+   ]
+  },
+  "CDC1D5DC": {
+   "crc32": "CDC1D5DC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "11c380bb2597091c",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "CDC1D5DC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0/robopon-bombom-gbc-en-1.0.bps",
+     "sha256": "11c380bb2597091cb5aaf19256b36d47856f36becf26d08c260bfb4594fd172d",
+     "size": 183257,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 CDC1D5DC. See the game page for how to patch and known issues."
     }
    ]
   },
@@ -6123,6 +6739,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
      "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
+    }
+   ]
+  },
+  "CE6F439A": {
+   "crc32": "CE6F439A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "817df91cc2e46762",
+     "game": "Medarot: Parts Collection 2",
+     "variant": "medarot-pc-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89F94482",
+     "target_crc32": "CE6F439A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-2-v1.0.1/medarot-pc-2-en-1.0.1.bps",
+     "sha256": "817df91cc2e46762e8404e23414f45a19db7bb78dd17439ecb302a274051c951",
+     "size": 120014,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
+     "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
     }
    ]
   },
@@ -6260,6 +6904,37 @@
      "notes": "English translation patch v1.0 for Game de Hakken!! Tamagotchi - Osutchi to Mesutchi (Japan) (SGB Enhanced), CRC32 9694D69D. Patched ROM CRC32 D505EE63. Apply with Floating IPS, beat or ROM Patcher JS. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/tama-osumesu/README.md"
     }
    ]
+  },
+  "D6FD967C": {
+   "crc32": "D6FD967C",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Star Sweep (Japan)",
+    "Star Sweep"
+   ],
+   "patches": [
+    {
+     "id": "bea263a240f80cef",
+     "game": "Star Sweep",
+     "variant": "star-sweep-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6FD967C",
+     "target_crc32": "8603A231",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/star-sweep-v1.0/star-sweep-en-1.0.bps",
+     "sha256": "bea263a240f80cef9b172ab0678b952b4763185d52963adec9e1bfc48650bca7",
+     "size": 26935,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.0",
+     "notes": "First release. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: 8603A231. See games/star-sweep/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "D8282AC3": {
    "crc32": "D8282AC3",
@@ -6560,6 +7235,54 @@
     }
    ]
   },
+  "E050C57D": {
+   "crc32": "E050C57D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e15b93947fbf1884",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-medarot-names-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A3C1756E",
+     "target_crc32": "E050C57D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-medarot-names-1.0.bps",
+     "sha256": "e15b93947fbf1884f4228f3cbede8026ec70334e1bc758ed92f239c495f67259",
+     "size": 505918,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    },
+    {
+     "id": "60f657f9db0d843d",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F8A6FEE2",
+     "target_crc32": "E050C57D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2.bps",
+     "sha256": "60f657f9db0d843d1b08862dc8d59fbe637d6fcd7cf81bf1ad009fd88de62ca1",
+     "size": 505924,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    }
+   ]
+  },
   "E1E3629F": {
    "crc32": "E1E3629F",
    "size": 32768,
@@ -6830,6 +7553,36 @@
     }
    ]
   },
+  "ECD61F03": {
+   "crc32": "ECD61F03",
+   "size": 262144,
+   "names": [
+    "Shuyaku Sentai Irem Fighter"
+   ],
+   "patches": [
+    {
+     "id": "3598378f1de72346",
+     "game": "Shuyaku Sentai Irem Fighter",
+     "variant": "irem-fighter-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECD61F03",
+     "target_crc32": "9B7955FC",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/irem-fighter-v1.0/irem-fighter-en-1.0.bps",
+     "sha256": "3598378f1de72346f0bd7b2ac49ecc75d79e85454c71ad941f71b764a64c9b5d",
+     "size": 16261,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0",
+     "notes": "English translation patch for Shuyaku Sentai Irem Fighter (Game Boy, Japan). Apply to the original ROM with CRC32 ECD61F03; the patched ROM is 9B7955FC. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/irem-fighter/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "EE2D977F": {
    "crc32": "EE2D977F",
    "size": 2097152,
@@ -7006,6 +7759,34 @@
     }
    ]
   },
+  "F2C309EE": {
+   "crc32": "F2C309EE",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "940ac7addc75ddab",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "F2C309EE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-1.1.1.bps",
+     "sha256": "940ac7addc75ddab18a3075ee5b1ff0599c3577a8899b97853644e775ffa5e7f",
+     "size": 121991,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
   "F348776F": {
    "crc32": "F348776F",
    "size": 2097152,
@@ -7097,9 +7878,50 @@
     "First release. Apply one patch to Medarot - Parts Collection (Japan)",
     "Medarot - Parts Collection",
     "les always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan)",
+    "rs small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan)",
     "s MEDABOTS. The Medarot names edition is unchanged from v1.0. Apply one patch to the original Medarot - Parts Collection (Japan)"
    ],
    "patches": [
+    {
+     "id": "940ac7addc75ddab",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "F2C309EE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-1.1.1.bps",
+     "sha256": "940ac7addc75ddab18a3075ee5b1ff0599c3577a8899b97853644e775ffa5e7f",
+     "size": 121991,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    },
+    {
+     "id": "2cd74364bbf65e9c",
+     "game": "Medarot: Parts Collection",
+     "variant": "medarot-pc-en-medarot-names-1.1.1",
+     "version": "1.1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F4CAB596",
+     "target_crc32": "28E0E75E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-medarot-names-1.1.1.bps",
+     "sha256": "2cd74364bbf65e9ca243b96985f0ccfe795e62569fae86d659dfda8fd6b9f3fc",
+     "size": 121385,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+     "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    },
     {
      "id": "48d7b087c87f5776",
      "game": "Medarot: Parts Collection",
@@ -7107,7 +7929,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -7127,7 +7949,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F4CAB596",
@@ -7295,7 +8117,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "89F94482",
@@ -7337,6 +8159,56 @@
      "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.1.bps` | mixed case | AA77499F |\n| `The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F808CBCA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide …"
     }
    ]
+  },
+  "F8A6FEE2": {
+   "crc32": "F8A6FEE2",
+   "size": 4194304,
+   "names": [
+    "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "8e256bc671ae2367",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-1.0-for-F8A6FEE2",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F8A6FEE2",
+     "target_crc32": "B4DADC12",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0-for-F8A6FEE2.bps",
+     "sha256": "8e256bc671ae2367e06212f673a3a61132bb922fde2b8c36ce51ea38c8b28e12",
+     "size": 514243,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    },
+    {
+     "id": "60f657f9db0d843d",
+     "game": "Medarot 5: Kabuto Version",
+     "variant": "medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F8A6FEE2",
+     "target_crc32": "E050C57D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-medarot-names-1.0-for-F8A6FEE2.bps",
+     "sha256": "60f657f9db0d843d1b08862dc8d59fbe637d6fcd7cf81bf1ad009fd88de62ca1",
+     "size": 505924,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+     "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    }
+   ],
+   "produced_by": []
   },
   "F90C4977": {
    "crc32": "F90C4977",

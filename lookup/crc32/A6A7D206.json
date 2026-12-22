@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A6A7D206"
+ },
+ "crc32": "A6A7D206",
+ "size": 4194304,
+ "names": [
+  "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "7894e8e81e30626d",
+   "game": "Medarot 5: Kuwagata Version",
+   "variant": "medarot-5-kuwagata-en-1.0-for-A6A7D206",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A6A7D206",
+   "target_crc32": "28687BB6",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-1.0-for-A6A7D206.bps",
+   "sha256": "7894e8e81e30626d22e60437fbfc8a5d0bfa943eb437ac4949e9aee2dfda1fda",
+   "size": 515046,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+   "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+  },
+  {
+   "id": "08a9626f8b92cbcc",
+   "game": "Medarot 5: Kuwagata Version",
+   "variant": "medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A6A7D206",
+   "target_crc32": "ABDD4282",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kuwagata-v1.0/medarot-5-kuwagata-en-medarot-names-1.0-for-A6A7D206.bps",
+   "sha256": "08a9626f8b92cbcc282466e0f07fadce9077cb405ce5c2f5b5cf7d2fad5c1519",
+   "size": 506852,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.0",
+   "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
+  }
+ ],
+ "produced_by": []
+}

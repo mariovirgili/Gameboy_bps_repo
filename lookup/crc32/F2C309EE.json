@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F2C309EE"
+ },
+ "crc32": "F2C309EE",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "940ac7addc75ddab",
+   "game": "Medarot: Parts Collection",
+   "variant": "medarot-pc-en-1.1.1",
+   "version": "1.1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F4CAB596",
+   "target_crc32": "F2C309EE",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-pc-v1.1.1/medarot-pc-en-1.1.1.bps",
+   "sha256": "940ac7addc75ddab18a3075ee5b1ff0599c3577a8899b97853644e775ffa5e7f",
+   "size": 121991,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
+   "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+  }
+ ]
+}

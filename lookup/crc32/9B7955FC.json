@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9B7955FC"
+ },
+ "crc32": "9B7955FC",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3598378f1de72346",
+   "game": "Shuyaku Sentai Irem Fighter",
+   "variant": "irem-fighter-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ECD61F03",
+   "target_crc32": "9B7955FC",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/irem-fighter-v1.0/irem-fighter-en-1.0.bps",
+   "sha256": "3598378f1de72346f0bd7b2ac49ecc75d79e85454c71ad941f71b764a64c9b5d",
+   "size": 16261,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0",
+   "notes": "English translation patch for Shuyaku Sentai Irem Fighter (Game Boy, Japan). Apply to the original ROM with CRC32 ECD61F03; the patched ROM is 9B7955FC. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/irem-fighter/README.md"
+  }
+ ]
+}

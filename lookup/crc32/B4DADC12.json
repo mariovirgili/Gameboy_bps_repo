@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B4DADC12"
+ },
+ "crc32": "B4DADC12",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "623fb3ca5ebd46f9",
+   "game": "Medarot 5: Kabuto Version",
+   "variant": "medarot-5-kabuto-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A3C1756E",
+   "target_crc32": "B4DADC12",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0.bps",
+   "sha256": "623fb3ca5ebd46f986719e617b55c6b0dc2b23a2520294f6a68ecb3f80e88c77",
+   "size": 514237,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+   "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+  },
+  {
+   "id": "8e256bc671ae2367",
+   "game": "Medarot 5: Kabuto Version",
+   "variant": "medarot-5-kabuto-en-1.0-for-F8A6FEE2",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F8A6FEE2",
+   "target_crc32": "B4DADC12",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.0/medarot-5-kabuto-en-1.0-for-F8A6FEE2.bps",
+   "sha256": "8e256bc671ae2367e06212f673a3a61132bb922fde2b8c36ce51ea38c8b28e12",
+   "size": 514243,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
+   "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+  }
+ ]
+}
