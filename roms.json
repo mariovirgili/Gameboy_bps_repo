@@ -694,6 +694,34 @@
    ],
    "produced_by": []
   },
+  "088E5803": {
+   "crc32": "088E5803",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18715699115b2bfa",
+     "game": "Konchuu Fighters",
+     "variant": "konchuu-fighters-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C6758B0B",
+     "target_crc32": "088E5803",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-fighters-v1.0/konchuu-fighters-en-1.0.bps",
+     "sha256": "18715699115b2bfa0ac02f20e9c49b70cea9248e8f9ecabca8e301e24ae12285",
+     "size": 227437,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0",
+     "notes": "First release. Apply to the original Konchuu Fighters (Japan), CRC32 C6758B0B. Patched CRC32: 088E5803. See games/konchuu-fighters/README.md."
+    }
+   ]
+  },
   "08977A30": {
    "crc32": "08977A30",
    "size": 262144,
@@ -6852,6 +6880,57 @@
     }
    ]
   },
+  "5FE759C7": {
+   "crc32": "5FE759C7",
+   "size": 2097152,
+   "names": [
+    "Bouken! Dondoko Shima",
+    "Bouken! Dondoko Shima (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "347715aed1d94e64",
+     "game": "Adventure! Dondoko Island",
+     "variant": "Adventure.Dondoko.Island.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5FE759C7",
+     "target_crc32": "D95C544C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DondokoIslandGBC_0.9/Adventure.Dondoko.Island.GBC.EN.v0.9.bps",
+     "sha256": "347715aed1d94e6494078da12f990f3dad1fb79f6a12ae16aaec7e8416911ae3",
+     "size": 186797,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9",
+     "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "818e50e5ed348c83",
+     "game": "Adventure! Dondoko Island",
+     "variant": "Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5FE759C7",
+     "target_crc32": "7D7453AD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DondokoIslandGBC_0.9/Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "818e50e5ed348c83c9b38cd3a396e51104874eb16884ba08f3103ef5fa712038",
+     "size": 188279,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9",
+     "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "5FFB8137": {
    "crc32": "5FFB8137",
    "size": 65536,
@@ -6935,6 +7014,37 @@
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
     }
    ]
+  },
+  "613E657A": {
+   "crc32": "613E657A",
+   "size": 262144,
+   "names": [
+    "2 - Kakugeki Mondou!! (Japan)",
+    "Ranma 1-2 - Kakugeki Mondou!!"
+   ],
+   "patches": [
+    {
+     "id": "36e2fb2526b638ca",
+     "game": "Ranma 1/2: Kakugeki Mondou!!",
+     "variant": "ranma-1-2-kakugeki-mondou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "613E657A",
+     "target_crc32": "8E0B942E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ranma-1-2-kakugeki-mondou-v1.0/ranma-1-2-kakugeki-mondou-en-1.0.bps",
+     "sha256": "36e2fb2526b638ca1442281833bc6195cdd296515dc65151fbac5b082c99cc92",
+     "size": 63419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0",
+     "notes": "First release. Apply to the original Ranma 1/2 - Kakugeki Mondou!! (Japan), CRC32 613E657A. Patched CRC32: 8E0B942E. See games/ranma-1-2-kakugeki-mondou/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "614C9F8B": {
    "crc32": "614C9F8B",
@@ -9001,6 +9111,34 @@
    ],
    "produced_by": []
   },
+  "7D7453AD": {
+   "crc32": "7D7453AD",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "818e50e5ed348c83",
+     "game": "Adventure! Dondoko Island",
+     "variant": "Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5FE759C7",
+     "target_crc32": "7D7453AD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DondokoIslandGBC_0.9/Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "818e50e5ed348c83c9b38cd3a396e51104874eb16884ba08f3103ef5fa712038",
+     "size": 188279,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9",
+     "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "7EAEEEAC": {
    "crc32": "7EAEEEAC",
    "size": 1048576,
@@ -10058,6 +10196,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1",
      "notes": "Fixes: in the Gamers shop, buying another girl's goods or cards no longer shows a stray \"Could you be\". The item count in Item Mode reads properly. The hand cursor no longer covers \"Back to Menu\". Three shouts are now in English.\n\nApply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE (the original ROM, not a v1.0-patched one). The patched ROM's CRC32 is 8AB86CBF. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
+    }
+   ]
+  },
+  "8E0B942E": {
+   "crc32": "8E0B942E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "36e2fb2526b638ca",
+     "game": "Ranma 1/2: Kakugeki Mondou!!",
+     "variant": "ranma-1-2-kakugeki-mondou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "613E657A",
+     "target_crc32": "8E0B942E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ranma-1-2-kakugeki-mondou-v1.0/ranma-1-2-kakugeki-mondou-en-1.0.bps",
+     "sha256": "36e2fb2526b638ca1442281833bc6195cdd296515dc65151fbac5b082c99cc92",
+     "size": 63419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0",
+     "notes": "First release. Apply to the original Ranma 1/2 - Kakugeki Mondou!! (Japan), CRC32 613E657A. Patched CRC32: 8E0B942E. See games/ranma-1-2-kakugeki-mondou/README.md."
     }
    ]
   },
@@ -11155,6 +11321,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9F8B1ABE": {
+   "crc32": "9F8B1ABE",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "daa28426adc7ee69",
+     "game": "Granduel: Treasure of Deep Dungeon",
+     "variant": "granduel-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D589C501",
+     "target_crc32": "9F8B1ABE",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/granduel-v1.0/granduel-en-1.0.bps",
+     "sha256": "daa28426adc7ee6928a7a5a830989734627674db4871c85dc8ae6681a2d27ab3",
+     "size": 86206,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0",
+     "notes": "First release. Apply to the original Gran Duel - Shinki Dungeon no Hihou (Japan), CRC32 D589C501. Patched CRC32: 9F8B1ABE. See games/granduel/README.md."
+    }
+   ]
   },
   "A0789587": {
    "crc32": "A0789587",
@@ -14216,6 +14410,37 @@
    ],
    "produced_by": []
   },
+  "C6758B0B": {
+   "crc32": "C6758B0B",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to the original Konchuu Fighters (Japan)",
+    "Konchuu Fighters"
+   ],
+   "patches": [
+    {
+     "id": "18715699115b2bfa",
+     "game": "Konchuu Fighters",
+     "variant": "konchuu-fighters-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C6758B0B",
+     "target_crc32": "088E5803",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-fighters-v1.0/konchuu-fighters-en-1.0.bps",
+     "sha256": "18715699115b2bfa0ac02f20e9c49b70cea9248e8f9ecabca8e301e24ae12285",
+     "size": 227437,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0",
+     "notes": "First release. Apply to the original Konchuu Fighters (Japan), CRC32 C6758B0B. Patched CRC32: 088E5803. See games/konchuu-fighters/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "C6DAC42C": {
    "crc32": "C6DAC42C",
    "size": 131072,
@@ -15479,6 +15704,37 @@
    ],
    "produced_by": []
   },
+  "D589C501": {
+   "crc32": "D589C501",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to the original Gran Duel - Shinki Dungeon no Hihou (Japan)",
+    "Granduel - Shinki Dungeon no Hihou"
+   ],
+   "patches": [
+    {
+     "id": "daa28426adc7ee69",
+     "game": "Granduel: Treasure of Deep Dungeon",
+     "variant": "granduel-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D589C501",
+     "target_crc32": "9F8B1ABE",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/granduel-v1.0/granduel-en-1.0.bps",
+     "sha256": "daa28426adc7ee6928a7a5a830989734627674db4871c85dc8ae6681a2d27ab3",
+     "size": 86206,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0",
+     "notes": "First release. Apply to the original Gran Duel - Shinki Dungeon no Hihou (Japan), CRC32 D589C501. Patched CRC32: 9F8B1ABE. See games/granduel/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "D5EB3F35": {
    "crc32": "D5EB3F35",
    "size": 1048576,
@@ -15848,6 +16104,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9",
      "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan)*, 4 MB, CRC32 5730393D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps` | normal | B3EB896B |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D8FD736C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan).gbc\" \"Shaman …"
+    }
+   ]
+  },
+  "D95C544C": {
+   "crc32": "D95C544C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "347715aed1d94e64",
+     "game": "Adventure! Dondoko Island",
+     "variant": "Adventure.Dondoko.Island.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5FE759C7",
+     "target_crc32": "D95C544C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DondokoIslandGBC_0.9/Adventure.Dondoko.Island.GBC.EN.v0.9.bps",
+     "sha256": "347715aed1d94e6494078da12f990f3dad1fb79f6a12ae16aaec7e8416911ae3",
+     "size": 186797,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9",
+     "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },

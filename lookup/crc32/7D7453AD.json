@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7D7453AD"
+ },
+ "crc32": "7D7453AD",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "818e50e5ed348c83",
+   "game": "Adventure! Dondoko Island",
+   "variant": "Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5FE759C7",
+   "target_crc32": "7D7453AD",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DondokoIslandGBC_0.9/Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "818e50e5ed348c83c9b38cd3a396e51104874eb16884ba08f3103ef5fa712038",
+   "size": 188279,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9",
+   "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}
