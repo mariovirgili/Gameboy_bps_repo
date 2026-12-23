@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FE1EFF7B"
+ },
+ "crc32": "FE1EFF7B",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d5c56ee3c46e053f",
+   "game": "Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen",
+   "variant": "Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EF10272E",
+   "target_crc32": "FE1EFF7B",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ShamanKingFunbariHenGBC_0.9/Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d5c56ee3c46e053f023fe274e8dc8f062b74424c3d9544c7d3eb49c5156c2bd5",
+   "size": 777180,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9",
+   "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan)*, 4 MB, CRC32 EF10272E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps` | normal | 98AACD1A |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FE1EFF7B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan).gbc\" \"Shaman King Card …"
+  }
+ ]
+}

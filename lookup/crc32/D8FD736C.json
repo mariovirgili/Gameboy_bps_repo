@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D8FD736C"
+ },
+ "crc32": "D8FD736C",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "09d63f24c0b75f7b",
+   "game": "Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen",
+   "variant": "Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5730393D",
+   "target_crc32": "D8FD736C",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ShamanKingMerameraHenGBC_0.9/Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "09d63f24c0b75f7b64c1514a79bc601c64280356a861313d7046715e46bb408e",
+   "size": 775965,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9",
+   "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan)*, 4 MB, CRC32 5730393D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps` | normal | B3EB896B |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D8FD736C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan).gbc\" \"Shaman …"
+  }
+ ]
+}
