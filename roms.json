@@ -339,34 +339,6 @@
     }
    ]
   },
-  "050FE201": {
-   "crc32": "050FE201",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "a5b2152deca4f950",
-     "game": "Kaseki Sousei Reborn II",
-     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "BF80C897",
-     "target_crc32": "050FE201",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
-     "sha256": "a5b2152deca4f950f6bd89d5706926892e636d08ebd3118e21f3625fd3c60d2c",
-     "size": 79541,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
-     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "06027EE7": {
    "crc32": "06027EE7",
    "size": 1048576,
@@ -2224,34 +2196,6 @@
    ],
    "produced_by": []
   },
-  "21E73E8A": {
-   "crc32": "21E73E8A",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "82d537280b3c7ea4",
-     "game": "Kaseki Sousei Reborn II",
-     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "BF80C897",
-     "target_crc32": "21E73E8A",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "82d537280b3c7ea4a2aaf132578c1482a17480660faae490fc4157565b3aaaab",
-     "size": 79823,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
-     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "22091ED2": {
    "crc32": "22091ED2",
    "size": 2097152,
@@ -3627,13 +3571,33 @@
    ],
    "patches": [
     {
+     "id": "51a8e2d5fc9dd6ca",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "5EFA838D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.2/devil-children-white-en-1.2.bps",
+     "sha256": "51a8e2d5fc9dd6ca315a4509a09c97e8cb9f2585b57daa592f3b84ec3b502ab5",
+     "size": 237422,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2",
+     "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What will you do?\") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-white-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `5EFA838D`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
+    },
+    {
      "id": "b6ccf29d65df009a",
      "game": "Shin Megami Tensei: Devil Children",
      "variant": "devil-children-white-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "39A10855",
@@ -3923,6 +3887,36 @@
     }
    ]
   },
+  "3FFCD45B": {
+   "crc32": "3FFCD45B",
+   "size": 2097152,
+   "names": [
+    "Soul Getter - Houkago Bouken RPG"
+   ],
+   "patches": [
+    {
+     "id": "2a3405a1b1a57ea7",
+     "game": "Soul Getter: After-School Adventure RPG",
+     "variant": "soul-getter-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3FFCD45B",
+     "target_crc32": "A43F23C3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soul-getter-v1.0/soul-getter-en-v1.0.bps",
+     "sha256": "2a3405a1b1a57ea70c094f2fb72afe80cd38e6449389b272bb0769f9aa0fa79b",
+     "size": 190777,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0",
+     "notes": "English translation patch for Soul Getter: Houkago Bouken RPG (Game Boy Color). Apply soul-getter-en-v1.0.bps to the Japanese ROM (CRC32 3FFCD45B); the patched ROM's CRC32 is A43F23C3. Details: games/soul-getter/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "4039C187": {
    "crc32": "4039C187",
    "size": 2097152,
@@ -3973,6 +3967,34 @@
     }
    ],
    "produced_by": []
+  },
+  "40F679F3": {
+   "crc32": "40F679F3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1641b86dede9c253",
+     "game": "Kaseki Sousei Reborn II",
+     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BF80C897",
+     "target_crc32": "40F679F3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1641b86dede9c2535cdf6fb54f434b7f5a38a5d364ce51679dc6eb7f050ce0bc",
+     "size": 79844,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
+     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps` | mixed case | 5A96E93F |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 40F679F3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "41624952": {
    "crc32": "41624952",
@@ -5077,7 +5099,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "39A10855",
@@ -5277,34 +5299,6 @@
     }
    ],
    "produced_by": []
-  },
-  "50418209": {
-   "crc32": "50418209",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "58e4118a209abcc6",
-     "game": "Shin Megami Tensei Trading Card",
-     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "85264877",
-     "target_crc32": "50418209",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "58e4118a209abcc6bfb2b9edd042e49fa711802df80ad16a7f8d78580a50e067",
-     "size": 690024,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
-     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps` | mixed case | CE209C39 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50418209 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps\" \"Shin …"
-    }
-   ]
   },
   "5061E641": {
    "crc32": "5061E641",
@@ -6180,6 +6174,34 @@
     }
    ]
   },
+  "5A96E93F": {
+   "crc32": "5A96E93F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "005744c8bd106fd5",
+     "game": "Kaseki Sousei Reborn II",
+     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BF80C897",
+     "target_crc32": "5A96E93F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps",
+     "sha256": "005744c8bd106fd5c9016d08bbc10da853ac91c6600e4ad4b2bab28479efe752",
+     "size": 79558,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
+     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps` | mixed case | 5A96E93F |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 40F679F3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "5AB8D233": {
    "crc32": "5AB8D233",
    "size": 524288,
@@ -6614,6 +6636,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9",
      "notes": "**Monster Maker - Barcode Saga** is a 1993 strategy game by Namco and Sofel for the Game Boy, released only in Japan. You scan barcodes to call the heroes of the Monster Maker card game, pick a party and fight Gaiane, the Dark Queen, over seven stages. There is also a card battle for one or two players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n> **No Barcode Boy? Take the \"No Barcode Boy\" patch.** The original game only works with the barcode reader that Namcot sold for the Game Boy. Since v0.9.1 there is a second edition that needs no reader: press A and the game draws a random card. It runs in any emulator and on any Game Boy. The normal edition still wants the real reader or an emulator that imitates it (GBE+ does).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Monster Maker - Barcode Saga (Japan)*, 128 KB, CRC32 56BA6A71) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Cards | Text | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.1.No.Barcode.Boy.bps` | drawn with the A button | normal | 8933D7F6 |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.1.No.Barcode.Boy.ALL.CAPS.bps` | drawn with the A button | ALL CAPS | …"
+    }
+   ]
+  },
+  "5EFA838D": {
+   "crc32": "5EFA838D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "51a8e2d5fc9dd6ca",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "5EFA838D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.2/devil-children-white-en-1.2.bps",
+     "sha256": "51a8e2d5fc9dd6ca315a4509a09c97e8cb9f2585b57daa592f3b84ec3b502ab5",
+     "size": 237422,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2",
+     "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What will you do?\") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-white-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `5EFA838D`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
     }
    ]
   },
@@ -7479,6 +7529,34 @@
     }
    ]
   },
+  "690903F9": {
+   "crc32": "690903F9",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2ff34334cfc747f4",
+     "game": "Shin Megami Tensei Trading Card",
+     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85264877",
+     "target_crc32": "690903F9",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2ff34334cfc747f4f61c487042498d1f044ffe1982eb4319090949f9484713a4",
+     "size": 690490,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
+     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps` | mixed case | 82505DC3 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 690903F9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps\" …"
+    }
+   ]
+  },
   "692D6794": {
    "crc32": "692D6794",
    "size": 1048576,
@@ -8201,7 +8279,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F90C4977",
@@ -8883,6 +8961,34 @@
     }
    ]
   },
+  "82505DC3": {
+   "crc32": "82505DC3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1c0dc8848c3a36db",
+     "game": "Shin Megami Tensei Trading Card",
+     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85264877",
+     "target_crc32": "82505DC3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps",
+     "sha256": "1c0dc8848c3a36db56437a9f437eea85934a845fd3c903b2d7d857035e953767",
+     "size": 686546,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
+     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps` | mixed case | 82505DC3 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 690903F9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps\" …"
+    }
+   ]
+  },
   "829E085A": {
    "crc32": "829E085A",
    "size": 4194304,
@@ -9006,44 +9112,44 @@
    ],
    "patches": [
     {
-     "id": "3f2f45682271d71d",
+     "id": "1c0dc8848c3a36db",
      "game": "Shin Megami Tensei Trading Card",
-     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "85264877",
-     "target_crc32": "CE209C39",
+     "target_crc32": "82505DC3",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps",
-     "sha256": "3f2f45682271d71d77429c7affa4e0ecd0559aeabca9af816b7906abeb0435c4",
-     "size": 686119,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps",
+     "sha256": "1c0dc8848c3a36db56437a9f437eea85934a845fd3c903b2d7d857035e953767",
+     "size": 686546,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
-     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps` | mixed case | CE209C39 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50418209 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps\" \"Shin …"
+     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps` | mixed case | 82505DC3 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 690903F9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps\" …"
     },
     {
-     "id": "58e4118a209abcc6",
+     "id": "2ff34334cfc747f4",
      "game": "Shin Megami Tensei Trading Card",
-     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "85264877",
-     "target_crc32": "50418209",
+     "target_crc32": "690903F9",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "58e4118a209abcc6bfb2b9edd042e49fa711802df80ad16a7f8d78580a50e067",
-     "size": 690024,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2ff34334cfc747f4f61c487042498d1f044ffe1982eb4319090949f9484713a4",
+     "size": 690490,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
-     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps` | mixed case | CE209C39 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50418209 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps\" \"Shin …"
+     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps` | mixed case | 82505DC3 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 690903F9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps\" …"
     }
    ],
    "produced_by": []
@@ -11058,6 +11164,34 @@
    ],
    "produced_by": []
   },
+  "A43F23C3": {
+   "crc32": "A43F23C3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2a3405a1b1a57ea7",
+     "game": "Soul Getter: After-School Adventure RPG",
+     "variant": "soul-getter-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3FFCD45B",
+     "target_crc32": "A43F23C3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soul-getter-v1.0/soul-getter-en-v1.0.bps",
+     "sha256": "2a3405a1b1a57ea70c094f2fb72afe80cd38e6449389b272bb0769f9aa0fa79b",
+     "size": 190777,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0",
+     "notes": "English translation patch for Soul Getter: Houkago Bouken RPG (Game Boy Color). Apply soul-getter-en-v1.0.bps to the Japanese ROM (CRC32 3FFCD45B); the patched ROM's CRC32 is A43F23C3. Details: games/soul-getter/README.md."
+    }
+   ]
+  },
   "A4702690": {
    "crc32": "A4702690",
    "size": 131072,
@@ -13001,44 +13135,44 @@
    ],
    "patches": [
     {
-     "id": "a5b2152deca4f950",
+     "id": "005744c8bd106fd5",
      "game": "Kaseki Sousei Reborn II",
-     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BF80C897",
-     "target_crc32": "050FE201",
+     "target_crc32": "5A96E93F",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps",
-     "sha256": "a5b2152deca4f950f6bd89d5706926892e636d08ebd3118e21f3625fd3c60d2c",
-     "size": 79541,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps",
+     "sha256": "005744c8bd106fd5c9016d08bbc10da853ac91c6600e4ad4b2bab28479efe752",
+     "size": 79558,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
-     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps` | mixed case | 5A96E93F |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 40F679F3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     },
     {
-     "id": "82d537280b3c7ea4",
+     "id": "1641b86dede9c253",
      "game": "Kaseki Sousei Reborn II",
-     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BF80C897",
-     "target_crc32": "21E73E8A",
+     "target_crc32": "40F679F3",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "82d537280b3c7ea4a2aaf132578c1482a17480660faae490fc4157565b3aaaab",
-     "size": 79823,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterDiggerGBC_0.9/Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1641b86dede9c2535cdf6fb54f434b7f5a38a5d364ce51679dc6eb7f050ce0bc",
+     "size": 79844,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
-     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps` | mixed case | 5A96E93F |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 40F679F3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -14395,34 +14529,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting on the Setup screen. Original ROM CRC32 BF6BD446.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-2-kabuto/README.md"
-    }
-   ]
-  },
-  "CE209C39": {
-   "crc32": "CE209C39",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "3f2f45682271d71d",
-     "game": "Shin Megami Tensei Trading Card",
-     "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "85264877",
-     "target_crc32": "CE209C39",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps",
-     "sha256": "3f2f45682271d71d77429c7affa4e0ecd0559aeabca9af816b7906abeb0435c4",
-     "size": 686119,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
-     "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps` | mixed case | CE209C39 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50418209 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.bps\" \"Shin …"
     }
    ]
   },
@@ -16008,6 +16114,34 @@
     }
    ]
   },
+  "E537D010": {
+   "crc32": "E537D010",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f23621882750ad4f",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-red-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F90C4977",
+     "target_crc32": "E537D010",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.2/devil-children-red-en-1.2.bps",
+     "sha256": "f23621882750ad4f0e3c64dc3e3c2572615af9f10e4a4c09ab94146b1405860c",
+     "size": 223772,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2",
+     "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What should I do?\") was too wide and overwrote the digits 0 and 1. Menus, prices and the save screen then showed odd marks in their place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-red-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `E537D010`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ]
+  },
   "E655632C": {
    "crc32": "E655632C",
    "size": 4194304,
@@ -17443,13 +17577,33 @@
    ],
    "patches": [
     {
+     "id": "f23621882750ad4f",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-red-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F90C4977",
+     "target_crc32": "E537D010",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.2/devil-children-red-en-1.2.bps",
+     "sha256": "f23621882750ad4f0e3c64dc3e3c2572615af9f10e4a4c09ab94146b1405860c",
+     "size": 223772,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2",
+     "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What should I do?\") was too wide and overwrote the digits 0 and 1. Menus, prices and the save screen then showed odd marks in their place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-red-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `E537D010`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
+    },
+    {
      "id": "dc301706484c4e43",
      "game": "Shin Megami Tensei: Devil Children",
      "variant": "devil-children-red-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F90C4977",

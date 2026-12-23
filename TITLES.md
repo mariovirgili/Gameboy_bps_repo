@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 70 |
-| Game Boy Color | 385 | 92 |
+| Game Boy Color | 385 | 93 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (162)
+## Titles with translation patches (163)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -71,7 +71,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
-| ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
+| ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 | ✅ | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
@@ -143,14 +143,15 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Seme COM Dungeon - Drururuaga | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
-| ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.1) |
-| ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.1) |
-| ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
+| ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2) |
+| ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
+| ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2) |
 | ✅ | Shutokou Racing, The | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0) |
 | ✅ | Shuyaku Sentai Irem Fighter | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0) |
 | ✅ | Soldam | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0) |
 | ✅ | Soukoban Densetsu - Hikari to Yami no Kuni | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
+| ✅ | Soul Getter - Houkago Bouken RPG | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0) |
 | ✅ | Space-Net - Cosmo Blue | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1) |
 | ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1) |
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
@@ -836,7 +837,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Kanzume Monsters Parfait | `6D5B59C0` | — |
 |  | Karamuchou wa Oosawagi! - Okawari! | `6C568E06` | — |
 |  | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | `DD948071` | — |
-| ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
+| ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 |  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
 |  | Kawaii Pet Shop Monogatari | `44767443` | — |
 |  | Kawaii Pet Shop Monogatari 2 | `3791DCA1` `6FCE1AD0` | — |
@@ -988,10 +989,10 @@ Last change to the patch catalog: 2026-12-23.
 |  | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | `23FA5F53` | — |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** | `EF10272E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** | `5730393D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
-| ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.1) |
+| ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2) |
 |  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
-| ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.1) |
-| ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
+| ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
+| ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | `5337FF55` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2) |
 |  | Shougi 2 | `A7748D2B` | — |
 |  | Shougi 3 | `64B479FA` | — |
@@ -1000,7 +1001,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Soreike! Anpanman - 5-tsu no Tou no Ousama | `C9A25B0C` | — |
 |  | Soreike! Anpanman - Fushigina Nikoniko Album | `A80EEEAD` | — |
 | ✅ | **Soukoban Densetsu - Hikari to Yami no Kuni** | `081D7FCB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
-|  | Soul Getter - Houkago Bouken RPG | `3FFCD45B` | — |
+| ✅ | **Soul Getter - Houkago Bouken RPG** | `3FFCD45B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0) |
 | ✅ | **Space-Net - Cosmo Blue** | `F606D369` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1) |
 |  | Space-Net - Cosmo Neo | `3A9D791B` | — |
 | ✅ | **Space-Net - Cosmo Red** | `01F96353` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1) |

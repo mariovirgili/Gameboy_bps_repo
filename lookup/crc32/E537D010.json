@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E537D010"
+ },
+ "crc32": "E537D010",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f23621882750ad4f",
+   "game": "Shin Megami Tensei: Devil Children",
+   "variant": "devil-children-red-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F90C4977",
+   "target_crc32": "E537D010",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.2/devil-children-red-en-1.2.bps",
+   "sha256": "f23621882750ad4f0e3c64dc3e3c2572615af9f10e4a4c09ab94146b1405860c",
+   "size": 223772,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2",
+   "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What should I do?\") was too wide and overwrote the digits 0 and 1. Menus, prices and the save screen then showed odd marks in their place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-red-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `E537D010`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
+  }
+ ]
+}

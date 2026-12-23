@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A43F23C3"
+ },
+ "crc32": "A43F23C3",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2a3405a1b1a57ea7",
+   "game": "Soul Getter: After-School Adventure RPG",
+   "variant": "soul-getter-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3FFCD45B",
+   "target_crc32": "A43F23C3",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soul-getter-v1.0/soul-getter-en-v1.0.bps",
+   "sha256": "2a3405a1b1a57ea70c094f2fb72afe80cd38e6449389b272bb0769f9aa0fa79b",
+   "size": 190777,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0",
+   "notes": "English translation patch for Soul Getter: Houkago Bouken RPG (Game Boy Color). Apply soul-getter-en-v1.0.bps to the Japanese ROM (CRC32 3FFCD45B); the patched ROM's CRC32 is A43F23C3. Details: games/soul-getter/README.md."
+  }
+ ]
+}

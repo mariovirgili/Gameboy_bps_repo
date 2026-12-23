@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "82505DC3"
+ },
+ "crc32": "82505DC3",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1c0dc8848c3a36db",
+   "game": "Shin Megami Tensei Trading Card",
+   "variant": "Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "85264877",
+   "target_crc32": "82505DC3",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CardSummonerGBC_0.9/Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps",
+   "sha256": "1c0dc8848c3a36db56437a9f437eea85934a845fd3c903b2d7d857035e953767",
+   "size": 686546,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9",
+   "notes": "**Shin Megami Tensei Trading Card: Card Summoner** is a 2001 Game Boy Color card game by Atlus and Enterbrain, released only in Japan and based on the real Megami Tensei trading card game. Japan has gone mad for card battles, and you join the Card Summoner Academy, where Midori and the hopeless Taizo teach you the rules: summon demons with Magnetite, attack, block, use SP and Items. Then the building is yours to explore, with coaches and pupils to beat, boosters to open, decks to build, tournaments to win and demons that are perhaps not only on the cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Shin Megami Tensei Trading Card - Card Summoner (Japan).gbc* (No-Intro, 2 MB, CRC32 85264877) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps` | mixed case | 82505DC3 |\n| `Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 690903F9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shin.Megami.Tensei.TC.Card.Summoner.GBC.EN.v0.9.1.bps\" …"
+  }
+ ]
+}
