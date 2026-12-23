@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 64 |
-| Game Boy Color | 385 | 71 |
+| Game Boy Color | 385 | 72 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (135)
+## Titles with translation patches (136)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -21,6 +21,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
+| ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
 | ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
@@ -655,7 +656,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Bakuten Shoot Beyblade | `BC306EA4` | — |
 |  | Balloon Fight GB | `D2AF64CE` | — |
 |  | Barcode Taisen Bardigun | `DDFCF4B7` `F6D291A9` | — |
-|  | Battle Fishers | `C99CF3C5` | — |
+| ✅ | **Battle Fishers** | `C99CF3C5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 |  | Beatmania GB | `0D9CB195` | — |
 |  | Beatmania GB - Gotcha Mix 2 | `B92A6D16` | — |
 |  | Beatmania GB 2 - Gotcha Mix | `59BEB372` | — |

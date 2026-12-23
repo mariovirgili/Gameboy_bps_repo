@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C99CF3C5"
+ },
+ "crc32": "C99CF3C5",
+ "size": 2097152,
+ "names": [
+  "Battle Fishers",
+  "Battle Fishers (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "fdba7657e124b56c",
+   "game": "Battle Fishers",
+   "variant": "Battle.Fishers.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C99CF3C5",
+   "target_crc32": "9BD05F63",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.bps",
+   "sha256": "fdba7657e124b56ca7f9908aa7f9d2e40b7d3044e32fbff1f0afebd5bfbc5b79",
+   "size": 518055,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
+   "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
+  },
+  {
+   "id": "715661d247487c5a",
+   "game": "Battle Fishers",
+   "variant": "Battle.Fishers.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C99CF3C5",
+   "target_crc32": "29B190FB",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "715661d247487c5a549a37f438c22055b17a05bc2a00b7271e131b09ce7dbae0",
+   "size": 518113,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
+   "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
+  }
+ ],
+ "produced_by": []
+}
