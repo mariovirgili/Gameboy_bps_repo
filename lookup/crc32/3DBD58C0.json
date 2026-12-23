@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3DBD58C0"
+ },
+ "crc32": "3DBD58C0",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "bfc139f0dea30b87",
+   "game": "GB Harobots",
+   "variant": "GB.Harobots.GBC.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1C0368FA",
+   "target_crc32": "3DBD58C0",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.1.bps",
+   "sha256": "bfc139f0dea30b870b686c43f196cec17b4fc06c81f58e12d791c589aac43da4",
+   "size": 313419,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+   "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.1.bps` | mixed case | 3DBD58C0 |\n| `GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C204C9E4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1 ALL …"
+  }
+ ]
+}

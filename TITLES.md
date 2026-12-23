@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 66 |
-| Game Boy Color | 385 | 81 |
+| Game Boy | 483 | 67 |
+| Game Boy Color | 385 | 82 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (147)
+## Titles with translation patches (149)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -21,7 +21,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
-| ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
+| ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
 | ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
@@ -29,6 +29,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Cross Hunter - Treasure Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cross Hunter - X Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
+| ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
@@ -48,17 +49,17 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1) |
 | ✅ | Game de Hakken!! Tamagotchi 2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
-| ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
+| ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3) |
-| ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
+| ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
-| ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
-| ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
+| ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
+| ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) |
@@ -97,14 +98,14 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Race | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.1) |
 | ✅ | Monster Race 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
-| ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
+| ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0) |
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
-| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
 | ✅ | Pocket Golf | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
@@ -129,6 +130,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | SD Hiryuu no Ken Gaiden | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.1) |
 | ✅ | SD Hiryuu no Ken Gaiden 2 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-2-v1.0) |
 | ✅ | SD Lupin Sansei - Kinko Yaburi Daisakusen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-lupin-v1.0) |
+| ✅ | Seme COM Dungeon - Drururuaga | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
 | ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.1) |
@@ -143,7 +145,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
-| ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
+| ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
 | ✅ | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 | ✅ | Tekkyu Fight! - The Great Battle Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tekkyu-fight-v1.0) |
 | ✅ | Tezhong budui A jihua - Final Fantasy VIII | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
@@ -231,7 +233,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Crayon Shin-chan 4 - Ora no Itazura Daihenshin | `37D4AA8C` | — |
 |  | Cult Jump | `943059BA` | — |
 |  | Cult Master - Ultraman ni Miserarete | `C3EB82EF` | — |
-|  | Dai-2-ji Super Robot Taisen G | `DF8B2B20` | — |
+| ✅ | **Dai-2-ji Super Robot Taisen G** | `DF8B2B20` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone** | `26D2D5C2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 |  | Daiku no Gen-san - Robot Teikoku no Yabou | `70819E03` | — |
 |  | Daisenryaku | `C8F80D90` | — |
@@ -667,7 +669,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Bakuten Shoot Beyblade | `BC306EA4` | — |
 |  | Balloon Fight GB | `D2AF64CE` | — |
 |  | Barcode Taisen Bardigun | `DDFCF4B7` `F6D291A9` | — |
-| ✅ | **Battle Fishers** | `C99CF3C5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
+| ✅ | **Battle Fishers** | `C99CF3C5` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 |  | Beatmania GB | `0D9CB195` | — |
 |  | Beatmania GB - Gotcha Mix 2 | `B92A6D16` | — |
 |  | Beatmania GB 2 - Gotcha Mix | `59BEB372` | — |
@@ -745,10 +747,10 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Game Boy Wars 3** | `30C26262` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2) |
 |  | Game Conveni 21 | `994314B3` | — |
 | ✅ | **Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!** | `73311CFA` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
-| ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
+| ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3) |
 |  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
-| ✅ | **GB Harobots** | `1C0368FA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
+| ✅ | **GB Harobots** | `1C0368FA` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 |  | GB Karan Koron Gakuen - Hanafuda Mahjong | `AABA1EA4` | — |
 |  | GB-Memory Multi Menu | `EC823CC1` | — |
 |  | Gekisou Dangun Racer - Onsoku Buster Dangun Dan | `06FCCEFC` | — |
@@ -792,7 +794,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Honkaku Taisen Shougi Ayumu | `89140949` | — |
 |  | Honkaku Yonin Uchi Mahjong - Mahjong Ou | `8ED4BBBA` | — |
 |  | Hunter x Hunter - Hunter no Keifu | `A1361642` | — |
-| ✅ | **Hunter x Hunter - Kindan no Hihou** | `D23C6A75` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
+| ✅ | **Hunter x Hunter - Kindan no Hihou** | `D23C6A75` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 |  | Ide Yousuke no Mahjong Kyoushitsu GB | `61DF88CA` | — |
 |  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |
 |  | J.League Excite Stage GB | `B3F38F16` | — |
@@ -801,7 +803,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
 |  | Jaguar Mishin Sashi Senyou Soft - Mario Family | `AB3F3CEF` | — |
 |  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
-| ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
+| ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 |  | Jinsei Game - Tomodachi Takusan Tsukurou yo! | `C8D46E99` | — |
 |  | Jisedai Begoma Battle Beyblade | `9C56977E` | — |
@@ -886,7 +888,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Mobile Trainer | `7226EAD0` | — |
 | ✅ | **Momotarou Densetsu 1-2** | `DA7FB08F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2) |
 | ✅ | **Monster Race 2** | `B985F0D8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
-| ✅ | **Monster Traveler** | `F60A376E` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
+| ✅ | **Monster Traveler** | `F60A376E` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 |  | Muteki Ou Tri-Zenon | `0BAB7A61` | — |
 |  | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | `E5C9569A` | — |
 |  | Nakayoshi Cooking Series 2 - Oishii Panya-san | `B9FA3CE4` | — |
@@ -917,7 +919,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
 |  | Pachipachi Pachisurou - New Pulsar Hen | `1E443D1B` | — |
-| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 |  | Phantom Zona | `3E43F25F` | — |
 | ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 |  | Pocket Billiards - Funk the 9 Ball | `3B46E7C9` | — |
@@ -969,7 +971,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Sanrio Timenet - Mirai Hen | `179DA7F3` `EFE51E17` | — |
 | ✅ | **SD Hiryuu no Ken EX** | `365BF43F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.1) |
 |  | Sei Hai Densetsu | `8804F856` | — |
-|  | Seme COM Dungeon - Drururuaga | `0B1B928C` | — |
+| ✅ | **Seme COM Dungeon - Drururuaga** | `0B1B928C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0) |
 |  | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | `23FA5F53` | — |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** | `EF10272E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** | `5730393D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
@@ -1004,7 +1006,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Sutte Hakkun GB | `E0386F84` | — |
 |  | Sweet Ange | `4BE9B159` | — |
 |  | Sylvanian Families - Otogi no Kuni no Pendant | `C6FE4497` | — |
-| ✅ | **Sylvanian Families 2 - Irozuku Mori no Fantasy** | `F82D391F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
+| ✅ | **Sylvanian Families 2 - Irozuku Mori no Fantasy** | `F82D391F` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
 | ✅ | **Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei** | `ABF32B8B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 |  | Sylvanian Melodies - Mori no Nakama to Odori Masho! | `6DD8AC91` | — |
 |  | Taisen Tsume Shougi | `95310C8B` | — |

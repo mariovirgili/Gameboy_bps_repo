@@ -30,34 +30,6 @@
     }
    ]
   },
-  "013554C7": {
-   "crc32": "013554C7",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "b9f9f5b4d6a17726",
-     "game": "Sylvanian Families 2",
-     "variant": "Sylvanian.Families.2.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F82D391F",
-     "target_crc32": "013554C7",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.bps",
-     "sha256": "b9f9f5b4d6a1772665e15a843109a793d9c1a0a1f00d41436366451e9b9c9849",
-     "size": 223025,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
-     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
-    }
-   ]
-  },
   "014083A8": {
    "crc32": "014083A8",
    "size": 4194304,
@@ -707,34 +679,6 @@
     }
    ]
   },
-  "09031F46": {
-   "crc32": "09031F46",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "22b4233caa631a5f",
-     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "2EA8D9D4",
-     "target_crc32": "09031F46",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps",
-     "sha256": "22b4233caa631a5f4d4f51ea4acfe252ac366a25f9dcc6ddf1996caca834950d",
-     "size": 51993,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
-    }
-   ]
-  },
   "0924D996": {
    "crc32": "0924D996",
    "size": 524288,
@@ -847,6 +791,36 @@
     }
    ]
   },
+  "0B1B928C": {
+   "crc32": "0B1B928C",
+   "size": 2097152,
+   "names": [
+    "Seme COM Dungeon - Drururuaga"
+   ],
+   "patches": [
+    {
+     "id": "967bbbbe54921b7f",
+     "game": "Seme COM Dungeon: Drururuaga",
+     "variant": "drururuaga-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B1B928C",
+     "target_crc32": "E3C8BF97",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/drururuaga-v1.0/drururuaga-en-1.0.bps",
+     "sha256": "967bbbbe54921b7f61deea7603fca81484619fa6fa0182a3b0d5158455650605",
+     "size": 229815,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0",
+     "notes": "English translation patch for Seme COM Dungeon: Drururuaga (Japan, CRC32 0B1B928C). Patched ROM CRC32: E3C8BF97. See games/drururuaga/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "0CFF5F29": {
    "crc32": "0CFF5F29",
    "size": 2097152,
@@ -931,34 +905,6 @@
     }
    ]
   },
-  "0FCF4433": {
-   "crc32": "0FCF4433",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "395130264c8d7de5",
-     "game": "GB Harobots",
-     "variant": "GB.Harobots.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "1C0368FA",
-     "target_crc32": "0FCF4433",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "395130264c8d7de5f569c251c603117580c456075412d930628d9d09f006ccd2",
-     "size": 312443,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
-     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
-    }
-   ]
-  },
   "0FFB1EA1": {
    "crc32": "0FFB1EA1",
    "size": 4194304,
@@ -1018,6 +964,34 @@
     }
    ],
    "produced_by": []
+  },
+  "10510B26": {
+   "crc32": "10510B26",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0718a73f154e8e3b",
+     "game": "Battle Fishers",
+     "variant": "Battle.Fishers.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C99CF3C5",
+     "target_crc32": "10510B26",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.1.bps",
+     "sha256": "0718a73f154e8e3b43ec05c0da6676960cfe511209918b15894736a5d75e982c",
+     "size": 520423,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
+     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ]
   },
   "10D4DB09": {
    "crc32": "10D4DB09",
@@ -1203,34 +1177,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1",
      "notes": "Fixes the two pitch names that were cut off under the mound (now \"Fork\" and \"Palm\"), spells the Chiba Lotte batter Carreon correctly, and gives the name entry heading and the two-player menu entry more room. Apply to the original Japanese ROM, Power Pro GB (Japan) (Rev 1), CRC32 71BEA855. The patched ROM's CRC32 is 11BFA8A6. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/power-pro-gb/README.md"
-    }
-   ]
-  },
-  "11D95D7A": {
-   "crc32": "11D95D7A",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "3940f00b9373f56a",
-     "game": "GB Harobots",
-     "variant": "GB.Harobots.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "1C0368FA",
-     "target_crc32": "11D95D7A",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.bps",
-     "sha256": "3940f00b9373f56a47bf2339752f832c61edc02e5029c7e82d806c222574e5c1",
-     "size": 311978,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
-     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ]
   },
@@ -1571,6 +1517,34 @@
    ],
    "produced_by": []
   },
+  "168D7EC8": {
+   "crc32": "168D7EC8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "77dd8671f094e004",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "168D7EC8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.bps",
+     "sha256": "77dd8671f094e00452b3e739a768a28797692a8496f63813902c16c752d24850",
+     "size": 85601,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+    }
+   ]
+  },
   "16EA955B": {
    "crc32": "16EA955B",
    "size": 8388608,
@@ -1793,44 +1767,44 @@
    ],
    "patches": [
     {
-     "id": "3940f00b9373f56a",
+     "id": "bfc139f0dea30b87",
      "game": "GB Harobots",
-     "variant": "GB.Harobots.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "GB.Harobots.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "1C0368FA",
-     "target_crc32": "11D95D7A",
+     "target_crc32": "3DBD58C0",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.bps",
-     "sha256": "3940f00b9373f56a47bf2339752f832c61edc02e5029c7e82d806c222574e5c1",
-     "size": 311978,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.1.bps",
+     "sha256": "bfc139f0dea30b870b686c43f196cec17b4fc06c81f58e12d791c589aac43da4",
+     "size": 313419,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
-     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.1.bps` | mixed case | 3DBD58C0 |\n| `GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C204C9E4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1 ALL …"
     },
     {
-     "id": "395130264c8d7de5",
+     "id": "2474855010efbf53",
      "game": "GB Harobots",
-     "variant": "GB.Harobots.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "1C0368FA",
-     "target_crc32": "0FCF4433",
+     "target_crc32": "C204C9E4",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "395130264c8d7de5f569c251c603117580c456075412d930628d9d09f006ccd2",
-     "size": 312443,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2474855010efbf53a345880ffd521ba693bd99da2316a9689a5ea43287780bcb",
+     "size": 313884,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
-     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.bps` | mixed case | 11D95D7A |\n| `GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0FCF4433 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.1.bps` | mixed case | 3DBD58C0 |\n| `GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C204C9E4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1 ALL …"
     }
    ],
    "produced_by": []
@@ -1956,24 +1930,24 @@
    ],
    "patches": [
     {
-     "id": "1846cdb68fc7866b",
+     "id": "7b3bb5afd28e1191",
      "game": "Jet de Go! - Let's Go by Airliner",
-     "variant": "Jet.de.Go.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Jet.de.Go.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "20C4CCF6",
-     "target_crc32": "A906423D",
+     "target_crc32": "4C764B46",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.1.bps",
-     "sha256": "1846cdb68fc7866bfb54396b4b2bcec14abed109f20dffb5535358ae0676d0f2",
-     "size": 168131,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.2.bps",
+     "sha256": "7b3bb5afd28e119185e83940c91888ae7ca5824c95a3240dd6558dde03cb08ce",
+     "size": 171848,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
-     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 A906423D).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.1.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery …"
+     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 4C764B46).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.2.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery …"
     }
    ],
    "produced_by": []
@@ -2580,6 +2554,34 @@
     }
    ]
   },
+  "28F17FCE": {
+   "crc32": "28F17FCE",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b407df8705105e5d",
+     "game": "Monster Traveler",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F60A376E",
+     "target_crc32": "28F17FCE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "b407df8705105e5de5e425b1ccba92ba64948e9d138387dc9c6bc57151e803bd",
+     "size": 322096,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 35944BF0).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.2.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+    }
+   ]
+  },
   "291638AB": {
    "crc32": "291638AB",
    "size": 4194304,
@@ -2608,34 +2610,6 @@
     }
    ]
   },
-  "29B190FB": {
-   "crc32": "29B190FB",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "715661d247487c5a",
-     "game": "Battle Fishers",
-     "variant": "Battle.Fishers.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "C99CF3C5",
-     "target_crc32": "29B190FB",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "715661d247487c5a549a37f438c22055b17a05bc2a00b7271e131b09ce7dbae0",
-     "size": 518113,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
-     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
-    }
-   ]
-  },
   "2A0B2EC7": {
    "crc32": "2A0B2EC7",
    "size": 2097152,
@@ -2661,34 +2635,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
      "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
-    }
-   ]
-  },
-  "2A35DF79": {
-   "crc32": "2A35DF79",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "5d633e1e6c77cae7",
-     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "2EA8D9D4",
-     "target_crc32": "2A35DF79",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "5d633e1e6c77cae75e5e1711a09e035d213e43d9745dc3c99ea3a1471f8a970d",
-     "size": 52054,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ]
   },
@@ -2819,44 +2765,44 @@
    ],
    "patches": [
     {
-     "id": "22b4233caa631a5f",
+     "id": "ecd2c6eb0d0193ba",
      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2EA8D9D4",
-     "target_crc32": "09031F46",
+     "target_crc32": "3C395101",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps",
-     "sha256": "22b4233caa631a5f4d4f51ea4acfe252ac366a25f9dcc6ddf1996caca834950d",
-     "size": 51993,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps",
+     "sha256": "ecd2c6eb0d0193ba22337a80fb5b1b044d55adc0397c527da7c103adaa789331",
+     "size": 56236,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
     },
     {
-     "id": "5d633e1e6c77cae7",
+     "id": "39fd077b165e29eb",
      "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
-     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2EA8D9D4",
-     "target_crc32": "2A35DF79",
+     "target_crc32": "4F814244",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "5d633e1e6c77cae75e5e1711a09e035d213e43d9745dc3c99ea3a1471f8a970d",
-     "size": 52054,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "39fd077b165e29eb947f9fb4b3d551facfdfdbce2cdb870e6ef86212719b04b7",
+     "size": 56297,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
-     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps` | mixed case | 09031F46 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 2A35DF79 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Seikuushi …"
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ],
    "produced_by": []
@@ -3129,6 +3075,34 @@
     }
    ]
   },
+  "35944BF0": {
+   "crc32": "35944BF0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "43111a12df513dc5",
+     "game": "Monster Traveler",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F60A376E",
+     "target_crc32": "35944BF0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.2.bps",
+     "sha256": "43111a12df513dc52e00e658a94472b52e22cff5fdd51836d90ae9b254257545",
+     "size": 322099,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 35944BF0).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.2.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+    }
+   ]
+  },
   "360D8186": {
    "crc32": "360D8186",
    "size": 1048576,
@@ -3376,6 +3350,34 @@
    ],
    "produced_by": []
   },
+  "3C395101": {
+   "crc32": "3C395101",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ecd2c6eb0d0193ba",
+     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2EA8D9D4",
+     "target_crc32": "3C395101",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps",
+     "sha256": "ecd2c6eb0d0193ba22337a80fb5b1b044d55adc0397c527da7c103adaa789331",
+     "size": 56236,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
+    }
+   ]
+  },
   "3D6A6E6D": {
    "crc32": "3D6A6E6D",
    "size": 4194304,
@@ -3401,6 +3403,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0",
      "notes": "English translation patch for Zok Zok Heroes (Game Boy Color). Apply one patch to the Japanese ROM (CRC32 C09F9E1B). zok-zok-heroes-en-v1.0.bps is for playing with the Full Changer toy (patched CRC32 3D6A6E6D). zok-zok-heroes-en-no-toy-1.0.bps lets you choose heroes without the toy, for emulators and flash carts (patched CRC32 892797EA). Details: games/zok-zok-heroes/README.md."
+    }
+   ]
+  },
+  "3DBD58C0": {
+   "crc32": "3DBD58C0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bfc139f0dea30b87",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "3DBD58C0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.1.bps",
+     "sha256": "bfc139f0dea30b870b686c43f196cec17b4fc06c81f58e12d791c589aac43da4",
+     "size": 313419,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.1.bps` | mixed case | 3DBD58C0 |\n| `GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C204C9E4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1 ALL …"
     }
    ]
   },
@@ -4522,6 +4552,34 @@
    ],
    "produced_by": []
   },
+  "4C764B46": {
+   "crc32": "4C764B46",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7b3bb5afd28e1191",
+     "game": "Jet de Go! - Let's Go by Airliner",
+     "variant": "Jet.de.Go.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "20C4CCF6",
+     "target_crc32": "4C764B46",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.2.bps",
+     "sha256": "7b3bb5afd28e119185e83940c91888ae7ca5824c95a3240dd6558dde03cb08ce",
+     "size": 171848,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
+     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 4C764B46).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.2.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery …"
+    }
+   ]
+  },
   "4C9D5211": {
    "crc32": "4C9D5211",
    "size": 524288,
@@ -4631,6 +4689,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    }
+   ]
+  },
+  "4F814244": {
+   "crc32": "4F814244",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "39fd077b165e29eb",
+     "game": "Ganbare Goemon - Seikuushi Dynamites Arawaru!!",
+     "variant": "Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2EA8D9D4",
+     "target_crc32": "4F814244",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoemonDynamitesGBC_0.9/Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "39fd077b165e29eb947f9fb4b3d551facfdfdbce2cdb870e6ef86212719b04b7",
+     "size": 56297,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
+     "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ]
   },
@@ -4789,34 +4875,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0",
      "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English patch v1.0\n\n**Special Forces Plan A** is Waixing's unlicensed Chinese adaptation of Final Fantasy VIII. The original title screen reads 特种部队A计划. Squall wakes up at Balamb Garden and sets off with Quistis, but the handheld game has its own dialogue, battles and equipment rules. This standard edition preserves the original difficulty.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Use your own copy of the Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply the BPS patch with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Save the result as a new .gbc file.\n3. The English game is 2 MiB, CRC32 `5061E641`. Back up existing battery saves. Avoid loading emulator snapshots from a different version.\n\n**Download:** `tezhong-budui-en-1.0.bps` on the release page.\n\n**What's translated**\n\nThe English patch covers 1,668 dialogue and interaction entries and 198 menu entries. It retains 57 existing Latin labels. It also translates the publisher screen, title, equipment and battle graphics, …"
-    }
-   ]
-  },
-  "51647950": {
-   "crc32": "51647950",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "1b9c36579ccb9ed3",
-     "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F60A376E",
-     "target_crc32": "51647950",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "1b9c36579ccb9ed3f96ab5631869384f38b1b7bb296099498bf72289748c8603",
-     "size": 319892,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
     }
    ]
   },
@@ -5003,6 +5061,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0",
      "notes": "English translation of Family Jockey (Game Boy, Japan), CRC32 `D6EF1450`. Patched ROM CRC32 `53CA4B03`. See the game page for how to patch."
+    }
+   ]
+  },
+  "53DC44E2": {
+   "crc32": "53DC44E2",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4be77de1ef4890b0",
+     "game": "Hunter x Hunter - Kindan no Hihou",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D23C6A75",
+     "target_crc32": "53DC44E2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "4be77de1ef4890b08de8ad4d1a25e42f3cb775f092ebfc97ecc29bb0a75c900f",
+     "size": 85605,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
+     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
     }
    ]
   },
@@ -6902,34 +6988,6 @@
    ],
    "produced_by": []
   },
-  "69A3B8D7": {
-   "crc32": "69A3B8D7",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "d496bcf4aa6531a6",
-     "game": "Hunter x Hunter - Kindan no Hihou",
-     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "D23C6A75",
-     "target_crc32": "69A3B8D7",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.bps",
-     "sha256": "d496bcf4aa6531a6b71daac8d074d5ac0f261458ecea0c00141b85ba420e8ba6",
-     "size": 83004,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
-     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
-    }
-   ]
-  },
   "6A29B9D8": {
    "crc32": "6A29B9D8",
    "size": 4194304,
@@ -7659,6 +7717,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7973301D": {
+   "crc32": "7973301D",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4314bd396a127761",
+     "game": "Dai-2-ji Super Robot Taisen G",
+     "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF8B2B20",
+     "target_crc32": "7973301D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dai-2-ji-super-robot-taisen-g-v1.0/dai-2-ji-super-robot-taisen-g-en-v1.0.bps",
+     "sha256": "4314bd396a127761cb07c82741d18c50626fd01812f9a30c74d51b71c92fb3bd",
+     "size": 125686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0",
+     "notes": "English translation patch for Dai-2-ji Super Robot Taisen G (Game Boy). Apply dai-2-ji-super-robot-taisen-g-en-v1.0.bps to the Japanese ROM (CRC32 DF8B2B20); the patched ROM's CRC32 is 7973301D.\n\nMade with AI (Claude). Details: games/dai-2-ji-super-robot-taisen-g/README.md."
+    }
+   ]
   },
   "797CFF2B": {
    "crc32": "797CFF2B",
@@ -8980,6 +9066,34 @@
     }
    ]
   },
+  "901FA92A": {
+   "crc32": "901FA92A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5dce2dc437f9ab83",
+     "game": "Sylvanian Families 2",
+     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F82D391F",
+     "target_crc32": "901FA92A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "5dce2dc437f9ab8340e3c79f61df5ca7ff7dc4e53aa4098148a9d51acd285274",
+     "size": 226679,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
+     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.bps` | normal | D7539602 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 901FA92A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9.1).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Sylvanian Families 2 - …"
+    }
+   ]
+  },
   "909937CB": {
    "crc32": "909937CB",
    "size": 131072,
@@ -9368,31 +9482,31 @@
     }
    ]
   },
-  "987D1B07": {
-   "crc32": "987D1B07",
-   "size": 4194304,
+  "989B6175": {
+   "crc32": "989B6175",
+   "size": 2097152,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "55d97dbfdfd96e06",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.2",
-     "version": "0.9.2",
+     "id": "c10520f88274157c",
+     "game": "Battle Fishers",
+     "variant": "Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "987D1B07",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.2.bps",
-     "sha256": "55d97dbfdfd96e0667dd0deee8dfdf5c483f544747d69d4fffd2eb21a06056c4",
-     "size": 114182,
+     "source_crc32": "C99CF3C5",
+     "target_crc32": "989B6175",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "c10520f88274157ce0523e53d9f70fb9e4cb459850bfc4f755cb53ac800d01f0",
+     "size": 520481,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
+     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     }
    ]
   },
@@ -9643,31 +9757,31 @@
     }
    ]
   },
-  "9BD05F63": {
-   "crc32": "9BD05F63",
-   "size": 2097152,
+  "9BDDAFEB": {
+   "crc32": "9BDDAFEB",
+   "size": 4194304,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "fdba7657e124b56c",
-     "game": "Battle Fishers",
-     "variant": "Battle.Fishers.GBC.EN.v0.9",
-     "version": "0.9",
+     "id": "b509af0e2508b81e",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "C99CF3C5",
-     "target_crc32": "9BD05F63",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.bps",
-     "sha256": "fdba7657e124b56ca7f9908aa7f9d2e40b7d3044e32fbff1f0afebd5bfbc5b79",
-     "size": 518055,
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "9BDDAFEB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.3.bps",
+     "sha256": "b509af0e2508b81e2267d153bc2eeec3ca0cb75e62ca66642cb79ecf2e70660d",
+     "size": 122803,
      "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
-     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
@@ -10362,34 +10476,6 @@
     }
    ]
   },
-  "A906423D": {
-   "crc32": "A906423D",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "1846cdb68fc7866b",
-     "game": "Jet de Go! - Let's Go by Airliner",
-     "variant": "Jet.de.Go.GBC.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "20C4CCF6",
-     "target_crc32": "A906423D",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JetDeGoGBC_0.9/Jet.de.Go.GBC.EN.v0.9.1.bps",
-     "sha256": "1846cdb68fc7866bfb54396b4b2bcec14abed109f20dffb5535358ae0676d0f2",
-     "size": 168131,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9",
-     "notes": "**Jet de Go! - Let's Go by Airliner** is the Game Boy Color version of Taito's airliner simulator, made by Altron with the cooperation of JAL and J-AIR and released only in Japan in October 2000. You fly the J-AIR Jetstream 31 and JAL airliners (767, 747, 777, MD-11, DC-10) from the cockpit. **Flight Mode** rates your takeoffs and landings over 2, 3 or 5 flights. **Cruise Mode** has you fly whole routes between Japanese airports: you follow the flight course and the event panels, keep to the timetable and earn miles for your mileage bank. There is also an album of airliner photos and two bonus games (pushing back a jet with a tug, and stopping it with marshalling signals).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Jet de Go! - Let's Go by Airliner (Japan).gbc* (No-Intro, 2 MB, CRC32 20C4CCF6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 A906423D).\n\n    flips --apply \"Jet.de.Go.GBC.EN.v0.9.1.bps\" \"Jet de Go! - Let's Go by Airliner (Japan).gbc\" \"Jet de Go! (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery …"
-    }
-   ]
-  },
   "AA05DAF1": {
    "crc32": "AA05DAF1",
    "size": 2097152,
@@ -11017,44 +11103,44 @@
    ],
    "patches": [
     {
-     "id": "55d97dbfdfd96e06",
+     "id": "b509af0e2508b81e",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "987D1B07",
+     "target_crc32": "9BDDAFEB",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.2.bps",
-     "sha256": "55d97dbfdfd96e0667dd0deee8dfdf5c483f544747d69d4fffd2eb21a06056c4",
-     "size": 114182,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.3.bps",
+     "sha256": "b509af0e2508b81e2267d153bc2eeec3ca0cb75e62ca66642cb79ecf2e70660d",
+     "size": 122803,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     },
     {
-     "id": "61439150391d0c52",
+     "id": "29f0b5a3b3ba5da9",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "B31BE62D",
+     "target_crc32": "C3FB4B25",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "61439150391d0c522ffeaad75f4e729d090f97708ebb36dc060f9038c52ae55d",
-     "size": 113705,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "29f0b5a3b3ba5da9de7d2711737171d5f983475b6cddf9f0e0f5cf29d611cb86",
+     "size": 122326,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ],
    "produced_by": []
@@ -11183,34 +11269,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
-    }
-   ]
-  },
-  "B31BE62D": {
-   "crc32": "B31BE62D",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "61439150391d0c52",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "B31BE62D",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps",
-     "sha256": "61439150391d0c522ffeaad75f4e729d090f97708ebb36dc060f9038c52ae55d",
-     "size": 113705,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.bps` | mixed case | 987D1B07 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | B31BE62D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.2.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
@@ -12355,6 +12413,34 @@
    ],
    "produced_by": []
   },
+  "C204C9E4": {
+   "crc32": "C204C9E4",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2474855010efbf53",
+     "game": "GB Harobots",
+     "variant": "GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1C0368FA",
+     "target_crc32": "C204C9E4",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GBHarobotsGBC_0.9/GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "2474855010efbf53a345880ffd521ba693bd99da2316a9689a5ea43287780bcb",
+     "size": 313884,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9",
+     "notes": "**GB Harobots** is a 2000 Game Boy Color role-playing game by Sunrise Interactive, released only in Japan. In the world of Adius people live with round robot pets called Haros, and a Haro fitted with the right parts can change into one of more than a hundred robots from Sunrise anime: Dougram, Votoms, Dunbine, L-Gaim, the Brave series, GaoGaiGar and many others. Noboru travels from town to town with his Haro, wins Harobots Battles and gets in the way of Dr. Barrow and the Barrow Gang.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *GB Harobots (Japan).gbc* (No-Intro, 2 MB, CRC32 1C0368FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `GB.Harobots.GBC.EN.v0.9.1.bps` | mixed case | 3DBD58C0 |\n| `GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C204C9E4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1).gbc\"\n    flips --apply \"GB.Harobots.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"GB Harobots (Japan).gbc\" \"GB Harobots (EN v0.9.1 ALL …"
+    }
+   ]
+  },
   "C2A4A3EB": {
    "crc32": "C2A4A3EB",
    "size": 2097152,
@@ -12433,6 +12519,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
      "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+    }
+   ]
+  },
+  "C3FB4B25": {
+   "crc32": "C3FB4B25",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "29f0b5a3b3ba5da9",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "C3FB4B25",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps",
+     "sha256": "29f0b5a3b3ba5da9de7d2711737171d5f983475b6cddf9f0e0f5cf29d611cb86",
+     "size": 122326,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
@@ -12928,44 +13042,44 @@
    ],
    "patches": [
     {
-     "id": "fdba7657e124b56c",
+     "id": "0718a73f154e8e3b",
      "game": "Battle Fishers",
-     "variant": "Battle.Fishers.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Battle.Fishers.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C99CF3C5",
-     "target_crc32": "9BD05F63",
+     "target_crc32": "10510B26",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.bps",
-     "sha256": "fdba7657e124b56ca7f9908aa7f9d2e40b7d3044e32fbff1f0afebd5bfbc5b79",
-     "size": 518055,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.1.bps",
+     "sha256": "0718a73f154e8e3b43ec05c0da6676960cfe511209918b15894736a5d75e982c",
+     "size": 520423,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
-     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
+     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     },
     {
-     "id": "715661d247487c5a",
+     "id": "c10520f88274157c",
      "game": "Battle Fishers",
-     "variant": "Battle.Fishers.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C99CF3C5",
-     "target_crc32": "29B190FB",
+     "target_crc32": "989B6175",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "715661d247487c5a549a37f438c22055b17a05bc2a00b7271e131b09ce7dbae0",
-     "size": 518113,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BattleFishersGBC_0.9/Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "c10520f88274157ce0523e53d9f70fb9e4cb459850bfc4f755cb53ac800d01f0",
+     "size": 520481,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
-     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.bps` | normal | 9BD05F63 |\n| `Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 29B190FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**What is …"
+     "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     }
    ],
    "produced_by": []
@@ -13487,34 +13601,6 @@
     }
    ]
   },
-  "D0EF6F4A": {
-   "crc32": "D0EF6F4A",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "4f87984cc50ef1a2",
-     "game": "Sylvanian Families 2",
-     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F82D391F",
-     "target_crc32": "D0EF6F4A",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "4f87984cc50ef1a211c54f605595544b50f39086e36968a5ed72de1d87630cb1",
-     "size": 222790,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
-     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
-    }
-   ]
-  },
   "D10B5645": {
    "crc32": "D10B5645",
    "size": 2097152,
@@ -13555,41 +13641,41 @@
    ],
    "patches": [
     {
-     "id": "d496bcf4aa6531a6",
+     "id": "77dd8671f094e004",
      "game": "Hunter x Hunter - Kindan no Hihou",
-     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D23C6A75",
-     "target_crc32": "69A3B8D7",
+     "target_crc32": "168D7EC8",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.bps",
-     "sha256": "d496bcf4aa6531a6b71daac8d074d5ac0f261458ecea0c00141b85ba420e8ba6",
-     "size": 83004,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.bps",
+     "sha256": "77dd8671f094e00452b3e739a768a28797692a8496f63813902c16c752d24850",
+     "size": 85601,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
      "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
     },
     {
-     "id": "227a8a8cba3ac27a",
+     "id": "4be77de1ef4890b0",
      "game": "Hunter x Hunter - Kindan no Hihou",
-     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D23C6A75",
-     "target_crc32": "FD9B48AB",
+     "target_crc32": "53DC44E2",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "227a8a8cba3ac27a8e4a3e0e66ff98b43279d79d79c783d395e15b1f0d809cff",
-     "size": 83008,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "4be77de1ef4890b08de8ad4d1a25e42f3cb775f092ebfc97ecc29bb0a75c900f",
+     "size": 85605,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
      "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
@@ -13838,6 +13924,34 @@
     }
    ],
    "produced_by": []
+  },
+  "D7539602": {
+   "crc32": "D7539602",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c28e05b8a816e207",
+     "game": "Sylvanian Families 2",
+     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F82D391F",
+     "target_crc32": "D7539602",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.1.bps",
+     "sha256": "c28e05b8a816e2073e679c67ed8a9bc30222a83d852ff1709afe2fc5f2120943",
+     "size": 226914,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
+     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.bps` | normal | D7539602 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 901FA92A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9.1).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Sylvanian Families 2 - …"
+    }
+   ]
   },
   "D8282AC3": {
    "crc32": "D8282AC3",
@@ -14167,34 +14281,6 @@
    ],
    "produced_by": []
   },
-  "DC0A00D3": {
-   "crc32": "DC0A00D3",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "4b7c47844e32ee81",
-     "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F60A376E",
-     "target_crc32": "DC0A00D3",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.bps",
-     "sha256": "4b7c47844e32ee81ca16a217b718a8694fedc93b84988c16b5d8a11dd7bbfbd6",
-     "size": 319895,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
-    }
-   ]
-  },
   "DCA01036": {
    "crc32": "DCA01036",
    "size": 1048576,
@@ -14306,6 +14392,36 @@
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
+  },
+  "DF8B2B20": {
+   "crc32": "DF8B2B20",
+   "size": 524288,
+   "names": [
+    "Dai-2-ji Super Robot Taisen G"
+   ],
+   "patches": [
+    {
+     "id": "4314bd396a127761",
+     "game": "Dai-2-ji Super Robot Taisen G",
+     "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF8B2B20",
+     "target_crc32": "7973301D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dai-2-ji-super-robot-taisen-g-v1.0/dai-2-ji-super-robot-taisen-g-en-v1.0.bps",
+     "sha256": "4314bd396a127761cb07c82741d18c50626fd01812f9a30c74d51b71c92fb3bd",
+     "size": 125686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0",
+     "notes": "English translation patch for Dai-2-ji Super Robot Taisen G (Game Boy). Apply dai-2-ji-super-robot-taisen-g-en-v1.0.bps to the Japanese ROM (CRC32 DF8B2B20); the patched ROM's CRC32 is 7973301D.\n\nMade with AI (Claude). Details: games/dai-2-ji-super-robot-taisen-g/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "E050C57D": {
    "crc32": "E050C57D",
@@ -14507,6 +14623,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
      "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
+    }
+   ]
+  },
+  "E3C8BF97": {
+   "crc32": "E3C8BF97",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "967bbbbe54921b7f",
+     "game": "Seme COM Dungeon: Drururuaga",
+     "variant": "drururuaga-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B1B928C",
+     "target_crc32": "E3C8BF97",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/drururuaga-v1.0/drururuaga-en-1.0.bps",
+     "sha256": "967bbbbe54921b7f61deea7603fca81484619fa6fa0182a3b0d5158455650605",
+     "size": 229815,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0",
+     "notes": "English translation patch for Seme COM Dungeon: Drururuaga (Japan, CRC32 0B1B928C). Patched ROM CRC32: E3C8BF97. See games/drururuaga/README.md."
     }
    ]
   },
@@ -15736,44 +15880,44 @@
    ],
    "patches": [
     {
-     "id": "4b7c47844e32ee81",
+     "id": "43111a12df513dc5",
      "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F60A376E",
-     "target_crc32": "DC0A00D3",
+     "target_crc32": "35944BF0",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.bps",
-     "sha256": "4b7c47844e32ee81ca16a217b718a8694fedc93b84988c16b5d8a11dd7bbfbd6",
-     "size": 319895,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.2.bps",
+     "sha256": "43111a12df513dc52e00e658a94472b52e22cff5fdd51836d90ae9b254257545",
+     "size": 322099,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 35944BF0).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.2.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
     },
     {
-     "id": "1b9c36579ccb9ed3",
+     "id": "b407df8705105e5d",
      "game": "Monster Traveler",
-     "variant": "Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Monster.Traveler.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F60A376E",
-     "target_crc32": "51647950",
+     "target_crc32": "28F17FCE",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "1b9c36579ccb9ed3f96ab5631869384f38b1b7bb296099498bf72289748c8603",
-     "size": 319892,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterTravelerGBC_0.9/Monster.Traveler.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "b407df8705105e5de5e425b1ccba92ba64948e9d138387dc9c6bc57151e803bd",
+     "size": 322096,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9",
-     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 DC0A00D3).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.1.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.1).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
+     "notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 35944BF0).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.2.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
     }
    ],
    "produced_by": []
@@ -15899,44 +16043,44 @@
    ],
    "patches": [
     {
-     "id": "b9f9f5b4d6a17726",
+     "id": "c28e05b8a816e207",
      "game": "Sylvanian Families 2",
-     "variant": "Sylvanian.Families.2.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F82D391F",
-     "target_crc32": "013554C7",
+     "target_crc32": "D7539602",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.bps",
-     "sha256": "b9f9f5b4d6a1772665e15a843109a793d9c1a0a1f00d41436366451e9b9c9849",
-     "size": 223025,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.1.bps",
+     "sha256": "c28e05b8a816e2073e679c67ed8a9bc30222a83d852ff1709afe2fc5f2120943",
+     "size": 226914,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
-     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
+     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.bps` | normal | D7539602 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 901FA92A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9.1).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Sylvanian Families 2 - …"
     },
     {
-     "id": "4f87984cc50ef1a2",
+     "id": "5dce2dc437f9ab83",
      "game": "Sylvanian Families 2",
-     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F82D391F",
-     "target_crc32": "D0EF6F4A",
+     "target_crc32": "901FA92A",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "4f87984cc50ef1a211c54f605595544b50f39086e36968a5ed72de1d87630cb1",
-     "size": 222790,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "5dce2dc437f9ab8340e3c79f61df5ca7ff7dc4e53aa4098148a9d51acd285274",
+     "size": 226679,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
-     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
+     "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.bps` | normal | D7539602 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 901FA92A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9.1).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Sylvanian Families 2 - …"
     }
    ],
    "produced_by": []
@@ -16199,34 +16343,6 @@
     }
    ],
    "produced_by": []
-  },
-  "FD9B48AB": {
-   "crc32": "FD9B48AB",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "227a8a8cba3ac27a",
-     "game": "Hunter x Hunter - Kindan no Hihou",
-     "variant": "Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "D23C6A75",
-     "target_crc32": "FD9B48AB",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HunterXHunterKindanNoHihouGBC_0.9/Hunter.x.Hunter.Kindan.no.Hihou.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "227a8a8cba3ac27a8e4a3e0e66ff98b43279d79d79c783d395e15b1f0d809cff",
-     "size": 83008,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9",
-     "notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
-    }
-   ]
   },
   "FE1EFF7B": {
    "crc32": "FE1EFF7B",
