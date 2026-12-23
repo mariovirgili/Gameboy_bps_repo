@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T15:21:10+00:00",
+  "generated_at": "2026-12-23T16:14:56+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 312,
+  "count": 314,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -5027,6 +5027,114 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:924705176:2026-12-23T00:09:38Z:11190",
         "release_notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "f6269279102678ed",
+      "game": "Hamster Club: Squeak & Learn",
+      "variant": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "79CEEF4E",
+      "target_crc32": "BA72DE17",
+      "source_rom": {
+        "crc32": "79CEEF4E",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Hamster Club - Oshiema Chuu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "BA72DE17",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 556077,
+      "sha256": "f6269279102678ed6f2d8cd29ac53afa5550204c48c0e0c6ee53841f189f26d0",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "17DAE7F8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HamsterClubSqueakAndLearnGBC_0.9",
+        "release_name": "[GBC Release] Hamster Club: Squeak & Learn (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9",
+        "published_at": "2026-12-23T16:14:09Z",
+        "prerelease": false,
+        "asset_name": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:929034985:2026-12-23T16:13:23Z:556077",
+        "release_notes": "**Hamster Club: Squeak & Learn** (*Hamster Club - Oshiema Chuu*) is a 2001 game by Jorudan for the Game Boy Color, released only in Japan. The hamsters of Medetai's comic *Hamster Club* ask you 300 questions about keeping hamsters. Every level you clear opens a mini-game: seed eating, pull-ups, a cage race, Memory, slots and more. There is also a personality test for your own hamster, and 24 four-panel comics to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Oshiema Chuu (Japan)*, 2 MB, CRC32 79CEEF4E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps` | normal | B6BF6E29 |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BA72DE17 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - Squeak and Learn (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "f5c611d3c459f937",
+      "game": "Hamster Club: Squeak & Learn",
+      "variant": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "79CEEF4E",
+      "target_crc32": "B6BF6E29",
+      "source_rom": {
+        "crc32": "79CEEF4E",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Hamster Club - Oshiema Chuu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "B6BF6E29",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+      "size": 556686,
+      "sha256": "f5c611d3c459f937bfb00289d335e8966e526c55d5c30afb68351dbf9cc69cd8",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "0AAE9338",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HamsterClubSqueakAndLearnGBC_0.9",
+        "release_name": "[GBC Release] Hamster Club: Squeak & Learn (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9",
+        "published_at": "2026-12-23T16:14:09Z",
+        "prerelease": false,
+        "asset_name": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:929034931:2026-12-23T16:13:22Z:556686",
+        "release_notes": "**Hamster Club: Squeak & Learn** (*Hamster Club - Oshiema Chuu*) is a 2001 game by Jorudan for the Game Boy Color, released only in Japan. The hamsters of Medetai's comic *Hamster Club* ask you 300 questions about keeping hamsters. Every level you clear opens a mini-game: seed eating, pull-ups, a cage race, Memory, slots and more. There is also a personality test for your own hamster, and 24 four-panel comics to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Oshiema Chuu (Japan)*, 2 MB, CRC32 79CEEF4E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps` | normal | B6BF6E29 |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BA72DE17 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - Squeak and Learn (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - …"
       },
       "first_seen": "2026-12-23"
     },

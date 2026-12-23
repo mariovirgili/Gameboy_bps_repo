@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 66 |
-| Game Boy Color | 385 | 80 |
+| Game Boy Color | 385 | 81 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (146)
+## Titles with translation patches (147)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -54,6 +54,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
+| ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
@@ -769,7 +770,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Hajimari no Mori | `FECC8EE8` | — |
 |  | Hamster Club | `8A4D86A0` | — |
 |  | Hamster Club - Awasete Chuu | `D56D68FF` | — |
-|  | Hamster Club - Oshiema Chuu | `79CEEF4E` | — |
+| ✅ | **Hamster Club - Oshiema Chuu** | `79CEEF4E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 |  | Hamster Club 2 | `2FB398F9` | — |
 |  | Hamster Monogatari GB + Magi Ham no Mahou Shoujo | `ABD59939` | — |
 |  | Hamster Paradise | `F520CB19` | — |

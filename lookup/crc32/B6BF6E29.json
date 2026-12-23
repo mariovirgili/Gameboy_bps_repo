@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B6BF6E29"
+ },
+ "crc32": "B6BF6E29",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f5c611d3c459f937",
+   "game": "Hamster Club: Squeak & Learn",
+   "variant": "Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "79CEEF4E",
+   "target_crc32": "B6BF6E29",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndLearnGBC_0.9/Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps",
+   "sha256": "f5c611d3c459f937bfb00289d335e8966e526c55d5c30afb68351dbf9cc69cd8",
+   "size": 556686,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9",
+   "notes": "**Hamster Club: Squeak & Learn** (*Hamster Club - Oshiema Chuu*) is a 2001 game by Jorudan for the Game Boy Color, released only in Japan. The hamsters of Medetai's comic *Hamster Club* ask you 300 questions about keeping hamsters. Every level you clear opens a mini-game: seed eating, pull-ups, a cage race, Memory, slots and more. There is also a personality test for your own hamster, and 24 four-panel comics to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Oshiema Chuu (Japan)*, 2 MB, CRC32 79CEEF4E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps` | normal | B6BF6E29 |\n| `Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BA72DE17 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - Squeak and Learn (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Learn.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Oshiema Chuu (Japan).gbc\" \"Hamster Club - …"
+  }
+ ]
+}
