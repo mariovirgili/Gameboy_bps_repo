@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "36E781CD"
+ },
+ "crc32": "36E781CD",
+ "size": 131072,
+ "names": [
+  "Shutokou Racing, The"
+ ],
+ "patches": [
+  {
+   "id": "22c536f3186390e5",
+   "game": "Shutokou Racing",
+   "variant": "shutokou-racing-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "36E781CD",
+   "target_crc32": "8EBB2DC0",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shutokou-racing-v1.0/shutokou-racing-en-v1.0.bps",
+   "sha256": "22c536f3186390e5d711e14945d26f82288c1bef5ace38181610c21bad3b75df",
+   "size": 14230,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0",
+   "notes": "English translation of Shutokou Racing (Game Boy Color, Japan), CRC32 `36E781CD`. Patched ROM CRC32 `8EBB2DC0`. See the game page for how to patch."
+  }
+ ],
+ "produced_by": []
+}

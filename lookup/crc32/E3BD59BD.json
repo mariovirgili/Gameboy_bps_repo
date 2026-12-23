@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E3BD59BD"
+ },
+ "crc32": "E3BD59BD",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "15cb82ca74dc31ae",
+   "game": "SD Gundam Gaiden - Lacroan' Heroes",
+   "variant": "SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C9DBBA10",
+   "target_crc32": "E3BD59BD",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SDGundamLacroanHeroesGB_0.9/SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps",
+   "sha256": "15cb82ca74dc31aee1eed9467aef871267b96dcc11c456847eb66e02d9b87ef4",
+   "size": 25785,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
+   "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
+  }
+ ]
+}

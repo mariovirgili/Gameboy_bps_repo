@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "71BDF6A1"
+ },
+ "crc32": "71BDF6A1",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2d6b78b2826f8af9",
+   "game": "SD Hiryuu no Ken Gaiden",
+   "variant": "sd-hiryuu-gaiden-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C4D09768",
+   "target_crc32": "71BDF6A1",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-gaiden-v1.1/sd-hiryuu-gaiden-en-1.1.bps",
+   "sha256": "2d6b78b2826f8af922179a9dd2e87c4b05624f1710208dd9664c5c9a166d3dd4",
+   "size": 30464,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.1",
+   "notes": "Fix: Wiler's ending now says \"He got away\" instead of \"It got away\". Apply sd-hiryuu-gaiden-en-1.1.bps to the Japanese ROM \"SD Hiryuu no Ken Gaiden (Japan)\" (CRC32 C4D09768). Result: CRC32 71BDF6A1. Details and screenshots: games/sd-hiryuu-gaiden/README.md"
+  }
+ ]
+}

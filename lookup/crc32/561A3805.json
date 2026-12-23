@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "561A3805"
+ },
+ "crc32": "561A3805",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2d1d034780c645fa",
+   "game": "Luca's Puzzle Adventure",
+   "variant": "luca-puzzle-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3AEBFAD8",
+   "target_crc32": "561A3805",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/luca-puzzle-v1.0/luca-puzzle-en-v1.0.bps",
+   "sha256": "2d1d034780c645fa5c91dda879dbf226fa5fa5534ead4b4845c6dfdeb30409a5",
+   "size": 33502,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0",
+   "notes": "English translation patch for Luca no Puzzle de Daibouken! (Game Boy Color). Apply luca-puzzle-en-v1.0.bps to the Japanese ROM (CRC32 3AEBFAD8); the patched ROM's CRC32 is 561A3805. Details: games/luca-puzzle/README.md."
+  }
+ ]
+}

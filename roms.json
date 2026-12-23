@@ -429,6 +429,34 @@
     }
    ]
   },
+  "08119227": {
+   "crc32": "08119227",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9570d3a2ecc4af9f",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "08119227",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.2/game-boy-wars-2-en-1.2.bps",
+     "sha256": "9570d3a2ecc4af9f654c6b3d9f54413ab1197a1b0de6e2e25c681eafc5ed3d06",
+     "size": 33455,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.2",
+     "notes": "Small tidying: the save prompt brackets sit against the text, command words no longer touch their boxes, one rank name is clear of its picture frame, and two messages read better. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 08119227."
+    }
+   ]
+  },
   "086E4FC5": {
    "crc32": "086E4FC5",
    "size": 262144,
@@ -1385,13 +1413,33 @@
    ],
    "patches": [
     {
+     "id": "a01198229c94f375",
+     "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
+     "variant": "umi-no-nushi-tsuri-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19FF5B3E",
+     "target_crc32": "F3475433",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/umi-no-nushi-tsuri-2-v1.1/umi-no-nushi-tsuri-2-en-1.1.bps",
+     "sha256": "a01198229c94f375929e502d5d4dfe8b38ec31f73787e45aaa28ab91eb90b581",
+     "size": 145965,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1",
+     "notes": "Small text update for **Legend of the Sea King 2** (Umi no Nushi Tsuri 2, Game Boy).\n\n- A few lines read better. The boy now says it is his own dad who keeps catching sardines.\n- The canoe maker's name tag now reads Canoe Master, as in the dialogue.\n- A rod named \"30ft\" in a message the game appears never to show now reads 10ft.\n- The company in the staff credits reads Yuyu Ltd.\n\nApply `umi-no-nushi-tsuri-2-en-1.1.bps` to your own copy of the **Japanese** ROM (CRC32 `19FF5B3E`, 512 KB), not to an already patched one. The patched ROM is 1 MB with CRC32 `F3475433`.\n\nSaves from v1.0 carry over. Emulator save states made on v1.0 may show garbled text until the screen changes.\n\nScreenshots, known issues and how it was made: game page."
+    },
+    {
      "id": "a03688c54364c004",
      "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
      "variant": "umi-no-nushi-tsuri-2-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "19FF5B3E",
@@ -1629,6 +1677,37 @@
    ],
    "produced_by": []
   },
+  "20E48285": {
+   "crc32": "20E48285",
+   "size": 262144,
+   "names": [
+    "English translation patch for Puyo Puyo (Japan) (Rev 1)",
+    "Puyo Puyo"
+   ],
+   "patches": [
+    {
+     "id": "b99ddfb05c3cb0fc",
+     "game": "Puyo Puyo",
+     "variant": "puyo-puyo-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "20E48285",
+     "target_crc32": "CE3984C9",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/puyo-puyo-v1.0/puyo-puyo-en-v1.0.bps",
+     "sha256": "b99ddfb05c3cb0fcb58a93729e1c163a85326a60c796944b9857a54ab5c84b41",
+     "size": 45041,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0",
+     "notes": "English translation patch for Puyo Puyo (Japan) (Rev 1), CRC32 20E48285. Patched ROM CRC32 CE3984C9. See games/puyo-puyo/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "21E73E8A": {
    "crc32": "21E73E8A",
    "size": 1048576,
@@ -1682,6 +1761,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.2",
      "notes": "Fixes the level-up box, a stray digit in the software list, a speed value shown with an extra zero, a failed-capture message and battle swap lines, and two shout lines. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 22091ED2. See the game page."
+    }
+   ]
+  },
+  "222DC28E": {
+   "crc32": "222DC28E",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d3dd419d5a880ba3",
+     "game": "SD Gundam Gaiden - Lacroan' Heroes",
+     "variant": "SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9DBBA10",
+     "target_crc32": "222DC28E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SDGundamLacroanHeroesGB_0.9/SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d3dd419d5a880ba3eb181612d5e3912a1a0f80f03db4eb86b94bba3d5e3536c5",
+     "size": 25538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
+     "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
     }
    ]
   },
@@ -2012,6 +2119,34 @@
    ],
    "produced_by": []
   },
+  "26FF20BD": {
+   "crc32": "26FF20BD",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "280faa7d4f3d87bc",
+     "game": "Jinsei Game Densetsu",
+     "variant": "jinsei-game-densetsu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "590F4AFC",
+     "target_crc32": "26FF20BD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jinsei-game-densetsu-v1.0.1/jinsei-game-densetsu-en-1.0.1.bps",
+     "sha256": "280faa7d4f3d87bc65eafce6adcc07b967b55efda11a7a37c72f8fe59910a2b8",
+     "size": 27757,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1",
+     "notes": "Small fixes: Down on the second name page moves one row at a time, the next-page arrow follows the text, the credits are centred, and a line at the King's gate is no longer cut off. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 26FF20BD. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
+    }
+   ]
+  },
   "277FA10A": {
    "crc32": "277FA10A",
    "size": 1048576,
@@ -2338,6 +2473,34 @@
    ],
    "produced_by": []
   },
+  "2ED1FF52": {
+   "crc32": "2ED1FF52",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "26e6bc2092c08c1e",
+     "game": "Pocket Golf",
+     "variant": "pocket-golf-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "755152BB",
+     "target_crc32": "2ED1FF52",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0/pocket-golf-en-v1.0.bps",
+     "sha256": "26e6bc2092c08c1ed28efa92d3f1b4bc367e6f87d5057db5521daa61ecb2a412",
+     "size": 31283,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0",
+     "notes": "English translation of Pocket Golf (Game Boy, Japan), CRC32 `755152BB`. Patched ROM CRC32 `2ED1FF52`. See the game page for how to patch."
+    }
+   ]
+  },
   "2FE5D3AF": {
    "crc32": "2FE5D3AF",
    "size": 524288,
@@ -2629,6 +2792,36 @@
    ],
    "produced_by": []
   },
+  "36E781CD": {
+   "crc32": "36E781CD",
+   "size": 131072,
+   "names": [
+    "Shutokou Racing, The"
+   ],
+   "patches": [
+    {
+     "id": "22c536f3186390e5",
+     "game": "Shutokou Racing",
+     "variant": "shutokou-racing-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "36E781CD",
+     "target_crc32": "8EBB2DC0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shutokou-racing-v1.0/shutokou-racing-en-v1.0.bps",
+     "sha256": "22c536f3186390e5d711e14945d26f82288c1bef5ace38181610c21bad3b75df",
+     "size": 14230,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0",
+     "notes": "English translation of Shutokou Racing (Game Boy Color, Japan), CRC32 `36E781CD`. Patched ROM CRC32 `8EBB2DC0`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
+  },
   "39157849": {
    "crc32": "39157849",
    "size": 65536,
@@ -2736,6 +2929,36 @@
      "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
     }
    ]
+  },
+  "3AEBFAD8": {
+   "crc32": "3AEBFAD8",
+   "size": 524288,
+   "names": [
+    "Luca no Puzzle de Daibouken!"
+   ],
+   "patches": [
+    {
+     "id": "2d1d034780c645fa",
+     "game": "Luca's Puzzle Adventure",
+     "variant": "luca-puzzle-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3AEBFAD8",
+     "target_crc32": "561A3805",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/luca-puzzle-v1.0/luca-puzzle-en-v1.0.bps",
+     "sha256": "2d1d034780c645fa5c91dda879dbf226fa5fa5534ead4b4845c6dfdeb30409a5",
+     "size": 33502,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0",
+     "notes": "English translation patch for Luca no Puzzle de Daibouken! (Game Boy Color). Apply luca-puzzle-en-v1.0.bps to the Japanese ROM (CRC32 3AEBFAD8); the patched ROM's CRC32 is 561A3805. Details: games/luca-puzzle/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "3E510337": {
    "crc32": "3E510337",
@@ -4061,6 +4284,34 @@
    ],
    "produced_by": []
   },
+  "53CA4B03": {
+   "crc32": "53CA4B03",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b35e86d9df74a859",
+     "game": "Family Jockey",
+     "variant": "family-jockey-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6EF1450",
+     "target_crc32": "53CA4B03",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/family-jockey-v1.0/family-jockey-en-1.0.bps",
+     "sha256": "b35e86d9df74a859511379a7e93582208da660ebfc430f8c011d336066521c2c",
+     "size": 20974,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0",
+     "notes": "English translation of Family Jockey (Game Boy, Japan), CRC32 `D6EF1450`. Patched ROM CRC32 `53CA4B03`. See the game page for how to patch."
+    }
+   ]
+  },
   "547A9A69": {
    "crc32": "547A9A69",
    "size": 2097152,
@@ -4111,6 +4362,34 @@
     }
    ],
    "produced_by": []
+  },
+  "561A3805": {
+   "crc32": "561A3805",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2d1d034780c645fa",
+     "game": "Luca's Puzzle Adventure",
+     "variant": "luca-puzzle-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3AEBFAD8",
+     "target_crc32": "561A3805",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/luca-puzzle-v1.0/luca-puzzle-en-v1.0.bps",
+     "sha256": "2d1d034780c645fa5c91dda879dbf226fa5fa5534ead4b4845c6dfdeb30409a5",
+     "size": 33502,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0",
+     "notes": "English translation patch for Luca no Puzzle de Daibouken! (Game Boy Color). Apply luca-puzzle-en-v1.0.bps to the Japanese ROM (CRC32 3AEBFAD8); the patched ROM's CRC32 is 561A3805. Details: games/luca-puzzle/README.md."
+    }
+   ]
   },
   "5645197B": {
    "crc32": "5645197B",
@@ -4284,9 +4563,30 @@
    "size": 131072,
    "names": [
     "First release. Apply to Jinsei Game Densetsu (Japan)",
-    "Jinsei Game Densetsu"
+    "Jinsei Game Densetsu",
+    "ows the text, the credits are centred, and a line at the King's gate is no longer cut off. Apply to Jinsei Game Densetsu (Japan)"
    ],
    "patches": [
+    {
+     "id": "280faa7d4f3d87bc",
+     "game": "Jinsei Game Densetsu",
+     "variant": "jinsei-game-densetsu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "590F4AFC",
+     "target_crc32": "26FF20BD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jinsei-game-densetsu-v1.0.1/jinsei-game-densetsu-en-1.0.1.bps",
+     "sha256": "280faa7d4f3d87bc65eafce6adcc07b967b55efda11a7a37c72f8fe59910a2b8",
+     "size": 27757,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1",
+     "notes": "Small fixes: Down on the second name page moves one row at a time, the next-page arrow follows the text, the credits are centred, and a line at the King's gate is no longer cut off. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 26FF20BD. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
+    },
     {
      "id": "8bf8f18cc9555495",
      "game": "Jinsei Game Densetsu",
@@ -4294,7 +4594,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "590F4AFC",
@@ -4557,7 +4857,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "CAFE0D2B",
@@ -4626,6 +4926,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.1",
      "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.1\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
+    }
+   ]
+  },
+  "5FFB8137": {
+   "crc32": "5FFB8137",
+   "size": 65536,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a1c2340ca770f60b",
+     "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
+     "variant": "3-pun-yosou-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CAFE0D2B",
+     "target_crc32": "5FFB8137",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/3-pun-yosou-v1.1/3-pun-yosou-en-1.1.bps",
+     "sha256": "a1c2340ca770f60b629243e45f72014a56a119e7acc16cfc4ed02e03ea63cc50",
+     "size": 5779,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1",
+     "notes": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club (Japan), CRC32 CAFE0D2B; the patched ROM's CRC32 is 5FFB8137.\n\nChange since v1.0: the title of the popularity entry screen is now \"Popularity\", so it no longer runs into its frame.\n\nSee the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/3-pun-yosou/README.md"
     }
    ]
   },
@@ -5364,7 +5692,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E3B0319E",
@@ -5587,6 +5915,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0",
      "notes": "First release. Apply to Mogura de Pon! (Japan), CRC32 E1E3629F. The patched ROM's CRC32 is 6D8794AE. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/mogura-de-pon/README.md"
+    }
+   ]
+  },
+  "71BDF6A1": {
+   "crc32": "71BDF6A1",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2d6b78b2826f8af9",
+     "game": "SD Hiryuu no Ken Gaiden",
+     "variant": "sd-hiryuu-gaiden-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C4D09768",
+     "target_crc32": "71BDF6A1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-gaiden-v1.1/sd-hiryuu-gaiden-en-1.1.bps",
+     "sha256": "2d6b78b2826f8af922179a9dd2e87c4b05624f1710208dd9664c5c9a166d3dd4",
+     "size": 30464,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.1",
+     "notes": "Fix: Wiler's ending now says \"He got away\" instead of \"It got away\". Apply sd-hiryuu-gaiden-en-1.1.bps to the Japanese ROM \"SD Hiryuu no Ken Gaiden (Japan)\" (CRC32 C4D09768). Result: CRC32 71BDF6A1. Details and screenshots: games/sd-hiryuu-gaiden/README.md"
     }
    ]
   },
@@ -5878,6 +6234,36 @@
      "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
     }
    ]
+  },
+  "755152BB": {
+   "crc32": "755152BB",
+   "size": 131072,
+   "names": [
+    "Pocket Golf"
+   ],
+   "patches": [
+    {
+     "id": "26e6bc2092c08c1e",
+     "game": "Pocket Golf",
+     "variant": "pocket-golf-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "755152BB",
+     "target_crc32": "2ED1FF52",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0/pocket-golf-en-v1.0.bps",
+     "sha256": "26e6bc2092c08c1ed28efa92d3f1b4bc367e6f87d5057db5521daa61ecb2a412",
+     "size": 31283,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0",
+     "notes": "English translation of Pocket Golf (Game Boy, Japan), CRC32 `755152BB`. Patched ROM CRC32 `2ED1FF52`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
   },
   "777E102B": {
    "crc32": "777E102B",
@@ -6541,7 +6927,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DA7FB08F",
@@ -6771,7 +7157,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D6FD967C",
@@ -7136,6 +7522,34 @@
     }
    ]
   },
+  "8EBB2DC0": {
+   "crc32": "8EBB2DC0",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "22c536f3186390e5",
+     "game": "Shutokou Racing",
+     "variant": "shutokou-racing-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "36E781CD",
+     "target_crc32": "8EBB2DC0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shutokou-racing-v1.0/shutokou-racing-en-v1.0.bps",
+     "sha256": "22c536f3186390e5d711e14945d26f82288c1bef5ace38181610c21bad3b75df",
+     "size": 14230,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0",
+     "notes": "English translation of Shutokou Racing (Game Boy Color, Japan), CRC32 `36E781CD`. Patched ROM CRC32 `8EBB2DC0`. See the game page for how to patch."
+    }
+   ]
+  },
   "8FF84A77": {
    "crc32": "8FF84A77",
    "size": 524288,
@@ -7370,7 +7784,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "590F4AFC",
@@ -8412,7 +8826,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "19FF5B3E",
@@ -9339,6 +9753,34 @@
    ],
    "produced_by": []
   },
+  "BA2B2CA7": {
+   "crc32": "BA2B2CA7",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "47748228c05471f8",
+     "game": "Star Sweep",
+     "variant": "star-sweep-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6FD967C",
+     "target_crc32": "BA2B2CA7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/star-sweep-v1.1/star-sweep-en-1.1.bps",
+     "sha256": "47748228c05471f8f5c9af41db817d0acf8706fba8d9d70d08110617419043ec",
+     "size": 27943,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1",
+     "notes": "Small polish: on the name entry screen the rank reads \"1.\" and is centred, word spacing is evened out in four headings, and the first puzzle set is now called MAIN. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: BA2B2CA7. See games/star-sweep/README.md."
+    }
+   ]
+  },
   "BA678010": {
    "crc32": "BA678010",
    "size": 8388608,
@@ -9981,13 +10423,33 @@
    ],
    "patches": [
     {
+     "id": "2d6b78b2826f8af9",
+     "game": "SD Hiryuu no Ken Gaiden",
+     "variant": "sd-hiryuu-gaiden-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C4D09768",
+     "target_crc32": "71BDF6A1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-gaiden-v1.1/sd-hiryuu-gaiden-en-1.1.bps",
+     "sha256": "2d6b78b2826f8af922179a9dd2e87c4b05624f1710208dd9664c5c9a166d3dd4",
+     "size": 30464,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-v1.1",
+     "notes": "Fix: Wiler's ending now says \"He got away\" instead of \"It got away\". Apply sd-hiryuu-gaiden-en-1.1.bps to the Japanese ROM \"SD Hiryuu no Ken Gaiden (Japan)\" (CRC32 C4D09768). Result: CRC32 71BDF6A1. Details and screenshots: games/sd-hiryuu-gaiden/README.md"
+    },
+    {
      "id": "b892b0ccba50fc9f",
      "game": "SD Hiryuu no Ken Gaiden",
      "variant": "sd-hiryuu-gaiden-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C4D09768",
@@ -10435,14 +10897,85 @@
     }
    ]
   },
+  "C9DBBA10": {
+   "crc32": "C9DBBA10",
+   "size": 131072,
+   "names": [
+    "SD Gundam Gaiden - Lacroan' Heroes"
+   ],
+   "patches": [
+    {
+     "id": "15cb82ca74dc31ae",
+     "game": "SD Gundam Gaiden - Lacroan' Heroes",
+     "variant": "SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9DBBA10",
+     "target_crc32": "E3BD59BD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SDGundamLacroanHeroesGB_0.9/SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps",
+     "sha256": "15cb82ca74dc31aee1eed9467aef871267b96dcc11c456847eb66e02d9b87ef4",
+     "size": 25785,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
+     "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
+    },
+    {
+     "id": "d3dd419d5a880ba3",
+     "game": "SD Gundam Gaiden - Lacroan' Heroes",
+     "variant": "SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9DBBA10",
+     "target_crc32": "222DC28E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SDGundamLacroanHeroesGB_0.9/SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d3dd419d5a880ba3eb181612d5e3912a1a0f80f03db4eb86b94bba3d5e3536c5",
+     "size": 25538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
+     "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
+  },
   "CAFE0D2B": {
    "crc32": "CAFE0D2B",
    "size": 65536,
    "names": [
     "3-pun Yosou - Umaban Club",
-    "English translation patch v1.0 (made with AI). Apply to 3-pun Yosou - Umaban Club (Japan)"
+    "English translation patch v1.0 (made with AI). Apply to 3-pun Yosou - Umaban Club (Japan)",
+    "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club (Japan)"
    ],
    "patches": [
+    {
+     "id": "a1c2340ca770f60b",
+     "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
+     "variant": "3-pun-yosou-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CAFE0D2B",
+     "target_crc32": "5FFB8137",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/3-pun-yosou-v1.1/3-pun-yosou-en-1.1.bps",
+     "sha256": "a1c2340ca770f60b629243e45f72014a56a119e7acc16cfc4ed02e03ea63cc50",
+     "size": 5779,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1",
+     "notes": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club (Japan), CRC32 CAFE0D2B; the patched ROM's CRC32 is 5FFB8137.\n\nChange since v1.0: the title of the popularity entry screen is now \"Popularity\", so it no longer runs into its frame.\n\nSee the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/3-pun-yosou/README.md"
+    },
     {
      "id": "7f6df2daeeabf3b0",
      "game": "English translation patch v1.0 (made with AI). Apply to 3-pun Yosou - Umaban Club",
@@ -10450,7 +10983,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "CAFE0D2B",
@@ -10659,6 +11192,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
      "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
+  "CE3984C9": {
+   "crc32": "CE3984C9",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b99ddfb05c3cb0fc",
+     "game": "Puyo Puyo",
+     "variant": "puyo-puyo-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "20E48285",
+     "target_crc32": "CE3984C9",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/puyo-puyo-v1.0/puyo-puyo-en-v1.0.bps",
+     "sha256": "b99ddfb05c3cb0fcb58a93729e1c163a85326a60c796944b9857a54ab5c84b41",
+     "size": 45041,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0",
+     "notes": "English translation patch for Puyo Puyo (Japan) (Rev 1), CRC32 20E48285. Patched ROM CRC32 CE3984C9. See games/puyo-puyo/README.md."
     }
    ]
   },
@@ -10985,14 +11546,65 @@
     }
    ]
   },
+  "D6EF1450": {
+   "crc32": "D6EF1450",
+   "size": 131072,
+   "names": [
+    "Family Jockey"
+   ],
+   "patches": [
+    {
+     "id": "b35e86d9df74a859",
+     "game": "Family Jockey",
+     "variant": "family-jockey-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6EF1450",
+     "target_crc32": "53CA4B03",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/family-jockey-v1.0/family-jockey-en-1.0.bps",
+     "sha256": "b35e86d9df74a859511379a7e93582208da660ebfc430f8c011d336066521c2c",
+     "size": 20974,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0",
+     "notes": "English translation of Family Jockey (Game Boy, Japan), CRC32 `D6EF1450`. Patched ROM CRC32 `53CA4B03`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
+  },
   "D6FD967C": {
    "crc32": "D6FD967C",
    "size": 262144,
    "names": [
     "First release. Apply to the original Star Sweep (Japan)",
-    "Star Sweep"
+    "Star Sweep",
+    "rd spacing is evened out in four headings, and the first puzzle set is now called MAIN. Apply to the original Star Sweep (Japan)"
    ],
    "patches": [
+    {
+     "id": "47748228c05471f8",
+     "game": "Star Sweep",
+     "variant": "star-sweep-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6FD967C",
+     "target_crc32": "BA2B2CA7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/star-sweep-v1.1/star-sweep-en-1.1.bps",
+     "sha256": "47748228c05471f8f5c9af41db817d0acf8706fba8d9d70d08110617419043ec",
+     "size": 27943,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1",
+     "notes": "Small polish: on the name entry screen the rank reads \"1.\" and is centred, word spacing is evened out in four headings, and the first puzzle set is now called MAIN. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: BA2B2CA7. See games/star-sweep/README.md."
+    },
     {
      "id": "bea263a240f80cef",
      "game": "Star Sweep",
@@ -11000,7 +11612,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D6FD967C",
@@ -11136,6 +11748,34 @@
    ],
    "produced_by": []
   },
+  "D8C56D0F": {
+   "crc32": "D8C56D0F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7c13da764a56b8d9",
+     "game": "Momotarou Densetsu 1-2",
+     "variant": "momotarou-12-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DA7FB08F",
+     "target_crc32": "D8C56D0F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-12-v1.2/momotarou-12-en-1.2.bps",
+     "sha256": "7c13da764a56b8d95165fb684133902a43a739b4ae6e7d96fc6d6adefc4fd6b0",
+     "size": 493574,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2",
+     "notes": "Fixes some bestiary names showing as scrambled letters when many cards are collected. Apply to the original Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`. Patched ROM CRC32 `D8C56D0F`. See games/momotarou-12/README.md for instructions."
+    }
+   ]
+  },
   "D9F071BB": {
    "crc32": "D9F071BB",
    "size": 2097152,
@@ -11221,9 +11861,30 @@
    "names": [
     "Apply to the original Momotarou Densetsu 1-2 (Japan)",
     "First release. Apply to Momotarou Densetsu 1-2 (Japan)",
-    "Momotarou Densetsu 1-2"
+    "Momotarou Densetsu 1-2",
+    "bestiary names showing as scrambled letters when many cards are collected. Apply to the original Momotarou Densetsu 1-2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "7c13da764a56b8d9",
+     "game": "Momotarou Densetsu 1-2",
+     "variant": "momotarou-12-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DA7FB08F",
+     "target_crc32": "D8C56D0F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-12-v1.2/momotarou-12-en-1.2.bps",
+     "sha256": "7c13da764a56b8d95165fb684133902a43a739b4ae6e7d96fc6d6adefc4fd6b0",
+     "size": 493574,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2",
+     "notes": "Fixes some bestiary names showing as scrambled letters when many cards are collected. Apply to the original Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`. Patched ROM CRC32 `D8C56D0F`. See games/momotarou-12/README.md for instructions."
+    },
     {
      "id": "1c3fcc7f077c9e27",
      "game": "Momotarou Densetsu 1-2",
@@ -11231,7 +11892,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DA7FB08F",
@@ -11520,13 +12181,33 @@
    "names": [],
    "patches": [
     {
+     "id": "9570d3a2ecc4af9f",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "08119227",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.2/game-boy-wars-2-en-1.2.bps",
+     "sha256": "9570d3a2ecc4af9f654c6b3d9f54413ab1197a1b0de6e2e25c681eafc5ed3d06",
+     "size": 33455,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.2",
+     "notes": "Small tidying: the save prompt brackets sit against the text, command words no longer touch their boxes, one rank name is clear of its picture frame, and two messages read better. See the game page for how to patch. Original ROM CRC32 E3B0319E, patched ROM CRC32 08119227."
+    },
+    {
      "id": "88793f8052de21ef",
      "game": "Game Boy Wars 2",
      "variant": "game-boy-wars-2-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E3B0319E",
@@ -11561,6 +12242,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E3BD59BD": {
+   "crc32": "E3BD59BD",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "15cb82ca74dc31ae",
+     "game": "SD Gundam Gaiden - Lacroan' Heroes",
+     "variant": "SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9DBBA10",
+     "target_crc32": "E3BD59BD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SDGundamLacroanHeroesGB_0.9/SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps",
+     "sha256": "15cb82ca74dc31aee1eed9467aef871267b96dcc11c456847eb66e02d9b87ef4",
+     "size": 25785,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9",
+     "notes": "**SD Gundam Gaiden - Lacroan' Heroes** is a 1990 role playing game by Bandai for the Game Boy, released only in Japan. Gundams, Zakus and Goufs are knights, monks and monsters here: Knight Gundam sets out from the Kingdom of Lacroa with Guncannon, Guntank and Amuro to find the Three Sacred Treasures and stop Satan Gundam, the Demon King of Zeon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps` | normal | C9DBBA10 | E3BD59BD |\n| `SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C9DBBA10 | 222DC28E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9).gb\"\n    flips --apply \"SD.Gundam.Gaiden.Lacroan.Heroes.GB.EN.v0.9.ALL.CAPS.bps\" \"SD Gundam Gaiden - Lacroan' Heroes (Japan).gb\" \"SD Gundam Gaiden - Lacroan' Heroes (EN v0.9 ALL …"
+    }
+   ]
   },
   "E42B5CB2": {
    "crc32": "E42B5CB2",
@@ -11603,7 +12312,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C4D09768",
@@ -12246,6 +12955,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
      "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
+  "F3475433": {
+   "crc32": "F3475433",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a01198229c94f375",
+     "game": "Legend of the Sea King 2 (Umi no Nushi Tsuri 2)",
+     "variant": "umi-no-nushi-tsuri-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19FF5B3E",
+     "target_crc32": "F3475433",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/umi-no-nushi-tsuri-2-v1.1/umi-no-nushi-tsuri-2-en-1.1.bps",
+     "sha256": "a01198229c94f375929e502d5d4dfe8b38ec31f73787e45aaa28ab91eb90b581",
+     "size": 145965,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1",
+     "notes": "Small text update for **Legend of the Sea King 2** (Umi no Nushi Tsuri 2, Game Boy).\n\n- A few lines read better. The boy now says it is his own dad who keeps catching sardines.\n- The canoe maker's name tag now reads Canoe Master, as in the dialogue.\n- A rod named \"30ft\" in a message the game appears never to show now reads 10ft.\n- The company in the staff credits reads Yuyu Ltd.\n\nApply `umi-no-nushi-tsuri-2-en-1.1.bps` to your own copy of the **Japanese** ROM (CRC32 `19FF5B3E`, 512 KB), not to an already patched one. The patched ROM is 1 MB with CRC32 `F3475433`.\n\nSaves from v1.0 carry over. Emulator save states made on v1.0 may show garbled text until the screen changes.\n\nScreenshots, known issues and how it was made: game page."
     }
    ]
   },

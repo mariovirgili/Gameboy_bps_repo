@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "26FF20BD"
+ },
+ "crc32": "26FF20BD",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "280faa7d4f3d87bc",
+   "game": "Jinsei Game Densetsu",
+   "variant": "jinsei-game-densetsu-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "590F4AFC",
+   "target_crc32": "26FF20BD",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jinsei-game-densetsu-v1.0.1/jinsei-game-densetsu-en-1.0.1.bps",
+   "sha256": "280faa7d4f3d87bc65eafce6adcc07b967b55efda11a7a37c72f8fe59910a2b8",
+   "size": 27757,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1",
+   "notes": "Small fixes: Down on the second name page moves one row at a time, the next-page arrow follows the text, the credits are centred, and a line at the King's gate is no longer cut off. Apply to Jinsei Game Densetsu (Japan), CRC32 590F4AFC. The patched ROM's CRC32 is 26FF20BD. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/jinsei-game-densetsu/README.md"
+  }
+ ]
+}

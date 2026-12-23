@@ -7,9 +7,30 @@
  "size": 262144,
  "names": [
   "First release. Apply to the original Star Sweep (Japan)",
-  "Star Sweep"
+  "Star Sweep",
+  "rd spacing is evened out in four headings, and the first puzzle set is now called MAIN. Apply to the original Star Sweep (Japan)"
  ],
  "patches": [
+  {
+   "id": "47748228c05471f8",
+   "game": "Star Sweep",
+   "variant": "star-sweep-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D6FD967C",
+   "target_crc32": "BA2B2CA7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/star-sweep-v1.1/star-sweep-en-1.1.bps",
+   "sha256": "47748228c05471f8f5c9af41db817d0acf8706fba8d9d70d08110617419043ec",
+   "size": 27943,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1",
+   "notes": "Small polish: on the name entry screen the rank reads \"1.\" and is centred, word spacing is evened out in four headings, and the first puzzle set is now called MAIN. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: BA2B2CA7. See games/star-sweep/README.md."
+  },
   {
    "id": "bea263a240f80cef",
    "game": "Star Sweep",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "D6FD967C",
