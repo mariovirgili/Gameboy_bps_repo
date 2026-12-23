@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F3F3FC25"
+ },
+ "crc32": "F3F3FC25",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "86756be677ca8b06",
+   "game": "Uno - Small World",
+   "variant": "Uno.Small.World.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A37C022D",
+   "target_crc32": "F3F3FC25",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/UnoSmallWorldGB_0.9/Uno.Small.World.GB.EN.v0.9.bps",
+   "sha256": "86756be677ca8b0653e3cd5b1efb6e02d60f255ea2bd50275980581ebae4bb4e",
+   "size": 14669,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9",
+   "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
+  }
+ ]
+}

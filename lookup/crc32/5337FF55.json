@@ -11,24 +11,24 @@
  ],
  "patches": [
   {
-   "id": "521b59f1755ee1ef",
+   "id": "464b4aaa88d7e7af",
    "game": "Evangelion: Mahjong Instrumentality Project",
-   "variant": "evangelion-mahjong-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "evangelion-mahjong-en-1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "5337FF55",
-   "target_crc32": "17E5DF06",
+   "target_crc32": "D50DA90D",
    "target_size": 4194304,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
-   "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
-   "size": 305597,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
+   "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
+   "size": 307953,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
-   "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
+   "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
   },
   {
    "id": "3855b23b00f03b7d",
@@ -49,6 +49,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
    "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+  },
+  {
+   "id": "521b59f1755ee1ef",
+   "game": "Evangelion: Mahjong Instrumentality Project",
+   "variant": "evangelion-mahjong-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5337FF55",
+   "target_crc32": "17E5DF06",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
+   "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
+   "size": 305597,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
+   "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
   }
  ],
  "produced_by": []

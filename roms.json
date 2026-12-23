@@ -190,7 +190,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DA7FB08F",
@@ -258,6 +258,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
      "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "06027EE7": {
+   "crc32": "06027EE7",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9e612f48fe1f9cd5",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "06027EE7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-1.0.2.bps",
+     "sha256": "9e612f48fe1f9cd5311ab448be9d11459e7ff15d9b6167457b51c40215bc677f",
+     "size": 100595,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
     }
    ]
   },
@@ -406,9 +434,30 @@
    "size": 262144,
    "names": [
     "Aretha II",
-    "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan)"
+    "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan)",
+    "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan)"
    ],
    "patches": [
+    {
+     "id": "a2d2cf872ae12ba4",
+     "game": "Aretha II",
+     "variant": "aretha-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "086E4FC5",
+     "target_crc32": "6541728E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
+     "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
+     "size": 90976,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
+     "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+    },
     {
      "id": "7977a5bb03737d27",
      "game": "Aretha II",
@@ -416,7 +465,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "086E4FC5",
@@ -431,6 +480,34 @@
     }
    ],
    "produced_by": []
+  },
+  "08977A30": {
+   "crc32": "08977A30",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "21198b7aed667558",
+     "game": "Uno - Small World",
+     "variant": "Uno.Small.World.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A37C022D",
+     "target_crc32": "08977A30",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/UnoSmallWorldGB_0.9/Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "21198b7aed6675581ea198ec21dbe95a1e4fa470d86423ee94a530d73c7104e1",
+     "size": 14635,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9",
+     "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
+    }
+   ]
   },
   "08CC49DF": {
    "crc32": "08CC49DF",
@@ -501,7 +578,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "086E4FC5",
@@ -513,6 +590,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 0924D996. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+    }
+   ]
+  },
+  "097E2C83": {
+   "crc32": "097E2C83",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "24c01bcbffb931a4",
+     "game": "Uno 2 - Small World",
+     "variant": "Uno.2.Small.World.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7AD65EF",
+     "target_crc32": "097E2C83",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Uno2SmallWorldGB_0.9/Uno.2.Small.World.GB.EN.v0.9.bps",
+     "sha256": "24c01bcbffb931a445492c64422d6c00c8cd93643b58ab6d7998213a5474b6b5",
+     "size": 14347,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
+     "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
     }
    ]
   },
@@ -1257,7 +1362,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5337FF55",
@@ -2660,6 +2765,34 @@
     }
    ]
   },
+  "3F6FA2FA": {
+   "crc32": "3F6FA2FA",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bbcd2290c31edceb",
+     "game": "Genjin Cottu",
+     "variant": "genjin-cottsu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95E8FCB1",
+     "target_crc32": "3F6FA2FA",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/genjin-cottsu-v1.0/genjin-cottsu-en-1.0.bps",
+     "sha256": "bbcd2290c31edcebb6450c011ee5151416f4957dd5c49138a7a4a38443305f64",
+     "size": 11744,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0",
+     "notes": "First release. Apply to the original Genjin Cottsu (Japan), CRC32 95E8FCB1. Patched CRC32: 3F6FA2FA. See games/genjin-cottsu/README.md."
+    }
+   ]
+  },
   "3F9A9216": {
    "crc32": "3F9A9216",
    "size": 4194304,
@@ -3866,24 +3999,24 @@
    ],
    "patches": [
     {
-     "id": "521b59f1755ee1ef",
+     "id": "464b4aaa88d7e7af",
      "game": "Evangelion: Mahjong Instrumentality Project",
-     "variant": "evangelion-mahjong-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "evangelion-mahjong-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5337FF55",
-     "target_crc32": "17E5DF06",
+     "target_crc32": "D50DA90D",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
-     "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
-     "size": 305597,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
+     "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
+     "size": 307953,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
-     "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
+     "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
     },
     {
      "id": "3855b23b00f03b7d",
@@ -3904,6 +4037,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
      "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    },
+    {
+     "id": "521b59f1755ee1ef",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "17E5DF06",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.1/evangelion-mahjong-en-1.0.1.bps",
+     "sha256": "521b59f1755ee1efc0a807be93abbc6dc485600ff88204467600c61a9b3939d5",
+     "size": 305597,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.1",
+     "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
     }
    ],
    "produced_by": []
@@ -4977,6 +5130,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0",
      "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and card …"
+    }
+   ]
+  },
+  "6541728E": {
+   "crc32": "6541728E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a2d2cf872ae12ba4",
+     "game": "Aretha II",
+     "variant": "aretha-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "086E4FC5",
+     "target_crc32": "6541728E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
+     "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
+     "size": 90976,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
+     "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
     }
    ]
   },
@@ -6077,28 +6258,29 @@
    "names": [
     "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan)",
     "Super Chinese Land 1-2-3'",
+    "ad GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan)",
     "ore games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan)"
    ],
    "patches": [
     {
-     "id": "4aa1441c9a107d60",
+     "id": "9e612f48fe1f9cd5",
      "game": "Super Chinese Land 1-2-3'",
-     "variant": "super-chinese-land-123-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "super-chinese-land-123-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
-     "target_crc32": "E3A5DDB8",
+     "target_crc32": "06027EE7",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.1/super-chinese-land-123-en-1.0.1.bps",
-     "sha256": "4aa1441c9a107d6060f3e31d37d2ed9ec2918d19e211a0f5a1c8d517ff6ac506",
-     "size": 100571,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-1.0.2.bps",
+     "sha256": "9e612f48fe1f9cd5311ab448be9d11459e7ff15d9b6167457b51c40215bc677f",
+     "size": 100595,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1",
-     "notes": "English translation patch v1.0.1 (made with AI). Fixes two lines that showed wrong letters: the Culture Brain card before games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to a v1.0 build); the patched ROM's CRC32 is E3A5DDB8. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
     },
     {
      "id": "c3c275e0f8826722",
@@ -6119,6 +6301,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC; the patched ROM's CRC32 is 2673A803. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    },
+    {
+     "id": "4aa1441c9a107d60",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "E3A5DDB8",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.1/super-chinese-land-123-en-1.0.1.bps",
+     "sha256": "4aa1441c9a107d6060f3e31d37d2ed9ec2918d19e211a0f5a1c8d517ff6ac506",
+     "size": 100571,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1",
+     "notes": "English translation patch v1.0.1 (made with AI). Fixes two lines that showed wrong letters: the Culture Brain card before games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to a v1.0 build); the patched ROM's CRC32 is E3A5DDB8. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
     }
    ],
    "produced_by": []
@@ -6325,6 +6527,34 @@
     }
    ],
    "produced_by": []
+  },
+  "8470CF1A": {
+   "crc32": "8470CF1A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1c3fcc7f077c9e27",
+     "game": "Momotarou Densetsu 1-2",
+     "variant": "momotarou-12-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DA7FB08F",
+     "target_crc32": "8470CF1A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-12-v1.1/momotarou-12-en-1.1.bps",
+     "sha256": "1c3fcc7f077c9e27bc6efad89f75d997ef38fb97b499431d93ce5636e6812a07",
+     "size": 493493,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.1",
+     "notes": "Smoother wording in battle and system messages (rewards read \"Hearts +N\", damage reads \"took N damage!\", poison reads \"was poisoned!\", one wording for the Monkey's new skill) and the bestiary header reads \"Page 1/26\". Apply to the original Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`. Patched ROM CRC32 `8470CF1A`. See games/momotarou-12/README.md for instructions."
+    }
+   ]
   },
   "85264877": {
    "crc32": "85264877",
@@ -7155,6 +7385,37 @@
     }
    ]
   },
+  "95E8FCB1": {
+   "crc32": "95E8FCB1",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Genjin Cottsu (Japan)",
+    "Genjin Cottsu"
+   ],
+   "patches": [
+    {
+     "id": "bbcd2290c31edceb",
+     "game": "Genjin Cottu",
+     "variant": "genjin-cottsu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95E8FCB1",
+     "target_crc32": "3F6FA2FA",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/genjin-cottsu-v1.0/genjin-cottsu-en-1.0.bps",
+     "sha256": "bbcd2290c31edcebb6450c011ee5151416f4957dd5c49138a7a4a38443305f64",
+     "size": 11744,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0",
+     "notes": "First release. Apply to the original Genjin Cottsu (Japan), CRC32 95E8FCB1. Patched CRC32: 3F6FA2FA. See games/genjin-cottsu/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "9694D69D": {
    "crc32": "9694D69D",
    "size": 524288,
@@ -7663,6 +7924,56 @@
    ],
    "produced_by": []
   },
+  "A37C022D": {
+   "crc32": "A37C022D",
+   "size": 262144,
+   "names": [
+    "Uno - Small World"
+   ],
+   "patches": [
+    {
+     "id": "86756be677ca8b06",
+     "game": "Uno - Small World",
+     "variant": "Uno.Small.World.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A37C022D",
+     "target_crc32": "F3F3FC25",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/UnoSmallWorldGB_0.9/Uno.Small.World.GB.EN.v0.9.bps",
+     "sha256": "86756be677ca8b0653e3cd5b1efb6e02d60f255ea2bd50275980581ebae4bb4e",
+     "size": 14669,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9",
+     "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
+    },
+    {
+     "id": "21198b7aed667558",
+     "game": "Uno - Small World",
+     "variant": "Uno.Small.World.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A37C022D",
+     "target_crc32": "08977A30",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/UnoSmallWorldGB_0.9/Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "21198b7aed6675581ea198ec21dbe95a1e4fa470d86423ee94a530d73c7104e1",
+     "size": 14635,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9",
+     "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
+    }
+   ],
+   "produced_by": []
+  },
   "A3C1756E": {
    "crc32": "A3C1756E",
    "size": 4194304,
@@ -7958,6 +8269,56 @@
      "notes": "English translation patch for Kidou Senkan Nadesico: Ruri Ruri Mahjong (Game Boy Color). Apply one BPS to the original Japanese ROM (CRC32 6427CD7A): nadesico-en-1.0.bps, or nadesico-en-debug-1.0.bps for the Debug Edition. See games/nadesico/README.md."
     }
    ]
+  },
+  "A7AD65EF": {
+   "crc32": "A7AD65EF",
+   "size": 131072,
+   "names": [
+    "Uno 2 - Small World"
+   ],
+   "patches": [
+    {
+     "id": "24c01bcbffb931a4",
+     "game": "Uno 2 - Small World",
+     "variant": "Uno.2.Small.World.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7AD65EF",
+     "target_crc32": "097E2C83",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Uno2SmallWorldGB_0.9/Uno.2.Small.World.GB.EN.v0.9.bps",
+     "sha256": "24c01bcbffb931a445492c64422d6c00c8cd93643b58ab6d7998213a5474b6b5",
+     "size": 14347,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
+     "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
+    },
+    {
+     "id": "1b65b7aacc4190ba",
+     "game": "Uno 2 - Small World",
+     "variant": "Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7AD65EF",
+     "target_crc32": "ADE759B2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Uno2SmallWorldGB_0.9/Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1b65b7aacc4190ba982aa98eed94881cbcf81893edd329ed71f7401f222c7610",
+     "size": 14333,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
+     "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
+    }
+   ],
+   "produced_by": []
   },
   "A906423D": {
    "crc32": "A906423D",
@@ -8333,6 +8694,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
      "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ]
+  },
+  "ADE759B2": {
+   "crc32": "ADE759B2",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1b65b7aacc4190ba",
+     "game": "Uno 2 - Small World",
+     "variant": "Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7AD65EF",
+     "target_crc32": "ADE759B2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Uno2SmallWorldGB_0.9/Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1b65b7aacc4190ba982aa98eed94881cbcf81893edd329ed71f7401f222c7610",
+     "size": 14333,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
+     "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
     }
    ]
   },
@@ -8766,9 +9155,30 @@
    "size": 8388608,
    "names": [
     "Densha de Go! 2",
-    "English translation patch v1.0 (made with AI). Apply to Densha de Go! 2 (Japan)"
+    "English translation patch v1.0 (made with AI). Apply to Densha de Go! 2 (Japan)",
+    "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "e96517c4935b53a3",
+     "game": "Densha de Go! 2",
+     "variant": "densha-de-go-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B72603FC",
+     "target_crc32": "CBD388CA",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-2-v1.1/densha-de-go-2-en-1.1.bps",
+     "sha256": "e96517c4935b53a3e129a82a294cdc74a1a0e05489bc677e3b26ab2798e1b4ad",
+     "size": 333241,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.1",
+     "notes": "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is CBD388CA. Fixes: the labels on the station results screen now line up with their values, and one staff name reading is corrected. Saves from v1.0 carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+    },
     {
      "id": "158db85bf69ba708",
      "game": "Densha de Go! 2",
@@ -8776,7 +9186,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B72603FC",
@@ -9982,7 +10392,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B72603FC",
@@ -10081,6 +10491,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0.1",
      "notes": "Fixes a timing fault in v1.0 where a screen that took longer to draw in English could keep old sprites in memory. If you patched with v1.0, patch a fresh copy of the Japanese ROM; your save carries over. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: CE6F439A (medarot-pc-2-en-1.0.1.bps, Medabots names), CB919BE3 (medarot-pc-2-en-medarot-names-1.0.1.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
+  "CBD388CA": {
+   "crc32": "CBD388CA",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e96517c4935b53a3",
+     "game": "Densha de Go! 2",
+     "variant": "densha-de-go-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B72603FC",
+     "target_crc32": "CBD388CA",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-2-v1.1/densha-de-go-2-en-1.1.bps",
+     "sha256": "e96517c4935b53a3e129a82a294cdc74a1a0e05489bc677e3b26ab2798e1b4ad",
+     "size": 333241,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.1",
+     "notes": "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is CBD388CA. Fixes: the labels on the station results screen now line up with their values, and one staff name reading is corrected. Saves from v1.0 carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
     }
    ]
   },
@@ -10491,6 +10929,34 @@
     }
    ]
   },
+  "D50DA90D": {
+   "crc32": "D50DA90D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "464b4aaa88d7e7af",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "D50DA90D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
+     "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
+     "size": 307953,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
+     "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    }
+   ]
+  },
   "D6D8FFF8": {
    "crc32": "D6D8FFF8",
    "size": 4194304,
@@ -10753,10 +11219,31 @@
    "crc32": "DA7FB08F",
    "size": 2097152,
    "names": [
+    "Apply to the original Momotarou Densetsu 1-2 (Japan)",
     "First release. Apply to Momotarou Densetsu 1-2 (Japan)",
     "Momotarou Densetsu 1-2"
    ],
    "patches": [
+    {
+     "id": "1c3fcc7f077c9e27",
+     "game": "Momotarou Densetsu 1-2",
+     "variant": "momotarou-12-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DA7FB08F",
+     "target_crc32": "8470CF1A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-12-v1.1/momotarou-12-en-1.1.bps",
+     "sha256": "1c3fcc7f077c9e27bc6efad89f75d997ef38fb97b499431d93ce5636e6812a07",
+     "size": 493493,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.1",
+     "notes": "Smoother wording in battle and system messages (rewards read \"Hearts +N\", damage reads \"took N damage!\", poison reads \"was poisoned!\", one wording for the Monkey's new skill) and the bestiary header reads \"Page 1/26\". Apply to the original Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`. Patched ROM CRC32 `8470CF1A`. See games/momotarou-12/README.md for instructions."
+    },
     {
      "id": "85e3623fde1e229d",
      "game": "Momotarou Densetsu 1-2",
@@ -10764,7 +11251,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DA7FB08F",
@@ -11012,7 +11499,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
@@ -11787,6 +12274,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9",
      "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
+    }
+   ]
+  },
+  "F3F3FC25": {
+   "crc32": "F3F3FC25",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "86756be677ca8b06",
+     "game": "Uno - Small World",
+     "variant": "Uno.Small.World.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A37C022D",
+     "target_crc32": "F3F3FC25",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/UnoSmallWorldGB_0.9/Uno.Small.World.GB.EN.v0.9.bps",
+     "sha256": "86756be677ca8b0653e3cd5b1efb6e02d60f255ea2bd50275980581ebae4bb4e",
+     "size": 14669,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9",
+     "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
     }
    ]
   },

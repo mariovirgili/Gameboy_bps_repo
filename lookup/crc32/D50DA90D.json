@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D50DA90D"
+ },
+ "crc32": "D50DA90D",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "464b4aaa88d7e7af",
+   "game": "Evangelion: Mahjong Instrumentality Project",
+   "variant": "evangelion-mahjong-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5337FF55",
+   "target_crc32": "D50DA90D",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
+   "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
+   "size": 307953,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
+   "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+  }
+ ]
+}

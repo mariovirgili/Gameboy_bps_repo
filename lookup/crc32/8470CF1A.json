@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8470CF1A"
+ },
+ "crc32": "8470CF1A",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1c3fcc7f077c9e27",
+   "game": "Momotarou Densetsu 1-2",
+   "variant": "momotarou-12-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DA7FB08F",
+   "target_crc32": "8470CF1A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-12-v1.1/momotarou-12-en-1.1.bps",
+   "sha256": "1c3fcc7f077c9e27bc6efad89f75d997ef38fb97b499431d93ce5636e6812a07",
+   "size": 493493,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.1",
+   "notes": "Smoother wording in battle and system messages (rewards read \"Hearts +N\", damage reads \"took N damage!\", poison reads \"was poisoned!\", one wording for the Monkey's new skill) and the bestiary header reads \"Page 1/26\". Apply to the original Momotarou Densetsu 1-2 (Japan), CRC32 `DA7FB08F`. Patched ROM CRC32 `8470CF1A`. See games/momotarou-12/README.md for instructions."
+  }
+ ]
+}

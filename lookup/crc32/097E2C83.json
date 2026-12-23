@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "097E2C83"
+ },
+ "crc32": "097E2C83",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "24c01bcbffb931a4",
+   "game": "Uno 2 - Small World",
+   "variant": "Uno.2.Small.World.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A7AD65EF",
+   "target_crc32": "097E2C83",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Uno2SmallWorldGB_0.9/Uno.2.Small.World.GB.EN.v0.9.bps",
+   "sha256": "24c01bcbffb931a445492c64422d6c00c8cd93643b58ab6d7998213a5474b6b5",
+   "size": 14347,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
+   "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
+  }
+ ]
+}

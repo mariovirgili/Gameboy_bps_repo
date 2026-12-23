@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "95E8FCB1"
+ },
+ "crc32": "95E8FCB1",
+ "size": 262144,
+ "names": [
+  "First release. Apply to the original Genjin Cottsu (Japan)",
+  "Genjin Cottsu"
+ ],
+ "patches": [
+  {
+   "id": "bbcd2290c31edceb",
+   "game": "Genjin Cottu",
+   "variant": "genjin-cottsu-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "95E8FCB1",
+   "target_crc32": "3F6FA2FA",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/genjin-cottsu-v1.0/genjin-cottsu-en-1.0.bps",
+   "sha256": "bbcd2290c31edcebb6450c011ee5151416f4957dd5c49138a7a4a38443305f64",
+   "size": 11744,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0",
+   "notes": "First release. Apply to the original Genjin Cottsu (Japan), CRC32 95E8FCB1. Patched CRC32: 3F6FA2FA. See games/genjin-cottsu/README.md."
+  }
+ ],
+ "produced_by": []
+}
