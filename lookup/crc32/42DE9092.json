@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "42DE9092"
+ },
+ "crc32": "42DE9092",
+ "size": 2097152,
+ "names": [
+  "Kinniku Banzuke GB 2 - Mezase! Muscle Champion",
+  "Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "aa9ea20060db7f3e",
+   "game": "Muscle Ranking GB2",
+   "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42DE9092",
+   "target_crc32": "025E65F4",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.bps",
+   "sha256": "aa9ea20060db7f3e3fd78256f536801a320b40a72dd16633c0a8f72fa67ccf1e",
+   "size": 76374,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+   "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
+  },
+  {
+   "id": "46a050cf6257ae8f",
+   "game": "Muscle Ranking GB2",
+   "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42DE9092",
+   "target_crc32": "1F9E588C",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "46a050cf6257ae8fd49cc29c31f4925d964649815cfcc0de1428d363e97b27f0",
+   "size": 78903,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+   "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
+  }
+ ],
+ "produced_by": []
+}

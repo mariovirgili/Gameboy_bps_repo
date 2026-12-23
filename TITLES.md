@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 67 |
-| Game Boy Color | 385 | 82 |
+| Game Boy | 483 | 69 |
+| Game Boy Color | 385 | 86 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (149)
+## Titles with translation patches (155)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -70,12 +70,15 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
+| ✅ | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
+| ✅ | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
+| ✅ | Masakari Densetsu - Kintarou RPG Hen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0) |
 | ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2) |
 | ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1) |
 | ✅ | Medarot 2 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
@@ -105,6 +108,8 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
+| ✅ | Ou Dorobou Jing - Angel Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0) |
+| ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
@@ -114,7 +119,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Pocket Stadium | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1) |
-| ✅ | Power Pro Kun Pocket 2 | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1) |
+| ✅ | Power Pro Kun Pocket 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2) |
 | ✅ | Puyo Puyo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0) |
 | ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
@@ -154,6 +159,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
 | ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0) |
+| ✅ | Twin | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0) |
 | ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1) |
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
 | ✅ | Uno 2 - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |
@@ -412,7 +418,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Makaimura Gaiden - The Demon Darkness | `CFA358DE` | — |
 |  | Marmalade Boy | `0F3FF7DA` | — |
 |  | Masakari Densetsu - Kintarou Action Hen | `7CB70D3D` | — |
-|  | Masakari Densetsu - Kintarou RPG Hen | `D8BAB8E0` | — |
+| ✅ | **Masakari Densetsu - Kintarou RPG Hen** | `D8BAB8E0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0) |
 |  | Master Karateka | `4C0FB33E` | — |
 |  | Medarot - Kabuto Version | `12A3982D` `1BAB9900` | — |
 |  | Medarot - Kuwagata Version | `5E77E82E` `BC0588C4` | — |
@@ -614,7 +620,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Tsumeshougi - Mondai Teikyou Shougi Sekai | `6403AF06` | — |
 |  | Tsuri Sensei | `DC324100` | — |
 |  | TV Champion | `18F64779` | — |
-|  | Twin | `2413ACAA` | — |
+| ✅ | **Twin** | `2413ACAA` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0) |
 |  | Uchuu no Kishi Tekkaman Blade | `22D8889E` | — |
 |  | Uchuu Senkan Yamato | `5BF747F8` | — |
 |  | Ultraman | `5944C3ED` | — |
@@ -833,9 +839,9 @@ Last change to the patch catalog: 2026-12-23.
 |  | Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen | `72895639` | — |
 | ✅ | **Kidou Senkan Nadesico - Ruri Ruri Mahjong** | `6427CD7A` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 |  | Kikansha Thomas - Sodor-tou no Nakama-tachi | `223BB19C` | — |
-|  | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | `DE52FFDC` | — |
+| ✅ | **Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou** | `DE52FFDC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 |  | Kinniku Banzuke GB - Chousensha wa Kimida! | `E2E4328B` | — |
-|  | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | `42DE9092` | — |
+| ✅ | **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | `42DE9092` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
 |  | Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! | `E2F6253E` | — |
 |  | Kisekae Series 2 - Oshare Nikki | `948F4A96` `E915337C` | — |
 |  | Kisekae Series 3 - Kisekae Hamster | `A29D862F` | — |
@@ -913,8 +919,8 @@ Last change to the patch catalog: 2026-12-23.
 |  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
 |  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |
 |  | Othello Millennium | `C7800576` | — |
-|  | Ou Dorobou Jing - Angel Version | `D47C0DCF` | — |
-|  | Ou Dorobou Jing - Devil Version | `2A39A874` | — |
+| ✅ | **Ou Dorobou Jing - Angel Version** | `D47C0DCF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0) |
+| ✅ | **Ou Dorobou Jing - Devil Version** | `2A39A874` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0) |
 |  | Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume | `3F635A4F` | — |
 |  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
@@ -944,7 +950,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Pop'n Music GB - Animation Melody | `9B2429A7` | — |
 |  | Pop'n Music GB - Disney Tunes | `48C3C6EF` | — |
 | ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.1) |
-| ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1) |
+| ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2) |
 |  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
 |  | Pro Mahjong Tsuwamono GB | `1461D8D8` | — |
 |  | Pro Mahjong Tsuwamono GB 2 | `F03016F5` | — |

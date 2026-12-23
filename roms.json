@@ -179,6 +179,34 @@
    ],
    "produced_by": []
   },
+  "025E65F4": {
+   "crc32": "025E65F4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "aa9ea20060db7f3e",
+     "game": "Muscle Ranking GB2",
+     "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42DE9092",
+     "target_crc32": "025E65F4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.bps",
+     "sha256": "aa9ea20060db7f3e3fd78256f536801a320b40a72dd16633c0a8f72fa67ccf1e",
+     "size": 76374,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+     "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
+    }
+   ]
+  },
   "026215A8": {
    "crc32": "026215A8",
    "size": 4194304,
@@ -444,7 +472,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C2A4A3EB",
@@ -874,6 +902,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.0",
      "notes": "First release. Apply to Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460. The patched ROM's CRC32 is 0D932847. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gaiamaster-duel/README.md"
+    }
+   ]
+  },
+  "0DD72CAB": {
+   "crc32": "0DD72CAB",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b0a8b3fb3b98da23",
+     "game": "Twin",
+     "variant": "twin-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2413ACAA",
+     "target_crc32": "0DD72CAB",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/twin-v1.0/twin-en-v1.0.bps",
+     "sha256": "b0a8b3fb3b98da23c736d69b8e32936b10b158af56b51c2b9e2af0e1b976dd71",
+     "size": 21098,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0",
+     "notes": "English translation patch for Twin (Game Boy, Athena 1992). Apply twin-en-v1.0.bps to the Japanese ROM (CRC32 2413ACAA); the patched ROM's CRC32 is 0DD72CAB.\n\nMade with AI (Claude). Details: games/twin/README.md."
     }
    ]
   },
@@ -1893,6 +1949,34 @@
     }
    ]
   },
+  "1F9E588C": {
+   "crc32": "1F9E588C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "46a050cf6257ae8f",
+     "game": "Muscle Ranking GB2",
+     "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42DE9092",
+     "target_crc32": "1F9E588C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "46a050cf6257ae8fd49cc29c31f4925d964649815cfcc0de1428d363e97b27f0",
+     "size": 78903,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+     "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
+    }
+   ]
+  },
   "20AAEF5B": {
    "crc32": "20AAEF5B",
    "size": 4194304,
@@ -2287,6 +2371,36 @@
     }
    ]
   },
+  "2413ACAA": {
+   "crc32": "2413ACAA",
+   "size": 131072,
+   "names": [
+    "Twin"
+   ],
+   "patches": [
+    {
+     "id": "b0a8b3fb3b98da23",
+     "game": "Twin",
+     "variant": "twin-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2413ACAA",
+     "target_crc32": "0DD72CAB",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/twin-v1.0/twin-en-v1.0.bps",
+     "sha256": "b0a8b3fb3b98da23c736d69b8e32936b10b158af56b51c2b9e2af0e1b976dd71",
+     "size": 21098,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0",
+     "notes": "English translation patch for Twin (Game Boy, Athena 1992). Apply twin-en-v1.0.bps to the Japanese ROM (CRC32 2413ACAA); the patched ROM's CRC32 is 0DD72CAB.\n\nMade with AI (Claude). Details: games/twin/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "24D360CA": {
    "crc32": "24D360CA",
    "size": 524288,
@@ -2637,6 +2751,36 @@
      "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
     }
    ]
+  },
+  "2A39A874": {
+   "crc32": "2A39A874",
+   "size": 1048576,
+   "names": [
+    "Ou Dorobou Jing - Devil Version"
+   ],
+   "patches": [
+    {
+     "id": "1707e303b320f90b",
+     "game": "Ou Dorobou Jing: Devil Version",
+     "variant": "ou-dorobou-jing-devil-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A39A874",
+     "target_crc32": "5D089AF9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0/ou-dorobou-jing-devil-en-v1.0.bps",
+     "sha256": "1707e303b320f90b0d162c33fb1b70d92f38956675ddd0113300a50bb9e3d059",
+     "size": 205957,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0",
+     "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.bps to the Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is 5D089AF9.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "2AAB438B": {
    "crc32": "2AAB438B",
@@ -3730,6 +3874,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0",
      "notes": "# DT: Lords of Genomes (Game Boy Color) - AI English translation patch v1.0\n\n**DT: Lords of Genomes** (DT ロード・オブ・ゲノム) is a card battle game released only in Japan, by Media Factory and Game Studio in 2001. In the near future, a secret nanomachine called \"DT\" lets its hosts synthesize creatures inside their own bodies. Spies from governments and corporations hunt for it, and \"DT masters\" fight each other with cards. You follow high-school student Takuma Sakaki after Dr. Awashima's vial makes him a master. The game has a story mode, free battles, the five-bout Battle Five mode and a shop. The Hyper Text encyclopedia holds about 1,800 entries, and each of the 199 cards has its own short \"card novel\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script, 5,863 strings in all:\n  * the story (prologue, chapters 1-10, both endings and the extra chapter);\n  * every Hyper Text entry (card novels, people, terms, the History series, the introduction and all tutorials);\n  * battle commentary and card …"
+    }
+   ],
+   "produced_by": []
+  },
+  "42DE9092": {
+   "crc32": "42DE9092",
+   "size": 2097152,
+   "names": [
+    "Kinniku Banzuke GB 2 - Mezase! Muscle Champion",
+    "Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "aa9ea20060db7f3e",
+     "game": "Muscle Ranking GB2",
+     "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42DE9092",
+     "target_crc32": "025E65F4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.bps",
+     "sha256": "aa9ea20060db7f3e3fd78256f536801a320b40a72dd16633c0a8f72fa67ccf1e",
+     "size": 76374,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+     "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
+    },
+    {
+     "id": "46a050cf6257ae8f",
+     "game": "Muscle Ranking GB2",
+     "variant": "Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42DE9092",
+     "target_crc32": "1F9E588C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB2GBC_0.9/Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "46a050cf6257ae8fd49cc29c31f4925d964649815cfcc0de1428d363e97b27f0",
+     "size": 78903,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9",
+     "notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
     }
    ],
    "produced_by": []
@@ -5931,6 +6126,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Setup on the title screen. Original ROM CRC32 6A29B9D8.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
+    }
+   ]
+  },
+  "5D089AF9": {
+   "crc32": "5D089AF9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1707e303b320f90b",
+     "game": "Ou Dorobou Jing: Devil Version",
+     "variant": "ou-dorobou-jing-devil-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A39A874",
+     "target_crc32": "5D089AF9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0/ou-dorobou-jing-devil-en-v1.0.bps",
+     "sha256": "1707e303b320f90b0d162c33fb1b70d92f38956675ddd0113300a50bb9e3d059",
+     "size": 205957,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0",
+     "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.bps to the Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is 5D089AF9.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
     }
    ]
   },
@@ -8209,6 +8432,62 @@
     }
    ]
   },
+  "813D4BF4": {
+   "crc32": "813D4BF4",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e2d26f786ff90e01",
+     "game": "Axe Legend: Kintaro RPG",
+     "variant": "kintarou-rpg-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D8BAB8E0",
+     "target_crc32": "813D4BF4",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kintarou-rpg-v1.0/kintarou-rpg-en-1.0.bps",
+     "sha256": "e2d26f786ff90e01489e53789ba58d9f27bd1598af711b4de6314146c3999722",
+     "size": 82975,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0",
+     "notes": "English translation of Masakari Densetsu: Kintarou RPG Hen (Game Boy, Japan), CRC32 `D8BAB8E0`. Patched ROM CRC32 `813D4BF4`. See the game page for how to patch."
+    }
+   ]
+  },
+  "821DA010": {
+   "crc32": "821DA010",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7c53e38ee963d40f",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "821DA010",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.2/power-pro-kun-pocket-2-en-1.2.bps",
+     "sha256": "7c53e38ee963d40f5400c249a74fefcffdb46facc92dc12a082086fce92268f1",
+     "size": 832383,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2",
+     "notes": "Name entry: `g`, `i`, `8` and `9` can now be chosen (the cursor skipped them), and the \"abc\" key no longer cuts off half of the characters. Names with `.`, `-`, `'` or `&` no longer show Japanese characters. Saves from v1.0 and v1.1 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 821DA010. See games/power-pro-kun-pocket-2/README.md for instructions."
+    }
+   ]
+  },
   "824EFC6A": {
    "crc32": "824EFC6A",
    "size": 4194304,
@@ -10000,6 +10279,34 @@
     }
    ],
    "produced_by": []
+  },
+  "A344D904": {
+   "crc32": "A344D904",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8fc67df12d370103",
+     "game": "Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou",
+     "variant": "kindaichi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE52FFDC",
+     "target_crc32": "A344D904",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.0/kindaichi-en-1.0.bps",
+     "sha256": "8fc67df12d3701034273abe42fc551f3a0144791a4addc5ebd1d264c15183714",
+     "size": 759967,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0",
+     "notes": "English translation patch for Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou (Game Boy Color). Apply kindaichi-en-1.0.bps to the Japanese ROM (CRC32 DE52FFDC); the patched ROM's CRC32 is A344D904. Details: games/kindaichi/README.md."
+    }
+   ]
   },
   "A3735F81": {
    "crc32": "A3735F81",
@@ -12447,9 +12754,30 @@
    "names": [
     "First release. Apply to Power Pro Kun Pocket 2 (Japan)",
     "Power Pro Kun Pocket 2",
+    "no longer show Japanese characters. Saves from v1.0 and v1.1 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan)",
     "the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "7c53e38ee963d40f",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "821DA010",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.2/power-pro-kun-pocket-2-en-1.2.bps",
+     "sha256": "7c53e38ee963d40f5400c249a74fefcffdb46facc92dc12a082086fce92268f1",
+     "size": 832383,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2",
+     "notes": "Name entry: `g`, `i`, `8` and `9` can now be chosen (the cursor skipped them), and the \"abc\" key no longer cuts off half of the characters. Names with `.`, `-`, `'` or `&` no longer show Japanese characters. Saves from v1.0 and v1.1 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 821DA010. See games/power-pro-kun-pocket-2/README.md for instructions."
+    },
     {
      "id": "18dd5829df91a7ee",
      "game": "Power Pro Kun Pocket 2",
@@ -12457,7 +12785,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C2A4A3EB",
@@ -12547,6 +12875,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
      "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
+  },
+  "C495A9E6": {
+   "crc32": "C495A9E6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "65e983c3e2158361",
+     "game": "Ou Dorobou Jing: Angel Version",
+     "variant": "ou-dorobou-jing-angel-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D47C0DCF",
+     "target_crc32": "C495A9E6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0/ou-dorobou-jing-angel-en-v1.0.bps",
+     "sha256": "65e983c3e2158361cb9fde945a2c59c243eb23fbeb90bf71f2b6324975514544",
+     "size": 206025,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0",
+     "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.bps to the Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is C495A9E6.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
     }
    ]
   },
@@ -13759,6 +14115,36 @@
     }
    ]
   },
+  "D47C0DCF": {
+   "crc32": "D47C0DCF",
+   "size": 1048576,
+   "names": [
+    "Ou Dorobou Jing - Angel Version"
+   ],
+   "patches": [
+    {
+     "id": "65e983c3e2158361",
+     "game": "Ou Dorobou Jing: Angel Version",
+     "variant": "ou-dorobou-jing-angel-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D47C0DCF",
+     "target_crc32": "C495A9E6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0/ou-dorobou-jing-angel-en-v1.0.bps",
+     "sha256": "65e983c3e2158361cb9fde945a2c59c243eb23fbeb90bf71f2b6324975514544",
+     "size": 206025,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0",
+     "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.bps to the Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is C495A9E6.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "D505EE63": {
    "crc32": "D505EE63",
    "size": 524288,
@@ -14069,6 +14455,36 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
      "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "D8BAB8E0": {
+   "crc32": "D8BAB8E0",
+   "size": 524288,
+   "names": [
+    "Masakari Densetsu - Kintarou RPG Hen"
+   ],
+   "patches": [
+    {
+     "id": "e2d26f786ff90e01",
+     "game": "Axe Legend: Kintaro RPG",
+     "variant": "kintarou-rpg-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D8BAB8E0",
+     "target_crc32": "813D4BF4",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kintarou-rpg-v1.0/kintarou-rpg-en-1.0.bps",
+     "sha256": "e2d26f786ff90e01489e53789ba58d9f27bd1598af711b4de6314146c3999722",
+     "size": 82975,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0",
+     "notes": "English translation of Masakari Densetsu: Kintarou RPG Hen (Game Boy, Japan), CRC32 `D8BAB8E0`. Patched ROM CRC32 `813D4BF4`. See the game page for how to patch."
     }
    ],
    "produced_by": []
@@ -14392,6 +14808,36 @@
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
+  },
+  "DE52FFDC": {
+   "crc32": "DE52FFDC",
+   "size": 2097152,
+   "names": [
+    "Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou"
+   ],
+   "patches": [
+    {
+     "id": "8fc67df12d370103",
+     "game": "Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou",
+     "variant": "kindaichi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE52FFDC",
+     "target_crc32": "A344D904",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.0/kindaichi-en-1.0.bps",
+     "sha256": "8fc67df12d3701034273abe42fc551f3a0144791a4addc5ebd1d264c15183714",
+     "size": 759967,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0",
+     "notes": "English translation patch for Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou (Game Boy Color). Apply kindaichi-en-1.0.bps to the Japanese ROM (CRC32 DE52FFDC); the patched ROM's CRC32 is A344D904. Details: games/kindaichi/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "DF8B2B20": {
    "crc32": "DF8B2B20",

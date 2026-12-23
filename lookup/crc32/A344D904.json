@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A344D904"
+ },
+ "crc32": "A344D904",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8fc67df12d370103",
+   "game": "Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou",
+   "variant": "kindaichi-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DE52FFDC",
+   "target_crc32": "A344D904",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.0/kindaichi-en-1.0.bps",
+   "sha256": "8fc67df12d3701034273abe42fc551f3a0144791a4addc5ebd1d264c15183714",
+   "size": 759967,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0",
+   "notes": "English translation patch for Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou (Game Boy Color). Apply kindaichi-en-1.0.bps to the Japanese ROM (CRC32 DE52FFDC); the patched ROM's CRC32 is A344D904. Details: games/kindaichi/README.md."
+  }
+ ]
+}

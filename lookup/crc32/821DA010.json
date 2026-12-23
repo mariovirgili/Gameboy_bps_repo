@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "821DA010"
+ },
+ "crc32": "821DA010",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7c53e38ee963d40f",
+   "game": "Power Pro Kun Pocket 2",
+   "variant": "power-pro-kun-pocket-2-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C2A4A3EB",
+   "target_crc32": "821DA010",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.2/power-pro-kun-pocket-2-en-1.2.bps",
+   "sha256": "7c53e38ee963d40f5400c249a74fefcffdb46facc92dc12a082086fce92268f1",
+   "size": 832383,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.2",
+   "notes": "Name entry: `g`, `i`, `8` and `9` can now be chosen (the cursor skipped them), and the \"abc\" key no longer cuts off half of the characters. Names with `.`, `-`, `'` or `&` no longer show Japanese characters. Saves from v1.0 and v1.1 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 821DA010. See games/power-pro-kun-pocket-2/README.md for instructions."
+  }
+ ]
+}

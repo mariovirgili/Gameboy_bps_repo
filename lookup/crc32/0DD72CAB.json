@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0DD72CAB"
+ },
+ "crc32": "0DD72CAB",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b0a8b3fb3b98da23",
+   "game": "Twin",
+   "variant": "twin-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2413ACAA",
+   "target_crc32": "0DD72CAB",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/twin-v1.0/twin-en-v1.0.bps",
+   "sha256": "b0a8b3fb3b98da23c736d69b8e32936b10b158af56b51c2b9e2af0e1b976dd71",
+   "size": 21098,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0",
+   "notes": "English translation patch for Twin (Game Boy, Athena 1992). Apply twin-en-v1.0.bps to the Japanese ROM (CRC32 2413ACAA); the patched ROM's CRC32 is 0DD72CAB.\n\nMade with AI (Claude). Details: games/twin/README.md."
+  }
+ ]
+}
