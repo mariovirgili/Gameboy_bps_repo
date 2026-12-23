@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T20:49:23+00:00",
+  "generated_at": "2026-12-23T21:12:12+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 348,
+  "count": 349,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -5885,6 +5885,59 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:929131553:2026-12-23T16:32:10Z:85601",
         "release_notes": "**Hunter x Hunter: Kindan no Hihou** (\"The Forbidden Treasure\") is a 2001 Game Boy Color action RPG by Konami, based on the Hunter x Hunter anime, and released only in Japan. After their training with Wing, Gon and Killua are on their way home to Whale Island when a storm wrecks their ship. They wash up on an island that is on no map. It appears only once every few decades, and it hides a treasure and something evil. You play as Gon, Killua, Kurapika and Leorio, and you can switch between them at the Save Points. You explore the forest, the castle, the waterway, the caves and the ruins in side-view action stages. You fight monsters with your weapons and Nen abilities, fish, collect treasure for a collector and use your phone to keep in touch with your friends. Hisoka, Illumi, Satotz, Menchi, Buhara, Pokkle, Hanzo and Wing also appear.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Hunter x Hunter - Kindan no Hihou (Japan).gbc* (No-Intro, 1 MB, CRC32 D23C6A75) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 2 MB, because the English text uses new banks.\n\n| Patch | …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "8bc1c58a072482ae",
+      "game": "Hunter x Hunter: Hunter no Keifu",
+      "variant": "hunter-x-hunter-keifu-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "A1361642",
+      "target_crc32": "13FF0F23",
+      "source_rom": {
+        "crc32": "A1361642",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "13FF0F23",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "hunter-x-hunter-keifu-en-1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0/hunter-x-hunter-keifu-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0/hunter-x-hunter-keifu-en-1.0.bps",
+      "size": 152927,
+      "sha256": "8bc1c58a072482aee8e9bc4035f9d3dbb1043f652350888cae4788ef029643cc",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "919602F5",
+      "patch_checksum_ok": true,
+      "bps_metadata": "hunter-x-hunter-keifu-en-1.0 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "hunter-x-hunter-keifu-v1.0",
+        "release_name": "Hunter x Hunter: Hunter no Keifu - English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0",
+        "published_at": "2026-12-23T21:07:53Z",
+        "prerelease": false,
+        "asset_name": "hunter-x-hunter-keifu-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/hunter-x-hunter-keifu-v1.0/hunter-x-hunter-keifu-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:930463621:2026-12-23T21:07:52Z:152927",
+        "release_notes": "English translation patch for Hunter x Hunter: Hunter no Keifu (Game Boy Color). Apply hunter-x-hunter-keifu-en-1.0.bps to the Japanese ROM (CRC32 A1361642); the patched ROM's CRC32 is 13FF0F23. Details: games/hunter-x-hunter-keifu/README.md."
       },
       "first_seen": "2026-12-23"
     },
@@ -18751,6 +18804,57 @@
     }
   ],
   "excluded": [
+    {
+      "id": "819af2e83363d0a3",
+      "game": "Angelique",
+      "variant": "Angelique.GBA.EN.v0.9.c",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gba",
+      "superseded": false,
+      "format": "bps",
+      "source_crc32": "C9D41F35",
+      "target_crc32": "6FB9E879",
+      "source_rom": {
+        "crc32": "C9D41F35",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Angelique (Japan).gb"
+      },
+      "target_rom": {
+        "crc32": "6FB9E879",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Angelique.GBA.EN.v0.9.c.bps",
+      "path": null,
+      "url": null,
+      "size": 517754,
+      "sha256": "819af2e83363d0a33ea98352cb01014d1e35d43b567de8b004b1e1b794cfa574",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "FF35158F",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "AngeliqueGBA_0.9.c",
+        "release_name": "[GBA Release] Angelique (Game Boy Advance) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AngeliqueGBA_0.9.c",
+        "published_at": "2026-12-23T21:10:36Z",
+        "prerelease": false,
+        "asset_name": "Angelique.GBA.EN.v0.9.c.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/AngeliqueGBA_0.9.c/Angelique.GBA.EN.v0.9.c.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:930474012:2026-12-23T21:10:19Z:517754",
+        "release_notes": "**Angelique** (アンジェリーク) is the game that started the otome genre: a love story and a planet-raising simulation by Koei, first released on the Super Famicom in 1994. This is the Game Boy Advance version, released only in Japan on 21 March 2002. Angelique, a cheerful ordinary girl, and the proud noble Rosalia are the two candidates to be the next queen of the universe. Each one raises a continent with the powers of the nine Guardians. The one who does it best takes the throne, but falling in love with a Guardian is another way for the story to end.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Angelique.GBA.EN.v0.9.c.bps` to **Angelique (Japan).gba** (No-Intro, 4 MB, CRC32 `C9D41F35`) with Floating IPS, beat or ROM Patcher JS. Always apply it to the original Japanese ROM.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Angelique.GBA.EN.v0.9.c.bps` | `6FB9E879` |\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Angelique.GBA.EN.v0.9.c.bps\" \"Angelique (Japan).gba\" \"Angelique (EN v0.9.c).gba\"\n```\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is still 4 MB and keeps the original save type. It was tested with mGBA; it should run in any Game Boy Advance …"
+      },
+      "first_seen": "2026-12-23",
+      "excluded": "platform gba"
+    },
     {
       "id": "f95d4f3937f44334",
       "game": "Magical Vacation",

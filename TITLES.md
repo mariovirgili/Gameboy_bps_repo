@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 71 |
-| Game Boy Color | 385 | 95 |
+| Game Boy Color | 385 | 96 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (166)
+## Titles with translation patches (167)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -64,6 +64,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
+| ✅ | Hunter x Hunter - Hunter no Keifu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
@@ -810,7 +811,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Honkaku Shougi - Shougi Ou | `3A96E868` | — |
 |  | Honkaku Taisen Shougi Ayumu | `89140949` | — |
 |  | Honkaku Yonin Uchi Mahjong - Mahjong Ou | `8ED4BBBA` | — |
-|  | Hunter x Hunter - Hunter no Keifu | `A1361642` | — |
+| ✅ | **Hunter x Hunter - Hunter no Keifu** | `A1361642` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | **Hunter x Hunter - Kindan no Hihou** | `D23C6A75` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 |  | Ide Yousuke no Mahjong Kyoushitsu GB | `61DF88CA` | — |
 |  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |

@@ -1395,6 +1395,34 @@
     }
    ]
   },
+  "13FF0F23": {
+   "crc32": "13FF0F23",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8bc1c58a072482ae",
+     "game": "Hunter x Hunter: Hunter no Keifu",
+     "variant": "hunter-x-hunter-keifu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1361642",
+     "target_crc32": "13FF0F23",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0/hunter-x-hunter-keifu-en-1.0.bps",
+     "sha256": "8bc1c58a072482aee8e9bc4035f9d3dbb1043f652350888cae4788ef029643cc",
+     "size": 152927,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0",
+     "notes": "English translation patch for Hunter x Hunter: Hunter no Keifu (Game Boy Color). Apply hunter-x-hunter-keifu-en-1.0.bps to the Japanese ROM (CRC32 A1361642); the patched ROM's CRC32 is 13FF0F23. Details: games/hunter-x-hunter-keifu/README.md."
+    }
+   ]
+  },
   "14375072": {
    "crc32": "14375072",
    "size": 4194304,
@@ -11077,6 +11105,36 @@
      "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
     }
    ]
+  },
+  "A1361642": {
+   "crc32": "A1361642",
+   "size": 4194304,
+   "names": [
+    "Hunter x Hunter - Hunter no Keifu"
+   ],
+   "patches": [
+    {
+     "id": "8bc1c58a072482ae",
+     "game": "Hunter x Hunter: Hunter no Keifu",
+     "variant": "hunter-x-hunter-keifu-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1361642",
+     "target_crc32": "13FF0F23",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0/hunter-x-hunter-keifu-en-1.0.bps",
+     "sha256": "8bc1c58a072482aee8e9bc4035f9d3dbb1043f652350888cae4788ef029643cc",
+     "size": 152927,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0",
+     "notes": "English translation patch for Hunter x Hunter: Hunter no Keifu (Game Boy Color). Apply hunter-x-hunter-keifu-en-1.0.bps to the Japanese ROM (CRC32 A1361642); the patched ROM's CRC32 is 13FF0F23. Details: games/hunter-x-hunter-keifu/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "A149C71C": {
    "crc32": "A149C71C",
