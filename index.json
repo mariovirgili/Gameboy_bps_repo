@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T06:01:47+00:00",
+  "generated_at": "2026-12-23T06:37:27+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 284,
+  "count": 286,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -5732,6 +5732,114 @@
         "release_notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.bps` | mixed case | 050FE201 |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21E73E8A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "d6575c068387ac45",
+      "game": "Kenyuu Densetsu Yaiba",
+      "variant": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CC19768E",
+      "target_crc32": "5E909318",
+      "source_rom": {
+        "crc32": "CC19768E",
+        "size": 262144,
+        "crc32_from": "bps",
+        "name": "Kenyuu Densetsu Yaiba (Japan)"
+      },
+      "target_rom": {
+        "crc32": "5E909318",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 20557,
+      "sha256": "d6575c068387ac4519ff201e35981332e529daff4e3745353cffa662927e0010",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 524288,
+      "patch_crc32_footer": "754B6B31",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KenyuuDensetsuYaibaGB_0.9",
+        "release_name": "[GB Release] Kenyuu Densetsu Yaiba (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9",
+        "published_at": "2026-12-23T06:35:26Z",
+        "prerelease": false,
+        "asset_name": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:926274256:2026-12-23T06:35:03Z:20557",
+        "release_notes": "**Kenyuu Densetsu Yaiba** is a 1994 action game by Banpresto for the Game Boy, released only in Japan and based on the manga *Yaiba* by Gosho Aoyama. A mysterious pyramid rises out of nowhere, Yaiba's friends are taken away, and the young samurai fights his way through nine chapters with magic swords and orbs.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kenyuu Densetsu Yaiba (Japan)*, 256 KB, CRC32 CC19768E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps` | normal | 41A6FE7B |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E909318 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9).gb\"\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 512 KB instead of 256 KB. The mapper stays the same (MBC1).\n\n**What is …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "99aadb2e58e5db1d",
+      "game": "Kenyuu Densetsu Yaiba",
+      "variant": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CC19768E",
+      "target_crc32": "41A6FE7B",
+      "source_rom": {
+        "crc32": "CC19768E",
+        "size": 262144,
+        "crc32_from": "bps",
+        "name": "Kenyuu Densetsu Yaiba (Japan)"
+      },
+      "target_rom": {
+        "crc32": "41A6FE7B",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+      "size": 20828,
+      "sha256": "99aadb2e58e5db1da46b8cf416400eccc0c03441451f51d671dedd3c3a5bd15d",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 524288,
+      "patch_crc32_footer": "D7176FF7",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KenyuuDensetsuYaibaGB_0.9",
+        "release_name": "[GB Release] Kenyuu Densetsu Yaiba (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9",
+        "published_at": "2026-12-23T06:35:26Z",
+        "prerelease": false,
+        "asset_name": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:926274214:2026-12-23T06:35:03Z:20828",
+        "release_notes": "**Kenyuu Densetsu Yaiba** is a 1994 action game by Banpresto for the Game Boy, released only in Japan and based on the manga *Yaiba* by Gosho Aoyama. A mysterious pyramid rises out of nowhere, Yaiba's friends are taken away, and the young samurai fights his way through nine chapters with magic swords and orbs.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kenyuu Densetsu Yaiba (Japan)*, 256 KB, CRC32 CC19768E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps` | normal | 41A6FE7B |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E909318 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9).gb\"\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 512 KB instead of 256 KB. The mapper stays the same (MBC1).\n\n**What is …"
+      },
+      "first_seen": "2026-12-23"
     },
     {
       "id": "791acbea2ffb2a2d",

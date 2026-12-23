@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CC19768E"
+ },
+ "crc32": "CC19768E",
+ "size": 262144,
+ "names": [
+  "Kenyuu Densetsu Yaiba",
+  "Kenyuu Densetsu Yaiba (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "99aadb2e58e5db1d",
+   "game": "Kenyuu Densetsu Yaiba",
+   "variant": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CC19768E",
+   "target_crc32": "41A6FE7B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps",
+   "sha256": "99aadb2e58e5db1da46b8cf416400eccc0c03441451f51d671dedd3c3a5bd15d",
+   "size": 20828,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9",
+   "notes": "**Kenyuu Densetsu Yaiba** is a 1994 action game by Banpresto for the Game Boy, released only in Japan and based on the manga *Yaiba* by Gosho Aoyama. A mysterious pyramid rises out of nowhere, Yaiba's friends are taken away, and the young samurai fights his way through nine chapters with magic swords and orbs.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kenyuu Densetsu Yaiba (Japan)*, 256 KB, CRC32 CC19768E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps` | normal | 41A6FE7B |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E909318 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9).gb\"\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 512 KB instead of 256 KB. The mapper stays the same (MBC1).\n\n**What is …"
+  },
+  {
+   "id": "d6575c068387ac45",
+   "game": "Kenyuu Densetsu Yaiba",
+   "variant": "Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CC19768E",
+   "target_crc32": "5E909318",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KenyuuDensetsuYaibaGB_0.9/Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d6575c068387ac4519ff201e35981332e529daff4e3745353cffa662927e0010",
+   "size": 20557,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9",
+   "notes": "**Kenyuu Densetsu Yaiba** is a 1994 action game by Banpresto for the Game Boy, released only in Japan and based on the manga *Yaiba* by Gosho Aoyama. A mysterious pyramid rises out of nowhere, Yaiba's friends are taken away, and the young samurai fights his way through nine chapters with magic swords and orbs.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kenyuu Densetsu Yaiba (Japan)*, 256 KB, CRC32 CC19768E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps` | normal | 41A6FE7B |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E909318 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9).gb\"\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 512 KB instead of 256 KB. The mapper stays the same (MBC1).\n\n**What is …"
+  }
+ ],
+ "produced_by": []
+}

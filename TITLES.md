@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 60 |
+| Game Boy | 483 | 61 |
 | Game Boy Color | 385 | 69 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (129)
+## Titles with translation patches (130)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -63,6 +63,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
+| ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
@@ -357,7 +358,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Kaseki Sousei Reborn** | `42E8BA89` `7C94197C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 |  | Kattobi Road | `EFBC23FC` | — |
 |  | Keitai Keiba Eight Special | `326273B7` | — |
-|  | Kenyuu Densetsu Yaiba | `CC19768E` | — |
+| ✅ | **Kenyuu Densetsu Yaiba** | `CC19768E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 |  | Kidou Keisatsu Patlabor - Nerawareta Machi 1990 | `C7F7F0AC` | — |
 |  | Kikou Keisatsu Metal Jack | `F3CC5E62` | — |
 |  | Kingyo Chuuihou! - Wapiko no Wakuwaku Stamp Rally! | `E69A6F0A` | — |
