@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3D6A6E6D"
+ },
+ "crc32": "3D6A6E6D",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "47f95b0a6bb42df1",
+   "game": "Zok Zok Heroes",
+   "variant": "zok-zok-heroes-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C09F9E1B",
+   "target_crc32": "3D6A6E6D",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zok-zok-heroes-v1.0/zok-zok-heroes-en-v1.0.bps",
+   "sha256": "47f95b0a6bb42df11dcdee50867101473d6a52ca833fbd19015940ce043b7a6b",
+   "size": 380157,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0",
+   "notes": "English translation patch for Zok Zok Heroes (Game Boy Color). Apply one patch to the Japanese ROM (CRC32 C09F9E1B). zok-zok-heroes-en-v1.0.bps is for playing with the Full Changer toy (patched CRC32 3D6A6E6D). zok-zok-heroes-en-no-toy-1.0.bps lets you choose heroes without the toy, for emulators and flash carts (patched CRC32 892797EA). Details: games/zok-zok-heroes/README.md."
+  }
+ ]
+}

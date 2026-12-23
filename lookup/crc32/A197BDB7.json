@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A197BDB7"
+ },
+ "crc32": "A197BDB7",
+ "size": 524288,
+ "names": [
+  "Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki"
+ ],
+ "patches": [
+  {
+   "id": "f95b684d1ccc7410",
+   "game": "Zerd no Densetsu 2",
+   "variant": "zerd-no-densetsu-2-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A197BDB7",
+   "target_crc32": "53F5B682",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-2-v1.0/zerd-no-densetsu-2-en-v1.0.bps",
+   "sha256": "f95b684d1ccc741072d1040b6e23b6e69e5883da6b217ea959372bc924a8ac22",
+   "size": 248910,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0",
+   "notes": "English translation patch for Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki (Game Boy). Apply zerd-no-densetsu-2-en-v1.0.bps to the Japanese ROM (CRC32 A197BDB7); the patched ROM's CRC32 is 53F5B682 (1 MB, MBC5).\n\nOne story is left bleeped, by our choice. In one scene a man tells a very messed up story, and the person listening acknowledges that it is messed up. Because of its subject matter, we chose not to translate the story itself.\n\nMade with AI (Claude). Details: games/zerd-no-densetsu-2/README.md."
+  }
+ ],
+ "produced_by": []
+}

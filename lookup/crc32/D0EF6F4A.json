@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D0EF6F4A"
+ },
+ "crc32": "D0EF6F4A",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4f87984cc50ef1a2",
+   "game": "Sylvanian Families 2",
+   "variant": "Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F82D391F",
+   "target_crc32": "D0EF6F4A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies2GBC_0.9/Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "4f87984cc50ef1a211c54f605595544b50f39086e36968a5ed72de1d87630cb1",
+   "size": 222790,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9",
+   "notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
+  }
+ ]
+}

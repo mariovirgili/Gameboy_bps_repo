@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BA5611EF"
+ },
+ "crc32": "BA5611EF",
+ "size": 262144,
+ "names": [
+  "First release of the AI English translation. Apply to the original Momotarou Densetsu Gaiden (Japan)",
+  "Momotarou Densetsu Gaiden"
+ ],
+ "patches": [
+  {
+   "id": "9fbd1a4f155b91e4",
+   "game": "Momotarou Densetsu Gaiden",
+   "variant": "momotarou-gaiden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BA5611EF",
+   "target_crc32": "643CD231",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/momotarou-gaiden-v1.0/momotarou-gaiden-en-1.0.bps",
+   "sha256": "9fbd1a4f155b91e454e056e34e61b844310144b8c17bc9ce06ca610c1755c2f8",
+   "size": 93513,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0",
+   "notes": "First release of the AI English translation. Apply to the original Momotarou Densetsu Gaiden (Japan), CRC32 `BA5611EF`. Patched ROM CRC32 `643CD231`. See games/momotarou-gaiden/README.md for instructions."
+  }
+ ],
+ "produced_by": []
+}

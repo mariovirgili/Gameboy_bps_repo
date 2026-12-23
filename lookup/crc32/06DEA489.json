@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "06DEA489"
+ },
+ "crc32": "06DEA489",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b65f23a0708df819",
+   "game": "Rokumon Tengai Mon-Colle-Knight GB",
+   "variant": "mon-colle-knight-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E48ADF8D",
+   "target_crc32": "06DEA489",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mon-colle-knight-v1.0/mon-colle-knight-en-v1.0.bps",
+   "sha256": "b65f23a0708df81990aa34b046cd9c52125325d78dfd301b2d5c42f2c0197342",
+   "size": 134679,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mon-colle-knight-v1.0",
+   "notes": "English translation patch for Rokumon Tengai Mon-Colle-Knight GB (Game Boy Color). Apply mon-colle-knight-en-v1.0.bps to the Japanese ROM (CRC32 E48ADF8D); the patched ROM's CRC32 is 06DEA489. Details: games/mon-colle-knight/README.md."
+  }
+ ]
+}
