@@ -1913,6 +1913,36 @@
     }
    ]
   },
+  "1BE00A6E": {
+   "crc32": "1BE00A6E",
+   "size": 2097152,
+   "names": [
+    "Tsuri Sensei 2"
+   ],
+   "patches": [
+    {
+     "id": "666b84145d18f2ed",
+     "game": "Fishing Sensei 2 (Tsuri Sensei 2)",
+     "variant": "tsuri-sensei-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1BE00A6E",
+     "target_crc32": "915CDB2E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tsuri-sensei-2-v1.0/tsuri-sensei-2-en-1.0.bps",
+     "sha256": "666b84145d18f2edfb43d7d62d6953c25905d0c7ac9ea3a4cd7fa95249535246",
+     "size": 167681,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0",
+     "notes": "English translation patch for Tsuri Sensei 2 (Game Boy Color). Apply tsuri-sensei-2-en-1.0.bps to the Japanese ROM (CRC32 1BE00A6E); the patched ROM's CRC32 is 915CDB2E. Details: games/tsuri-sensei-2/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "1C0368FA": {
    "crc32": "1C0368FA",
    "size": 2097152,
@@ -9662,6 +9692,34 @@
    ],
    "produced_by": []
   },
+  "915CDB2E": {
+   "crc32": "915CDB2E",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "666b84145d18f2ed",
+     "game": "Fishing Sensei 2 (Tsuri Sensei 2)",
+     "variant": "tsuri-sensei-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1BE00A6E",
+     "target_crc32": "915CDB2E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tsuri-sensei-2-v1.0/tsuri-sensei-2-en-1.0.bps",
+     "sha256": "666b84145d18f2edfb43d7d62d6953c25905d0c7ac9ea3a4cd7fa95249535246",
+     "size": 167681,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0",
+     "notes": "English translation patch for Tsuri Sensei 2 (Game Boy Color). Apply tsuri-sensei-2-en-1.0.bps to the Japanese ROM (CRC32 1BE00A6E); the patched ROM's CRC32 is 915CDB2E. Details: games/tsuri-sensei-2/README.md."
+    }
+   ]
+  },
   "9172F438": {
    "crc32": "9172F438",
    "size": 524288,
@@ -9883,6 +9941,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9612E614": {
+   "crc32": "9612E614",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2e7589f381dae78c",
+     "game": "Karan Koron Academy: Hanafuda & Mahjong",
+     "variant": "Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AABA1EA4",
+     "target_crc32": "9612E614",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaranKoronGBC_0.9/Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2e7589f381dae78c946883f2d312fee82ee022101f2d797adc220ffd8ed94018",
+     "size": 166887,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
+     "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
   },
   "9694D69D": {
    "crc32": "9694D69D",
@@ -11303,6 +11389,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.0",
      "notes": "English translation patch for **Nettou Garou Densetsu 2: Aratanaru Tatakai** (Game Boy, Takara 1994; the Game Boy version of Fatal Fury 2). Made with AI (Claude); every judgement call was decided by a person.\n\n- All challenger and winner quotes, all 12 endings and the Congratulation page in English\n- All 36 move-name popups with SNK's official move names\n- Title logo redrawn as FATAL FURY 2, intro caption and subtitle in English\n- Hidden debug menu entries translated\n\nApply `nettou-garou-2-en-1.0.bps` to `Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb` (CRC32 AA98687F). Result: CRC32 DCFCEC31.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-garou-2/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "AABA1EA4": {
+   "crc32": "AABA1EA4",
+   "size": 2097152,
+   "names": [
+    "GB Karan Koron Gakuen - Hanafuda Mahjong",
+    "GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "1bdeeccf9410e8d5",
+     "game": "Karan Koron Academy: Hanafuda & Mahjong",
+     "variant": "Karan.Koron.Academy.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AABA1EA4",
+     "target_crc32": "FC48F189",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaranKoronGBC_0.9/Karan.Koron.Academy.GBC.EN.v0.9.bps",
+     "sha256": "1bdeeccf9410e8d58d918b988a9365478804c4faf41f4b8f33e9107f3f9fbb08",
+     "size": 162070,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
+     "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "2e7589f381dae78c",
+     "game": "Karan Koron Academy: Hanafuda & Mahjong",
+     "variant": "Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AABA1EA4",
+     "target_crc32": "9612E614",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaranKoronGBC_0.9/Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2e7589f381dae78c946883f2d312fee82ee022101f2d797adc220ffd8ed94018",
+     "size": 166887,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
+     "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -14615,6 +14752,34 @@
     }
    ]
   },
+  "D53F1796": {
+   "crc32": "D53F1796",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eb3d8ca9a307573d",
+     "game": "B-Daman Bakugaiden: Victory e no Michi",
+     "variant": "b-daman-bakugaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DDCE76D6",
+     "target_crc32": "D53F1796",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/b-daman-bakugaiden-v1.0/b-daman-bakugaiden-en-1.0.bps",
+     "sha256": "eb3d8ca9a307573d0342fe58ec202a6ffbfe3101959b29f2010e8b07e0e5fb5b",
+     "size": 124688,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0",
+     "notes": "English translation patch for B-Daman Bakugaiden: Victory e no Michi (Game Boy Color). Apply b-daman-bakugaiden-en-1.0.bps to the Japanese ROM (CRC32 DDCE76D6); the patched ROM's CRC32 is D53F1796. Details: games/b-daman-bakugaiden/README.md."
+    }
+   ]
+  },
   "D56D68FF": {
    "crc32": "D56D68FF",
    "size": 1048576,
@@ -15301,6 +15466,36 @@
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
     }
    ]
+  },
+  "DDCE76D6": {
+   "crc32": "DDCE76D6",
+   "size": 1048576,
+   "names": [
+    "B-Daman Bakugaiden - Victory e no Michi"
+   ],
+   "patches": [
+    {
+     "id": "eb3d8ca9a307573d",
+     "game": "B-Daman Bakugaiden: Victory e no Michi",
+     "variant": "b-daman-bakugaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DDCE76D6",
+     "target_crc32": "D53F1796",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/b-daman-bakugaiden-v1.0/b-daman-bakugaiden-en-1.0.bps",
+     "sha256": "eb3d8ca9a307573d0342fe58ec202a6ffbfe3101959b29f2010e8b07e0e5fb5b",
+     "size": 124688,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0",
+     "notes": "English translation patch for B-Daman Bakugaiden: Victory e no Michi (Game Boy Color). Apply b-daman-bakugaiden-en-1.0.bps to the Japanese ROM (CRC32 DDCE76D6); the patched ROM's CRC32 is D53F1796. Details: games/b-daman-bakugaiden/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "DE52FFDC": {
    "crc32": "DE52FFDC",
@@ -17244,6 +17439,34 @@
     }
    ],
    "produced_by": []
+  },
+  "FC48F189": {
+   "crc32": "FC48F189",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1bdeeccf9410e8d5",
+     "game": "Karan Koron Academy: Hanafuda & Mahjong",
+     "variant": "Karan.Koron.Academy.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AABA1EA4",
+     "target_crc32": "FC48F189",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaranKoronGBC_0.9/Karan.Koron.Academy.GBC.EN.v0.9.bps",
+     "sha256": "1bdeeccf9410e8d58d918b988a9365478804c4faf41f4b8f33e9107f3f9fbb08",
+     "size": 162070,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
+     "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
   },
   "FCF95CDE": {
    "crc32": "FCF95CDE",

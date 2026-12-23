@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FC48F189"
+ },
+ "crc32": "FC48F189",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1bdeeccf9410e8d5",
+   "game": "Karan Koron Academy: Hanafuda & Mahjong",
+   "variant": "Karan.Koron.Academy.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AABA1EA4",
+   "target_crc32": "FC48F189",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaranKoronGBC_0.9/Karan.Koron.Academy.GBC.EN.v0.9.bps",
+   "sha256": "1bdeeccf9410e8d58d918b988a9365478804c4faf41f4b8f33e9107f3f9fbb08",
+   "size": 162070,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
+   "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}

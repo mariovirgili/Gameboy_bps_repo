@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 70 |
-| Game Boy Color | 385 | 88 |
+| Game Boy Color | 385 | 91 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (158)
+## Titles with translation patches (161)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -17,6 +17,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Animal Breeder 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1) |
+| ✅ | B-Daman Bakugaiden - Victory e no Michi | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
 | ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
@@ -52,6 +53,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3) |
 | ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
+| ✅ | GB Karan Koron Gakuen - Hanafuda Mahjong | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
@@ -162,6 +164,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
 | ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0) |
+| ✅ | Tsuri Sensei 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
 | ✅ | Twin | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0) |
 | ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1) |
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
@@ -670,7 +673,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Aqualife | `E243FEB4` | — |
 |  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
 |  | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | `98F63BD4` | — |
-|  | B-Daman Bakugaiden - Victory e no Michi | `DDCE76D6` | — |
+| ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 |  | Bad Badtz-Maru Robo Battle | `4DD29B09` | — |
 |  | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | `5C95D5A2` | — |
@@ -760,7 +763,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3) |
 |  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
 | ✅ | **GB Harobots** | `1C0368FA` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
-|  | GB Karan Koron Gakuen - Hanafuda Mahjong | `AABA1EA4` | — |
+| ✅ | **GB Karan Koron Gakuen - Hanafuda Mahjong** | `AABA1EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 |  | GB-Memory Multi Menu | `EC823CC1` | — |
 |  | Gekisou Dangun Racer - Onsoku Buster Dangun Dan | `06FCCEFC` | — |
 |  | Gensou Maden Saiyuuki - Sabaku no Shijin | `918A40E7` | — |
@@ -1028,7 +1031,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Totsugeki! Papparatai | `0AEAE8FB` | — |
 |  | Tottoko Hamutarou - Tomodachi Daisakusen Dechu | `19EB4516` `D549E074` | — |
 |  | Trade & Battle Card Hero | `B18CBA2A` `D98A877D` | — |
-|  | Tsuri Sensei 2 | `1BE00A6E` | — |
+| ✅ | **Tsuri Sensei 2** | `1BE00A6E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
 |  | Tsuriiko!! | `6F2CBD1D` | — |
 |  | Uchuujin Tanaka Tarou de - RPG Tsukuru GB 2 | `219E42E3` | — |
 |  | Warau Inu no Bouken - Silly Go Lucky! | `E93F1582` | — |

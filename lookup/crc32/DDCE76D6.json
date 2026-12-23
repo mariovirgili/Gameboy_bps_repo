@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DDCE76D6"
+ },
+ "crc32": "DDCE76D6",
+ "size": 1048576,
+ "names": [
+  "B-Daman Bakugaiden - Victory e no Michi"
+ ],
+ "patches": [
+  {
+   "id": "eb3d8ca9a307573d",
+   "game": "B-Daman Bakugaiden: Victory e no Michi",
+   "variant": "b-daman-bakugaiden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DDCE76D6",
+   "target_crc32": "D53F1796",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/b-daman-bakugaiden-v1.0/b-daman-bakugaiden-en-1.0.bps",
+   "sha256": "eb3d8ca9a307573d0342fe58ec202a6ffbfe3101959b29f2010e8b07e0e5fb5b",
+   "size": 124688,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0",
+   "notes": "English translation patch for B-Daman Bakugaiden: Victory e no Michi (Game Boy Color). Apply b-daman-bakugaiden-en-1.0.bps to the Japanese ROM (CRC32 DDCE76D6); the patched ROM's CRC32 is D53F1796. Details: games/b-daman-bakugaiden/README.md."
+  }
+ ],
+ "produced_by": []
+}

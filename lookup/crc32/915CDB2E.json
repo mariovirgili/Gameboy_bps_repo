@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "915CDB2E"
+ },
+ "crc32": "915CDB2E",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "666b84145d18f2ed",
+   "game": "Fishing Sensei 2 (Tsuri Sensei 2)",
+   "variant": "tsuri-sensei-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1BE00A6E",
+   "target_crc32": "915CDB2E",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tsuri-sensei-2-v1.0/tsuri-sensei-2-en-1.0.bps",
+   "sha256": "666b84145d18f2edfb43d7d62d6953c25905d0c7ac9ea3a4cd7fa95249535246",
+   "size": 167681,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0",
+   "notes": "English translation patch for Tsuri Sensei 2 (Game Boy Color). Apply tsuri-sensei-2-en-1.0.bps to the Japanese ROM (CRC32 1BE00A6E); the patched ROM's CRC32 is 915CDB2E. Details: games/tsuri-sensei-2/README.md."
+  }
+ ]
+}
