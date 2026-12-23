@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T21:12:12+00:00",
+  "generated_at": "2026-12-23T21:39:54+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 349,
+  "count": 351,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -1952,6 +1952,114 @@
         "release_notes": "**Cyborg Kuro-chan 2: White Woods Strikes Back** (*Cyborg Kuro-chan 2 - White Woods no Gyakushuu*) is a 2000 action game by Konami for the Game Boy Color, released only in Japan and based on the manga and anime by Naoki Yokouchi. White Woods is back, and the black cyborg cat Kuro-chan has to stop him, whether he likes it or not. Run, jump, shoot down half the scenery and collect 420 \"Kuropon\": gatling guns, missiles, giant swords, spears, shields, a bucket and a pair of woolen undies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc* (No-Intro, 1 MB, CRC32 E86BF12E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps` | mixed case | AFCC0CB5 |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F674DEE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps\" \"Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc\" \"Cyborg Kuro-chan 2 (EN v0.9).gbc\"\n    flips --apply …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "37f79d67ccc22ab5",
+      "game": "Cyborg Kuro-chan: Devil Returns",
+      "variant": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "392D630F",
+      "target_crc32": "8F202ECF",
+      "source_rom": {
+        "crc32": "392D630F",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Cyborg Kuro-chan - Devil Fukkatsu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "8F202ECF",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 198214,
+      "sha256": "37f79d67ccc22ab565625ce1837019fd0da3954aab545a7455ed700e2de13204",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "B79332F6",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "CyborgKurochanGBC_0.9",
+        "release_name": "[GBC Release] Cyborg Kuro-chan: Devil Returns (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9",
+        "published_at": "2026-12-23T21:38:46Z",
+        "prerelease": false,
+        "asset_name": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:930601264:2026-12-23T21:38:27Z:198214",
+        "release_notes": "**Cyborg Kuro-chan: Devil Returns** (*Cyborg Kuro-chan: Devil Fukkatsu*) is an action game by Konami for the Game Boy Color, released only in Japan in 2000. It is based on the manga by Naoki Yokouchi. The demon Devil escapes from his bottle and takes Nana away, and Kuro, a black cat with a Gatling gun, runs after him through town, jungle, ruins, sea and space. On the way he destroys all he can and collects weapons, the \"Kuropons\": there are 320 of them. It comes before Cyborg Kuro-chan 2, which is translated too.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Cyborg Kuro-chan - Devil Fukkatsu (Japan)*, 1 MB, CRC32 392D630F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps` | normal | D482108E |\n| `Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8F202ECF |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "33fcc3907bf1bf4b",
+      "game": "Cyborg Kuro-chan: Devil Returns",
+      "variant": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "392D630F",
+      "target_crc32": "D482108E",
+      "source_rom": {
+        "crc32": "392D630F",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Cyborg Kuro-chan - Devil Fukkatsu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "D482108E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps",
+      "size": 195815,
+      "sha256": "33fcc3907bf1bf4b1004816c3fc6241a2375dde2236c5685cbbd53ce8e41574f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "CF246C57",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "CyborgKurochanGBC_0.9",
+        "release_name": "[GBC Release] Cyborg Kuro-chan: Devil Returns (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9",
+        "published_at": "2026-12-23T21:38:46Z",
+        "prerelease": false,
+        "asset_name": "Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/CyborgKurochanGBC_0.9/Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:930601162:2026-12-23T21:38:27Z:195815",
+        "release_notes": "**Cyborg Kuro-chan: Devil Returns** (*Cyborg Kuro-chan: Devil Fukkatsu*) is an action game by Konami for the Game Boy Color, released only in Japan in 2000. It is based on the manga by Naoki Yokouchi. The demon Devil escapes from his bottle and takes Nana away, and Kuro, a black cat with a Gatling gun, runs after him through town, jungle, ruins, sea and space. On the way he destroys all he can and collects weapons, the \"Kuropons\": there are 320 of them. It comes before Cyborg Kuro-chan 2, which is translated too.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Cyborg Kuro-chan - Devil Fukkatsu (Japan)*, 1 MB, CRC32 392D630F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.bps` | normal | D482108E |\n| `Cyborg.Kuro-chan.Devil.Returns.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8F202ECF |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-23"
     },
     {
       "id": "4314bd396a127761",

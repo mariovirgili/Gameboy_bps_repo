@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 71 |
-| Game Boy Color | 385 | 96 |
+| Game Boy Color | 385 | 97 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (167)
+## Titles with translation patches (168)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -30,6 +30,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Cross Hunter - Monster Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cross Hunter - Treasure Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cross Hunter - X Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
+| ✅ | Cyborg Kuro-chan - Devil Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 | ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
@@ -713,7 +714,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Cross Hunter - Monster Hunter Version** | `48E1BA7D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | **Cross Hunter - Treasure Hunter Version** | `623C1516` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | **Cross Hunter - X Hunter Version** | `858010E0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
-|  | Cyborg Kuro-chan - Devil Fukkatsu | `392D630F` | — |
+| ✅ | **Cyborg Kuro-chan - Devil Fukkatsu** | `392D630F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | **Cyborg Kuro-chan 2 - White Woods no Gyakushuu** | `E86BF12E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 |  | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | `F41BB392` | — |
 |  | Daikaijuu Monogatari - Poyon no Dungeon Room | `2F368DA6` | — |
