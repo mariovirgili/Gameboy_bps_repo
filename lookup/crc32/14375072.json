@@ -8,9 +8,30 @@
  "names": [
   "Densha de Go!",
   "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan)",
-  "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan)"
+  "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan)",
+  "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! (Japan)"
  ],
  "patches": [
+  {
+   "id": "711ab82ca0800963",
+   "game": "Densha de Go!",
+   "variant": "densha-de-go-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "14375072",
+   "target_crc32": "5B6F0D60",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.2/densha-de-go-en-1.2.bps",
+   "sha256": "711ab82ca080096341516342cbdd8be4ec1212a1a84f20c7c00430cce86137da",
+   "size": 111488,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2",
+   "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 5B6F0D60. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
+  },
   {
    "id": "4e67aae546148238",
    "game": "Densha de Go!",
@@ -18,7 +39,7 @@
    "version": "1.1",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "14375072",

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FC20EBF0"
+ },
+ "crc32": "FC20EBF0",
+ "size": 131072,
+ "names": [
+  "Legend - Ashita e no Tsubasa"
+ ],
+ "patches": [
+  {
+   "id": "4bbe8c3132566284",
+   "game": "Legend: Ashita e no Tsubasa",
+   "variant": "legend-tsubasa-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FC20EBF0",
+   "target_crc32": "E8FD0F32",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/legend-tsubasa-v1.0/legend-tsubasa-en-v1.0.bps",
+   "sha256": "4bbe8c31325662843690205d0ca70db2e04a1278bf4b509cdd552a7e6d044605",
+   "size": 42638,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0",
+   "notes": "English translation patch for Legend: Ashita e no Tsubasa (Game Boy). Apply legend-tsubasa-en-v1.0.bps to the Japanese ROM (CRC32 FC20EBF0); the patched ROM's CRC32 is E8FD0F32. Details: games/legend-tsubasa/README.md."
+  }
+ ],
+ "produced_by": []
+}

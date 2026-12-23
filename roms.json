@@ -905,6 +905,34 @@
    ],
    "produced_by": []
   },
+  "10D4DB09": {
+   "crc32": "10D4DB09",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1ea924097435977f",
+     "game": "Mahoujin GuruGuru",
+     "variant": "mahoujin-guruguru-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2D439D0D",
+     "target_crc32": "10D4DB09",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahoujin-guruguru-v1.0/mahoujin-guruguru-en-1.0.bps",
+     "sha256": "1ea924097435977f0baa9a427b5615a3488dac3bed93feddb8c53c68b85386e8",
+     "size": 57224,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0",
+     "notes": "First release. Apply to the original Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken (Japan), CRC32 2D439D0D. Patched CRC32: 10D4DB09. See games/mahoujin-guruguru/README.md."
+    }
+   ]
+  },
   "10DCBDC3": {
    "crc32": "10DCBDC3",
    "size": 131072,
@@ -1120,6 +1148,37 @@
     }
    ]
   },
+  "12F74CD4": {
+   "crc32": "12F74CD4",
+   "size": 1048576,
+   "names": [
+    "First release. Apply to the original Hello Kitty no Beads Koubou (Japan)",
+    "Hello Kitty no Beads Factory"
+   ],
+   "patches": [
+    {
+     "id": "34a61c99855ffdb2",
+     "game": "Hello Kitty's Bead Factory",
+     "variant": "hello-kitty-beads-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "12F74CD4",
+     "target_crc32": "311F1989",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hello-kitty-beads-v1.0/hello-kitty-beads-en-1.0.bps",
+     "sha256": "34a61c99855ffdb28fd086f55ca832c85d1db3a0644afaca7d70d5b67a9bad06",
+     "size": 192983,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0",
+     "notes": "First release. Apply to the original Hello Kitty no Beads Koubou (Japan), CRC32 12F74CD4. Patched CRC32: 311F1989. See games/hello-kitty-beads/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "13680DB5": {
    "crc32": "13680DB5",
    "size": 1048576,
@@ -1183,9 +1242,30 @@
    "names": [
     "Densha de Go!",
     "English translation patch v1.0 (made with AI). Apply to Densha de Go! (Japan)",
-    "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan)"
+    "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! (Japan)",
+    "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! (Japan)"
    ],
    "patches": [
+    {
+     "id": "711ab82ca0800963",
+     "game": "Densha de Go!",
+     "variant": "densha-de-go-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14375072",
+     "target_crc32": "5B6F0D60",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.2/densha-de-go-en-1.2.bps",
+     "sha256": "711ab82ca080096341516342cbdd8be4ec1212a1a84f20c7c00430cce86137da",
+     "size": 111488,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2",
+     "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 5B6F0D60. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
+    },
     {
      "id": "4e67aae546148238",
      "game": "Densha de Go!",
@@ -1193,7 +1273,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "14375072",
@@ -1377,6 +1457,34 @@
    ],
    "produced_by": []
   },
+  "16EA955B": {
+   "crc32": "16EA955B",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "32c20135caf87122",
+     "game": "Densha de Go! 2",
+     "variant": "densha-de-go-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B72603FC",
+     "target_crc32": "16EA955B",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-2-v1.2/densha-de-go-2-en-1.2.bps",
+     "sha256": "32c20135caf87122d62084ee307fc9ca89121737dd73de718d71e417e40913c0",
+     "size": 336003,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2",
+     "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is 16EA955B. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+    }
+   ]
+  },
   "17C7FFB3": {
    "crc32": "17C7FFB3",
    "size": 262144,
@@ -1432,6 +1540,57 @@
      "notes": "Fixes the garbled \"Chi\" call menu and translates the chombo (false win) result. Link play tested between two emulated consoles. Apply to the original Japanese ROM (CRC32 5337FF55), not to a v1.0 build. The patched ROM's CRC32 is 17E5DF06. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
     }
    ]
+  },
+  "19889C43": {
+   "crc32": "19889C43",
+   "size": 524288,
+   "names": [
+    "Game de Hakken!! Tamagotchi 2",
+    "Game de Hakken!! Tamagotchi 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "74def9d7914ff8ac",
+     "game": "Game de Hakken!! Tamagotchi 2",
+     "variant": "Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19889C43",
+     "target_crc32": "97061602",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameDeHakkenTamagotchi2GB_0.9/Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps",
+     "sha256": "74def9d7914ff8ac5c8bd91529d62a6756bc6d3dec3f63a951a2260a9bf88585",
+     "size": 85547,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
+     "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    },
+    {
+     "id": "6bb39b2d0787e984",
+     "game": "Game de Hakken!! Tamagotchi 2",
+     "variant": "Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19889C43",
+     "target_crc32": "A149C71C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameDeHakkenTamagotchi2GB_0.9/Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6bb39b2d0787e984fe4cf6f1a264f2b72d22109abdad0f8a389cc60e4af94596",
+     "size": 88991,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
+     "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    }
+   ],
+   "produced_by": []
   },
   "19FF5B3E": {
    "crc32": "19FF5B3E",
@@ -2478,6 +2637,37 @@
    ],
    "produced_by": []
   },
+  "2D439D0D": {
+   "crc32": "2D439D0D",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken (Japan)",
+    "Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken"
+   ],
+   "patches": [
+    {
+     "id": "1ea924097435977f",
+     "game": "Mahoujin GuruGuru",
+     "variant": "mahoujin-guruguru-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2D439D0D",
+     "target_crc32": "10D4DB09",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahoujin-guruguru-v1.0/mahoujin-guruguru-en-1.0.bps",
+     "sha256": "1ea924097435977f0baa9a427b5615a3488dac3bed93feddb8c53c68b85386e8",
+     "size": 57224,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0",
+     "notes": "First release. Apply to the original Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken (Japan), CRC32 2D439D0D. Patched CRC32: 10D4DB09. See games/mahoujin-guruguru/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "2EA8D9D4": {
    "crc32": "2EA8D9D4",
    "size": 1048576,
@@ -2655,6 +2845,34 @@
     }
    ],
    "produced_by": []
+  },
+  "311F1989": {
+   "crc32": "311F1989",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "34a61c99855ffdb2",
+     "game": "Hello Kitty's Bead Factory",
+     "variant": "hello-kitty-beads-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "12F74CD4",
+     "target_crc32": "311F1989",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hello-kitty-beads-v1.0/hello-kitty-beads-en-1.0.bps",
+     "sha256": "34a61c99855ffdb28fd086f55ca832c85d1db3a0644afaca7d70d5b67a9bad06",
+     "size": 192983,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0",
+     "notes": "First release. Apply to the original Hello Kitty no Beads Koubou (Japan), CRC32 12F74CD4. Patched CRC32: 311F1989. See games/hello-kitty-beads/README.md."
+    }
+   ]
   },
   "32906C8B": {
    "crc32": "32906C8B",
@@ -4860,7 +5078,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "14375072",
@@ -4976,6 +5194,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1",
      "notes": "v1.1: adds Animations On/Off under title > Config, so attack animations can be turned off (on by default; link battles play in full). The ending staff credits are now in English, plus a few name, line and graphic fixes. Saves from v1.0 carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-5-kabuto/README.md"
+    }
+   ]
+  },
+  "5B6F0D60": {
+   "crc32": "5B6F0D60",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "711ab82ca0800963",
+     "game": "Densha de Go!",
+     "variant": "densha-de-go-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14375072",
+     "target_crc32": "5B6F0D60",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-v1.2/densha-de-go-en-1.2.bps",
+     "sha256": "711ab82ca080096341516342cbdd8be4ec1212a1a84f20c7c00430cce86137da",
+     "size": 111488,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2",
+     "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! (Japan), CRC32 14375072; the patched ROM's CRC32 is 5B6F0D60. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go/README.md"
     }
    ]
   },
@@ -8229,6 +8475,34 @@
     }
    ]
   },
+  "97061602": {
+   "crc32": "97061602",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "74def9d7914ff8ac",
+     "game": "Game de Hakken!! Tamagotchi 2",
+     "variant": "Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19889C43",
+     "target_crc32": "97061602",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameDeHakkenTamagotchi2GB_0.9/Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps",
+     "sha256": "74def9d7914ff8ac5c8bd91529d62a6756bc6d3dec3f63a951a2260a9bf88585",
+     "size": 85547,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
+     "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    }
+   ]
+  },
   "987D1B07": {
    "crc32": "987D1B07",
    "size": 4194304,
@@ -8603,6 +8877,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
      "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ]
+  },
+  "A149C71C": {
+   "crc32": "A149C71C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6bb39b2d0787e984",
+     "game": "Game de Hakken!! Tamagotchi 2",
+     "variant": "Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19889C43",
+     "target_crc32": "A149C71C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameDeHakkenTamagotchi2GB_0.9/Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6bb39b2d0787e984fe4cf6f1a264f2b72d22109abdad0f8a389cc60e4af94596",
+     "size": 88991,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
+     "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
     }
    ]
   },
@@ -9889,9 +10191,30 @@
    "names": [
     "Densha de Go! 2",
     "English translation patch v1.0 (made with AI). Apply to Densha de Go! 2 (Japan)",
-    "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan)"
+    "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan)",
+    "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "32c20135caf87122",
+     "game": "Densha de Go! 2",
+     "variant": "densha-de-go-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B72603FC",
+     "target_crc32": "16EA955B",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-2-v1.2/densha-de-go-2-en-1.2.bps",
+     "sha256": "32c20135caf87122d62084ee307fc9ca89121737dd73de718d71e417e40913c0",
+     "size": 336003,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2",
+     "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is 16EA955B. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+    },
     {
      "id": "e96517c4935b53a3",
      "game": "Densha de Go! 2",
@@ -9899,7 +10222,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B72603FC",
@@ -11359,7 +11682,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B72603FC",
@@ -12955,6 +13278,34 @@
    ],
    "produced_by": []
   },
+  "E8FD0F32": {
+   "crc32": "E8FD0F32",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4bbe8c3132566284",
+     "game": "Legend: Ashita e no Tsubasa",
+     "variant": "legend-tsubasa-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FC20EBF0",
+     "target_crc32": "E8FD0F32",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/legend-tsubasa-v1.0/legend-tsubasa-en-v1.0.bps",
+     "sha256": "4bbe8c31325662843690205d0ca70db2e04a1278bf4b509cdd552a7e6d044605",
+     "size": 42638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0",
+     "notes": "English translation patch for Legend: Ashita e no Tsubasa (Game Boy). Apply legend-tsubasa-en-v1.0.bps to the Japanese ROM (CRC32 FC20EBF0); the patched ROM's CRC32 is E8FD0F32. Details: games/legend-tsubasa/README.md."
+    }
+   ]
+  },
   "EA4EB1A1": {
    "crc32": "EA4EB1A1",
    "size": 262144,
@@ -13942,6 +14293,36 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0",
      "notes": "First release. Apply to the original Columns GB - Tezuka Osamu Characters (Japan), CRC32 FBE5DE37. Patched CRC32: 5645197B. See games/columns-gb/README.md."
+    }
+   ],
+   "produced_by": []
+  },
+  "FC20EBF0": {
+   "crc32": "FC20EBF0",
+   "size": 131072,
+   "names": [
+    "Legend - Ashita e no Tsubasa"
+   ],
+   "patches": [
+    {
+     "id": "4bbe8c3132566284",
+     "game": "Legend: Ashita e no Tsubasa",
+     "variant": "legend-tsubasa-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FC20EBF0",
+     "target_crc32": "E8FD0F32",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/legend-tsubasa-v1.0/legend-tsubasa-en-v1.0.bps",
+     "sha256": "4bbe8c31325662843690205d0ca70db2e04a1278bf4b509cdd552a7e6d044605",
+     "size": 42638,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0",
+     "notes": "English translation patch for Legend: Ashita e no Tsubasa (Game Boy). Apply legend-tsubasa-en-v1.0.bps to the Japanese ROM (CRC32 FC20EBF0); the patched ROM's CRC32 is E8FD0F32. Details: games/legend-tsubasa/README.md."
     }
    ],
    "produced_by": []

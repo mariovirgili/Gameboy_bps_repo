@@ -8,9 +8,30 @@
  "names": [
   "Densha de Go! 2",
   "English translation patch v1.0 (made with AI). Apply to Densha de Go! 2 (Japan)",
-  "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan)"
+  "English translation patch v1.1 (made with AI). Apply to your original Densha de Go! 2 (Japan)",
+  "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan)"
  ],
  "patches": [
+  {
+   "id": "32c20135caf87122",
+   "game": "Densha de Go! 2",
+   "variant": "densha-de-go-2-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B72603FC",
+   "target_crc32": "16EA955B",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/densha-de-go-2-v1.2/densha-de-go-2-en-1.2.bps",
+   "sha256": "32c20135caf87122d62084ee307fc9ca89121737dd73de718d71e417e40913c0",
+   "size": 336003,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2",
+   "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is 16EA955B. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+  },
   {
    "id": "e96517c4935b53a3",
    "game": "Densha de Go! 2",
@@ -18,7 +39,7 @@
    "version": "1.1",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "B72603FC",

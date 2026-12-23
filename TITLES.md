@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 56 |
-| Game Boy Color | 385 | 67 |
+| Game Boy | 483 | 59 |
+| Game Boy Color | 385 | 68 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (123)
+## Titles with translation patches (127)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -28,8 +28,8 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
-| ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.1) |
-| ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.1) |
+| ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
+| ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
 | ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1) |
@@ -42,6 +42,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Game Boy Wars Turbo | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1) |
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1) |
+| ✅ | Game de Hakken!! Tamagotchi 2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.3) |
@@ -49,6 +50,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
+| ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
@@ -62,8 +64,10 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
+| ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
+| ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 | ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2) |
 | ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1) |
 | ✅ | Medarot 2 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
@@ -255,7 +259,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Game Boy Wars Turbo** | `94563424` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1) |
 | ✅ | **Game Boy Wars Turbo - Famitsu Version** | `86D04BFB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
 | ✅ | **Game de Hakken!! Tamagotchi - Osutchi to Mesutchi** | `9694D69D` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1) |
-|  | Game de Hakken!! Tamagotchi 2 | `19889C43` | — |
+| ✅ | **Game de Hakken!! Tamagotchi 2** | `19889C43` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9) |
 |  | Gamera - Daikaijuu Kuuchuu Kessen | `62769EC1` | — |
 |  | Ganso!! Yancha Maru | `004443E6` | — |
 |  | GB Genjin Land - Viva! Chikkun Oukoku | `B08BB116` | — |
@@ -372,7 +376,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Koukiatsu Boy | `53FF8041` | — |
 |  | Kuma no Puutarou - Takara Sagashi da Ooiri Game Battle! | `F01D0B87` | — |
 |  | Kuusou Kagaku Sekai Gulliver Boy - Kuusou Kagaku Puzzle Purittopon!! | `FB291E78` | — |
-|  | Legend - Ashita e no Tsubasa | `FC20EBF0` | — |
+| ✅ | **Legend - Ashita e no Tsubasa** | `FC20EBF0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
 |  | Little Master - Raikuban no Densetsu | `31CD9670` | — |
 |  | Little Master 2 - Raikou no Kishi | `187DE7F8` | — |
 |  | Lunar Lander | `030D2054` | — |
@@ -382,7 +386,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Magic Knight Rayearth 2nd. - The Missing Colors | `00202DFA` | — |
 |  | Magical Taruruuto-kun | `9C4F54F1` | — |
 |  | Magical Taruruuto-kun 2 - Raibaa Zone Panic!! | `0AAD5217` | — |
-|  | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | `2D439D0D` | — |
+| ✅ | **Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken** | `2D439D0D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 |  | Makaimura Gaiden - The Demon Darkness | `CFA358DE` | — |
 |  | Marmalade Boy | `0F3FF7DA` | — |
 |  | Masakari Densetsu - Kintarou Action Hen | `7CB70D3D` | — |
@@ -685,8 +689,8 @@ Last change to the patch catalog: 2026-12-23.
 |  | Data-Navi Pro Yakyuu 2 | `96071AD0` | — |
 |  | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | `0FD34427` | — |
 | ✅ | **Dejiko no Mahjong Party** | `C5501FCE` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
-| ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.1) |
-| ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.1) |
+| ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
+| ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
 | ✅ | **Dino Breeder 3 - Gaia Fukkatsu** | `D9F071BB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 |  | Dino Breeder 4 | `B0106777` | — |
 | ✅ | **Dokapon! - Millennium Quest** | `4FE9E966` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
@@ -755,7 +759,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Hamster Paradise 4 | `C460DC88` | — |
 |  | Hana Yori Dango - Another Love Story | `469F0284` | — |
 |  | Hanasaka Tenshi Tenten-kun no Beat Breaker | `6E988C07` | — |
-|  | Hello Kitty no Beads Factory | `12F74CD4` | — |
+| ✅ | **Hello Kitty no Beads Factory** | `12F74CD4` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
 |  | Hello Kitty no Happy House | `159FE5E7` | — |
 |  | Hello Kitty no Magical Museum | `F6768930` | — |
 |  | Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai | `45F4159B` | — |

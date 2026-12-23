@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "97061602"
+ },
+ "crc32": "97061602",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "74def9d7914ff8ac",
+   "game": "Game de Hakken!! Tamagotchi 2",
+   "variant": "Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "19889C43",
+   "target_crc32": "97061602",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameDeHakkenTamagotchi2GB_0.9/Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps",
+   "sha256": "74def9d7914ff8ac5c8bd91529d62a6756bc6d3dec3f63a951a2260a9bf88585",
+   "size": 85547,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
+   "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+  }
+ ]
+}

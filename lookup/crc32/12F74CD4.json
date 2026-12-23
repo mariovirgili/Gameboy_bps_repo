@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "12F74CD4"
+ },
+ "crc32": "12F74CD4",
+ "size": 1048576,
+ "names": [
+  "First release. Apply to the original Hello Kitty no Beads Koubou (Japan)",
+  "Hello Kitty no Beads Factory"
+ ],
+ "patches": [
+  {
+   "id": "34a61c99855ffdb2",
+   "game": "Hello Kitty's Bead Factory",
+   "variant": "hello-kitty-beads-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "12F74CD4",
+   "target_crc32": "311F1989",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hello-kitty-beads-v1.0/hello-kitty-beads-en-1.0.bps",
+   "sha256": "34a61c99855ffdb28fd086f55ca832c85d1db3a0644afaca7d70d5b67a9bad06",
+   "size": 192983,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0",
+   "notes": "First release. Apply to the original Hello Kitty no Beads Koubou (Japan), CRC32 12F74CD4. Patched CRC32: 311F1989. See games/hello-kitty-beads/README.md."
+  }
+ ],
+ "produced_by": []
+}
