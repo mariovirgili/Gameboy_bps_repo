@@ -157,13 +157,33 @@
    ],
    "patches": [
     {
+     "id": "f598ac95053380d5",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "2B8C1BFB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.1/space-net-cosmo-red-en-1.0.1.bps",
+     "sha256": "f598ac95053380d5fdc258b197c2ff1a9d45b8c77c940c162c2d4d82261171a0",
+     "size": 477334,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    },
+    {
      "id": "16e1b0b267bdf4fb",
      "game": "Space-Net: Cosmo Red",
      "variant": "space-net-cosmo-red-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -1736,6 +1756,34 @@
    ],
    "produced_by": []
   },
+  "19A65A3F": {
+   "crc32": "19A65A3F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1690de6179739838",
+     "game": "Hamster Club: Squeak & Match",
+     "variant": "Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D56D68FF",
+     "target_crc32": "19A65A3F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndMatchGBC_0.9/Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1690de6179739838131c6f16b8e3835a703dd6ce1795110276707286d97486e1",
+     "size": 14382,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
+     "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    }
+   ]
+  },
   "19FF5B3E": {
    "crc32": "19FF5B3E",
    "size": 524288,
@@ -2810,6 +2858,34 @@
     }
    ]
   },
+  "2B8C1BFB": {
+   "crc32": "2B8C1BFB",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f598ac95053380d5",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "2B8C1BFB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.1/space-net-cosmo-red-en-1.0.1.bps",
+     "sha256": "f598ac95053380d5fdc258b197c2ff1a9d45b8c77c940c162c2d4d82261171a0",
+     "size": 477334,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    }
+   ]
+  },
   "2B949068": {
    "crc32": "2B949068",
    "size": 1048576,
@@ -3631,6 +3707,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0",
      "notes": "First release. Apply to the original Genjin Cottsu (Japan), CRC32 95E8FCB1. Patched CRC32: 3F6FA2FA. See games/genjin-cottsu/README.md."
+    }
+   ]
+  },
+  "3F8960E5": {
+   "crc32": "3F8960E5",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e4cbbfe505f23e1c",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "3F8960E5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.1/space-net-cosmo-blue-en-1.0.1.bps",
+     "sha256": "e4cbbfe505f23e1ca4da8080ff312c11b9215dc57ca0e4ac2415aedd21778ae1",
+     "size": 477248,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
     }
    ]
   },
@@ -4872,7 +4976,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
@@ -5586,7 +5690,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -10121,6 +10225,34 @@
     }
    ]
   },
+  "9DDE2FAD": {
+   "crc32": "9DDE2FAD",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "29f599aa75ac8f21",
+     "game": "Hamster Club: Squeak & Match",
+     "variant": "Hamster.Club.Squeak.and.Match.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D56D68FF",
+     "target_crc32": "9DDE2FAD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndMatchGBC_0.9/Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps",
+     "sha256": "29f599aa75ac8f21bc115d385851b7a6bf559809ac9e2c48b702a5974cafaf5e",
+     "size": 13912,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
+     "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    }
+   ]
+  },
   "9F8440B5": {
    "crc32": "9F8440B5",
    "size": 1048576,
@@ -14201,6 +14333,57 @@
     }
    ]
   },
+  "D56D68FF": {
+   "crc32": "D56D68FF",
+   "size": 1048576,
+   "names": [
+    "Hamster Club - Awasete Chuu",
+    "Hamster Club - Awasete Chuu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "29f599aa75ac8f21",
+     "game": "Hamster Club: Squeak & Match",
+     "variant": "Hamster.Club.Squeak.and.Match.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D56D68FF",
+     "target_crc32": "9DDE2FAD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndMatchGBC_0.9/Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps",
+     "sha256": "29f599aa75ac8f21bc115d385851b7a6bf559809ac9e2c48b702a5974cafaf5e",
+     "size": 13912,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
+     "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    },
+    {
+     "id": "1690de6179739838",
+     "game": "Hamster Club: Squeak & Match",
+     "variant": "Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D56D68FF",
+     "target_crc32": "19A65A3F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubSqueakAndMatchGBC_0.9/Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1690de6179739838131c6f16b8e3835a703dd6ce1795110276707286d97486e1",
+     "size": 14382,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
+     "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    }
+   ],
+   "produced_by": []
+  },
   "D6D8FFF8": {
    "crc32": "D6D8FFF8",
    "size": 4194304,
@@ -16295,13 +16478,33 @@
    ],
    "patches": [
     {
+     "id": "e4cbbfe505f23e1c",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "3F8960E5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.1/space-net-cosmo-blue-en-1.0.1.bps",
+     "sha256": "e4cbbfe505f23e1ca4da8080ff312c11b9215dc57ca0e4ac2415aedd21778ae1",
+     "size": 477248,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    },
+    {
      "id": "edc33da616f2f3ea",
      "game": "Space-Net: Cosmo Blue",
      "variant": "space-net-cosmo-blue-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
