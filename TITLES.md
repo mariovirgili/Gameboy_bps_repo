@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 62 |
+| Game Boy | 483 | 64 |
 | Game Boy Color | 385 | 69 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (131)
+## Titles with translation patches (133)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -18,6 +18,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1) |
 | ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
+| ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
@@ -144,6 +145,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Uno 2 - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |
 | ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) |
 | ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+| ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) |
 
 ## Game Boy (483 titles)
 
@@ -171,7 +173,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Ayakashi no Shiro | `DA90F5FC` | — |
 |  | Bakenou TV '94 | `D1C3F371` | — |
 |  | Bakenou V3 | `4E2FFFE5` | — |
-|  | Bakuchou Retrieve Master | `8A546DEC` | — |
+| ✅ | **Bakuchou Retrieve Master** | `8A546DEC` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | **Bakuchou Retsuden Shou - Hyper Fishing** | `AB3477C4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 |  | Banishing Racer | `3D13EC6A` | — |
 |  | Bass Fishing Tatsujin Techou | `7625E5A5` | — |
@@ -628,7 +630,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Yu Yu Hakusho Dai-4-dan - Makai Touitsu Hen | `3E7C6B2B` | — |
 |  | Yu-Gi-Oh! Duel Monsters | `8875EC54` | — |
 |  | Zen-Nihon Pro Wrestling Jet | `119BCAD5` | — |
-|  | Zerd no Densetsu | `492EDB36` | — |
+| ✅ | **Zerd no Densetsu** | `492EDB36` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) |
 |  | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | `A197BDB7` | — |
 |  | Zettai Muteki Raijin-Oh | `7D03727D` | — |
 |  | Zoids Densetsu | `C32DCA06` | — |

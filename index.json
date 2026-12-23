@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T08:06:34+00:00",
+  "generated_at": "2026-12-23T09:04:44+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 288,
+  "count": 291,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -444,6 +444,114 @@
         "release_notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "52e60a6bc16bf509",
+      "game": "Bakuchou Retrieve Master",
+      "variant": "Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8A546DEC",
+      "target_crc32": "AF7E1F90",
+      "source_rom": {
+        "crc32": "8A546DEC",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Bakuchou Retrieve Master (Japan) (SGB Enhanced)"
+      },
+      "target_rom": {
+        "crc32": "AF7E1F90",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 84058,
+      "sha256": "52e60a6bc16bf5095e4d5f2c63504a4b2af8aab031c532371a3965e73086e360",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "4EC2ABCC",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BakuchouRetrieveMasterGB_0.9",
+        "release_name": "[GB Release] Bakuchou Retrieve Master (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9",
+        "published_at": "2026-12-23T09:03:08Z",
+        "prerelease": false,
+        "asset_name": "Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:926923185:2026-12-23T09:02:35Z:84058",
+        "release_notes": "**Bakuchou Retrieve Master** is a 1998 game by Konami for the Game Boy, released only in Japan. It is a fishing RPG: a boy and his friend Nami travel around the lakes of Japan, look for the Phantom Lure, meet rivals and win tournaments, and try to catch the legendary black bass of Lake Biwa.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuchou Retrieve Master (Japan) (SGB Enhanced)*, 512 KB, CRC32 8A546DEC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.bps` | normal | 58B7C4DD |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AF7E1F90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9).gb\"\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched game is 1 MB (the original is …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "0500a2b3d956fc7c",
+      "game": "Bakuchou Retrieve Master",
+      "variant": "Bakuchou.Retrieve.Master.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8A546DEC",
+      "target_crc32": "58B7C4DD",
+      "source_rom": {
+        "crc32": "8A546DEC",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Bakuchou Retrieve Master (Japan) (SGB Enhanced)"
+      },
+      "target_rom": {
+        "crc32": "58B7C4DD",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Bakuchou.Retrieve.Master.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.bps",
+      "size": 83484,
+      "sha256": "0500a2b3d956fc7c25a57bbae1b957a75f2ff2ea09ffe7d5af4bb38008cc9448",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "C68A6FDB",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BakuchouRetrieveMasterGB_0.9",
+        "release_name": "[GB Release] Bakuchou Retrieve Master (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9",
+        "published_at": "2026-12-23T09:03:08Z",
+        "prerelease": false,
+        "asset_name": "Bakuchou.Retrieve.Master.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:926923095:2026-12-23T09:02:35Z:83484",
+        "release_notes": "**Bakuchou Retrieve Master** is a 1998 game by Konami for the Game Boy, released only in Japan. It is a fishing RPG: a boy and his friend Nami travel around the lakes of Japan, look for the Phantom Lure, meet rivals and win tournaments, and try to catch the legendary black bass of Lake Biwa.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuchou Retrieve Master (Japan) (SGB Enhanced)*, 512 KB, CRC32 8A546DEC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.bps` | normal | 58B7C4DD |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AF7E1F90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9).gb\"\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched game is 1 MB (the original is …"
+      },
+      "first_seen": "2026-12-23"
     },
     {
       "id": "0707cc42a0efd5a0",
@@ -15539,6 +15647,59 @@
         "release_notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
       },
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "cfcbdedf4a47e45d",
+      "game": "Zerd no Densetsu",
+      "variant": "zerd-no-densetsu-en-v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "492EDB36",
+      "target_crc32": "4B223555",
+      "source_rom": {
+        "crc32": "492EDB36",
+        "size": 131072,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "4B223555",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "zerd-no-densetsu-en-v1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-v1.0/zerd-no-densetsu-en-v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-v1.0/zerd-no-densetsu-en-v1.0.bps",
+      "size": 43994,
+      "sha256": "cfcbdedf4a47e45dfc80caf642c25a74fb6c11e8e0036c097c565db0a93ba8eb",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "3053D672",
+      "patch_checksum_ok": true,
+      "bps_metadata": "zerd-no-densetsu-en-v1.0 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "zerd-no-densetsu-v1.0",
+        "release_name": "Zerd no Densetsu English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0",
+        "published_at": "2026-12-23T08:31:15Z",
+        "prerelease": false,
+        "asset_name": "zerd-no-densetsu-en-v1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/zerd-no-densetsu-v1.0/zerd-no-densetsu-en-v1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:926779158:2026-12-23T08:31:13Z:43994",
+        "release_notes": "English translation patch for Zerd no Densetsu (Game Boy). Apply zerd-no-densetsu-en-v1.0.bps to the Japanese ROM (CRC32 492EDB36); the patched ROM's CRC32 is 4B223555. It also fixes the Japanese game's blank screen on Game Boy Color and Game Boy Advance (tested in the SameBoy emulator, not on real hardware). Details: games/zerd-no-densetsu/README.md."
+      },
+      "first_seen": "2026-12-23"
     }
   ],
   "excluded": [

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AF7E1F90"
+ },
+ "crc32": "AF7E1F90",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "52e60a6bc16bf509",
+   "game": "Bakuchou Retrieve Master",
+   "variant": "Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8A546DEC",
+   "target_crc32": "AF7E1F90",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetrieveMasterGB_0.9/Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "52e60a6bc16bf5095e4d5f2c63504a4b2af8aab031c532371a3965e73086e360",
+   "size": 84058,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9",
+   "notes": "**Bakuchou Retrieve Master** is a 1998 game by Konami for the Game Boy, released only in Japan. It is a fishing RPG: a boy and his friend Nami travel around the lakes of Japan, look for the Phantom Lure, meet rivals and win tournaments, and try to catch the legendary black bass of Lake Biwa.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuchou Retrieve Master (Japan) (SGB Enhanced)*, 512 KB, CRC32 8A546DEC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.bps` | normal | 58B7C4DD |\n| `Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AF7E1F90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9).gb\"\n    flips --apply \"Bakuchou.Retrieve.Master.GB.EN.v0.9.ALL.CAPS.bps\" \"Bakuchou Retrieve Master (Japan) (SGB Enhanced).gb\" \"Bakuchou Retrieve Master (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched game is 1 MB (the original is …"
+  }
+ ]
+}
