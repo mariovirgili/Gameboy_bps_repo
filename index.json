@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T14:27:07+00:00",
+  "generated_at": "2026-12-23T15:21:10+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 310,
+  "count": 312,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -15360,6 +15360,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:928482722:2026-12-23T14:25:03Z:223025",
         "release_notes": "**Sylvanian Families 2 - Colorful Forest Fantasy** (*Irozuku Mori no Fantasy*) is a 2000 game by Epoch for the Game Boy Color, released only in Japan. You are the little Ivory Rabbit Girl. By day you go to the Forest School, help the villagers and grow flowers. By night the fairies call you: the colors are vanishing from Fairy-Tale Land, and you have to bring them back. The year goes by with camping, Halloween, Sports Day, ski races and Christmas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan)*, 2 MB, CRC32 F82D391F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.2.GBC.EN.v0.9.bps` | normal | 013554C7 |\n| `Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0EF6F4A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.bps\" \"Sylvanian Families 2 - Irozuku Mori no Fantasy (Japan).gbc\" \"Sylvanian Families 2 (EN v0.9).gbc\"\n    flips --apply \"Sylvanian.Families.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Sylvanian Families 2 - Irozuku Mori no …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "0b1169a8e92ae940",
+      "game": "Sylvanian Families 3",
+      "variant": "Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "ABF32B8B",
+      "target_crc32": "5A54502E",
+      "source_rom": {
+        "crc32": "ABF32B8B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)"
+      },
+      "target_rom": {
+        "crc32": "5A54502E",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 299289,
+      "sha256": "0b1169a8e92ae940ad82568c5291039bff125b457d00b0ca56da6f8d9aac5579",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "98F65239",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "SylvanianFamilies3GBC_0.9",
+        "release_name": "[GBC Release] Sylvanian Families 3 (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+        "published_at": "2026-12-23T15:19:51Z",
+        "prerelease": false,
+        "asset_name": "Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:928759512:2026-12-23T15:19:29Z:299289",
+        "release_notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "de4b2bfd59aac07f",
+      "game": "Sylvanian Families 3",
+      "variant": "Sylvanian.Families.3.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "ABF32B8B",
+      "target_crc32": "AE0F1C00",
+      "source_rom": {
+        "crc32": "ABF32B8B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)"
+      },
+      "target_rom": {
+        "crc32": "AE0F1C00",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Sylvanian.Families.3.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.bps",
+      "size": 298847,
+      "sha256": "de4b2bfd59aac07f9b50a8fa6c98522910445461abe48976d827f6a217306b2e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "EC116D7E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "SylvanianFamilies3GBC_0.9",
+        "release_name": "[GBC Release] Sylvanian Families 3 (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+        "published_at": "2026-12-23T15:19:51Z",
+        "prerelease": false,
+        "asset_name": "Sylvanian.Families.3.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:928759478:2026-12-23T15:19:28Z:298847",
+        "release_notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
       },
       "first_seen": "2026-12-23"
     },

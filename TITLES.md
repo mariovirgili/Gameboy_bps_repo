@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 66 |
-| Game Boy Color | 385 | 79 |
+| Game Boy Color | 385 | 80 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (145)
+## Titles with translation patches (146)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -143,6 +143,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
 | ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
+| ✅ | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 | ✅ | Tekkyu Fight! - The Great Battle Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tekkyu-fight-v1.0) |
 | ✅ | Tezhong budui A jihua - Final Fantasy VIII | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
 | ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
@@ -1003,7 +1004,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Sweet Ange | `4BE9B159` | — |
 |  | Sylvanian Families - Otogi no Kuni no Pendant | `C6FE4497` | — |
 | ✅ | **Sylvanian Families 2 - Irozuku Mori no Fantasy** | `F82D391F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
-|  | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | `ABF32B8B` | — |
+| ✅ | **Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei** | `ABF32B8B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 |  | Sylvanian Melodies - Mori no Nakama to Odori Masho! | `6DD8AC91` | — |
 |  | Taisen Tsume Shougi | `95310C8B` | — |
 |  | Tales of Phantasia - Narikiri Dungeon | `725CF31C` | — |

@@ -5582,6 +5582,34 @@
     }
    ]
   },
+  "5A54502E": {
+   "crc32": "5A54502E",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0b1169a8e92ae940",
+     "game": "Sylvanian Families 3",
+     "variant": "Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABF32B8B",
+     "target_crc32": "5A54502E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0b1169a8e92ae940ad82568c5291039bff125b457d00b0ca56da6f8d9aac5579",
+     "size": 299289,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+     "notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
+    }
+   ]
+  },
   "5AB8D233": {
    "crc32": "5AB8D233",
    "size": 524288,
@@ -10596,6 +10624,57 @@
     }
    ]
   },
+  "ABF32B8B": {
+   "crc32": "ABF32B8B",
+   "size": 2097152,
+   "names": [
+    "Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei",
+    "Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "de4b2bfd59aac07f",
+     "game": "Sylvanian Families 3",
+     "variant": "Sylvanian.Families.3.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABF32B8B",
+     "target_crc32": "AE0F1C00",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.bps",
+     "sha256": "de4b2bfd59aac07f9b50a8fa6c98522910445461abe48976d827f6a217306b2e",
+     "size": 298847,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+     "notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
+    },
+    {
+     "id": "0b1169a8e92ae940",
+     "game": "Sylvanian Families 3",
+     "variant": "Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABF32B8B",
+     "target_crc32": "5A54502E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0b1169a8e92ae940ad82568c5291039bff125b457d00b0ca56da6f8d9aac5579",
+     "size": 299289,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+     "notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
+    }
+   ],
+   "produced_by": []
+  },
   "ABFB84DF": {
    "crc32": "ABFB84DF",
    "size": 262144,
@@ -10736,6 +10815,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9",
      "notes": "**Uno 2 - Small World** is a 1995 card game by Tomy for the Game Boy, released only in Japan, the second game after *Uno - Small World*. You play the real UNO against eight very different characters who comment on everything, in the normal game or in the Conquest mode, where every match wins you a piece of land.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 128 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.2.Small.World.GB.EN.v0.9.bps` | normal | A7AD65EF | 097E2C83 |\n| `Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A7AD65EF | ADE759B2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.2.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno 2 - Small World (Japan).gb\" \"Uno 2 - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 256 KB (the original has 128 KB) with the same mapper …"
+    }
+   ]
+  },
+  "AE0F1C00": {
+   "crc32": "AE0F1C00",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "de4b2bfd59aac07f",
+     "game": "Sylvanian Families 3",
+     "variant": "Sylvanian.Families.3.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABF32B8B",
+     "target_crc32": "AE0F1C00",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SylvanianFamilies3GBC_0.9/Sylvanian.Families.3.GBC.EN.v0.9.bps",
+     "sha256": "de4b2bfd59aac07f9b50a8fa6c98522910445461abe48976d827f6a217306b2e",
+     "size": 298847,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
+     "notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
     }
    ]
   },
