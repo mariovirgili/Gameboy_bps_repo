@@ -391,7 +391,7 @@
      "size": 100595,
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
-     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
     }
    ]
   },
@@ -3311,6 +3311,34 @@
     }
    ]
   },
+  "3169F741": {
+   "crc32": "3169F741",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "90b73ae3ca4b88d6",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "3169F741",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-compatibility-edition-1.0.2.bps",
+     "sha256": "90b73ae3ca4b88d64a1c43d97c3053c898099c69fd489106ce474fff9ba2a6fe",
+     "size": 100936,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+    }
+   ]
+  },
   "32906C8B": {
    "crc32": "32906C8B",
    "size": 524288,
@@ -6124,6 +6152,34 @@
     }
    ]
   },
+  "5A6B7E88": {
+   "crc32": "5A6B7E88",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "93ad6179dc7679b8",
+     "game": "Brave Saga: Shinshou Astaria",
+     "variant": "brave-saga-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5D5D294A",
+     "target_crc32": "5A6B7E88",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/brave-saga-v1.0/brave-saga-en-1.0.bps",
+     "sha256": "93ad6179dc7679b8dbc8bc28591f130f7f35f38667cc9d47497a960583199241",
+     "size": 157402,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0",
+     "notes": "English translation patch for Brave Saga: Shinshou Astaria (Game Boy Color). Apply brave-saga-en-1.0.bps to the Japanese ROM (CRC32 5D5D294A); the patched ROM's CRC32 is 5A6B7E88. Details: games/brave-saga/README.md."
+    }
+   ]
+  },
   "5AB8D233": {
    "crc32": "5AB8D233",
    "size": 524288,
@@ -6389,6 +6445,36 @@
      "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.bps to the Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is 5D089AF9.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
     }
    ]
+  },
+  "5D5D294A": {
+   "crc32": "5D5D294A",
+   "size": 2097152,
+   "names": [
+    "Brave Saga - Shinshou Astaria"
+   ],
+   "patches": [
+    {
+     "id": "93ad6179dc7679b8",
+     "game": "Brave Saga: Shinshou Astaria",
+     "variant": "brave-saga-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5D5D294A",
+     "target_crc32": "5A6B7E88",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/brave-saga-v1.0/brave-saga-en-1.0.bps",
+     "sha256": "93ad6179dc7679b8dbc8bc28591f130f7f35f38667cc9d47497a960583199241",
+     "size": 157402,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0",
+     "notes": "English translation patch for Brave Saga: Shinshou Astaria (Game Boy Color). Apply brave-saga-en-1.0.bps to the Japanese ROM (CRC32 5D5D294A); the patched ROM's CRC32 is 5A6B7E88. Details: games/brave-saga/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "5DCD5BAA": {
    "crc32": "5DCD5BAA",
@@ -8531,7 +8617,27 @@
      "size": 100595,
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
-     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+    },
+    {
+     "id": "90b73ae3ca4b88d6",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "3169F741",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-compatibility-edition-1.0.2.bps",
+     "sha256": "90b73ae3ca4b88d64a1c43d97c3053c898099c69fd489106ce474fff9ba2a6fe",
+     "size": 100936,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
     },
     {
      "id": "c3c275e0f8826722",

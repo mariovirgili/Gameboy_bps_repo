@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3169F741"
+ },
+ "crc32": "3169F741",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "90b73ae3ca4b88d6",
+   "game": "Super Chinese Land 1-2-3'",
+   "variant": "super-chinese-land-123-en-compatibility-edition-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7D1D8FDC",
+   "target_crc32": "3169F741",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-compatibility-edition-1.0.2.bps",
+   "sha256": "90b73ae3ca4b88d64a1c43d97c3053c898099c69fd489106ce474fff9ba2a6fe",
+   "size": 100936,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+   "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+  }
+ ]
+}

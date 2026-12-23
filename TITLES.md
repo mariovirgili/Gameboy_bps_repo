@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 70 |
-| Game Boy Color | 385 | 91 |
+| Game Boy Color | 385 | 92 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (161)
+## Titles with translation patches (162)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -24,6 +24,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
+| ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
 | ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
 | ✅ | Cross Hunter - Monster Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
@@ -692,7 +693,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Boku no Camp-jou | `C87120B5` | — |
 |  | Bomberman Max - Ain Version | `545E0DA2` | — |
 |  | Bouken! Dondoko Shima | `5FE759C7` | — |
-|  | Brave Saga - Shinshou Astaria | `5D5D294A` | — |
+| ✅ | **Brave Saga - Shinshou Astaria** | `5D5D294A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 |  | Burger Burger Pocket - Hamburger Simulation | `1ABCEDBE` | — |
 |  | Burger Paradise International | `9092B0EB` | — |
 |  | Cardcaptor Sakura - Itsumo Sakura-chan to Issho | `43F28E22` `7243E258` `89BA58ED` | — |
