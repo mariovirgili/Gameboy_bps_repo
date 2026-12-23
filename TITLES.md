@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 54 |
+| Game Boy | 483 | 55 |
 | Game Boy Color | 385 | 67 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (121)
+## Titles with translation patches (122)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -57,6 +57,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Juukou Senki Bullet Battlers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
+| ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
@@ -346,7 +347,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Kandume Monsters | `82E03E10` | — |
 |  | Karakuri Kengou Den Musashi Lord | `01AEE24B` | — |
 |  | Karamuchou no Daijiken | `FA7EA8A0` | — |
-|  | Kaseki Sousei Reborn | `42E8BA89` `7C94197C` | — |
+| ✅ | **Kaseki Sousei Reborn** | `42E8BA89` `7C94197C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 |  | Kattobi Road | `EFBC23FC` | — |
 |  | Keitai Keiba Eight Special | `326273B7` | — |
 |  | Kenyuu Densetsu Yaiba | `CC19768E` | — |

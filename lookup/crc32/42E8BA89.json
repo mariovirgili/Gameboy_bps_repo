@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "42E8BA89"
+ },
+ "crc32": "42E8BA89",
+ "size": 524288,
+ "names": [
+  "Kaseki Sousei Reborn"
+ ],
+ "patches": [
+  {
+   "id": "15d5ccf81448d2bc",
+   "game": "Kaseki Sousei Reborn",
+   "variant": "Kaseki.Sousei.Reborn.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42E8BA89",
+   "target_crc32": "4C9D5211",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KasekiSouseiRebornGB_0.9/Kaseki.Sousei.Reborn.GB.EN.v0.9.bps",
+   "sha256": "15d5ccf81448d2bc445e8f53a66aa4228e46b674360d6adeed96fd01a20ca03c",
+   "size": 57004,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9",
+   "notes": "**Kaseki Sousei Reborn** is a 1998 game by Starfish for the Game Boy, released only in Japan. The title screen now says *Fossil Genesis Reborn*. In a world under the ground, you dig up fossils and bring more than a hundred odd creatures back to life with the Reborn Machine. They fight for you in caves that change every time, in the turn based style of the Mystery Dungeon games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nThere are two versions of the Japanese ROM. Look at the CRC32 (or the name) of yours and apply **one** patch to it with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM (No-Intro, 512 KB).\n\n| Patch | Japanese ROM | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- | --- |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.bps` | first release | normal | 42E8BA89 | 4C9D5211 |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.ALL.CAPS.bps` | first release | ALL CAPS | 42E8BA89 | 079AED4D |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.bps` | Rev 1 | normal | 7C94197C | 74684883 |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.ALL.CAPS.bps` | Rev 1 | ALL CAPS | 7C94197C | 53022FD9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "c1e156c1d2479ded",
+   "game": "Kaseki Sousei Reborn",
+   "variant": "Kaseki.Sousei.Reborn.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42E8BA89",
+   "target_crc32": "079AED4D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KasekiSouseiRebornGB_0.9/Kaseki.Sousei.Reborn.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "c1e156c1d2479ded3239d922633b0ea16b77ce4b7ef8b67feb034d1dd4f821d6",
+   "size": 56761,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9",
+   "notes": "**Kaseki Sousei Reborn** is a 1998 game by Starfish for the Game Boy, released only in Japan. The title screen now says *Fossil Genesis Reborn*. In a world under the ground, you dig up fossils and bring more than a hundred odd creatures back to life with the Reborn Machine. They fight for you in caves that change every time, in the turn based style of the Mystery Dungeon games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nThere are two versions of the Japanese ROM. Look at the CRC32 (or the name) of yours and apply **one** patch to it with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM (No-Intro, 512 KB).\n\n| Patch | Japanese ROM | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- | --- |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.bps` | first release | normal | 42E8BA89 | 4C9D5211 |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.ALL.CAPS.bps` | first release | ALL CAPS | 42E8BA89 | 079AED4D |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.bps` | Rev 1 | normal | 7C94197C | 74684883 |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.ALL.CAPS.bps` | Rev 1 | ALL CAPS | 7C94197C | 53022FD9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}
