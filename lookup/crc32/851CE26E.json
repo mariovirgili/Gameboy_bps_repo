@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "851CE26E"
+ },
+ "crc32": "851CE26E",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7d2e303093ee5236",
+   "game": "Otogibanashi Taisen (Game Boy)",
+   "variant": "otogibanashi-taisen-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "98500521",
+   "target_crc32": "851CE26E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0/otogibanashi-taisen-en-1.0.bps",
+   "sha256": "7d2e303093ee52363eb6df582b9d79b9c1bad392c760e5c3ec6b8dc07ba143c4",
+   "size": 80414,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0",
+   "notes": "AI English translation patch for Otogibanashi Taisen (Game Boy, Yojigen, 1995). Apply to Otogibanashi Taisen (Japan), CRC32 98500521; the patched ROM has CRC32 851CE26E. See the game page for details."
+  }
+ ]
+}

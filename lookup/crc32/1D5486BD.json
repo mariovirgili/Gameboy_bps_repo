@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1D5486BD"
+ },
+ "crc32": "1D5486BD",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0942e41bd3dd40ce",
+   "game": "Sokoban Legend: Land of Light & Dark",
+   "variant": "Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "081D7FCB",
+   "target_crc32": "1D5486BD",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SoukobanDensetsuGBC_0.9/Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0942e41bd3dd40ce4d79c8c9d55d73fe57f26bcaad7cb101e78eb016e3f5043f",
+   "size": 46595,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9",
+   "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
+  }
+ ]
+}

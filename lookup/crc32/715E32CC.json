@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "715E32CC"
+ },
+ "crc32": "715E32CC",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f8ea41db6f2dd99e",
+   "game": "Ou Dorobou Jing: Angel Version",
+   "variant": "ou-dorobou-jing-angel-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D47C0DCF",
+   "target_crc32": "715E32CC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.1/ou-dorobou-jing-angel-en-v1.0.1.bps",
+   "sha256": "f8ea41db6f2dd99e55d556fba28936a208f2dae98573e919da9bcf996ef8f0f6",
+   "size": 206576,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1",
+   "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.1.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 715E32CC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
+  }
+ ]
+}

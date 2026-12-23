@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B7E56EBC"
+ },
+ "crc32": "B7E56EBC",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a54ef2a8e139f27d",
+   "game": "Ou Dorobou Jing: Devil Version",
+   "variant": "ou-dorobou-jing-devil-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2A39A874",
+   "target_crc32": "B7E56EBC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0.1/ou-dorobou-jing-devil-en-v1.0.1.bps",
+   "sha256": "a54ef2a8e139f27dd4c914271e5c15c6f50a3d5cd766e9b87b99edbeae36623c",
+   "size": 206508,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1",
+   "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.1.bps to the original Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is B7E56EBC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+  }
+ ]
+}

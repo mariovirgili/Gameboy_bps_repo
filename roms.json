@@ -619,6 +619,57 @@
     }
    ]
   },
+  "081D7FCB": {
+   "crc32": "081D7FCB",
+   "size": 1048576,
+   "names": [
+    "Soukoban Densetsu - Hikari to Yami no Kuni",
+    "Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "ed37a83d52b0a058",
+     "game": "Sokoban Legend: Land of Light & Dark",
+     "variant": "Soukoban.Densetsu.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "081D7FCB",
+     "target_crc32": "D5EB3F35",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SoukobanDensetsuGBC_0.9/Soukoban.Densetsu.GBC.EN.v0.9.bps",
+     "sha256": "ed37a83d52b0a05808810798e10ba8a1c0e14aa2d6feee9a6f0618569dedb59e",
+     "size": 45673,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9",
+     "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
+    },
+    {
+     "id": "0942e41bd3dd40ce",
+     "game": "Sokoban Legend: Land of Light & Dark",
+     "variant": "Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "081D7FCB",
+     "target_crc32": "1D5486BD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SoukobanDensetsuGBC_0.9/Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0942e41bd3dd40ce4d79c8c9d55d73fe57f26bcaad7cb101e78eb016e3f5043f",
+     "size": 46595,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9",
+     "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
+    }
+   ],
+   "produced_by": []
+  },
   "086E4FC5": {
    "crc32": "086E4FC5",
    "size": 262144,
@@ -1941,6 +1992,34 @@
     }
    ]
   },
+  "1D5486BD": {
+   "crc32": "1D5486BD",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0942e41bd3dd40ce",
+     "game": "Sokoban Legend: Land of Light & Dark",
+     "variant": "Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "081D7FCB",
+     "target_crc32": "1D5486BD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SoukobanDensetsuGBC_0.9/Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0942e41bd3dd40ce4d79c8c9d55d73fe57f26bcaad7cb101e78eb016e3f5043f",
+     "size": 46595,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9",
+     "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
+    }
+   ]
+  },
   "1D83E3EF": {
    "crc32": "1D83E3EF",
    "size": 4194304,
@@ -2808,13 +2887,33 @@
    ],
    "patches": [
     {
+     "id": "a54ef2a8e139f27d",
+     "game": "Ou Dorobou Jing: Devil Version",
+     "variant": "ou-dorobou-jing-devil-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A39A874",
+     "target_crc32": "B7E56EBC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0.1/ou-dorobou-jing-devil-en-v1.0.1.bps",
+     "sha256": "a54ef2a8e139f27dd4c914271e5c15c6f50a3d5cd766e9b87b99edbeae36623c",
+     "size": 206508,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1",
+     "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.1.bps to the original Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is B7E56EBC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+    },
+    {
      "id": "1707e303b320f90b",
      "game": "Ou Dorobou Jing: Devil Version",
      "variant": "ou-dorobou-jing-devil-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2A39A874",
@@ -6246,7 +6345,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2A39A874",
@@ -7466,6 +7565,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0",
      "notes": "First release. Apply to Mogura de Pon! (Japan), CRC32 E1E3629F. The patched ROM's CRC32 is 6D8794AE. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/mogura-de-pon/README.md"
+    }
+   ]
+  },
+  "715E32CC": {
+   "crc32": "715E32CC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f8ea41db6f2dd99e",
+     "game": "Ou Dorobou Jing: Angel Version",
+     "variant": "ou-dorobou-jing-angel-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D47C0DCF",
+     "target_crc32": "715E32CC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.1/ou-dorobou-jing-angel-en-v1.0.1.bps",
+     "sha256": "f8ea41db6f2dd99e55d556fba28936a208f2dae98573e919da9bcf996ef8f0f6",
+     "size": 206576,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1",
+     "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.1.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 715E32CC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
     }
    ]
   },
@@ -8706,6 +8833,34 @@
     }
    ]
   },
+  "851CE26E": {
+   "crc32": "851CE26E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7d2e303093ee5236",
+     "game": "Otogibanashi Taisen (Game Boy)",
+     "variant": "otogibanashi-taisen-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98500521",
+     "target_crc32": "851CE26E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0/otogibanashi-taisen-en-1.0.bps",
+     "sha256": "7d2e303093ee52363eb6df582b9d79b9c1bad392c760e5c3ec6b8dc07ba143c4",
+     "size": 80414,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0",
+     "notes": "AI English translation patch for Otogibanashi Taisen (Game Boy, Yojigen, 1995). Apply to Otogibanashi Taisen (Japan), CRC32 98500521; the patched ROM has CRC32 851CE26E. See the game page for details."
+    }
+   ]
+  },
   "85264877": {
    "crc32": "85264877",
    "size": 2097152,
@@ -9865,6 +10020,57 @@
     }
    ]
   },
+  "98500521": {
+   "crc32": "98500521",
+   "size": 262144,
+   "names": [
+    "AI English translation patch for Otogibanashi Taisen (Game Boy, Yojigen, 1995). Apply to Otogibanashi Taisen (Japan)",
+    "Otogibanashi Taisen"
+   ],
+   "patches": [
+    {
+     "id": "803fddff116aa7ef",
+     "game": "Otogibanashi Taisen",
+     "variant": "otogibanashi-taisen-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98500521",
+     "target_crc32": "9EC3B3A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0.1/otogibanashi-taisen-en-1.0.1.bps",
+     "sha256": "803fddff116aa7efb82b502ffb1f93afab2d711c67d9332bff336e3c70849ad1",
+     "size": 80523,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1",
+     "notes": "Fixes two display faults in v1.0: names no longer touch the party portraits, and closing the field menu with companions no longer blanks part of its frame. Apply to the original Japanese ROM (CRC32 98500521); the patched ROM has CRC32 9EC3B3A6. Saves from v1.0 carry over."
+    },
+    {
+     "id": "7d2e303093ee5236",
+     "game": "Otogibanashi Taisen (Game Boy)",
+     "variant": "otogibanashi-taisen-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98500521",
+     "target_crc32": "851CE26E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0/otogibanashi-taisen-en-1.0.bps",
+     "sha256": "7d2e303093ee52363eb6df582b9d79b9c1bad392c760e5c3ec6b8dc07ba143c4",
+     "size": 80414,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0",
+     "notes": "AI English translation patch for Otogibanashi Taisen (Game Boy, Yojigen, 1995). Apply to Otogibanashi Taisen (Japan), CRC32 98500521; the patched ROM has CRC32 851CE26E. See the game page for details."
+    }
+   ],
+   "produced_by": []
+  },
   "989B6175": {
    "crc32": "989B6175",
    "size": 2097152,
@@ -10250,6 +10456,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
      "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    }
+   ]
+  },
+  "9EC3B3A6": {
+   "crc32": "9EC3B3A6",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "803fddff116aa7ef",
+     "game": "Otogibanashi Taisen",
+     "variant": "otogibanashi-taisen-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98500521",
+     "target_crc32": "9EC3B3A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0.1/otogibanashi-taisen-en-1.0.1.bps",
+     "sha256": "803fddff116aa7efb82b502ffb1f93afab2d711c67d9332bff336e3c70849ad1",
+     "size": 80523,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1",
+     "notes": "Fixes two display faults in v1.0: names no longer touch the party portraits, and closing the field menu with companions no longer blanks part of its frame. Apply to the original Japanese ROM (CRC32 98500521); the patched ROM has CRC32 9EC3B3A6. Saves from v1.0 carry over."
     }
    ]
   },
@@ -11976,6 +12210,34 @@
    ],
    "produced_by": []
   },
+  "B7E56EBC": {
+   "crc32": "B7E56EBC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a54ef2a8e139f27d",
+     "game": "Ou Dorobou Jing: Devil Version",
+     "variant": "ou-dorobou-jing-devil-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A39A874",
+     "target_crc32": "B7E56EBC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0.1/ou-dorobou-jing-devil-en-v1.0.1.bps",
+     "sha256": "a54ef2a8e139f27dd4c914271e5c15c6f50a3d5cd766e9b87b99edbeae36623c",
+     "size": 206508,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1",
+     "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.1.bps to the original Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is B7E56EBC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+    }
+   ]
+  },
   "B868FEFE": {
    "crc32": "B868FEFE",
    "size": 4194304,
@@ -13023,7 +13285,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D47C0DCF",
@@ -14255,13 +14517,33 @@
    ],
    "patches": [
     {
+     "id": "f8ea41db6f2dd99e",
+     "game": "Ou Dorobou Jing: Angel Version",
+     "variant": "ou-dorobou-jing-angel-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D47C0DCF",
+     "target_crc32": "715E32CC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.1/ou-dorobou-jing-angel-en-v1.0.1.bps",
+     "sha256": "f8ea41db6f2dd99e55d556fba28936a208f2dae98573e919da9bcf996ef8f0f6",
+     "size": 206576,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1",
+     "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.1.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 715E32CC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
+    },
+    {
      "id": "65e983c3e2158361",
      "game": "Ou Dorobou Jing: Angel Version",
      "variant": "ou-dorobou-jing-angel-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D47C0DCF",
@@ -14383,6 +14665,34 @@
     }
    ],
    "produced_by": []
+  },
+  "D5EB3F35": {
+   "crc32": "D5EB3F35",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ed37a83d52b0a058",
+     "game": "Sokoban Legend: Land of Light & Dark",
+     "variant": "Soukoban.Densetsu.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "081D7FCB",
+     "target_crc32": "D5EB3F35",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SoukobanDensetsuGBC_0.9/Soukoban.Densetsu.GBC.EN.v0.9.bps",
+     "sha256": "ed37a83d52b0a05808810798e10ba8a1c0e14aa2d6feee9a6f0618569dedb59e",
+     "size": 45673,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9",
+     "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
+    }
+   ]
   },
   "D6D8FFF8": {
    "crc32": "D6D8FFF8",

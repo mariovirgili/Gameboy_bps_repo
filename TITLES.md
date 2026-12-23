@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 69 |
-| Game Boy Color | 385 | 87 |
+| Game Boy | 483 | 70 |
+| Game Boy Color | 385 | 88 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (156)
+## Titles with translation patches (158)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -109,8 +109,9 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
-| ✅ | Ou Dorobou Jing - Angel Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0) |
-| ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0) |
+| ✅ | Otogibanashi Taisen | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1) |
+| ✅ | Ou Dorobou Jing - Angel Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1) |
+| ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
@@ -146,6 +147,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Shutokou Racing, The | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0) |
 | ✅ | Shuyaku Sentai Irem Fighter | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0) |
 | ✅ | Soldam | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0) |
+| ✅ | Soukoban Densetsu - Hikari to Yami no Kuni | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
 | ✅ | Space-Net - Cosmo Blue | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1) |
 | ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1) |
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
@@ -487,7 +489,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 |  | Onigashima Pachinkoten | `F54EC8EB` | — |
 | ✅ | **Othello World** | `64D13A6D` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
-|  | Otogibanashi Taisen | `98500521` | — |
+| ✅ | **Otogibanashi Taisen** | `98500521` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1) |
 |  | Oyatsu Quiz Mogu Mogu Q | `79E05789` | — |
 |  | Pachi-Slot Hisshou Guide GB | `6EE0F7B9` | — |
 |  | Pachi-Slot Kids | `8C21A77D` | — |
@@ -920,8 +922,8 @@ Last change to the patch catalog: 2026-12-23.
 |  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
 |  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |
 |  | Othello Millennium | `C7800576` | — |
-| ✅ | **Ou Dorobou Jing - Angel Version** | `D47C0DCF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0) |
-| ✅ | **Ou Dorobou Jing - Devil Version** | `2A39A874` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0) |
+| ✅ | **Ou Dorobou Jing - Angel Version** | `D47C0DCF` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1) |
+| ✅ | **Ou Dorobou Jing - Devil Version** | `2A39A874` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.1) |
 |  | Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume | `3F635A4F` | — |
 |  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
@@ -993,7 +995,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Snobow Champion | `846FEA2B` | — |
 |  | Soreike! Anpanman - 5-tsu no Tou no Ousama | `C9A25B0C` | — |
 |  | Soreike! Anpanman - Fushigina Nikoniko Album | `A80EEEAD` | — |
-|  | Soukoban Densetsu - Hikari to Yami no Kuni | `081D7FCB` | — |
+| ✅ | **Soukoban Densetsu - Hikari to Yami no Kuni** | `081D7FCB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
 |  | Soul Getter - Houkago Bouken RPG | `3FFCD45B` | — |
 | ✅ | **Space-Net - Cosmo Blue** | `F606D369` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1) |
 |  | Space-Net - Cosmo Neo | `3A9D791B` | — |

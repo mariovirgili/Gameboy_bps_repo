@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9EC3B3A6"
+ },
+ "crc32": "9EC3B3A6",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "803fddff116aa7ef",
+   "game": "Otogibanashi Taisen",
+   "variant": "otogibanashi-taisen-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "98500521",
+   "target_crc32": "9EC3B3A6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0.1/otogibanashi-taisen-en-1.0.1.bps",
+   "sha256": "803fddff116aa7efb82b502ffb1f93afab2d711c67d9332bff336e3c70849ad1",
+   "size": 80523,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1",
+   "notes": "Fixes two display faults in v1.0: names no longer touch the party portraits, and closing the field menu with companions no longer blanks part of its frame. Apply to the original Japanese ROM (CRC32 98500521); the patched ROM has CRC32 9EC3B3A6. Saves from v1.0 carry over."
+  }
+ ]
+}
