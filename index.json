@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-23T03:08:52+00:00",
+  "generated_at": "2026-12-23T03:35:18+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 271,
+  "count": 273,
   "entries": [
     {
       "id": "05e92d2910254eee",
@@ -9216,6 +9216,114 @@
         "release_notes": "**Monster Maker** is SOFEL's 1990 Game Boy RPG, released only in Japan. It is based on the Japanese Monster Maker card game, and the whole world is made of cards: towns, dungeons, treasures and monsters are cards that you turn over as you walk across them. You pick one of four heroes, among them the knight Roland, and arrive at Camelot Castle, where the King has work for a novice: strange noises in the castle tunnel, a crown stolen by Kobolds, a princess under a dream demon's curse. From there the road leads to Dead Tower, Silent Tower, Redstone Cave and Dragon Mount, and at the end to the Card King himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker (Japan).gb* (No-Intro, 128 KB, CRC32 725EE86C) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 256 KB, because the English text uses two new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.GB.EN.v0.9.1.bps` | mixed case | 25B72B64 |\n| `Monster.Maker.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | D8282AC3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
       },
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "d3d9f0feb8ef0b65",
+      "game": "Monster Maker - Barcode Saga",
+      "variant": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "56BA6A71",
+      "target_crc32": "6CBBCA10",
+      "source_rom": {
+        "crc32": "56BA6A71",
+        "size": 131072,
+        "crc32_from": "bps",
+        "name": "Monster Maker - Barcode Saga (Japan)"
+      },
+      "target_rom": {
+        "crc32": "6CBBCA10",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 19584,
+      "sha256": "d3d9f0feb8ef0b65288fa24d85b17115095377420a42b3c1e5ddc922d7bddc81",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "7C283FAA",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MonsterMakerBarcodeSagaGB_0.9",
+        "release_name": "[GB Release] Monster Maker - Barcode Saga (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9",
+        "published_at": "2026-12-23T03:33:50Z",
+        "prerelease": false,
+        "asset_name": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:925526278:2026-12-23T03:33:30Z:19584",
+        "release_notes": "**Monster Maker - Barcode Saga** is a 1993 strategy game by Namco and Sofel for the Game Boy, released only in Japan. You scan barcodes to call the heroes of the Monster Maker card game, pick a party and fight Gaiane, the Dark Queen, over seven stages. There is also a card battle for one or two players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n> **This game needs a Barcode Boy**, the barcode reader that Namcot sold for the Game Boy, just like the Japanese original. Without one, or an emulator that imitates it (GBE+ does), you only get as far as the menu and a request to turn the Barcode Boy off and on again. The translation does not change this.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Monster Maker - Barcode Saga (Japan)*, 128 KB, CRC32 56BA6A71) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps` | normal | 220D3B51 |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6CBBCA10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps\" \"Monster Maker - Barcode Saga (Japan).gb\" \"Monster Maker - Barcode …"
+      },
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "5c5fcd8067794a28",
+      "game": "Monster Maker - Barcode Saga",
+      "variant": "Monster.Maker.Barcode.Saga.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "56BA6A71",
+      "target_crc32": "220D3B51",
+      "source_rom": {
+        "crc32": "56BA6A71",
+        "size": 131072,
+        "crc32_from": "bps",
+        "name": "Monster Maker - Barcode Saga (Japan)"
+      },
+      "target_rom": {
+        "crc32": "220D3B51",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps",
+      "size": 19583,
+      "sha256": "5c5fcd8067794a28247b2ae2a969731ff63d7be4df0d244a1ed41873b64bcd3f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "A93C7B03",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MonsterMakerBarcodeSagaGB_0.9",
+        "release_name": "[GB Release] Monster Maker - Barcode Saga (Game Boy) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9",
+        "published_at": "2026-12-23T03:33:50Z",
+        "prerelease": false,
+        "asset_name": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:925526222:2026-12-23T03:33:29Z:19583",
+        "release_notes": "**Monster Maker - Barcode Saga** is a 1993 strategy game by Namco and Sofel for the Game Boy, released only in Japan. You scan barcodes to call the heroes of the Monster Maker card game, pick a party and fight Gaiane, the Dark Queen, over seven stages. There is also a card battle for one or two players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n> **This game needs a Barcode Boy**, the barcode reader that Namcot sold for the Game Boy, just like the Japanese original. Without one, or an emulator that imitates it (GBE+ does), you only get as far as the menu and a request to turn the Barcode Boy off and on again. The translation does not change this.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Monster Maker - Barcode Saga (Japan)*, 128 KB, CRC32 56BA6A71) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps` | normal | 220D3B51 |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6CBBCA10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps\" \"Monster Maker - Barcode Saga (Japan).gb\" \"Monster Maker - Barcode …"
+      },
+      "first_seen": "2026-12-23"
     },
     {
       "id": "407617de7a015bab",

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6CBBCA10"
+ },
+ "crc32": "6CBBCA10",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d3d9f0feb8ef0b65",
+   "game": "Monster Maker - Barcode Saga",
+   "variant": "Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "56BA6A71",
+   "target_crc32": "6CBBCA10",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MonsterMakerBarcodeSagaGB_0.9/Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d3d9f0feb8ef0b65288fa24d85b17115095377420a42b3c1e5ddc922d7bddc81",
+   "size": 19584,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9",
+   "notes": "**Monster Maker - Barcode Saga** is a 1993 strategy game by Namco and Sofel for the Game Boy, released only in Japan. You scan barcodes to call the heroes of the Monster Maker card game, pick a party and fight Gaiane, the Dark Queen, over seven stages. There is also a card battle for one or two players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n> **This game needs a Barcode Boy**, the barcode reader that Namcot sold for the Game Boy, just like the Japanese original. Without one, or an emulator that imitates it (GBE+ does), you only get as far as the menu and a request to turn the Barcode Boy off and on again. The translation does not change this.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Monster Maker - Barcode Saga (Japan)*, 128 KB, CRC32 56BA6A71) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps` | normal | 220D3B51 |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6CBBCA10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Monster.Maker.Barcode.Saga.GB.EN.v0.9.bps\" \"Monster Maker - Barcode Saga (Japan).gb\" \"Monster Maker - Barcode …"
+  }
+ ]
+}
