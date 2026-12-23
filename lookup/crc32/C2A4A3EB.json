@@ -7,9 +7,30 @@
  "size": 2097152,
  "names": [
   "First release. Apply to Power Pro Kun Pocket 2 (Japan)",
-  "Power Pro Kun Pocket 2"
+  "Power Pro Kun Pocket 2",
+  "the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan)"
  ],
  "patches": [
+  {
+   "id": "18dd5829df91a7ee",
+   "game": "Power Pro Kun Pocket 2",
+   "variant": "power-pro-kun-pocket-2-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C2A4A3EB",
+   "target_crc32": "071BF0B6",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.1/power-pro-kun-pocket-2-en-1.1.bps",
+   "sha256": "18dd5829df91a7eec10ed26fddae0ae20380de5a095d3647019d9db3d512f438",
+   "size": 832273,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1",
+   "notes": "Data > Password now shows in English characters, the health bar is called HP (so \"Stamina\" means only the pitching ability), and the pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 071BF0B6. See games/power-pro-kun-pocket-2/README.md for instructions."
+  },
   {
    "id": "303bacb9f5b7aaed",
    "game": "Power Pro Kun Pocket 2",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "C2A4A3EB",

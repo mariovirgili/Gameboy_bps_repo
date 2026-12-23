@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D6D8FFF8"
+ },
+ "crc32": "D6D8FFF8",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1f8ec21be5932d37",
+   "game": "Cross Hunter",
+   "variant": "Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "48E1BA7D",
+   "target_crc32": "D6D8FFF8",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "1f8ec21be5932d37520968ad6ec8607db395bae2576c200d63eaa1c1fcd15b68",
+   "size": 141319,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+   "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+  }
+ ]
+}

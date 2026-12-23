@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AD291251"
+ },
+ "crc32": "AD291251",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "eb180cb652bbe677",
+   "game": "Go Go Ackman",
+   "variant": "go-go-ackman-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "61D80946",
+   "target_crc32": "AD291251",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.0/go-go-ackman-en-1.0.bps",
+   "sha256": "eb180cb652bbe677e23da4994c1a79e4cd4257a6aa10f00677051d2fd50e3ec4",
+   "size": 11190,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0",
+   "notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
+  }
+ ]
+}

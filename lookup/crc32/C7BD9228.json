@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C7BD9228"
+ },
+ "crc32": "C7BD9228",
+ "size": 65536,
+ "names": [
+  "Pocket Stadium",
+  "Pocket Stadium (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "d83cc9bbd3df148c",
+   "game": "Pocket Stadium",
+   "variant": "pocket-stadium-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C7BD9228",
+   "target_crc32": "896DC3FA",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-stadium-v1.0/pocket-stadium-en-1.0.bps",
+   "sha256": "d83cc9bbd3df148cf87c726032aae160b1f382a37f30532c0d2af784feba70a9",
+   "size": 8768,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0",
+   "notes": "First English release of Atlus's 1990 Game Boy baseball game Pocket Stadium.\n\nApply `pocket-stadium-en-1.0.bps` to \"Pocket Stadium (Japan)\" (CRC32 C7BD9228). The result is CRC32 896DC3FA.\n\nDetails, screenshots and known issues: game page."
+  }
+ ],
+ "produced_by": []
+}

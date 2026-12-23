@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7BED87C3"
+ },
+ "crc32": "7BED87C3",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "050b28795fdd3448",
+   "game": "Game Boy Wars 3",
+   "variant": "game-boy-wars-3-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "30C26262",
+   "target_crc32": "7BED87C3",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.2/game-boy-wars-3-en-1.0.2.bps",
+   "sha256": "050b28795fdd3448aca460b5d274c3db1a08a26e18132c23a2138a28e16b01eb",
+   "size": 91966,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2",
+   "notes": "The last card of the worst campaign ending, still in Japanese before, now reads \"The End\". The map editor's message about filling with a unit or building was corrected. Saves from earlier versions carry over. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 7BED87C3."
+  }
+ ]
+}

@@ -205,6 +205,34 @@
     }
    ]
   },
+  "0365CE9F": {
+   "crc32": "0365CE9F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a0f01c98e5a69ff1",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Treasure.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "623C1516",
+     "target_crc32": "0365CE9F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Treasure.GBC.EN.v0.9.bps",
+     "sha256": "a0f01c98e5a69ff136aff3854dad306881354c1ef339b473b689263fbb6abdb2",
+     "size": 144458,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ]
+  },
   "050FE201": {
    "crc32": "050FE201",
    "size": 1048576,
@@ -286,6 +314,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.1",
      "notes": "A monster's stats and species pages could now and then appear with scrambled labels; that is fixed. The two empty cells on the name screen could change the last letter of a name; they now do nothing. The save command is now called \"Save\". Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with v1.0. The patched ROM's CRC32 is 063EB22C. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    }
+   ]
+  },
+  "071BF0B6": {
+   "crc32": "071BF0B6",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18dd5829df91a7ee",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "071BF0B6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.1/power-pro-kun-pocket-2-en-1.1.bps",
+     "sha256": "18dd5829df91a7eec10ed26fddae0ae20380de5a095d3647019d9db3d512f438",
+     "size": 832273,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1",
+     "notes": "Data > Password now shows in English characters, the health bar is called HP (so \"Stamina\" means only the pitching ability), and the pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 071BF0B6. See games/power-pro-kun-pocket-2/README.md for instructions."
     }
    ]
   },
@@ -585,7 +641,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "30C26262",
@@ -1660,6 +1716,34 @@
     }
    ]
   },
+  "23C885BF": {
+   "crc32": "23C885BF",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7255cc8d3233433d",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "23C885BF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.1/game-boy-wars-turbo-en-1.1.bps",
+     "sha256": "7255cc8d3233433d04f55730f2e83293ee89eafd6876bbacd4c6d547122ac702",
+     "size": 19898,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1",
+     "notes": "Translates the sound effect in the Red Star campaign ending, which v1.0 left in Japanese. See the game page for how to patch. Original ROM CRC32 94563424, patched ROM CRC32 23C885BF."
+    }
+   ]
+  },
   "23D59091": {
    "crc32": "23D59091",
    "size": 1048576,
@@ -2186,24 +2270,24 @@
    ],
    "patches": [
     {
-     "id": "c3c3684d61b994ee",
+     "id": "050b28795fdd3448",
      "game": "Game Boy Wars 3",
-     "variant": "game-boy-wars-3-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "game-boy-wars-3-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "30C26262",
-     "target_crc32": "0EA94032",
+     "target_crc32": "7BED87C3",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
-     "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
-     "size": 91722,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.2/game-boy-wars-3-en-1.0.2.bps",
+     "sha256": "050b28795fdd3448aca460b5d274c3db1a08a26e18132c23a2138a28e16b01eb",
+     "size": 91966,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
-     "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2",
+     "notes": "The last card of the worst campaign ending, still in Japanese before, now reads \"The End\". The map editor's message about filling with a unit or building was corrected. Saves from earlier versions carry over. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 7BED87C3."
     },
     {
      "id": "252c59d2438bdcca",
@@ -2224,6 +2308,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0",
      "notes": "English patch for Game Boy Wars 3 (Japan), CRC32 `30C26262`. Patched ROM CRC32 `360D8186`. Details: game page."
+    },
+    {
+     "id": "c3c3684d61b994ee",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "0EA94032",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
+     "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
+     "size": 91722,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
+     "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
     }
    ],
    "produced_by": []
@@ -2378,13 +2482,33 @@
    ],
    "patches": [
     {
+     "id": "3a1d7ee3fab3824d",
+     "game": "SD Hiryuu no Ken EX",
+     "variant": "sd-hiryuu-ex-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "365BF43F",
+     "target_crc32": "E71ADDF1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-ex-v1.1/sd-hiryuu-ex-en-1.1.bps",
+     "sha256": "3a1d7ee3fab3824defa05e49883c64338f490e375f6af3f0638ce0094f859cf2",
+     "size": 65008,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.1",
+     "notes": "Fix: Uruka's ending no longer calls Uruka \"she\". Apply sd-hiryuu-ex-en-1.1.bps to the Japanese ROM \"SD Hiryuu no Ken EX (Japan)\" (CRC32 365BF43F). Result: CRC32 E71ADDF1. Details and screenshots: games/sd-hiryuu-ex/README.md"
+    },
+    {
      "id": "3abe5d1d0ccfe005",
      "game": "SD Hiryuu no Ken EX",
      "variant": "sd-hiryuu-ex-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "365BF43F",
@@ -2521,7 +2645,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C2A4A3EB",
@@ -3184,6 +3308,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
      "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+    }
+   ],
+   "produced_by": []
+  },
+  "48E1BA7D": {
+   "crc32": "48E1BA7D",
+   "size": 4194304,
+   "names": [
+    "Cross Hunter - Monster Hunter Version",
+    "Cross Hunter - Monster Hunter Version (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "fbe85cdc018cd0d4",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Monster.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48E1BA7D",
+     "target_crc32": "616D8699",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Monster.GBC.EN.v0.9.bps",
+     "sha256": "fbe85cdc018cd0d42576eb2965ed97bba239f78b4a8813dc66cebf684d411d05",
+     "size": 141283,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    },
+    {
+     "id": "1f8ec21be5932d37",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48E1BA7D",
+     "target_crc32": "D6D8FFF8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f8ec21be5932d37520968ad6ec8607db395bae2576c200d63eaa1c1fcd15b68",
+     "size": 141319,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
     }
    ],
    "produced_by": []
@@ -4075,7 +4250,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "365BF43F",
@@ -4384,6 +4559,116 @@
      "notes": "**B-Daman Bakugaiden V: Final Mega Tune** is a 2000 Game Boy Color adventure by Media Factory, with the marble-shooting robots of Hudson and Takara, released only in Japan. The pirates of Devil Vader break into Borderland to steal the legendary B-Da Calibur, the statue that seals it shatters, and twelve Crysmonds scatter across time and space. A rookie joins Shirobon, Aobon and Akabon of the B-Da Cops to find them before Devil Vader does: vampires, ogres, eight-headed snakes, many silly jokes, and battles between customizable V B-Da Armors where you choose the line you fight on and the part you aim at.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *B-Daman Bakugaiden V - Final Mega Tune (Japan).gbc* (No-Intro, 2 MB, CRC32 547A9A69) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps` | mixed case | 614C9F8B |\n| `B-Daman.Bakugaiden.V.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F348776F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"B-Daman.Bakugaiden.V.GBC.EN.v0.9.bps\" \"B-Daman …"
     }
    ]
+  },
+  "616D8699": {
+   "crc32": "616D8699",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fbe85cdc018cd0d4",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Monster.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48E1BA7D",
+     "target_crc32": "616D8699",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Monster.GBC.EN.v0.9.bps",
+     "sha256": "fbe85cdc018cd0d42576eb2965ed97bba239f78b4a8813dc66cebf684d411d05",
+     "size": 141283,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ]
+  },
+  "61D80946": {
+   "crc32": "61D80946",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Go Go Ackman (Japan)",
+    "Go Go Ackman"
+   ],
+   "patches": [
+    {
+     "id": "eb180cb652bbe677",
+     "game": "Go Go Ackman",
+     "variant": "go-go-ackman-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "61D80946",
+     "target_crc32": "AD291251",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.0/go-go-ackman-en-1.0.bps",
+     "sha256": "eb180cb652bbe677e23da4994c1a79e4cd4257a6aa10f00677051d2fd50e3ec4",
+     "size": 11190,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0",
+     "notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
+    }
+   ],
+   "produced_by": []
+  },
+  "623C1516": {
+   "crc32": "623C1516",
+   "size": 4194304,
+   "names": [
+    "Cross Hunter - Treasure Hunter Version",
+    "Cross Hunter - Treasure Hunter Version (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "a0f01c98e5a69ff1",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Treasure.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "623C1516",
+     "target_crc32": "0365CE9F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Treasure.GBC.EN.v0.9.bps",
+     "sha256": "a0f01c98e5a69ff136aff3854dad306881354c1ef339b473b689263fbb6abdb2",
+     "size": 144458,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    },
+    {
+     "id": "18eb5b4744a0e06e",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Treasure.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "623C1516",
+     "target_crc32": "9AF99044",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Treasure.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "18eb5b4744a0e06ee99884cfadf830f6e70110638ed37b8f506ae6d2bd9309c6",
+     "size": 144508,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ],
+   "produced_by": []
   },
   "63159ACF": {
    "crc32": "63159ACF",
@@ -5699,6 +5984,34 @@
     }
    ]
   },
+  "7BED87C3": {
+   "crc32": "7BED87C3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "050b28795fdd3448",
+     "game": "Game Boy Wars 3",
+     "variant": "game-boy-wars-3-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30C26262",
+     "target_crc32": "7BED87C3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.2/game-boy-wars-3-en-1.0.2.bps",
+     "sha256": "050b28795fdd3448aca460b5d274c3db1a08a26e18132c23a2138a28e16b01eb",
+     "size": 91966,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2",
+     "notes": "The last card of the worst campaign ending, still in Japanese before, now reads \"The End\". The map editor's message about filling with a unit or building was corrected. Saves from earlier versions carry over. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 7BED87C3."
+    }
+   ]
+  },
   "7C4B929D": {
    "crc32": "7C4B929D",
    "size": 4194304,
@@ -5839,6 +6152,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7FC82432": {
+   "crc32": "7FC82432",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f5839b3bc79c3844",
+     "game": "Kitchen Panic",
+     "variant": "kitchen-panic-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "909937CB",
+     "target_crc32": "7FC82432",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0/kitchen-panic-en-v1.0.bps",
+     "sha256": "f5839b3bc79c38442bcccb4c73ba6a672cb4bfe2ef810e1346ec660ddb69fb48",
+     "size": 9558,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0",
+     "notes": "English translation of Kitchen Panic (Game Boy, Japan), CRC32 `909937CB`. Patched ROM CRC32 `7FC82432`. See the game page for how to patch."
+    }
+   ]
   },
   "800226A9": {
    "crc32": "800226A9",
@@ -6108,6 +6449,57 @@
    ],
    "produced_by": []
   },
+  "858010E0": {
+   "crc32": "858010E0",
+   "size": 4194304,
+   "names": [
+    "Cross Hunter - X Hunter Version",
+    "Cross Hunter - X Hunter Version (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "7b717054ebc604af",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.X.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "858010E0",
+     "target_crc32": "E42B5CB2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.X.GBC.EN.v0.9.bps",
+     "sha256": "7b717054ebc604af1101c11a2e7e4e2e4f46879c212788174ec337b0043318e7",
+     "size": 152312,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    },
+    {
+     "id": "23203e188d67c73e",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.X.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "858010E0",
+     "target_crc32": "F6F828B6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.X.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "23203e188d67c73eca57157dbcd4c6dfada4c6909362fbcf775aa7ae6db14389",
+     "size": 152352,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ],
+   "produced_by": []
+  },
   "85842C8F": {
    "crc32": "85842C8F",
    "size": 1048576,
@@ -6296,6 +6688,34 @@
     }
    ],
    "produced_by": []
+  },
+  "896DC3FA": {
+   "crc32": "896DC3FA",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d83cc9bbd3df148c",
+     "game": "Pocket Stadium",
+     "variant": "pocket-stadium-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7BD9228",
+     "target_crc32": "896DC3FA",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-stadium-v1.0/pocket-stadium-en-1.0.bps",
+     "sha256": "d83cc9bbd3df148cf87c726032aae160b1f382a37f30532c0d2af784feba70a9",
+     "size": 8768,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0",
+     "notes": "First English release of Atlus's 1990 Game Boy baseball game Pocket Stadium.\n\nApply `pocket-stadium-en-1.0.bps` to \"Pocket Stadium (Japan)\" (CRC32 C7BD9228). The result is CRC32 896DC3FA.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
   },
   "897A2E66": {
    "crc32": "897A2E66",
@@ -6514,6 +6934,36 @@
     }
    ]
   },
+  "909937CB": {
+   "crc32": "909937CB",
+   "size": 131072,
+   "names": [
+    "Kitchen Panic"
+   ],
+   "patches": [
+    {
+     "id": "f5839b3bc79c3844",
+     "game": "Kitchen Panic",
+     "variant": "kitchen-panic-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "909937CB",
+     "target_crc32": "7FC82432",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0/kitchen-panic-en-v1.0.bps",
+     "sha256": "f5839b3bc79c38442bcccb4c73ba6a672cb4bfe2ef810e1346ec660ddb69fb48",
+     "size": 9558,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0",
+     "notes": "English translation of Kitchen Panic (Game Boy, Japan), CRC32 `909937CB`. Patched ROM CRC32 `7FC82432`. See the game page for how to patch."
+    }
+   ],
+   "produced_by": []
+  },
   "9172F438": {
    "crc32": "9172F438",
    "size": 524288,
@@ -6607,13 +7057,33 @@
    ],
    "patches": [
     {
+     "id": "7255cc8d3233433d",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "23C885BF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.1/game-boy-wars-turbo-en-1.1.bps",
+     "sha256": "7255cc8d3233433d04f55730f2e83293ee89eafd6876bbacd4c6d547122ac702",
+     "size": 19898,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.1",
+     "notes": "Translates the sound effect in the Red Star campaign ending, which v1.0 left in Japanese. See the game page for how to patch. Original ROM CRC32 94563424, patched ROM CRC32 23C885BF."
+    },
+    {
      "id": "e66f7146fd3dc4bc",
      "game": "Game Boy Wars Turbo",
      "variant": "game-boy-wars-turbo-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "94563424",
@@ -6806,7 +7276,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "94563424",
@@ -6925,6 +7395,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.0",
      "notes": "First release. Apply to Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66. The patched ROM's CRC32 is 9AB0AC67. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    }
+   ]
+  },
+  "9AF99044": {
+   "crc32": "9AF99044",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18eb5b4744a0e06e",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Treasure.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "623C1516",
+     "target_crc32": "9AF99044",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Treasure.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "18eb5b4744a0e06ee99884cfadf830f6e70110638ed37b8f506ae6d2bd9309c6",
+     "size": 144508,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
     }
    ]
   },
@@ -7312,6 +7810,36 @@
      "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
     }
    ]
+  },
+  "A64A8710": {
+   "crc32": "A64A8710",
+   "size": 65536,
+   "names": [
+    "Gem Gem"
+   ],
+   "patches": [
+    {
+     "id": "897c8078e5d79363",
+     "game": "Gem Gem",
+     "variant": "gem-gem-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A64A8710",
+     "target_crc32": "C6DAC42C",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gem-gem-v1.0/gem-gem-en-1.0.bps",
+     "sha256": "897c8078e5d7936397aacf0f8635a2c094558eaf714a4a3a8a40996328acf4ba",
+     "size": 4258,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0",
+     "notes": "AI English translation patch for Gem Gem (Game Boy, Japan, CRC32 A64A8710). Patched ROM CRC32 C6DAC42C. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gem-gem/README.md"
+    }
+   ],
+   "produced_by": []
   },
   "A6A7D206": {
    "crc32": "A6A7D206",
@@ -7748,6 +8276,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1",
      "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
+    }
+   ]
+  },
+  "AD291251": {
+   "crc32": "AD291251",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eb180cb652bbe677",
+     "game": "Go Go Ackman",
+     "variant": "go-go-ackman-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "61D80946",
+     "target_crc32": "AD291251",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.0/go-go-ackman-en-1.0.bps",
+     "sha256": "eb180cb652bbe677e23da4994c1a79e4cd4257a6aa10f00677051d2fd50e3ec4",
+     "size": 11190,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0",
+     "notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
     }
    ]
   },
@@ -8930,9 +9486,30 @@
    "size": 2097152,
    "names": [
     "First release. Apply to Power Pro Kun Pocket 2 (Japan)",
-    "Power Pro Kun Pocket 2"
+    "Power Pro Kun Pocket 2",
+    "the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan)"
    ],
    "patches": [
+    {
+     "id": "18dd5829df91a7ee",
+     "game": "Power Pro Kun Pocket 2",
+     "variant": "power-pro-kun-pocket-2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2A4A3EB",
+     "target_crc32": "071BF0B6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.1/power-pro-kun-pocket-2-en-1.1.bps",
+     "sha256": "18dd5829df91a7eec10ed26fddae0ae20380de5a095d3647019d9db3d512f438",
+     "size": 832273,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1",
+     "notes": "Data > Password now shows in English characters, the health bar is called HP (so \"Stamina\" means only the pitching ability), and the pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 071BF0B6. See games/power-pro-kun-pocket-2/README.md for instructions."
+    },
     {
      "id": "303bacb9f5b7aaed",
      "game": "Power Pro Kun Pocket 2",
@@ -8940,7 +9517,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C2A4A3EB",
@@ -9147,6 +9724,34 @@
    ],
    "produced_by": []
   },
+  "C6DAC42C": {
+   "crc32": "C6DAC42C",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "897c8078e5d79363",
+     "game": "Gem Gem",
+     "variant": "gem-gem-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A64A8710",
+     "target_crc32": "C6DAC42C",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gem-gem-v1.0/gem-gem-en-1.0.bps",
+     "sha256": "897c8078e5d7936397aacf0f8635a2c094558eaf714a4a3a8a40996328acf4ba",
+     "size": 4258,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0",
+     "notes": "AI English translation patch for Gem Gem (Game Boy, Japan, CRC32 A64A8710). Patched ROM CRC32 C6DAC42C. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gem-gem/README.md"
+    }
+   ]
+  },
   "C73EB10E": {
    "crc32": "C73EB10E",
    "size": 1048576,
@@ -9224,6 +9829,37 @@
      "notes": "**Ganbare Goemon - Mononoke Douchuu Tobidase Nabe-Bugyou!** (*Go for it, Goemon! Yokai Road Trip: Leap Out, Hot Pot Magistrate!*) is Konami's 2000 Game Boy Color RPG, released only in Japan. The Thief Yokai Trio steals a stone tablet from the Wise Old Man of Hagure Town: it tells where the six sealing stones of Mt. Fuji are hidden. Goemon, Ebisumaru, Sasuke and Yae travel the Map of Japan from the Oshu Road and Hakodate to Osaka, Beppu and Yakushima, fighting yokai in turn-based battles, sealing them and raising them as partners at Horohoro Temple, fusing them and naming them, all the way up to Heaven and the summit of Mt. Fuji.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc* (No-Intro, 2 MB, CRC32 73311CFA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (2 MB, CRC32 C79F683A).\n\n    flips --apply \"Goemon.Mononoke.Douchuu.GBC.EN.v0.9.2.bps\" \"Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! (Japan).gbc\" \"Ganbare Goemon - Mononoke Douchuu (EN v0.9.2).gbc\"\n\nThe title screen has an English logo (GOEMON, GO FOR IT., JUMP OUT! HOT POT BOSS!, MONONOKE JOURNEY), …"
     }
    ]
+  },
+  "C7BD9228": {
+   "crc32": "C7BD9228",
+   "size": 65536,
+   "names": [
+    "Pocket Stadium",
+    "Pocket Stadium (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "d83cc9bbd3df148c",
+     "game": "Pocket Stadium",
+     "variant": "pocket-stadium-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7BD9228",
+     "target_crc32": "896DC3FA",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-stadium-v1.0/pocket-stadium-en-1.0.bps",
+     "sha256": "d83cc9bbd3df148cf87c726032aae160b1f382a37f30532c0d2af784feba70a9",
+     "size": 8768,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0",
+     "notes": "First English release of Atlus's 1990 Game Boy baseball game Pocket Stadium.\n\nApply `pocket-stadium-en-1.0.bps` to \"Pocket Stadium (Japan)\" (CRC32 C7BD9228). The result is CRC32 896DC3FA.\n\nDetails, screenshots and known issues: game page."
+    }
+   ],
+   "produced_by": []
   },
   "C7E20DA4": {
    "crc32": "C7E20DA4",
@@ -9855,6 +10491,34 @@
     }
    ]
   },
+  "D6D8FFF8": {
+   "crc32": "D6D8FFF8",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1f8ec21be5932d37",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48E1BA7D",
+     "target_crc32": "D6D8FFF8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f8ec21be5932d37520968ad6ec8607db395bae2576c200d63eaa1c1fcd15b68",
+     "size": 141319,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ]
+  },
   "D6FD967C": {
    "crc32": "D6FD967C",
    "size": 262144,
@@ -10411,6 +11075,34 @@
    ],
    "produced_by": []
   },
+  "E42B5CB2": {
+   "crc32": "E42B5CB2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7b717054ebc604af",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.X.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "858010E0",
+     "target_crc32": "E42B5CB2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.X.GBC.EN.v0.9.bps",
+     "sha256": "7b717054ebc604af1101c11a2e7e4e2e4f46879c212788174ec337b0043318e7",
+     "size": 152312,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ]
+  },
   "E506C5D6": {
    "crc32": "E506C5D6",
    "size": 524288,
@@ -10556,6 +11248,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E71ADDF1": {
+   "crc32": "E71ADDF1",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3a1d7ee3fab3824d",
+     "game": "SD Hiryuu no Ken EX",
+     "variant": "sd-hiryuu-ex-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "365BF43F",
+     "target_crc32": "E71ADDF1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sd-hiryuu-ex-v1.1/sd-hiryuu-ex-en-1.1.bps",
+     "sha256": "3a1d7ee3fab3824defa05e49883c64338f490e375f6af3f0638ce0094f859cf2",
+     "size": 65008,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.1",
+     "notes": "Fix: Uruka's ending no longer calls Uruka \"she\". Apply sd-hiryuu-ex-en-1.1.bps to the Japanese ROM \"SD Hiryuu no Ken EX (Japan)\" (CRC32 365BF43F). Result: CRC32 E71ADDF1. Details and screenshots: games/sd-hiryuu-ex/README.md"
+    }
+   ]
   },
   "E74DCB23": {
    "crc32": "E74DCB23",
@@ -11397,6 +12117,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
      "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
+    }
+   ]
+  },
+  "F6F828B6": {
+   "crc32": "F6F828B6",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "23203e188d67c73e",
+     "game": "Cross Hunter",
+     "variant": "Cross.Hunter.X.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "858010E0",
+     "target_crc32": "F6F828B6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/CrossHunterGBC_0.9/Cross.Hunter.X.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "23203e188d67c73eca57157dbcd4c6dfada4c6909362fbcf775aa7ae6db14389",
+     "size": 152352,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
+     "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
     }
    ]
   },

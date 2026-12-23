@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "909937CB"
+ },
+ "crc32": "909937CB",
+ "size": 131072,
+ "names": [
+  "Kitchen Panic"
+ ],
+ "patches": [
+  {
+   "id": "f5839b3bc79c3844",
+   "game": "Kitchen Panic",
+   "variant": "kitchen-panic-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "909937CB",
+   "target_crc32": "7FC82432",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0/kitchen-panic-en-v1.0.bps",
+   "sha256": "f5839b3bc79c38442bcccb4c73ba6a672cb4bfe2ef810e1346ec660ddb69fb48",
+   "size": 9558,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0",
+   "notes": "English translation of Kitchen Panic (Game Boy, Japan), CRC32 `909937CB`. Patched ROM CRC32 `7FC82432`. See the game page for how to patch."
+  }
+ ],
+ "produced_by": []
+}

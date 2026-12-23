@@ -11,24 +11,24 @@
  ],
  "patches": [
   {
-   "id": "c3c3684d61b994ee",
+   "id": "050b28795fdd3448",
    "game": "Game Boy Wars 3",
-   "variant": "game-boy-wars-3-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "game-boy-wars-3-en-1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "30C26262",
-   "target_crc32": "0EA94032",
+   "target_crc32": "7BED87C3",
    "target_size": 1048576,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
-   "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
-   "size": 91722,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.2/game-boy-wars-3-en-1.0.2.bps",
+   "sha256": "050b28795fdd3448aca460b5d274c3db1a08a26e18132c23a2138a28e16b01eb",
+   "size": 91966,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
-   "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2",
+   "notes": "The last card of the worst campaign ending, still in Japanese before, now reads \"The End\". The map editor's message about filling with a unit or building was corrected. Saves from earlier versions carry over. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 7BED87C3."
   },
   {
    "id": "252c59d2438bdcca",
@@ -49,6 +49,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0",
    "notes": "English patch for Game Boy Wars 3 (Japan), CRC32 `30C26262`. Patched ROM CRC32 `360D8186`. Details: game page."
+  },
+  {
+   "id": "c3c3684d61b994ee",
+   "game": "Game Boy Wars 3",
+   "variant": "game-boy-wars-3-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "30C26262",
+   "target_crc32": "0EA94032",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-3-v1.0.1/game-boy-wars-3-en-1.0.1.bps",
+   "sha256": "c3c3684d61b994eeae4c1c8fb287082780dd2454e647bad59e2fb811bb6edf32",
+   "size": 91722,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.1",
+   "notes": "Fixes the unit list's \"not placed yet\" mark, which v1.0 left as a small Japanese character, and a sort box word that ran into the frame. See the game page for how to patch. Original ROM CRC32 30C26262, patched ROM CRC32 0EA94032."
   }
  ],
  "produced_by": []
