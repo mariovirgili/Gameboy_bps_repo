@@ -1728,6 +1728,34 @@
     }
    ]
   },
+  "183AEDA2": {
+   "crc32": "183AEDA2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5e26a0cbae658229",
+     "game": "Dungeon Savior",
+     "variant": "dungeon-savior-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2BCB5F78",
+     "target_crc32": "183AEDA2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dungeon-savior-v1.0.1/dungeon-savior-en-1.0.1.bps",
+     "sha256": "5e26a0cbae6582297cacc882a964c70cf955aca7266e5f7786a558a7405b5be9",
+     "size": 370689,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1",
+     "notes": "Fixes for problems a player reported, and one more found while checking them.\n\n- The Guardian's line after you name a unit no longer writes over the letter grid, and the name no longer shows under it.\n- Part descriptions in the dungeon editor now fit their one-line box.\n- The missing top-left corner of the blue text box is back.\n- Long win and loss lines after battles now show in full. In 1.0 they were cut off and could break the game.\n\nApply `dungeon-savior-en-1.0.1.bps` to a clean Japanese ROM (CRC32 `2BCB5F78`), not to a ROM already patched with 1.0. The result has CRC32 `183AEDA2`. Keep your save file."
+    }
+   ]
+  },
   "19889C43": {
    "crc32": "19889C43",
    "size": 524288,
@@ -1856,6 +1884,34 @@
     }
    ],
    "produced_by": []
+  },
+  "1A20ED63": {
+   "crc32": "1A20ED63",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8580ef4ee5e89762",
+     "game": "Guruguru Garakutas",
+     "variant": "guruguru-garakutas-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7EAEEEAC",
+     "target_crc32": "1A20ED63",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/guruguru-garakutas-v1.0/guruguru-garakutas-en-1.0.bps",
+     "sha256": "8580ef4ee5e89762aadc05f2994e1723d80fdcfb31e694ff424ecd536bdfd00e",
+     "size": 228165,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0",
+     "notes": "English translation patch for Guruguru Garakutas (Game Boy Color), made with AI. Apply to the Japanese ROM with CRC32 7EAEEEAC; the patched ROM's CRC32 is 1A20ED63. See games/guruguru-garakutas/README.md for details."
+    }
+   ]
   },
   "1A3456A0": {
    "crc32": "1A3456A0",
@@ -2769,6 +2825,36 @@
     }
    ]
   },
+  "28E507B0": {
+   "crc32": "28E507B0",
+   "size": 262144,
+   "names": [
+    "Gegege no Kitarou - Youkai Souzoushu Arawaru!"
+   ],
+   "patches": [
+    {
+     "id": "7e4b22b35d2f23f9",
+     "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+     "variant": "gegege-kitarou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "28E507B0",
+     "target_crc32": "79BDE189",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0/gegege-kitarou-en-1.0.bps",
+     "sha256": "7e4b22b35d2f23f9c1ff1d9bea719bf893e0ec4c6d9db9175ed2c58c7737fa94",
+     "size": 60159,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0",
+     "notes": "AI English translation patch for GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy, Japan, CRC32 28E507B0). Patched ROM CRC32 79BDE189. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gegege-kitarou/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "28F17FCE": {
    "crc32": "28F17FCE",
    "size": 4194304,
@@ -2996,13 +3082,33 @@
    ],
    "patches": [
     {
+     "id": "5e26a0cbae658229",
+     "game": "Dungeon Savior",
+     "variant": "dungeon-savior-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2BCB5F78",
+     "target_crc32": "183AEDA2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dungeon-savior-v1.0.1/dungeon-savior-en-1.0.1.bps",
+     "sha256": "5e26a0cbae6582297cacc882a964c70cf955aca7266e5f7786a558a7405b5be9",
+     "size": 370689,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1",
+     "notes": "Fixes for problems a player reported, and one more found while checking them.\n\n- The Guardian's line after you name a unit no longer writes over the letter grid, and the name no longer shows under it.\n- Part descriptions in the dungeon editor now fit their one-line box.\n- The missing top-left corner of the blue text box is back.\n- Long win and loss lines after battles now show in full. In 1.0 they were cut off and could break the game.\n\nApply `dungeon-savior-en-1.0.1.bps` to a clean Japanese ROM (CRC32 `2BCB5F78`), not to a ROM already patched with 1.0. The result has CRC32 `183AEDA2`. Keep your save file."
+    },
+    {
      "id": "040c5279c4f10b83",
      "game": "Dungeon Savior",
      "variant": "dungeon-savior-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2BCB5F78",
@@ -3324,7 +3430,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2BCB5F78",
@@ -8079,6 +8185,34 @@
    ],
    "produced_by": []
   },
+  "735079ED": {
+   "crc32": "735079ED",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4f96be7cb888584c",
+     "game": "Mahjong Quest",
+     "variant": "Mahjong.Quest.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C870B88F",
+     "target_crc32": "735079ED",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongQuestGBC_0.9/Mahjong.Quest.GBC.EN.v0.9.bps",
+     "sha256": "4f96be7cb888584cf6217d657a768b84899e37249bc3898f2e7b525e0cfacf58",
+     "size": 57038,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9",
+     "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
+    }
+   ]
+  },
   "74401AA9": {
    "crc32": "74401AA9",
    "size": 262144,
@@ -8423,6 +8557,34 @@
     }
    ]
   },
+  "79BDE189": {
+   "crc32": "79BDE189",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7e4b22b35d2f23f9",
+     "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+     "variant": "gegege-kitarou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "28E507B0",
+     "target_crc32": "79BDE189",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0/gegege-kitarou-en-1.0.bps",
+     "sha256": "7e4b22b35d2f23f9c1ff1d9bea719bf893e0ec4c6d9db9175ed2c58c7737fa94",
+     "size": 60159,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0",
+     "notes": "AI English translation patch for GeGeGe no Kitaro: The Yokai Creator Appears! (Game Boy, Japan, CRC32 28E507B0). Patched ROM CRC32 79BDE189. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gegege-kitarou/README.md"
+    }
+   ]
+  },
   "79CEEF4E": {
    "crc32": "79CEEF4E",
    "size": 2097152,
@@ -8756,6 +8918,36 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.1",
      "notes": "English translation patch v1.0.1 (made with AI). Fixes two lines that showed wrong letters: the Culture Brain card before games 2 and 3', and PRESS START! while the collection menu fades in. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to a v1.0 build); the patched ROM's CRC32 is E3A5DDB8. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "7EAEEEAC": {
+   "crc32": "7EAEEEAC",
+   "size": 1048576,
+   "names": [
+    "Guruguru Garakutas"
+   ],
+   "patches": [
+    {
+     "id": "8580ef4ee5e89762",
+     "game": "Guruguru Garakutas",
+     "variant": "guruguru-garakutas-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7EAEEEAC",
+     "target_crc32": "1A20ED63",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/guruguru-garakutas-v1.0/guruguru-garakutas-en-1.0.bps",
+     "sha256": "8580ef4ee5e89762aadc05f2994e1723d80fdcfb31e694ff424ecd536bdfd00e",
+     "size": 228165,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0",
+     "notes": "English translation patch for Guruguru Garakutas (Game Boy Color), made with AI. Apply to the Japanese ROM with CRC32 7EAEEEAC; the patched ROM's CRC32 is 1A20ED63. See games/guruguru-garakutas/README.md for details."
     }
    ],
    "produced_by": []
@@ -12925,6 +13117,34 @@
     }
    ]
   },
+  "BC14F107": {
+   "crc32": "BC14F107",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "322d89fe259926ca",
+     "game": "Mahjong Quest",
+     "variant": "Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C870B88F",
+     "target_crc32": "BC14F107",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongQuestGBC_0.9/Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "322d89fe259926cabacab33b4d64df221f79ef85d320e3d828066ea9e5fadd2b",
+     "size": 59104,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9",
+     "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
+    }
+   ]
+  },
   "BC4A428F": {
    "crc32": "BC4A428F",
    "size": 262144,
@@ -14107,6 +14327,57 @@
      "notes": "**Dungeon Land** is a 1992 Game Boy board game with RPG elements, developed by Random House and published by Enix only in Japan. You move a hero through dungeon mazes by turns, open chests (watch out for Mimics), use items, fight monsters and your rival, collect monster capsules and race for the treasure or the boss. There are three story quests told by a rather irresponsible king (beat the Demon King he let out of a sake jar, rescue the princess who ran away after he ate her snacks, win back the treasure he lost at poker), quick maze battles against the computer or a friend, and a maze editor.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Dungeon Land (Japan).gb* (No-Intro, 128 KB, CRC32 11BE4B45) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, always to the original Japanese ROM. The patched ROM is 256 KB (the English text uses new banks).\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dungeon.Land.GB.EN.v0.9.2.bps` | mixed case | C82D6438 |\n| `Dungeon.Land.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 74401AA9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Dungeon.Land.GB.EN.v0.9.2.bps\" \"Dungeon Land …"
     }
    ]
+  },
+  "C870B88F": {
+   "crc32": "C870B88F",
+   "size": 1048576,
+   "names": [
+    "Mahjong Quest",
+    "Mahjong Quest (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "4f96be7cb888584c",
+     "game": "Mahjong Quest",
+     "variant": "Mahjong.Quest.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C870B88F",
+     "target_crc32": "735079ED",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongQuestGBC_0.9/Mahjong.Quest.GBC.EN.v0.9.bps",
+     "sha256": "4f96be7cb888584cf6217d657a768b84899e37249bc3898f2e7b525e0cfacf58",
+     "size": 57038,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9",
+     "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
+    },
+    {
+     "id": "322d89fe259926ca",
+     "game": "Mahjong Quest",
+     "variant": "Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C870B88F",
+     "target_crc32": "BC14F107",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongQuestGBC_0.9/Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "322d89fe259926cabacab33b4d64df221f79ef85d320e3d828066ea9e5fadd2b",
+     "size": 59104,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9",
+     "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
+    }
+   ],
+   "produced_by": []
   },
   "C8E70385": {
    "crc32": "C8E70385",

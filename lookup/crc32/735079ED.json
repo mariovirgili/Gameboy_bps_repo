@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "735079ED"
+ },
+ "crc32": "735079ED",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4f96be7cb888584c",
+   "game": "Mahjong Quest",
+   "variant": "Mahjong.Quest.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C870B88F",
+   "target_crc32": "735079ED",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongQuestGBC_0.9/Mahjong.Quest.GBC.EN.v0.9.bps",
+   "sha256": "4f96be7cb888584cf6217d657a768b84899e37249bc3898f2e7b525e0cfacf58",
+   "size": 57038,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9",
+   "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
+  }
+ ]
+}
