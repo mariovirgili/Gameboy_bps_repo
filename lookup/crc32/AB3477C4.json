@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AB3477C4"
+ },
+ "crc32": "AB3477C4",
+ "size": 524288,
+ "names": [
+  "Bakuchou Retsuden Shou - Hyper Fishing",
+  "Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced)"
+ ],
+ "patches": [
+  {
+   "id": "c0c7b49affd39a50",
+   "game": "Bakuchou Retsuden Shou - Hyper Fishing",
+   "variant": "Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AB3477C4",
+   "target_crc32": "C7ECB3FA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetsudenShouHyperFishingGB_0.9/Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.bps",
+   "sha256": "c0c7b49affd39a50c3d0bb4df55a95bff0da47593a26f1713f5e7b5dc31048d1",
+   "size": 105225,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9",
+   "notes": "**Bakuchou Retsuden Shou - Hyper Fishing** is a 1998 game by Starfish for the Game Boy, released only in Japan. It is a tactical RPG about bass fishing: Shou and his friends enter a big lureman championship, move turn by turn over a map of the lake, choose lure and technique and fight with the fish. There are ten chapters with a story.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced)*, 512 KB, CRC32 AB3477C4) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.bps` | normal | C7ECB3FA |\n| `Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 96BA8C82 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.bps\" \"Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced).gb\" \"Bakuchou Retsuden Shou - Hyper Fishing (EN v0.9).gb\"\n    flips --apply \"Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS.bps\" \"Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced).gb\" \"Bakuchou Retsuden …"
+  },
+  {
+   "id": "0707cc42a0efd5a0",
+   "game": "Bakuchou Retsuden Shou - Hyper Fishing",
+   "variant": "Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AB3477C4",
+   "target_crc32": "96BA8C82",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakuchouRetsudenShouHyperFishingGB_0.9/Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0707cc42a0efd5a063b81325a4e8a1c586f55bdb222cff89881ec1d22899eec4",
+   "size": 103925,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9",
+   "notes": "**Bakuchou Retsuden Shou - Hyper Fishing** is a 1998 game by Starfish for the Game Boy, released only in Japan. It is a tactical RPG about bass fishing: Shou and his friends enter a big lureman championship, move turn by turn over a map of the lake, choose lure and technique and fight with the fish. There are ten chapters with a story.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced)*, 512 KB, CRC32 AB3477C4) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.bps` | normal | C7ECB3FA |\n| `Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 96BA8C82 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.bps\" \"Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced).gb\" \"Bakuchou Retsuden Shou - Hyper Fishing (EN v0.9).gb\"\n    flips --apply \"Bakuchou.Retsuden.Shou.Hyper.Fishing.GB.EN.v0.9.ALL.CAPS.bps\" \"Bakuchou Retsuden Shou - Hyper Fishing (Japan) (SGB Enhanced).gb\" \"Bakuchou Retsuden …"
+  }
+ ],
+ "produced_by": []
+}

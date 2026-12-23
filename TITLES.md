@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 61 |
+| Game Boy | 483 | 62 |
 | Game Boy Color | 385 | 69 |
 
 Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (130)
+## Titles with translation patches (131)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -18,6 +18,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1) |
 | ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
+| ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
@@ -171,7 +172,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Bakenou TV '94 | `D1C3F371` | — |
 |  | Bakenou V3 | `4E2FFFE5` | — |
 |  | Bakuchou Retrieve Master | `8A546DEC` | — |
-|  | Bakuchou Retsuden Shou - Hyper Fishing | `AB3477C4` | — |
+| ✅ | **Bakuchou Retsuden Shou - Hyper Fishing** | `AB3477C4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 |  | Banishing Racer | `3D13EC6A` | — |
 |  | Bass Fishing Tatsujin Techou | `7625E5A5` | — |
 | ✅ | **Battle Crusher** | `EA4EB1A1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
