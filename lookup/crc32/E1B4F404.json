@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E1B4F404"
+ },
+ "crc32": "E1B4F404",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5a2d629ec1509759",
+   "game": "The Great Battle Pocket",
+   "variant": "Great.Battle.Pocket.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B471C095",
+   "target_crc32": "E1B4F404",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GreatBattlePocketGBC_0.9/Great.Battle.Pocket.GBC.EN.v0.9.bps",
+   "sha256": "5a2d629ec150975975442ec18703777dd7c71dbfe005ff16311f83f3a6098467",
+   "size": 207542,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9",
+   "notes": "**The Great Battle Pocket** is a card and battle game by Banpresto, released for the Game Boy Color only in Japan in 1999. It belongs to the long \"Compati Hero\" series, where small versions of Ultraman, Kamen Rider and Gundam share one world. In the year 20XX everybody plays with unit cards, in which heroes and monsters are stored, and with a hand-held computer called CAOS. You start as number 50 of the ranking and want to become number 1. On the way you visit seven towns, talk to other players, buy, sell and trade units, give them parts and items, choose a formation and fight in tournaments.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B471C095) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Great.Battle.Pocket.GBC.EN.v0.9.bps` | normal | E1B4F404 |\n| `Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 22521D84 |\n\nWith …"
+  }
+ ]
+}

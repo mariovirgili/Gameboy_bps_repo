@@ -2420,6 +2420,34 @@
     }
    ]
   },
+  "22521D84": {
+   "crc32": "22521D84",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e975cd7f2bf00acc",
+     "game": "The Great Battle Pocket",
+     "variant": "Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B471C095",
+     "target_crc32": "22521D84",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GreatBattlePocketGBC_0.9/Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e975cd7f2bf00acc57313a98e3834d9c00e76dbe7dfb196b1c8dcbb4f01ef10d",
+     "size": 207480,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9",
+     "notes": "**The Great Battle Pocket** is a card and battle game by Banpresto, released for the Game Boy Color only in Japan in 1999. It belongs to the long \"Compati Hero\" series, where small versions of Ultraman, Kamen Rider and Gundam share one world. In the year 20XX everybody plays with unit cards, in which heroes and monsters are stored, and with a hand-held computer called CAOS. You start as number 50 of the ranking and want to become number 1. On the way you visit seven towns, talk to other players, buy, sell and trade units, give them parts and items, choose a formation and fight in tournaments.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B471C095) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Great.Battle.Pocket.GBC.EN.v0.9.bps` | normal | E1B4F404 |\n| `Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 22521D84 |\n\nWith …"
+    }
+   ]
+  },
   "2267360B": {
    "crc32": "2267360B",
    "size": 4194304,
@@ -5754,6 +5782,34 @@
     }
    ],
    "produced_by": []
+  },
+  "5387A0F1": {
+   "crc32": "5387A0F1",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8e732b9f914ffbeb",
+     "game": "Super Chinese Land 3",
+     "variant": "super-chinese-land-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E01CAF0B",
+     "target_crc32": "5387A0F1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-3-v1.0/super-chinese-land-3-en-1.0.bps",
+     "sha256": "8e732b9f914ffbeb277d9db991cdbae906f6d193e6eff91412c93299fe693ae1",
+     "size": 50870,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Super Chinese Land 3 (Japan), CRC32 E01CAF0B; the patched ROM's CRC32 is 5387A0F1. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-3/README.md"
+    }
+   ]
   },
   "53CA4B03": {
    "crc32": "53CA4B03",
@@ -13059,6 +13115,57 @@
     }
    ]
   },
+  "B471C095": {
+   "crc32": "B471C095",
+   "size": 1048576,
+   "names": [
+    "Great Battle Pocket, The",
+    "Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "5a2d629ec1509759",
+     "game": "The Great Battle Pocket",
+     "variant": "Great.Battle.Pocket.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B471C095",
+     "target_crc32": "E1B4F404",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GreatBattlePocketGBC_0.9/Great.Battle.Pocket.GBC.EN.v0.9.bps",
+     "sha256": "5a2d629ec150975975442ec18703777dd7c71dbfe005ff16311f83f3a6098467",
+     "size": 207542,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9",
+     "notes": "**The Great Battle Pocket** is a card and battle game by Banpresto, released for the Game Boy Color only in Japan in 1999. It belongs to the long \"Compati Hero\" series, where small versions of Ultraman, Kamen Rider and Gundam share one world. In the year 20XX everybody plays with unit cards, in which heroes and monsters are stored, and with a hand-held computer called CAOS. You start as number 50 of the ranking and want to become number 1. On the way you visit seven towns, talk to other players, buy, sell and trade units, give them parts and items, choose a formation and fight in tournaments.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B471C095) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Great.Battle.Pocket.GBC.EN.v0.9.bps` | normal | E1B4F404 |\n| `Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 22521D84 |\n\nWith …"
+    },
+    {
+     "id": "e975cd7f2bf00acc",
+     "game": "The Great Battle Pocket",
+     "variant": "Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B471C095",
+     "target_crc32": "22521D84",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GreatBattlePocketGBC_0.9/Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e975cd7f2bf00acc57313a98e3834d9c00e76dbe7dfb196b1c8dcbb4f01ef10d",
+     "size": 207480,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9",
+     "notes": "**The Great Battle Pocket** is a card and battle game by Banpresto, released for the Game Boy Color only in Japan in 1999. It belongs to the long \"Compati Hero\" series, where small versions of Ultraman, Kamen Rider and Gundam share one world. In the year 20XX everybody plays with unit cards, in which heroes and monsters are stored, and with a hand-held computer called CAOS. You start as number 50 of the ranking and want to become number 1. On the way you visit seven towns, talk to other players, buy, sell and trade units, give them parts and items, choose a formation and fight in tournaments.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B471C095) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Great.Battle.Pocket.GBC.EN.v0.9.bps` | normal | E1B4F404 |\n| `Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 22521D84 |\n\nWith …"
+    }
+   ],
+   "produced_by": []
+  },
   "B4DADC12": {
    "crc32": "B4DADC12",
    "size": 4194304,
@@ -16703,6 +16810,37 @@
    ],
    "produced_by": []
   },
+  "E01CAF0B": {
+   "crc32": "E01CAF0B",
+   "size": 262144,
+   "names": [
+    "English translation patch v1.0 (made with AI). First release. Apply to the original Super Chinese Land 3 (Japan)",
+    "Super Chinese Land 3"
+   ],
+   "patches": [
+    {
+     "id": "8e732b9f914ffbeb",
+     "game": "Super Chinese Land 3",
+     "variant": "super-chinese-land-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E01CAF0B",
+     "target_crc32": "5387A0F1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-3-v1.0/super-chinese-land-3-en-1.0.bps",
+     "sha256": "8e732b9f914ffbeb277d9db991cdbae906f6d193e6eff91412c93299fe693ae1",
+     "size": 50870,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Super Chinese Land 3 (Japan), CRC32 E01CAF0B; the patched ROM's CRC32 is 5387A0F1. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-3/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "E050C57D": {
    "crc32": "E050C57D",
    "size": 4194304,
@@ -16748,6 +16886,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
      "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    }
+   ]
+  },
+  "E1B4F404": {
+   "crc32": "E1B4F404",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a2d629ec1509759",
+     "game": "The Great Battle Pocket",
+     "variant": "Great.Battle.Pocket.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B471C095",
+     "target_crc32": "E1B4F404",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GreatBattlePocketGBC_0.9/Great.Battle.Pocket.GBC.EN.v0.9.bps",
+     "sha256": "5a2d629ec150975975442ec18703777dd7c71dbfe005ff16311f83f3a6098467",
+     "size": 207542,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9",
+     "notes": "**The Great Battle Pocket** is a card and battle game by Banpresto, released for the Game Boy Color only in Japan in 1999. It belongs to the long \"Compati Hero\" series, where small versions of Ultraman, Kamen Rider and Gundam share one world. In the year 20XX everybody plays with unit cards, in which heroes and monsters are stored, and with a hand-held computer called CAOS. You start as number 50 of the ranking and want to become number 1. On the way you visit seven towns, talk to other players, buy, sell and trade units, give them parts and items, choose a formation and fight in tournaments.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Great Battle Pocket, The (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B471C095) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Great.Battle.Pocket.GBC.EN.v0.9.bps` | normal | E1B4F404 |\n| `Great.Battle.Pocket.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 22521D84 |\n\nWith …"
     }
    ]
   },
