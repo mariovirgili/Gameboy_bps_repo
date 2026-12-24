@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 84 |
+| Game Boy | 483 | 85 |
 | Game Boy Color | 385 | 112 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (196)
+## Titles with translation patches (197)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -189,6 +189,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
 | ✅ | Super Chinese Land 3 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0) |
+| ✅ | Sutte Hakkun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9) |
 | ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
 | ✅ | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 | ✅ | Tekkyu Fight! - The Great Battle Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tekkyu-fight-v1.0) |
@@ -639,7 +640,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Super Robot Taisen | `7DD9D7D6` | — |
 |  | Super Street Basketball | `A269559F` | — |
 |  | Super Street Basketball 2 | `8090C9CC` | — |
-|  | Sutte Hakkun | `BEE3A291` | — |
+| ✅ | **Sutte Hakkun** | `BEE3A291` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9) |
 |  | Suzuki Aguri no F-1 Super Driving | `E82692D9` | — |
 |  | Taikyoku Renju | `62A31DE6` | — |
 |  | Taiyou no Tenshi Marlowe - Ohanabatake wa Dai-panic | `1132C6BB` | — |

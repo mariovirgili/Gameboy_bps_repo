@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A743F252"
+ },
+ "crc32": "A743F252",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8d72c3a032208e77",
+   "game": "Sutte Hakkun (Prototype)",
+   "variant": "Sutte.Hakkun.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BEE3A291",
+   "target_crc32": "A743F252",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SutteHakkunGB_0.9/Sutte.Hakkun.GB.EN.v0.9.bps",
+   "sha256": "8d72c3a032208e77477b6f5c3f1d1c140728281c06a397182632f44db76e37c2",
+   "size": 87935,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9",
+   "notes": "**Sutte Hakkun** (Nintendo, 1996) is a puzzle platformer. Hakkun sucks up blocks and colours with his beak and spits them out elsewhere to build a way to the exit. The series is known from the Super Famicom. This is the unreleased Game Boy version, a prototype with 1-player stages, a 2-player battle, Super Game Boy colours and a complete ending.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Sutte Hakkun (Japan) (Proto)*, 256 KB, CRC32 BEE3A291) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sutte.Hakkun.GB.EN.v0.9.bps` | normal | A743F252 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sutte.Hakkun.GB.EN.v0.9.bps\" \"Sutte Hakkun (Japan) (Proto).gb\" \"Sutte Hakkun (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is …"
+  }
+ ]
+}
