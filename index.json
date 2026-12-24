@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T09:53:32+00:00",
+  "generated_at": "2026-12-24T10:32:54+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 396,
+  "count": 398,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -13682,6 +13682,114 @@
         "release_notes": "**Muscle Ranking GB2: Become the Muscle Champion!** (*Kinniku Banzuke GB 2 - Mezase! Muscle Champion*) is a 2000 sports game by Konami for the Game Boy Color, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Play the SASUKE Junior course and the events of the show: Struck Out, Super Dive 97, Muscle Gym, Game Maker and Work Out Guys.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 42DE9092) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.bps` | normal | 025E65F4 |\n| `Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F9E588C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.bps\" \"Kinniku Banzuke GB 2 - Mezase! Muscle Champion (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Muscle Ranking GB2 (EN v0.9).gbc\"\n    flips --apply \"Muscle.Ranking.GB2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Kinniku Banzuke …"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "8af65655ea8a15ad",
+      "game": "My Campsite (Boku no Camp-jou)",
+      "variant": "My.Campsite.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "C87120B5",
+      "target_crc32": "5B229094",
+      "source_rom": {
+        "crc32": "C87120B5",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Boku no Camp-jou (Japan)"
+      },
+      "target_rom": {
+        "crc32": "5B229094",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 101540,
+      "sha256": "8af65655ea8a15ad0124be0e0ea1a712ec696194365f48ac6e8ab83e7b1a4857",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "ED63E2EE",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MyCampsiteGBC_0.9",
+        "release_name": "[GBC Release] My Campsite (Boku no Camp-jou) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9",
+        "published_at": "2026-12-24T10:30:51Z",
+        "prerelease": false,
+        "asset_name": "My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:933850845:2026-12-24T10:30:33Z:101540",
+        "release_notes": "**Boku no Camp-jou** (\"My Campsite\", Naxat, 2000) is a calm management game. Dad has gone travelling and leaves the family campsite to you. Clear the land, build toilets, kitchens, lodges and shops, look after your visitors and their mood, and earn money by hunting, fishing and digging, until your little place becomes the best campsite of all. Granny explains how everything works, and your dog or cat is always with you.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Boku no Camp-jou (Japan)*, 2 MB, CRC32 C87120B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `My.Campsite.GBC.EN.v0.9.bps` | normal | 8E52ABA0 |\n| `My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5B229094 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"My.Campsite.GBC.EN.v0.9.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My Campsite (EN v0.9).gbc\"\n    flips --apply \"My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "b62c08ddbe55fa74",
+      "game": "My Campsite (Boku no Camp-jou)",
+      "variant": "My.Campsite.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "C87120B5",
+      "target_crc32": "8E52ABA0",
+      "source_rom": {
+        "crc32": "C87120B5",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Boku no Camp-jou (Japan)"
+      },
+      "target_rom": {
+        "crc32": "8E52ABA0",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "My.Campsite.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.bps",
+      "size": 101331,
+      "sha256": "b62c08ddbe55fa7468e7a257bd05d4b4a887c83fa96c604d493513b8a0f8035b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "AA5FF49D",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MyCampsiteGBC_0.9",
+        "release_name": "[GBC Release] My Campsite (Boku no Camp-jou) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9",
+        "published_at": "2026-12-24T10:30:51Z",
+        "prerelease": false,
+        "asset_name": "My.Campsite.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:933850768:2026-12-24T10:30:33Z:101331",
+        "release_notes": "**Boku no Camp-jou** (\"My Campsite\", Naxat, 2000) is a calm management game. Dad has gone travelling and leaves the family campsite to you. Clear the land, build toilets, kitchens, lodges and shops, look after your visitors and their mood, and earn money by hunting, fishing and digging, until your little place becomes the best campsite of all. Granny explains how everything works, and your dog or cat is always with you.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Boku no Camp-jou (Japan)*, 2 MB, CRC32 C87120B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `My.Campsite.GBC.EN.v0.9.bps` | normal | 8E52ABA0 |\n| `My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5B229094 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"My.Campsite.GBC.EN.v0.9.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My Campsite (EN v0.9).gbc\"\n    flips --apply \"My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "54b6979a8addd9dc",

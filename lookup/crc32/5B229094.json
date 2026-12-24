@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5B229094"
+ },
+ "crc32": "5B229094",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8af65655ea8a15ad",
+   "game": "My Campsite (Boku no Camp-jou)",
+   "variant": "My.Campsite.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C87120B5",
+   "target_crc32": "5B229094",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MyCampsiteGBC_0.9/My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "8af65655ea8a15ad0124be0e0ea1a712ec696194365f48ac6e8ab83e7b1a4857",
+   "size": 101540,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9",
+   "notes": "**Boku no Camp-jou** (\"My Campsite\", Naxat, 2000) is a calm management game. Dad has gone travelling and leaves the family campsite to you. Clear the land, build toilets, kitchens, lodges and shops, look after your visitors and their mood, and earn money by hunting, fishing and digging, until your little place becomes the best campsite of all. Granny explains how everything works, and your dog or cat is always with you.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Boku no Camp-jou (Japan)*, 2 MB, CRC32 C87120B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `My.Campsite.GBC.EN.v0.9.bps` | normal | 8E52ABA0 |\n| `My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5B229094 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"My.Campsite.GBC.EN.v0.9.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My Campsite (EN v0.9).gbc\"\n    flips --apply \"My.Campsite.GBC.EN.v0.9.ALL.CAPS.bps\" \"Boku no Camp-jou (Japan).gbc\" \"My …"
+  }
+ ]
+}
