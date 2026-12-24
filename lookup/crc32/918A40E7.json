@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "918A40E7"
+ },
+ "crc32": "918A40E7",
+ "size": 1048576,
+ "names": [
+  "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan)",
+  "Gensou Maden Saiyuuki - Sabaku no Shijin"
+ ],
+ "patches": [
+  {
+   "id": "df3a49fb8857c895",
+   "game": "Gensomaden Saiyuki: The Four Gods of the Desert",
+   "variant": "saiyuki-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "918A40E7",
+   "target_crc32": "ED6906B8",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/saiyuki-v1.0/saiyuki-en-v1.0.bps",
+   "sha256": "df3a49fb8857c895f64cc1203587591250d062c4a0a4b6fdf08d7434e8d4e5f1",
+   "size": 87429,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0",
+   "notes": "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan), J-Wing's 2001 Game Boy Color card battle RPG. Apply to the original Japanese ROM, CRC32 918A40E7. The patched ROM's CRC32 is ED6906B8.\n\n* All the story, the 132 cards, battle messages and menus, and the title screen are in English.\n* A crash in the original game's card prize screen is also fixed.\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/saiyuki/README.md"
+  }
+ ],
+ "produced_by": []
+}

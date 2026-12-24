@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T20:26:19+00:00",
+  "generated_at": "2026-12-24T21:16:22+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 434,
+  "count": 438,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -6744,6 +6744,60 @@
         "release_notes": "First release. Apply to the original Genjin Cottsu (Japan), CRC32 95E8FCB1. Patched CRC32: 3F6FA2FA. See games/genjin-cottsu/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "df3a49fb8857c895",
+      "game": "Gensomaden Saiyuki: The Four Gods of the Desert",
+      "variant": "saiyuki-en-v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "918A40E7",
+      "target_crc32": "ED6906B8",
+      "source_rom": {
+        "crc32": "918A40E7",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan)"
+      },
+      "target_rom": {
+        "crc32": "ED6906B8",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "saiyuki-en-v1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/saiyuki-v1.0/saiyuki-en-v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/saiyuki-v1.0/saiyuki-en-v1.0.bps",
+      "size": 87429,
+      "sha256": "df3a49fb8857c895f64cc1203587591250d062c4a0a4b6fdf08d7434e8d4e5f1",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "EB994CEE",
+      "patch_checksum_ok": true,
+      "bps_metadata": "saiyuki-en-v1.0 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "saiyuki-v1.0",
+        "release_name": "Gensomaden Saiyuki: The Four Gods of the Desert English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0",
+        "published_at": "2026-12-24T20:47:04Z",
+        "prerelease": false,
+        "asset_name": "saiyuki-en-v1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/saiyuki-v1.0/saiyuki-en-v1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:936687230:2026-12-24T20:47:03Z:87429",
+        "release_notes": "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan), J-Wing's 2001 Game Boy Color card battle RPG. Apply to the original Japanese ROM, CRC32 918A40E7. The patched ROM's CRC32 is ED6906B8.\n\n* All the story, the 132 cards, battle messages and menus, and the title screen are in English.\n* A crash in the original game's card prize screen is also fixed.\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/saiyuki/README.md"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "eb180cb652bbe677",
@@ -13676,6 +13730,114 @@
       "first_seen": "2026-12-22"
     },
     {
+      "id": "71d713f251a584ec",
+      "game": "Momotarou Dengeki 2",
+      "variant": "Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3C1C5EB4",
+      "target_crc32": "347ADF6B",
+      "source_rom": {
+        "crc32": "3C1C5EB4",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Momotarou Dengeki 2 (Japan) (SGB Enhanced)"
+      },
+      "target_rom": {
+        "crc32": "347ADF6B",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 34551,
+      "sha256": "71d713f251a584ecce2c0cfe7e9e3cc402966e99a52687757b806dcc69ecc245",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "589D3002",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MomotarouDengeki2GB_0.9",
+        "release_name": "[GB Release] Momotarou Dengeki 2 (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9",
+        "published_at": "2026-12-24T21:14:13Z",
+        "prerelease": false,
+        "asset_name": "Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:936795663:2026-12-24T21:13:50Z:34551",
+        "release_notes": "**Momotarou Dengeki 2** (Hudson Soft, 1994) is a comic platform game about Momotarou, the Peach Boy. He fights the oni in eight worlds and borrows the powers of the dog, the monkey and the pheasant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dengeki 2 (Japan) (SGB Enhanced)*, 512 KB, CRC32 3C1C5EB4) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.bps` | normal | B7692221 |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 347ADF6B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9).gb\"\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "488442ff9ce74439",
+      "game": "Momotarou Dengeki 2",
+      "variant": "Momotarou.Dengeki.2.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3C1C5EB4",
+      "target_crc32": "B7692221",
+      "source_rom": {
+        "crc32": "3C1C5EB4",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Momotarou Dengeki 2 (Japan) (SGB Enhanced)"
+      },
+      "target_rom": {
+        "crc32": "B7692221",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Momotarou.Dengeki.2.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.bps",
+      "size": 33751,
+      "sha256": "488442ff9ce744395146df705139737cc20e39ef94c9326c33118276e028c668",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "ED0D4BA1",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MomotarouDengeki2GB_0.9",
+        "release_name": "[GB Release] Momotarou Dengeki 2 (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9",
+        "published_at": "2026-12-24T21:14:13Z",
+        "prerelease": false,
+        "asset_name": "Momotarou.Dengeki.2.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MomotarouDengeki2GB_0.9/Momotarou.Dengeki.2.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:936795575:2026-12-24T21:13:49Z:33751",
+        "release_notes": "**Momotarou Dengeki 2** (Hudson Soft, 1994) is a comic platform game about Momotarou, the Peach Boy. He fights the oni in eight worlds and borrows the powers of the dog, the monkey and the pheasant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dengeki 2 (Japan) (SGB Enhanced)*, 512 KB, CRC32 3C1C5EB4) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.bps` | normal | B7692221 |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 347ADF6B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9).gb\"\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "85e3623fde1e229d",
       "game": "Momotarou Densetsu 1-2",
       "variant": "momotarou-12-en-1.0",
@@ -18376,7 +18538,7 @@
       "version": "1.0.2",
       "language": "en",
       "platform": "gbc",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -18422,6 +18584,60 @@
         "release_notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 689E44A7. v1.0.2 fixes the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "7f86aa60d8c179ee",
+      "game": "Robopon: Star Version",
+      "variant": "robopon-star-en-1.0.3",
+      "version": "1.0.3",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "B28F32AC",
+      "target_crc32": "3AF21C9F",
+      "source_rom": {
+        "crc32": "B28F32AC",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "English translation patch for Robot Ponkottsu - Star Version (Japan)"
+      },
+      "target_rom": {
+        "crc32": "3AF21C9F",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "robopon-star-en-1.0.3.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.3/robopon-star-en-1.0.3.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.3/robopon-star-en-1.0.3.bps",
+      "size": 183479,
+      "sha256": "7f86aa60d8c179eeed4c76bb680b8b67f63a916f03550f8fabc5abbe2af9152c",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "AD6B0F5A",
+      "patch_checksum_ok": true,
+      "bps_metadata": "robopon-star-en-1.0.3 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "robopon-star-v1.0.3",
+        "release_name": "Robopon: Star Version English patch v1.0.3",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.3",
+        "published_at": "2026-12-24T21:15:14Z",
+        "prerelease": false,
+        "asset_name": "robopon-star-en-1.0.3.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/robopon-star-v1.0.3/robopon-star-en-1.0.3.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:936802017:2026-12-24T21:15:13Z:183479",
+        "release_notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 3AF21C9F.\n\nv1.0.3 fixes the battle question covering the Trade and Status choices, software names losing their \"v\", leftover letters in the Move list, and a few boxes and messages that did not fit. Apply it to a fresh copy of the original ROM; in-game saves still work.\n\nSee the game page for the full list, how to patch and known issues."
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "d00525644805e7c9",
