@@ -1580,6 +1580,34 @@
     }
    ]
   },
+  "14DDB069": {
+   "crc32": "14DDB069",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "791215d869b1ffe9",
+     "game": "Chachamaru's Adventure 3: Abyss Tower",
+     "variant": "chachamaru-3-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9DFD4BC0",
+     "target_crc32": "14DDB069",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/chachamaru-3-v1.0/chachamaru-3-en-v1.0.bps",
+     "sha256": "791215d869b1ffe90dfeccfefa79607b45d6583ef3dece6e171edc180f456d9c",
+     "size": 26690,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0",
+     "notes": "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan), CRC32 9DFD4BC0. Patched ROM CRC32 14DDB069. See games/chachamaru-3/README.md for how to patch, what is translated and the secret codes."
+    }
+   ]
+  },
   "154D35AC": {
    "crc32": "154D35AC",
    "size": 8388608,
@@ -6580,6 +6608,34 @@
    ],
    "produced_by": []
   },
+  "591CBD49": {
+   "crc32": "591CBD49",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f4f94dc75265f54d",
+     "game": "Detective Conan: The Cursed Voyage",
+     "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CABDD802",
+     "target_crc32": "591CBD49",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+     "sha256": "f4f94dc75265f54d0de3bb28f4e13b581f78fbfc24a5915c0eb173966b5ce8be",
+     "size": 496993,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+     "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+    }
+   ]
+  },
   "59F58744": {
    "crc32": "59F58744",
    "size": 4194304,
@@ -7369,6 +7425,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ]
+  },
+  "60B2190D": {
+   "crc32": "60B2190D",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cb820711c035cf87",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
+     "variant": "wataru-mazekko-2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5520693",
+     "target_crc32": "60B2190D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0/wataru-mazekko-2-en-v1.0.bps",
+     "sha256": "cb820711c035cf87d515f26daf581673867b49500c75c5906299fd089a09096d",
+     "size": 107451,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 60B2190D (1 MB, MBC5, keep .gb). See the game page for details."
     }
    ]
   },
@@ -11088,6 +11172,34 @@
     }
    ]
   },
+  "9688A2CB": {
+   "crc32": "9688A2CB",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "725370ed61c89193",
+     "game": "Detective Conan: The Cursed Voyage",
+     "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CABDD802",
+     "target_crc32": "9688A2CB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "725370ed61c89193abbf09935e9b2dda208aba5b7d62b0a6ec06e3057b888daa",
+     "size": 498600,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+     "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+    }
+   ]
+  },
   "9694D69D": {
    "crc32": "9694D69D",
    "size": 524288,
@@ -11724,6 +11836,37 @@
      "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
     }
    ]
+  },
+  "9DFD4BC0": {
+   "crc32": "9DFD4BC0",
+   "size": 131072,
+   "names": [
+    "Chachamaru Boukenki 3 - Abyss no Tou",
+    "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "791215d869b1ffe9",
+     "game": "Chachamaru's Adventure 3: Abyss Tower",
+     "variant": "chachamaru-3-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9DFD4BC0",
+     "target_crc32": "14DDB069",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/chachamaru-3-v1.0/chachamaru-3-en-v1.0.bps",
+     "sha256": "791215d869b1ffe90dfeccfefa79607b45d6583ef3dece6e171edc180f456d9c",
+     "size": 26690,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0",
+     "notes": "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan), CRC32 9DFD4BC0. Patched ROM CRC32 14DDB069. See games/chachamaru-3/README.md for how to patch, what is translated and the secret codes."
+    }
+   ],
+   "produced_by": []
   },
   "9EC3B3A6": {
    "crc32": "9EC3B3A6",
@@ -15689,6 +15832,57 @@
    ],
    "produced_by": []
   },
+  "CABDD802": {
+   "crc32": "CABDD802",
+   "size": 2097152,
+   "names": [
+    "Meitantei Conan - Norowareta Kouro",
+    "Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "f4f94dc75265f54d",
+     "game": "Detective Conan: The Cursed Voyage",
+     "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CABDD802",
+     "target_crc32": "591CBD49",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+     "sha256": "f4f94dc75265f54d0de3bb28f4e13b581f78fbfc24a5915c0eb173966b5ce8be",
+     "size": 496993,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+     "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+    },
+    {
+     "id": "725370ed61c89193",
+     "game": "Detective Conan: The Cursed Voyage",
+     "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CABDD802",
+     "target_crc32": "9688A2CB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "725370ed61c89193abbf09935e9b2dda208aba5b7d62b0a6ec06e3057b888daa",
+     "size": 498600,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+     "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+    }
+   ],
+   "produced_by": []
+  },
   "CAFE0D2B": {
    "crc32": "CAFE0D2B",
    "size": 65536,
@@ -17799,6 +17993,37 @@
      "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What should I do?\") was too wide and overwrote the digits 0 and 1. Menus, prices and the save screen then showed odd marks in their place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-red-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `E537D010`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
     }
    ]
+  },
+  "E5520693": {
+   "crc32": "E5520693",
+   "size": 524288,
+   "names": [
+    "Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2",
+    "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "cb820711c035cf87",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
+     "variant": "wataru-mazekko-2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5520693",
+     "target_crc32": "60B2190D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0/wataru-mazekko-2-en-v1.0.bps",
+     "sha256": "cb820711c035cf87d515f26daf581673867b49500c75c5906299fd089a09096d",
+     "size": 107451,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 60B2190D (1 MB, MBC5, keep .gb). See the game page for details."
+    }
+   ],
+   "produced_by": []
   },
   "E655632C": {
    "crc32": "E655632C",

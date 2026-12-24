@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 75 |
-| Game Boy Color | 385 | 109 |
+| Game Boy | 483 | 77 |
+| Game Boy Color | 385 | 110 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (184)
+## Titles with translation patches (187)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -27,7 +27,9 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
+| ✅ | Chachamaru Boukenki 3 - Abyss no Tou | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
+| ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
 | ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
 | ✅ | Cross Hunter - Monster Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
@@ -112,6 +114,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kabuto | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1) |
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.1) |
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
+| ✅ | Meitantei Conan - Norowareta Kouro | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
 | ✅ | Momotarou Densetsu 1-2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2) |
 | ✅ | Momotarou Densetsu Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
@@ -247,7 +250,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Captain Tsubasa VS | `A795E851` | — |
 |  | Card Game | `D05F4C90` | — |
 |  | Cave Noire | `44256A2F` | — |
-|  | Chachamaru Boukenki 3 - Abyss no Tou | `9DFD4BC0` | — |
+| ✅ | **Chachamaru Boukenki 3 - Abyss no Tou** | `9DFD4BC0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
 |  | Chachamaru Panic | `AA920298` | — |
 |  | Chalvo 55 - Super Puzzle Action | `74D50B47` | — |
 |  | Chibi Maruko-chan - Maruko Deluxe Theater | `886049F9` | — |
@@ -258,7 +261,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Chiki Chiki Machine Mou Race | `7E40044A` | — |
 |  | Chiki Chiki Tengoku | `EB33F601` | — |
 | ✅ | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster** | `B3E8028D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
-|  | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | `E5520693` | — |
+| ✅ | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2** | `E5520693` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0) |
 |  | Chousoku Spinner | `B4FA9CF2` | — |
 |  | Collection Pocket | `34E62C8B` | — |
 |  | Crayon Shin-chan - Ora no Gokigen Collection | `DC723A9E` | — |
@@ -914,7 +917,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Megami Tensei Gaiden - Last Bible II | `9CAA00B5` | — |
 |  | Meitantei Conan - Karakuri Jiin Satsujin Jiken | `3B5F24FC` | — |
 |  | Meitantei Conan - Kigantou Hihou Densetsu | `E620FAE2` | — |
-|  | Meitantei Conan - Norowareta Kouro | `CABDD802` | — |
+| ✅ | **Meitantei Conan - Norowareta Kouro** | `CABDD802` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
 |  | Metamode | `A76EED5B` | — |
 |  | Minna no Shougi - Shokyuu Hen | `5CB4FC8A` `F766015A` | — |
 |  | Minnie & Friends - Yume no Kuni o Sagashite | `D47AE577` | — |

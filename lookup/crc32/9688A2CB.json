@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9688A2CB"
+ },
+ "crc32": "9688A2CB",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "725370ed61c89193",
+   "game": "Detective Conan: The Cursed Voyage",
+   "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CABDD802",
+   "target_crc32": "9688A2CB",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "725370ed61c89193abbf09935e9b2dda208aba5b7d62b0a6ec06e3057b888daa",
+   "size": 498600,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+   "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+  }
+ ]
+}

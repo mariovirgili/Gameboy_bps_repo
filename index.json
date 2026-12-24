@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T03:53:43+00:00",
+  "generated_at": "2026-12-24T05:07:50+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 374,
+  "count": 378,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1304,6 +1304,60 @@
         "release_notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "791215d869b1ffe9",
+      "game": "Chachamaru's Adventure 3: Abyss Tower",
+      "variant": "chachamaru-3-en-v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "9DFD4BC0",
+      "target_crc32": "14DDB069",
+      "source_rom": {
+        "crc32": "9DFD4BC0",
+        "size": 131072,
+        "crc32_from": "bps",
+        "name": "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan)"
+      },
+      "target_rom": {
+        "crc32": "14DDB069",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "chachamaru-3-en-v1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/chachamaru-3-v1.0/chachamaru-3-en-v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/chachamaru-3-v1.0/chachamaru-3-en-v1.0.bps",
+      "size": 26690,
+      "sha256": "791215d869b1ffe90dfeccfefa79607b45d6583ef3dece6e171edc180f456d9c",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "C6D33A8A",
+      "patch_checksum_ok": true,
+      "bps_metadata": "chachamaru-3-en - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "chachamaru-3-v1.0",
+        "release_name": "Chachamaru's Adventure 3: Abyss Tower English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0",
+        "published_at": "2026-12-24T04:47:30Z",
+        "prerelease": false,
+        "asset_name": "chachamaru-3-en-v1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/chachamaru-3-v1.0/chachamaru-3-en-v1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:932394332:2026-12-24T04:47:29Z:26690",
+        "release_notes": "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan), CRC32 9DFD4BC0. Patched ROM CRC32 14DDB069. See games/chachamaru-3/README.md for how to patch, what is translated and the secret codes."
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "938a912ce4b8a589",
@@ -3091,6 +3145,114 @@
         "release_notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is 16EA955B. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "725370ed61c89193",
+      "game": "Detective Conan: The Cursed Voyage",
+      "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CABDD802",
+      "target_crc32": "9688A2CB",
+      "source_rom": {
+        "crc32": "CABDD802",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "9688A2CB",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 498600,
+      "sha256": "725370ed61c89193abbf09935e9b2dda208aba5b7d62b0a6ec06e3057b888daa",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "D15264A8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ConanCursedVoyageGBC_0.9",
+        "release_name": "[GBC Release] Detective Conan: The Cursed Voyage (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+        "published_at": "2026-12-24T05:06:27Z",
+        "prerelease": false,
+        "asset_name": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:932464732:2026-12-24T05:06:06Z:498600",
+        "release_notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "f4f94dc75265f54d",
+      "game": "Detective Conan: The Cursed Voyage",
+      "variant": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CABDD802",
+      "target_crc32": "591CBD49",
+      "source_rom": {
+        "crc32": "CABDD802",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "591CBD49",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+      "size": 496993,
+      "sha256": "f4f94dc75265f54d0de3bb28f4e13b581f78fbfc24a5915c0eb173966b5ce8be",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "700A0C62",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ConanCursedVoyageGBC_0.9",
+        "release_name": "[GBC Release] Detective Conan: The Cursed Voyage (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9",
+        "published_at": "2026-12-24T05:06:27Z",
+        "prerelease": false,
+        "asset_name": "Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ConanCursedVoyageGBC_0.9/Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:932464752:2026-12-24T05:06:08Z:496993",
+        "release_notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "347b9f296f32cb85",
@@ -18364,6 +18526,60 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:931611329:2026-12-24T01:32:35Z:58413",
         "release_notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced), CRC32 B3E8028D. Patched ROM CRC32 DA2746F0 (1 MB, MBC5, keep .gb). See the game page for details."
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "cb820711c035cf87",
+      "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
+      "variant": "wataru-mazekko-2-en-v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E5520693",
+      "target_crc32": "60B2190D",
+      "source_rom": {
+        "crc32": "E5520693",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced)"
+      },
+      "target_rom": {
+        "crc32": "60B2190D",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "wataru-mazekko-2-en-v1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0/wataru-mazekko-2-en-v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0/wataru-mazekko-2-en-v1.0.bps",
+      "size": 107451,
+      "sha256": "cb820711c035cf87d515f26daf581673867b49500c75c5906299fd089a09096d",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "E455DC0D",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Mazekko Monster 2 English",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "wataru-mazekko-2-v1.0",
+        "release_name": "Super Mashin Hero Wataru: Mix-Up Monsters 2 English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0",
+        "published_at": "2026-12-24T04:29:03Z",
+        "prerelease": false,
+        "asset_name": "wataru-mazekko-2-en-v1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/wataru-mazekko-2-v1.0/wataru-mazekko-2-en-v1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:932323288:2026-12-24T04:29:02Z:107451",
+        "release_notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 60B2190D (1 MB, MBC5, keep .gb). See the game page for details."
       },
       "first_seen": "2026-12-24"
     },
