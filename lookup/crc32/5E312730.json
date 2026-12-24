@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5E312730"
+ },
+ "crc32": "5E312730",
+ "size": 2097152,
+ "names": [
+  "Daikaijuu Monogatari - Poyon no Dungeon Room 2"
+ ],
+ "patches": [
+  {
+   "id": "0c87fce45e3b09d3",
+   "game": "Poyon's Dungeon Room 2",
+   "variant": "poyon-dungeon-room-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5E312730",
+   "target_crc32": "83ABFE70",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/poyon-dungeon-room-2-v1.0/poyon-dungeon-room-2-en-1.0.bps",
+   "sha256": "0c87fce45e3b09d32304a4b979a2726c074ec6144f4c04e1b2bfd6635e3c2f68",
+   "size": 573402,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0",
+   "notes": "English translation patch for Daikaijuu Monogatari: Poyon no Dungeon Room 2 (Game Boy Color). Apply poyon-dungeon-room-2-en-1.0.bps to the Japanese ROM (CRC32 5E312730); the patched ROM's CRC32 is 83ABFE70. Details: games/poyon-dungeon-room-2/README.md."
+  }
+ ],
+ "produced_by": []
+}

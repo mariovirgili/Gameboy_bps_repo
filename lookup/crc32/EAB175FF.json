@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EAB175FF"
+ },
+ "crc32": "EAB175FF",
+ "size": 65536,
+ "names": [
+  "Chibi Maruko-chan - Okozukai Daisakusen!"
+ ],
+ "patches": [
+  {
+   "id": "3f55c7e181d404dd",
+   "game": "Chibi Maruko-chan: Operation Allowance!",
+   "variant": "chibi-maruko-okozukai-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EAB175FF",
+   "target_crc32": "ADE5121A",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/chibi-maruko-okozukai-v1.0/chibi-maruko-okozukai-en-1.0.bps",
+   "sha256": "3f55c7e181d404ddcb8eb489cc8c358c09202d0a7600cd70576235611a7a56ee",
+   "size": 26183,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0",
+   "notes": "First release of the English translation of Chibi Maruko-chan: Okozukai Daisakusen! (Game Boy). Apply to the Japanese ROM with CRC32 EAB175FF; the patched ROM is ADE5121A. See games/chibi-maruko-okozukai/README.md for details."
+  }
+ ],
+ "produced_by": []
+}

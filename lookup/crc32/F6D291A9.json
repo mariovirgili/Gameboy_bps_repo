@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F6D291A9"
+ },
+ "crc32": "F6D291A9",
+ "size": 1048576,
+ "names": [
+  "Barcode Taisen Bardigun",
+  "English translation patch for Barcode Taisen Bardigun (Japan) (Rev 1)"
+ ],
+ "patches": [
+  {
+   "id": "71791739953d911c",
+   "game": "Barcode Taisen Bardigun",
+   "variant": "barcode-bardigun-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F6D291A9",
+   "target_crc32": "1DAAB1CD",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/barcode-bardigun-v1.0/barcode-bardigun-en-v1.0.bps",
+   "sha256": "71791739953d911c188a0bf90adac8c1846c10eb670e21a605ace6761c162efb",
+   "size": 165753,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0",
+   "notes": "English translation patch for Barcode Taisen Bardigun (Japan) (Rev 1), CRC32 F6D291A9. The patched ROM's CRC32 is 1DAAB1CD. No barcode reader? See the debug code on the game page: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/barcode-bardigun/README.md"
+  }
+ ],
+ "produced_by": []
+}

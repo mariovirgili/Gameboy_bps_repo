@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4949825C"
+ },
+ "crc32": "4949825C",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ee10a999d2821549",
+   "game": "Kanzume Monsters Parfait",
+   "variant": "Kanzume.Monsters.Parfait.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6D5B59C0",
+   "target_crc32": "4949825C",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanzumeMonstersParfaitGBC_0.9/Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps",
+   "sha256": "ee10a999d2821549581f27f3c9cd79677d2ee98a40ba76250d7d8034c87435f5",
+   "size": 62120,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9",
+   "notes": "**Kanzume Monsters Parfait** (\"Canned Monsters Parfait\", Star-Fish, 1999) is a virtual pet game: your monster comes out of a can. Feed it, play with it, praise or scold it, take it to the hospital, and listen to the lectures of Master Samohan. Once it has grown up it can go to Olive Town: fight in four arenas with a deck of 20 gems, race at the Minimum Circuit, help Cool Joe at the circus, and win gems at the GemPon machine. Two small puzzle games are on the cartridge, too.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanzume Monsters Parfait (Japan)*, 1 MB, CRC32 6D5B59C0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps` | normal | 4949825C |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49FEF650 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps\" \"Kanzume Monsters Parfait (Japan).gbc\" \"Kanzume …"
+  }
+ ]
+}
