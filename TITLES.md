@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 72 |
-| Game Boy Color | 385 | 100 |
+| Game Boy Color | 385 | 102 |
 
-Last change to the patch catalog: 2026-12-23.
+Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (172)
+## Titles with translation patches (174)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -40,6 +40,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
 | ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
+| ✅ | Dino Breeder 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
@@ -63,6 +64,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
 | ✅ | Granduel - Shinki Dungeon no Hihou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0) |
 | ✅ | Guruguru Garakutas | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0) |
+| ✅ | Gyouten Ningen Batseelor - Doctor Guy no Yabou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
@@ -737,7 +739,7 @@ Last change to the patch catalog: 2026-12-23.
 | ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
 | ✅ | **Dino Breeder 3 - Gaia Fukkatsu** | `D9F071BB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
-|  | Dino Breeder 4 | `B0106777` | — |
+| ✅ | **Dino Breeder 4** | `B0106777` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | **Dokapon! - Millennium Quest** | `4FE9E966` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 |  | Doki x Doki Sasete!! | `19A73F60` | — |
 |  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
@@ -791,7 +793,7 @@ Last change to the patch catalog: 2026-12-23.
 |  | Great Battle Pocket, The | `B471C095` | — |
 | ✅ | **Guruguru Garakutas** | `7EAEEEAC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0) |
 |  | Guruguru Town Hanamaru-kun | `03FBFC9E` | — |
-|  | Gyouten Ningen Batseelor - Doctor Guy no Yabou | `B17DC263` | — |
+| ✅ | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | `B17DC263` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
 |  | Hajimari no Mori | `FECC8EE8` | — |
 |  | Hamster Club | `8A4D86A0` | — |
 | ✅ | **Hamster Club - Awasete Chuu** | `D56D68FF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |

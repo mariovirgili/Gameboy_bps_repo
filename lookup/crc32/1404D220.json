@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1404D220"
+ },
+ "crc32": "1404D220",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f3139975795839f1",
+   "game": "Gyouten Ningen Batseelor: Doctor Guy's Ambition",
+   "variant": "batseelor-debug-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B17DC263",
+   "target_crc32": "1404D220",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/batseelor-v1.0/batseelor-debug-en-v1.0.bps",
+   "sha256": "f3139975795839f12f14a3a119d1922d5c0f9d2ed962b4bf841074d086373673",
+   "size": 194472,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0",
+   "notes": "First release. Apply to the original Gyouten Ningen Batseelor (Japan), CRC32 B17DC263. Patched CRC32: 40F784E6 (Debug Edition: 1404D220). See games/batseelor/README.md."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "84777ACC"
+ },
+ "crc32": "84777ACC",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d86eb125434b2d35",
+   "game": "Dino Breeder 4",
+   "variant": "Dino.Breeder.4.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B0106777",
+   "target_crc32": "84777ACC",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DinoBreeder4GBC_0.9/Dino.Breeder.4.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d86eb125434b2d3541b533385cc7fc12be1975fb4e2ec32175575b9240138d8a",
+   "size": 182979,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9",
+   "notes": "**Dino Breeder 4** is a cheerful role-playing and raising game by Digital Kids, released by J-Wing for the Game Boy Color only in Japan in April 2000. The year is 2092 and everybody can keep a dinosaur, thanks to the DNA research of Dr. Matsunaga, who vanished two years ago. His grandson takes the time machine from the lab and travels to the past and the future to look for him. On the way he raises dinos, feeds and washes them, collects DNA from wild ones and splices it to make new breeds, and fights in quick duels of attack and defense.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dino Breeder 4 (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 B0106777) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.4.GBC.EN.v0.9.bps` | normal | BC05528A |\n| `Dino.Breeder.4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 84777ACC |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}
