@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CF656781"
+ },
+ "crc32": "CF656781",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c04681306cf62190",
+   "game": "Bad Badtz-Maru: Robo Battle",
+   "variant": "Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4DD29B09",
+   "target_crc32": "CF656781",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BadtzMaruGBC_0.9/Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps",
+   "sha256": "c04681306cf621903fb39b4c06a592b19b671b4c0d85c3d835b9fc60f05718a7",
+   "size": 366513,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9",
+   "notes": "**Bad Badtz-Maru: Robo Battle** (Imagineer, 2001) is a board game with robots, starring Sanrio's grumpy penguin. There is a big Robo Battle Tournament in Gorgeous Town, and Badtz-Maru wants to win it. Roll the dice, walk over the board, collect coins and cards, and dress your robot in better gear: weapons, helmets, armor and boots of three types that beat each other. When two players meet, their robots fight, also with dice. There are 16 boards, funny scenes with Anko, Sameo, Goro, Pandaba, Hana-Maru and Papa's Kobuns between them, and four mini games. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bad Badtz-Maru Robo Battle (Japan)*, 2 MB, CRC32 4DD29B09) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps` | normal | CF656781 |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3B7CC71C |\n\nWith Floating IPS on the …"
+  }
+ ]
+}

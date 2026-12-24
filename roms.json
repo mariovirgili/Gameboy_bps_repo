@@ -408,7 +408,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C191BD66",
@@ -2556,6 +2556,34 @@
     }
    ]
   },
+  "22FE7DA4": {
+   "crc32": "22FE7DA4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7694121631e11b3b",
+     "game": "Senkai Ibunroku: Juntei Taisen",
+     "variant": "senkai-ibunroku-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "23FA5F53",
+     "target_crc32": "22FE7DA4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/senkai-ibunroku-v1.0/senkai-ibunroku-en-v1.0.bps",
+     "sha256": "7694121631e11b3bb11261edb384fe8874936349c29ecce55d44618a589f7b75",
+     "size": 281520,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0",
+     "notes": "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan), CRC32 23FA5F53. Patched CRC32: 22FE7DA4. See games/senkai-ibunroku/README.md."
+    }
+   ]
+  },
   "2376F369": {
    "crc32": "2376F369",
    "size": 4194304,
@@ -2639,6 +2667,37 @@
      "notes": "English translation of Pocket Color Trump (Game Boy Color, Japan), CRC32 `C73EB10E`. Apply one of the two patches to the original ROM:\n\n* `pocket-color-trump-en-v1.0.bps`: the translation. Patched ROM CRC32 `01C93507`.\n* `pocket-color-trump-en-special-edition-1.0.bps`: Special Edition, which also adds a two-player link choice on the title screen. Patched ROM CRC32 `23D59091`.\n\nSee the game page for how to patch."
     }
    ]
+  },
+  "23FA5F53": {
+   "crc32": "23FA5F53",
+   "size": 1048576,
+   "names": [
+    "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan)",
+    "Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori"
+   ],
+   "patches": [
+    {
+     "id": "7694121631e11b3b",
+     "game": "Senkai Ibunroku: Juntei Taisen",
+     "variant": "senkai-ibunroku-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "23FA5F53",
+     "target_crc32": "22FE7DA4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/senkai-ibunroku-v1.0/senkai-ibunroku-en-v1.0.bps",
+     "sha256": "7694121631e11b3bb11261edb384fe8874936349c29ecce55d44618a589f7b75",
+     "size": 281520,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0",
+     "notes": "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan), CRC32 23FA5F53. Patched CRC32: 22FE7DA4. See games/senkai-ibunroku/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "2413ACAA": {
    "crc32": "2413ACAA",
@@ -3959,6 +4018,34 @@
     }
    ],
    "produced_by": []
+  },
+  "3B7CC71C": {
+   "crc32": "3B7CC71C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9568c1da5ed7c5d3",
+     "game": "Bad Badtz-Maru: Robo Battle",
+     "variant": "Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4DD29B09",
+     "target_crc32": "3B7CC71C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BadtzMaruGBC_0.9/Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9568c1da5ed7c5d3e84657a0a8a3ef07467eda13fadae9ca08df4af2f1cc6075",
+     "size": 369000,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9",
+     "notes": "**Bad Badtz-Maru: Robo Battle** (Imagineer, 2001) is a board game with robots, starring Sanrio's grumpy penguin. There is a big Robo Battle Tournament in Gorgeous Town, and Badtz-Maru wants to win it. Roll the dice, walk over the board, collect coins and cards, and dress your robot in better gear: weapons, helmets, armor and boots of three types that beat each other. When two players meet, their robots fight, also with dice. There are 16 boards, funny scenes with Anko, Sameo, Goro, Pandaba, Hana-Maru and Papa's Kobuns between them, and four mini games. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bad Badtz-Maru Robo Battle (Japan)*, 2 MB, CRC32 4DD29B09) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps` | normal | CF656781 |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3B7CC71C |\n\nWith Floating IPS on the …"
+    }
+   ]
   },
   "3C395101": {
    "crc32": "3C395101",
@@ -5434,6 +5521,57 @@
     }
    ]
   },
+  "4DD29B09": {
+   "crc32": "4DD29B09",
+   "size": 2097152,
+   "names": [
+    "Bad Badtz-Maru Robo Battle",
+    "Bad Badtz-Maru Robo Battle (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "c04681306cf62190",
+     "game": "Bad Badtz-Maru: Robo Battle",
+     "variant": "Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4DD29B09",
+     "target_crc32": "CF656781",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BadtzMaruGBC_0.9/Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps",
+     "sha256": "c04681306cf621903fb39b4c06a592b19b671b4c0d85c3d835b9fc60f05718a7",
+     "size": 366513,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9",
+     "notes": "**Bad Badtz-Maru: Robo Battle** (Imagineer, 2001) is a board game with robots, starring Sanrio's grumpy penguin. There is a big Robo Battle Tournament in Gorgeous Town, and Badtz-Maru wants to win it. Roll the dice, walk over the board, collect coins and cards, and dress your robot in better gear: weapons, helmets, armor and boots of three types that beat each other. When two players meet, their robots fight, also with dice. There are 16 boards, funny scenes with Anko, Sameo, Goro, Pandaba, Hana-Maru and Papa's Kobuns between them, and four mini games. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bad Badtz-Maru Robo Battle (Japan)*, 2 MB, CRC32 4DD29B09) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps` | normal | CF656781 |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3B7CC71C |\n\nWith Floating IPS on the …"
+    },
+    {
+     "id": "9568c1da5ed7c5d3",
+     "game": "Bad Badtz-Maru: Robo Battle",
+     "variant": "Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4DD29B09",
+     "target_crc32": "3B7CC71C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BadtzMaruGBC_0.9/Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9568c1da5ed7c5d3e84657a0a8a3ef07467eda13fadae9ca08df4af2f1cc6075",
+     "size": 369000,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9",
+     "notes": "**Bad Badtz-Maru: Robo Battle** (Imagineer, 2001) is a board game with robots, starring Sanrio's grumpy penguin. There is a big Robo Battle Tournament in Gorgeous Town, and Badtz-Maru wants to win it. Roll the dice, walk over the board, collect coins and cards, and dress your robot in better gear: weapons, helmets, armor and boots of three types that beat each other. When two players meet, their robots fight, also with dice. There are 16 boards, funny scenes with Anko, Sameo, Goro, Pandaba, Hana-Maru and Papa's Kobuns between them, and four mini games. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bad Badtz-Maru Robo Battle (Japan)*, 2 MB, CRC32 4DD29B09) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps` | normal | CF656781 |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3B7CC71C |\n\nWith Floating IPS on the …"
+    }
+   ],
+   "produced_by": []
+  },
   "4DE33D5D": {
    "crc32": "4DE33D5D",
    "size": 4194304,
@@ -6575,6 +6713,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9",
      "notes": "**Kaseki Sousei Reborn II: Monster Digger** (\"Fossil Genesis Reborn II\") is a 1999 Game Boy Color roguelike by Starfish, released only in Japan. The mad scientist Dr. Ammo has built the Reborn Machine, which brings monsters back to life from their fossils. All he needs is a kid brave enough to go down into the caves of Agartha, the world under the earth, and dig for him. Find a head, a body and a limb, combine them, name the monster that comes out, and take your team deeper: the caves change at every visit, the monsters fight in turns on the map, and the album has 117 kinds to photograph and study.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Kaseki Sousei Reborn II - Monster Digger (Japan).gbc* (No-Intro, 1 MB, CRC32 BF80C897) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.bps` | mixed case | 5A96E93F |\n| `Kaseki.Sousei.Reborn.II.Monster.Digger.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 40F679F3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "5AA9A1B5": {
+   "crc32": "5AA9A1B5",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6b52c61f0f0dddfc",
+     "game": "Kakurenbo Battle: Monster Tactics",
+     "variant": "kakurenbo-battle-monster-tactics-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9CFA76C3",
+     "target_crc32": "5AA9A1B5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kakurenbo-battle-monster-tactics-v1.0/kakurenbo-battle-monster-tactics-en-1.0.bps",
+     "sha256": "6b52c61f0f0dddfc1eda4a97a77f063b9e0664692f66e72b178bb8d26f3736b9",
+     "size": 270716,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kakurenbo-battle-monster-tactics-v1.0",
+     "notes": "First release. Apply to the original Kakurenbo Battle - Monster Tactics (Japan), CRC32 9CFA76C3. Patched CRC32: 5AA9A1B5. See games/kakurenbo-battle-monster-tactics/README.md."
     }
    ]
   },
@@ -8907,6 +9073,34 @@
     }
    ],
    "produced_by": []
+  },
+  "792033B0": {
+   "crc32": "792033B0",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bceb61bc07a2ed4c",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "792033B0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0/monster-race-okawari-en-v1.0.bps",
+     "sha256": "bceb61bc07a2ed4c95ce80f3a737bf3a0d0b019e3ce47ae3be1756648084d3c0",
+     "size": 200647,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan), CRC32 BD3039E5; the patched ROM's CRC32 is 792033B0. Start a new game: a save from the Japanese game does not work. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race-okawari/README.md"
+    }
+   ]
   },
   "7973301D": {
    "crc32": "7973301D",
@@ -11443,6 +11637,37 @@
      "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.2\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 7,261 dialogue strings (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name …"
     }
    ]
+  },
+  "9CFA76C3": {
+   "crc32": "9CFA76C3",
+   "size": 2097152,
+   "names": [
+    "First release. Apply to the original Kakurenbo Battle - Monster Tactics (Japan)",
+    "Kakurenbo Battle - Monster Tactics"
+   ],
+   "patches": [
+    {
+     "id": "6b52c61f0f0dddfc",
+     "game": "Kakurenbo Battle: Monster Tactics",
+     "variant": "kakurenbo-battle-monster-tactics-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9CFA76C3",
+     "target_crc32": "5AA9A1B5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kakurenbo-battle-monster-tactics-v1.0/kakurenbo-battle-monster-tactics-en-1.0.bps",
+     "sha256": "6b52c61f0f0dddfc1eda4a97a77f063b9e0664692f66e72b178bb8d26f3736b9",
+     "size": 270716,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kakurenbo-battle-monster-tactics-v1.0",
+     "notes": "First release. Apply to the original Kakurenbo Battle - Monster Tactics (Japan), CRC32 9CFA76C3. Patched CRC32: 5AA9A1B5. See games/kakurenbo-battle-monster-tactics/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "9DCC02AD": {
    "crc32": "9DCC02AD",
@@ -14085,6 +14310,37 @@
    ],
    "produced_by": []
   },
+  "BD3039E5": {
+   "crc32": "BD3039E5",
+   "size": 524288,
+   "names": [
+    "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan)",
+    "Monster Race Okawari"
+   ],
+   "patches": [
+    {
+     "id": "bceb61bc07a2ed4c",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "792033B0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0/monster-race-okawari-en-v1.0.bps",
+     "sha256": "bceb61bc07a2ed4c95ce80f3a737bf3a0d0b019e3ce47ae3be1756648084d3c0",
+     "size": 200647,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan), CRC32 BD3039E5; the patched ROM's CRC32 is 792033B0. Start a new game: a save from the Japanese game does not work. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race-okawari/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "BDAE91E8": {
    "crc32": "BDAE91E8",
    "size": 1048576,
@@ -14436,9 +14692,30 @@
    "names": [
     "First release. Apply to Monster Race (Japan) (SGB Enhanced)",
     "Monster Race",
-    "Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced)"
+    "Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced)",
+    "ade with the Japanese game does not work with the English patch, so start a new game. Apply to the original Monster Race (Japan) (SGB Enhanced)"
    ],
    "patches": [
+    {
+     "id": "e6c970fd30af0fff",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C191BD66",
+     "target_crc32": "E4EF71E1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.2/monster-race-en-1.2.bps",
+     "sha256": "e6c970fd30af0ffff415319c06a938eb7905ffb6d8623e6d5a5ae698b1778d8b",
+     "size": 184650,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.2",
+     "notes": "The logo in the Super Game Boy border is now in English, and a name in the Special Thanks credits reads \"ZERO2 Atsushi Kume\" as in the Japanese game (it showed as \"67892\"). Saves from v1.0 and v1.1 carry over. A save made with the Japanese game does not work with the English patch, so start a new game. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is E4EF71E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    },
     {
      "id": "11f8bb961506b56a",
      "game": "Monster Race",
@@ -14446,7 +14723,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C191BD66",
@@ -15792,6 +16069,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1",
      "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
+  "CF656781": {
+   "crc32": "CF656781",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c04681306cf62190",
+     "game": "Bad Badtz-Maru: Robo Battle",
+     "variant": "Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4DD29B09",
+     "target_crc32": "CF656781",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BadtzMaruGBC_0.9/Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps",
+     "sha256": "c04681306cf621903fb39b4c06a592b19b671b4c0d85c3d835b9fc60f05718a7",
+     "size": 366513,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9",
+     "notes": "**Bad Badtz-Maru: Robo Battle** (Imagineer, 2001) is a board game with robots, starring Sanrio's grumpy penguin. There is a big Robo Battle Tournament in Gorgeous Town, and Badtz-Maru wants to win it. Roll the dice, walk over the board, collect coins and cards, and dress your robot in better gear: weapons, helmets, armor and boots of three types that beat each other. When two players meet, their robots fight, also with dice. There are 16 boards, funny scenes with Anko, Sameo, Goro, Pandaba, Hana-Maru and Papa's Kobuns between them, and four mini games. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bad Badtz-Maru Robo Battle (Japan)*, 2 MB, CRC32 4DD29B09) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.bps` | normal | CF656781 |\n| `Bad.Badtz-Maru.Robo.Battle.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3B7CC71C |\n\nWith Floating IPS on the …"
     }
    ]
   },
@@ -17382,6 +17687,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E4EF71E1": {
+   "crc32": "E4EF71E1",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e6c970fd30af0fff",
+     "game": "Monster Race",
+     "variant": "monster-race-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C191BD66",
+     "target_crc32": "E4EF71E1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.2/monster-race-en-1.2.bps",
+     "sha256": "e6c970fd30af0ffff415319c06a938eb7905ffb6d8623e6d5a5ae698b1778d8b",
+     "size": 184650,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.2",
+     "notes": "The logo in the Super Game Boy border is now in English, and a name in the Special Thanks credits reads \"ZERO2 Atsushi Kume\" as in the Japanese game (it showed as \"67892\"). Saves from v1.0 and v1.1 carry over. A save made with the Japanese game does not work with the English patch, so start a new game. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is E4EF71E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+    }
+   ]
   },
   "E506C5D6": {
    "crc32": "E506C5D6",

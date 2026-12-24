@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "23FA5F53"
+ },
+ "crc32": "23FA5F53",
+ "size": 1048576,
+ "names": [
+  "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan)",
+  "Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori"
+ ],
+ "patches": [
+  {
+   "id": "7694121631e11b3b",
+   "game": "Senkai Ibunroku: Juntei Taisen",
+   "variant": "senkai-ibunroku-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "23FA5F53",
+   "target_crc32": "22FE7DA4",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/senkai-ibunroku-v1.0/senkai-ibunroku-en-v1.0.bps",
+   "sha256": "7694121631e11b3bb11261edb384fe8874936349c29ecce55d44618a589f7b75",
+   "size": 281520,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0",
+   "notes": "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan), CRC32 23FA5F53. Patched CRC32: 22FE7DA4. See games/senkai-ibunroku/README.md."
+  }
+ ],
+ "produced_by": []
+}

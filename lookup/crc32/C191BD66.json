@@ -8,9 +8,30 @@
  "names": [
   "First release. Apply to Monster Race (Japan) (SGB Enhanced)",
   "Monster Race",
-  "Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced)"
+  "Saves from v1.0 carry over. Apply to the original Monster Race (Japan) (SGB Enhanced)",
+  "ade with the Japanese game does not work with the English patch, so start a new game. Apply to the original Monster Race (Japan) (SGB Enhanced)"
  ],
  "patches": [
+  {
+   "id": "e6c970fd30af0fff",
+   "game": "Monster Race",
+   "variant": "monster-race-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C191BD66",
+   "target_crc32": "E4EF71E1",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-v1.2/monster-race-en-1.2.bps",
+   "sha256": "e6c970fd30af0ffff415319c06a938eb7905ffb6d8623e6d5a5ae698b1778d8b",
+   "size": 184650,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.2",
+   "notes": "The logo in the Super Game Boy border is now in English, and a name in the Special Thanks credits reads \"ZERO2 Atsushi Kume\" as in the Japanese game (it showed as \"67892\"). Saves from v1.0 and v1.1 carry over. A save made with the Japanese game does not work with the English patch, so start a new game. Apply to the original Monster Race (Japan) (SGB Enhanced), CRC32 C191BD66, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is E4EF71E1. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
+  },
   {
    "id": "11f8bb961506b56a",
    "game": "Monster Race",
@@ -18,7 +39,7 @@
    "version": "1.1",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "C191BD66",
