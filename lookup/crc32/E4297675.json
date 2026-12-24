@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E4297675"
+ },
+ "crc32": "E4297675",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4ebdf20cf8639d78",
+   "game": "Beyblade: Fighting Tournament",
+   "variant": "Beyblade.Fighting.Tournament.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1EC9DB95",
+   "target_crc32": "E4297675",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeFightingTournamentGBC_0.9/Beyblade.Fighting.Tournament.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "4ebdf20cf8639d7872eaf6c22c3494a54f777e009d3e0c27111b1320cb36bc6b",
+   "size": 383516,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9",
+   "notes": "**Beyblade: Fighting Tournament** (Hudson, 2000) is a role-playing game about spinning tops. You buy parts at the shop Komadaya, build and tune your own Beyblades, meet rivals all over the town and fight your way from the Turtle Cup up to the world cup. Takao, Kai, Max and Rei from the comic wait there as Cup Masters. In the battles the tops fight by themselves, while Blader DJ comments on every hit.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beyblade - Fighting Tournament (Japan)*, 2 MB, CRC32 1EC9DB95) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.Fighting.Tournament.GBC.EN.v0.9.bps` | normal | 40C83550 |\n| `Beyblade.Fighting.Tournament.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E4297675 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.Fighting.Tournament.GBC.EN.v0.9.bps\" \"Beyblade - Fighting Tournament (Japan).gbc\" \"Beyblade Fighting Tournament (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}

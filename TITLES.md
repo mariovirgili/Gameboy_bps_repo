@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 86 |
-| Game Boy Color | 385 | 114 |
+| Game Boy Color | 385 | 115 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (200)
+## Titles with translation patches (201)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -25,6 +25,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
+| ✅ | Beyblade - Fighting Tournament | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Bomberman Max - Ain Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
@@ -724,7 +725,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Beatmania GB | `0D9CB195` | — |
 |  | Beatmania GB - Gotcha Mix 2 | `B92A6D16` | — |
 |  | Beatmania GB 2 - Gotcha Mix | `59BEB372` | — |
-|  | Beyblade - Fighting Tournament | `1EC9DB95` | — |
+| ✅ | **Beyblade - Fighting Tournament** | `1EC9DB95` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
 |  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
 |  | Billiard Club | `210C4137` | — |
 | ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
