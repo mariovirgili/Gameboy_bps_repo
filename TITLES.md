@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 73 |
-| Game Boy Color | 385 | 103 |
+| Game Boy | 483 | 74 |
+| Game Boy Color | 385 | 106 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (176)
+## Titles with translation patches (180)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -26,6 +26,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
+| ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
 | ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
 | ✅ | Cross Hunter - Monster Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
@@ -76,7 +77,9 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) |
+| ✅ | Jisedai Begoma Battle Beyblade | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
 | ✅ | Juukou Senki Bullet Battlers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
+| ✅ | Kaitei Densetsu!! Treasure World | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
@@ -188,6 +191,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
 | ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) |
 | ✅ | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) |
+| ✅ | Zoids - Jashin Fukkatsu! Genobreaker Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
 | ✅ | Zok Zok Heroes | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |
 
 ## Game Boy (483 titles)
@@ -249,7 +253,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Chibi Maruko-chan 4 - Kore ga Nihon Da yo! Ouji-sama | `E55138BE` | — |
 |  | Chiki Chiki Machine Mou Race | `7E40044A` | — |
 |  | Chiki Chiki Tengoku | `EB33F601` | — |
-|  | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | `B3E8028D` | — |
+| ✅ | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster** | `B3E8028D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
 |  | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | `E5520693` | — |
 |  | Chousoku Spinner | `B4FA9CF2` | — |
 |  | Collection Pocket | `34E62C8B` | — |
@@ -833,12 +837,12 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 |  | Jinsei Game - Tomodachi Takusan Tsukurou yo! | `C8D46E99` | — |
-|  | Jisedai Begoma Battle Beyblade | `9C56977E` | — |
+| ✅ | **Jisedai Begoma Battle Beyblade** | `9C56977E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
 |  | Jissen ni Yakudatsu Tsumego | `55EFA05E` | — |
 |  | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | `9FA5CDB5` | — |
 | ✅ | **Juukou Senki Bullet Battlers** | `4039C187` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 |  | K.O. - The Pro Boxing | `69F08C89` | — |
-|  | Kaitei Densetsu!! Treasure World | `4C7258D9` | — |
+| ✅ | **Kaitei Densetsu!! Treasure World** | `4C7258D9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9) |
 |  | Kakurenbo Battle - Monster Tactics | `9CFA76C3` | — |
 | ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** | `459A126B` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
@@ -1064,7 +1068,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck | `4D6105F6` | — |
 |  | Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories | `BA7182C3` | — |
 |  | Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! | `EFAD8B34` | — |
-|  | Zoids - Jashin Fukkatsu! Genobreaker Hen | `96461918` `F36C874D` | — |
+| ✅ | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | `96461918` `F36C874D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
 |  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
 | ✅ | **Zok Zok Heroes** | `C09F9E1B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |
 

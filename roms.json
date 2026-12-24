@@ -5327,6 +5327,57 @@
    ],
    "produced_by": []
   },
+  "4C7258D9": {
+   "crc32": "4C7258D9",
+   "size": 1048576,
+   "names": [
+    "Kaitei Densetsu!! Treasure World",
+    "Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "ef978cdcc467b9e6",
+     "game": "Kaitei Densetsu!! Treasure World",
+     "variant": "Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4C7258D9",
+     "target_crc32": "5C8016A3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaiteiDensetsuGBC_0.9/Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps",
+     "sha256": "ef978cdcc467b9e67be4e96dcb9167c13356cccd17fa40a90771f44426657959",
+     "size": 85241,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
+     "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+    },
+    {
+     "id": "ecb6cb2730ca2d23",
+     "game": "Kaitei Densetsu!! Treasure World",
+     "variant": "Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4C7258D9",
+     "target_crc32": "F705B8A8",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaiteiDensetsuGBC_0.9/Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ecb6cb2730ca2d23919425eeaaa20a682ebfa97c26fb309c84bec05ff8778102",
+     "size": 85111,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
+     "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+    }
+   ],
+   "produced_by": []
+  },
   "4C764B46": {
    "crc32": "4C764B46",
    "size": 2097152,
@@ -6737,6 +6788,34 @@
     }
    ]
   },
+  "5C8016A3": {
+   "crc32": "5C8016A3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ef978cdcc467b9e6",
+     "game": "Kaitei Densetsu!! Treasure World",
+     "variant": "Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4C7258D9",
+     "target_crc32": "5C8016A3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaiteiDensetsuGBC_0.9/Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps",
+     "sha256": "ef978cdcc467b9e67be4e96dcb9167c13356cccd17fa40a90771f44426657959",
+     "size": 85241,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
+     "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+    }
+   ]
+  },
   "5CA3F55B": {
    "crc32": "5CA3F55B",
    "size": 4194304,
@@ -7295,6 +7374,34 @@
     }
    ],
    "produced_by": []
+  },
+  "62689EF7": {
+   "crc32": "62689EF7",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b2cfcc2c35d020b4",
+     "game": "Jisedai Begoma Battle Beyblade",
+     "variant": "beyblade-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C56977E",
+     "target_crc32": "62689EF7",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beyblade-v1.0/beyblade-en-1.0.bps",
+     "sha256": "b2cfcc2c35d020b4f2c6b6bce1f73897474c82cc29dead9b2a79f547d2d00108",
+     "size": 710240,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Jisedai Begoma Battle Beyblade (Japan), CRC32 9C56977E; the patched ROM's CRC32 is 62689EF7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/beyblade/README.md"
+    }
+   ]
   },
   "63159ACF": {
    "crc32": "63159ACF",
@@ -11277,6 +11384,37 @@
     }
    ]
   },
+  "9C56977E": {
+   "crc32": "9C56977E",
+   "size": 2097152,
+   "names": [
+    "English translation patch v1.0 (made with AI). First release. Apply to the original Jisedai Begoma Battle Beyblade (Japan)",
+    "Jisedai Begoma Battle Beyblade"
+   ],
+   "patches": [
+    {
+     "id": "b2cfcc2c35d020b4",
+     "game": "Jisedai Begoma Battle Beyblade",
+     "variant": "beyblade-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C56977E",
+     "target_crc32": "62689EF7",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beyblade-v1.0/beyblade-en-1.0.bps",
+     "sha256": "b2cfcc2c35d020b4f2c6b6bce1f73897474c82cc29dead9b2a79f547d2d00108",
+     "size": 710240,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Jisedai Begoma Battle Beyblade (Japan), CRC32 9C56977E; the patched ROM's CRC32 is 62689EF7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/beyblade/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "9C84285C": {
    "crc32": "9C84285C",
    "size": 8388608,
@@ -13086,6 +13224,37 @@
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
     }
    ]
+  },
+  "B3E8028D": {
+   "crc32": "B3E8028D",
+   "size": 524288,
+   "names": [
+    "Chou Mashin Eiyuu Den Wataru - Mazekko Monster",
+    "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "7140bcc603529b19",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters",
+     "variant": "wataru-mazekko-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3E8028D",
+     "target_crc32": "DA2746F0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-v1.0/wataru-mazekko-en-v1.0.bps",
+     "sha256": "7140bcc603529b19fef0bf14209f531f545343712a2a35e63c8662f0f16754f6",
+     "size": 58413,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced), CRC32 B3E8028D. Patched ROM CRC32 DA2746F0 (1 MB, MBC5, keep .gb). See the game page for details."
+    }
+   ],
+   "produced_by": []
   },
   "B3EB896B": {
    "crc32": "B3EB896B",
@@ -16507,6 +16676,34 @@
    ],
    "produced_by": []
   },
+  "DA2746F0": {
+   "crc32": "DA2746F0",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7140bcc603529b19",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters",
+     "variant": "wataru-mazekko-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3E8028D",
+     "target_crc32": "DA2746F0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-v1.0/wataru-mazekko-en-v1.0.bps",
+     "sha256": "7140bcc603529b19fef0bf14209f531f545343712a2a35e63c8662f0f16754f6",
+     "size": 58413,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced), CRC32 B3E8028D. Patched ROM CRC32 DA2746F0 (1 MB, MBC5, keep .gb). See the game page for details."
+    }
+   ]
+  },
   "DA2FCB5D": {
    "crc32": "DA2FCB5D",
    "size": 65536,
@@ -16749,6 +16946,34 @@
     }
    ],
    "produced_by": []
+  },
+  "DE3568D6": {
+   "crc32": "DE3568D6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bbdfbe1ada4d00db",
+     "game": "Zoids: Genobreaker",
+     "variant": "zoids-genobreaker-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F36C874D",
+     "target_crc32": "DE3568D6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zoids-genobreaker-v1.0/zoids-genobreaker-en-1.0.bps",
+     "sha256": "bbdfbe1ada4d00dbba95ae42ef8ceb2692fd63bd23cac2dae7d987c575d239b2",
+     "size": 137745,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Zoids - Jashin Fukkatsu! Genobreaker Hen (Japan), CRC32 F36C874D; the patched ROM's CRC32 is DE3568D6. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/zoids-genobreaker/README.md"
+    }
+   ]
   },
   "DE52FFDC": {
    "crc32": "DE52FFDC",
@@ -17980,6 +18205,37 @@
     }
    ]
   },
+  "F36C874D": {
+   "crc32": "F36C874D",
+   "size": 2097152,
+   "names": [
+    "Zoids - Jashin Fukkatsu! Genobreaker Hen",
+    "ish translation patch v1.0 (made with AI). First release. Apply to the original Zoids - Jashin Fukkatsu! Genobreaker Hen (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "bbdfbe1ada4d00db",
+     "game": "Zoids: Genobreaker",
+     "variant": "zoids-genobreaker-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F36C874D",
+     "target_crc32": "DE3568D6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zoids-genobreaker-v1.0/zoids-genobreaker-en-1.0.bps",
+     "sha256": "bbdfbe1ada4d00dbba95ae42ef8ceb2692fd63bd23cac2dae7d987c575d239b2",
+     "size": 137745,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0",
+     "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Zoids - Jashin Fukkatsu! Genobreaker Hen (Japan), CRC32 F36C874D; the patched ROM's CRC32 is DE3568D6. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/zoids-genobreaker/README.md"
+    }
+   ],
+   "produced_by": []
+  },
   "F38BC0E1": {
    "crc32": "F38BC0E1",
    "size": 4194304,
@@ -18469,6 +18725,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9",
      "notes": "**Cross Hunter** is a 2001 role playing game by NetVillage and Kodansha for the Game Boy Color, released only in Japan. It came out in three versions, all translated here: **Monster Hunter**, **Treasure Hunter** and **X Hunter**. Each one has its own hero, its own beginning and its own story on the island of Horizon, where the Demon King Zagan has taken peace away from the people. You fight in turn-based battles with up to two pets at your side, lock monsters into seals, and have the monster doctor teach their skills to your pets.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nPick the patch of your version and apply it to the original Japanese ROM (No-Intro, 4 MB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Japanese ROM | CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.bps` | Cross Hunter - Monster Hunter Version (Japan).gbc | 48E1BA7D | 616D8699 |\n| `Cross.Hunter.Monster.GBC.EN.v0.9.ALL.CAPS.bps` | the same | 48E1BA7D | D6D8FFF8 |\n| `Cross.Hunter.Treasure.GBC.EN.v0.9.bps` | Cross Hunter - Treasure Hunter Version (Japan).gbc | 623C1516 | 0365CE9F |\n| …"
+    }
+   ]
+  },
+  "F705B8A8": {
+   "crc32": "F705B8A8",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ecb6cb2730ca2d23",
+     "game": "Kaitei Densetsu!! Treasure World",
+     "variant": "Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4C7258D9",
+     "target_crc32": "F705B8A8",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaiteiDensetsuGBC_0.9/Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ecb6cb2730ca2d23919425eeaaa20a682ebfa97c26fb309c84bec05ff8778102",
+     "size": 85111,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
+     "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
     }
    ]
   },

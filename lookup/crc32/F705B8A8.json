@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F705B8A8"
+ },
+ "crc32": "F705B8A8",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ecb6cb2730ca2d23",
+   "game": "Kaitei Densetsu!! Treasure World",
+   "variant": "Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4C7258D9",
+   "target_crc32": "F705B8A8",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaiteiDensetsuGBC_0.9/Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "ecb6cb2730ca2d23919425eeaaa20a682ebfa97c26fb309c84bec05ff8778102",
+   "size": 85111,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
+   "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+  }
+ ]
+}
