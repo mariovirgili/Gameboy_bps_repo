@@ -10009,6 +10009,34 @@
    ],
    "produced_by": []
   },
+  "8046B243": {
+   "crc32": "8046B243",
+   "size": 32768,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8ff4d50a399f5422",
+     "game": "Chiki Chiki Heaven",
+     "variant": "Chiki.Chiki.Heaven.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EB33F601",
+     "target_crc32": "8046B243",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChikiChikiHeavenGB_0.9/Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+     "sha256": "8ff4d50a399f542217ad98d8523d74f5a5026eb1a77c2576806e1574b55cd311",
+     "size": 1569,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9",
+     "notes": "**Chiki Chiki Heaven** (*Chiki Chiki Tengoku*, J-Wing, 1995) is a small falling-block puzzle game. Keys, bells, rice balls and stars come out of a pipe in pairs. Put equal things side by side and turn them into stars, up to the end of the stage. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Chiki Chiki Tengoku (Japan)*, 32 KB, CRC32 EB33F601) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Chiki.Chiki.Heaven.GB.EN.v0.9.bps` | normal | 8046B243 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Chiki.Chiki.Heaven.GB.EN.v0.9.bps\" \"Chiki Chiki Tengoku (Japan).gb\" \"Chiki Chiki Heaven (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is translated**\n\n* The title logo. It was the only Japanese …"
+    }
+   ]
+  },
   "8080CD1B": {
    "crc32": "8080CD1B",
    "size": 2097152,
@@ -18866,6 +18894,37 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0",
      "notes": "English translation of Battle Crusher (Game Boy, Japan). Apply the BPS to CRC32 `EA4EB1A1`; the result is CRC32 `1A3456A0`. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/battle-crusher/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "EB33F601": {
+   "crc32": "EB33F601",
+   "size": 32768,
+   "names": [
+    "Chiki Chiki Tengoku",
+    "Chiki Chiki Tengoku (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "8ff4d50a399f5422",
+     "game": "Chiki Chiki Heaven",
+     "variant": "Chiki.Chiki.Heaven.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EB33F601",
+     "target_crc32": "8046B243",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChikiChikiHeavenGB_0.9/Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+     "sha256": "8ff4d50a399f542217ad98d8523d74f5a5026eb1a77c2576806e1574b55cd311",
+     "size": 1569,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9",
+     "notes": "**Chiki Chiki Heaven** (*Chiki Chiki Tengoku*, J-Wing, 1995) is a small falling-block puzzle game. Keys, bells, rice balls and stars come out of a pipe in pairs. Put equal things side by side and turn them into stars, up to the end of the stage. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Chiki Chiki Tengoku (Japan)*, 32 KB, CRC32 EB33F601) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Chiki.Chiki.Heaven.GB.EN.v0.9.bps` | normal | 8046B243 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Chiki.Chiki.Heaven.GB.EN.v0.9.bps\" \"Chiki Chiki Tengoku (Japan).gb\" \"Chiki Chiki Heaven (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is translated**\n\n* The title logo. It was the only Japanese …"
     }
    ],
    "produced_by": []

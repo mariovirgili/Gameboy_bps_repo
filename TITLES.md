@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 82 |
+| Game Boy | 483 | 83 |
 | Game Boy Color | 385 | 112 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (194)
+## Titles with translation patches (195)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -29,6 +29,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 | ✅ | Chachamaru Boukenki 3 - Abyss no Tou | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
+| ✅ | Chiki Chiki Tengoku | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9) |
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
@@ -266,7 +267,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Chibi Maruko-chan 3 - Mezase! Game Taishou no Maki | `44E933C8` | — |
 |  | Chibi Maruko-chan 4 - Kore ga Nihon Da yo! Ouji-sama | `E55138BE` | — |
 |  | Chiki Chiki Machine Mou Race | `7E40044A` | — |
-|  | Chiki Chiki Tengoku | `EB33F601` | — |
+| ✅ | **Chiki Chiki Tengoku** | `EB33F601` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9) |
 | ✅ | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster** | `B3E8028D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
 | ✅ | **Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2** | `E5520693` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0) |
 |  | Chousoku Spinner | `B4FA9CF2` | — |

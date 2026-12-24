@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T06:21:41+00:00",
+  "generated_at": "2026-12-24T06:29:59+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 387,
+  "count": 388,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1356,6 +1356,60 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:932394332:2026-12-24T04:47:29Z:26690",
         "release_notes": "English translation of Chachamaru Boukenki 3: Abyss no Tou (Japan), CRC32 9DFD4BC0. Patched ROM CRC32 14DDB069. See games/chachamaru-3/README.md for how to patch, what is translated and the secret codes."
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "8ff4d50a399f5422",
+      "game": "Chiki Chiki Heaven",
+      "variant": "Chiki.Chiki.Heaven.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "EB33F601",
+      "target_crc32": "8046B243",
+      "source_rom": {
+        "crc32": "EB33F601",
+        "size": 32768,
+        "crc32_from": "bps",
+        "name": "Chiki Chiki Tengoku (Japan)"
+      },
+      "target_rom": {
+        "crc32": "8046B243",
+        "size": 32768,
+        "crc32_from": "bps"
+      },
+      "file_name": "Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ChikiChikiHeavenGB_0.9/Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChikiChikiHeavenGB_0.9/Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+      "size": 1569,
+      "sha256": "8ff4d50a399f542217ad98d8523d74f5a5026eb1a77c2576806e1574b55cd311",
+      "patch_crc32": "2144DF1C",
+      "source_size": 32768,
+      "target_size": 32768,
+      "patch_crc32_footer": "8A3AF1EF",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ChikiChikiHeavenGB_0.9",
+        "release_name": "[GB Release] Chiki Chiki Heaven (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9",
+        "published_at": "2026-12-24T06:27:54Z",
+        "prerelease": false,
+        "asset_name": "Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ChikiChikiHeavenGB_0.9/Chiki.Chiki.Heaven.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:932782698:2026-12-24T06:27:43Z:1569",
+        "release_notes": "**Chiki Chiki Heaven** (*Chiki Chiki Tengoku*, J-Wing, 1995) is a small falling-block puzzle game. Keys, bells, rice balls and stars come out of a pipe in pairs. Put equal things side by side and turn them into stars, up to the end of the stage. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Chiki Chiki Tengoku (Japan)*, 32 KB, CRC32 EB33F601) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Chiki.Chiki.Heaven.GB.EN.v0.9.bps` | normal | 8046B243 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Chiki.Chiki.Heaven.GB.EN.v0.9.bps\" \"Chiki Chiki Tengoku (Japan).gb\" \"Chiki Chiki Heaven (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is translated**\n\n* The title logo. It was the only Japanese …"
       },
       "first_seen": "2026-12-24"
     },
