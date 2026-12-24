@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 85 |
-| Game Boy Color | 385 | 112 |
+| Game Boy | 483 | 86 |
+| Game Boy Color | 385 | 114 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (197)
+## Titles with translation patches (200)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -26,6 +26,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
+| ✅ | Bomberman Max - Ain Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 | ✅ | Chachamaru Boukenki 3 - Abyss no Tou | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
@@ -49,6 +50,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | Dino Breeder 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
+| ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
@@ -136,6 +138,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
+| ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0) |
 | ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
@@ -518,7 +521,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Nikkan Berutomo Club | `AD3F851D` | — |
 |  | Ninku | `B50119EB` | — |
 |  | Ninku Dai-2-dan - Ninku Sensou Hen | `7F818772` | — |
-|  | Nintama Rantarou GB | `BD223184` | — |
+| ✅ | **Nintama Rantarou GB** | `BD223184` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0) |
 |  | Nintama Rantarou GB - Eawase Challenge Puzzle | `0E37E462` | — |
 |  | Nontan to Issho - Kurukuru Puzzle | `6CD63B0B` | — |
 |  | Noobow | `8BBCC8BB` | — |
@@ -726,7 +729,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Billiard Club | `210C4137` | — |
 | ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 |  | Boku no Camp-jou | `C87120B5` | — |
-|  | Bomberman Max - Ain Version | `545E0DA2` | — |
+| ✅ | **Bomberman Max - Ain Version** | `545E0DA2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
 | ✅ | **Bouken! Dondoko Shima** | `5FE759C7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | **Brave Saga - Shinshou Astaria** | `5D5D294A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 |  | Burger Burger Pocket - Hamburger Simulation | `1ABCEDBE` | — |
@@ -768,7 +771,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
 |  | Donkey Kong GB - Dinky Kong & Dixie Kong | `28D7E8D3` | — |
 |  | Doraemon - Aruke Aruke Labyrinth | `F6D79A79` | — |
-|  | Doraemon - Kimi to Pet no Monogatari | `2FA46211` | — |
+| ✅ | **Doraemon - Kimi to Pet no Monogatari** | `2FA46211` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
 |  | Doraemon Kart 2 | `CF1A2038` | — |
 |  | Doraemon Memories - Nobita no Omoide Daibouken | `D187CEC4` | — |
 |  | Doraemon no Quiz Boy | `3BBF9EA8` `915356E3` | — |

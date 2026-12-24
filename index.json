@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T06:59:44+00:00",
+  "generated_at": "2026-12-24T08:33:36+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 390,
+  "count": 394,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1143,6 +1143,114 @@
         "release_notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "eab075eb4e2710ba",
+      "game": "Bomberman Max: Ain Version",
+      "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "545E0DA2",
+      "target_crc32": "74D3402D",
+      "source_rom": {
+        "crc32": "545E0DA2",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Bomberman Max - Ain Version (Japan)"
+      },
+      "target_rom": {
+        "crc32": "74D3402D",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 67967,
+      "sha256": "eab075eb4e2710ba9ce7cf6a0f4543656f67c3b05a15c27c485785801148327b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "A0DB2FB5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BombermanMaxAinGBC_0.9",
+        "release_name": "[GBC Release] Bomberman Max: Ain Version (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+        "published_at": "2026-12-24T08:31:31Z",
+        "prerelease": false,
+        "asset_name": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:933305691:2026-12-24T08:31:13Z:67967",
+        "release_notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "9131ca85dc25fba1",
+      "game": "Bomberman Max: Ain Version",
+      "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "545E0DA2",
+      "target_crc32": "49B85108",
+      "source_rom": {
+        "crc32": "545E0DA2",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Bomberman Max - Ain Version (Japan)"
+      },
+      "target_rom": {
+        "crc32": "49B85108",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+      "size": 65862,
+      "sha256": "9131ca85dc25fba171179718c47852d482761294a04ca3b8644c17344c8f2971",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "8A0F5BBC",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BombermanMaxAinGBC_0.9",
+        "release_name": "[GBC Release] Bomberman Max: Ain Version (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+        "published_at": "2026-12-24T08:31:31Z",
+        "prerelease": false,
+        "asset_name": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:933305586:2026-12-24T08:31:13Z:65862",
+        "release_notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "93ad6179dc7679b8",
@@ -3685,6 +3793,59 @@
         "release_notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
       },
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "7e8b612d3162aac4",
+      "game": "Doraemon: You & Your Pet's Story",
+      "variant": "doraemon-pet-en-v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "2FA46211",
+      "target_crc32": "7EF2CDAF",
+      "source_rom": {
+        "crc32": "2FA46211",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "7EF2CDAF",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "doraemon-pet-en-v1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+      "size": 236653,
+      "sha256": "7e8b612d3162aac46cbeba5f59f6df9ffca94f8f8b13d4e11cf01a9f697f73ea",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "A1E74F7A",
+      "patch_checksum_ok": true,
+      "bps_metadata": "doraemon-pet-v1.0 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "doraemon-pet-v1.0",
+        "release_name": "Doraemon: You & Your Pet's Story English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0",
+        "published_at": "2026-12-24T07:01:44Z",
+        "prerelease": false,
+        "asset_name": "doraemon-pet-en-v1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:932920689:2026-12-24T07:01:43Z:236653",
+        "release_notes": "English translation patch for Doraemon: Kimi to Pet no Monogatari (Game Boy Color). Apply doraemon-pet-en-v1.0.bps to the Japanese ROM (CRC32 2FA46211); the patched ROM has CRC32 7EF2CDAF. Details: games/doraemon-pet/README.md."
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "48e06bd6bdd0a898",
@@ -13843,6 +14004,60 @@
         "release_notes": "English translation patch v1.1 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). The 12 victory cards and five other drawn screens that v1.0 left in Japanese are now in English. Apply nettou-samurai-zankurou-en-1.1.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 9230D3A3, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "d13c3a1768f587aa",
+      "game": "Nintama Rantarou GB",
+      "variant": "nintama-rantarou-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BD223184",
+      "target_crc32": "7FBF6670",
+      "source_rom": {
+        "crc32": "BD223184",
+        "size": 262144,
+        "crc32_from": "bps",
+        "name": "English translation patch for Nintama Rantarou GB (Japan)"
+      },
+      "target_rom": {
+        "crc32": "7FBF6670",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "nintama-rantarou-en-1.0.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/nintama-rantarou-v1.0/nintama-rantarou-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nintama-rantarou-v1.0/nintama-rantarou-en-1.0.bps",
+      "size": 49315,
+      "sha256": "d13c3a1768f587aa30f787716f46ac237ee0356422c57d43eaa94ad931fb594c",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 524288,
+      "patch_crc32_footer": "05CC9FCA",
+      "patch_checksum_ok": true,
+      "bps_metadata": "nintama-rantarou-en-1.0 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "nintama-rantarou-v1.0",
+        "release_name": "Nintama Rantarou GB - English v1.0",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0",
+        "published_at": "2026-12-24T07:00:01Z",
+        "prerelease": false,
+        "asset_name": "nintama-rantarou-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/nintama-rantarou-v1.0/nintama-rantarou-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:932913371:2026-12-24T07:00:00Z:49315",
+        "release_notes": "English translation patch for Nintama Rantarou GB (Japan), CRC32 BD223184. Patched ROM CRC32 7FBF6670. AI translation; see the game page for details."
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "bbf69c56c1fb8e2c",

@@ -3547,6 +3547,36 @@
    ],
    "produced_by": []
   },
+  "2FA46211": {
+   "crc32": "2FA46211",
+   "size": 1048576,
+   "names": [
+    "Doraemon - Kimi to Pet no Monogatari"
+   ],
+   "patches": [
+    {
+     "id": "7e8b612d3162aac4",
+     "game": "Doraemon: You & Your Pet's Story",
+     "variant": "doraemon-pet-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FA46211",
+     "target_crc32": "7EF2CDAF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+     "sha256": "7e8b612d3162aac46cbeba5f59f6df9ffca94f8f8b13d4e11cf01a9f697f73ea",
+     "size": 236653,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0",
+     "notes": "English translation patch for Doraemon: Kimi to Pet no Monogatari (Game Boy Color). Apply doraemon-pet-en-v1.0.bps to the Japanese ROM (CRC32 2FA46211); the patched ROM has CRC32 7EF2CDAF. Details: games/doraemon-pet/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "2FE5D3AF": {
    "crc32": "2FE5D3AF",
    "size": 524288,
@@ -5335,6 +5365,34 @@
    ],
    "produced_by": []
   },
+  "49B85108": {
+   "crc32": "49B85108",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9131ca85dc25fba1",
+     "game": "Bomberman Max: Ain Version",
+     "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "545E0DA2",
+     "target_crc32": "49B85108",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+     "sha256": "9131ca85dc25fba171179718c47852d482761294a04ca3b8644c17344c8f2971",
+     "size": 65862,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+     "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "4AA209CD": {
    "crc32": "4AA209CD",
    "size": 1048576,
@@ -6284,6 +6342,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0",
      "notes": "English translation of Koukiatsu Boy (Japan), CRC32 53FF8041. Patched ROM CRC32 67FC4D52. See games/koukiatsu-boy/README.md for how to patch and what is translated."
+    }
+   ],
+   "produced_by": []
+  },
+  "545E0DA2": {
+   "crc32": "545E0DA2",
+   "size": 2097152,
+   "names": [
+    "Bomberman Max - Ain Version",
+    "Bomberman Max - Ain Version (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9131ca85dc25fba1",
+     "game": "Bomberman Max: Ain Version",
+     "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "545E0DA2",
+     "target_crc32": "49B85108",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+     "sha256": "9131ca85dc25fba171179718c47852d482761294a04ca3b8644c17344c8f2971",
+     "size": 65862,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+     "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "eab075eb4e2710ba",
+     "game": "Bomberman Max: Ain Version",
+     "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "545E0DA2",
+     "target_crc32": "74D3402D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "eab075eb4e2710ba9ce7cf6a0f4543656f67c3b05a15c27c485785801148327b",
+     "size": 67967,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+     "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -9240,6 +9349,34 @@
     }
    ]
   },
+  "74D3402D": {
+   "crc32": "74D3402D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eab075eb4e2710ba",
+     "game": "Bomberman Max: Ain Version",
+     "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "545E0DA2",
+     "target_crc32": "74D3402D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "eab075eb4e2710ba9ce7cf6a0f4543656f67c3b05a15c27c485785801148327b",
+     "size": 67967,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+     "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "755152BB": {
    "crc32": "755152BB",
    "size": 131072,
@@ -10008,6 +10145,62 @@
     }
    ],
    "produced_by": []
+  },
+  "7EF2CDAF": {
+   "crc32": "7EF2CDAF",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7e8b612d3162aac4",
+     "game": "Doraemon: You & Your Pet's Story",
+     "variant": "doraemon-pet-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FA46211",
+     "target_crc32": "7EF2CDAF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+     "sha256": "7e8b612d3162aac46cbeba5f59f6df9ffca94f8f8b13d4e11cf01a9f697f73ea",
+     "size": 236653,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0",
+     "notes": "English translation patch for Doraemon: Kimi to Pet no Monogatari (Game Boy Color). Apply doraemon-pet-en-v1.0.bps to the Japanese ROM (CRC32 2FA46211); the patched ROM has CRC32 7EF2CDAF. Details: games/doraemon-pet/README.md."
+    }
+   ]
+  },
+  "7FBF6670": {
+   "crc32": "7FBF6670",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d13c3a1768f587aa",
+     "game": "Nintama Rantarou GB",
+     "variant": "nintama-rantarou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD223184",
+     "target_crc32": "7FBF6670",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nintama-rantarou-v1.0/nintama-rantarou-en-1.0.bps",
+     "sha256": "d13c3a1768f587aa30f787716f46ac237ee0356422c57d43eaa94ad931fb594c",
+     "size": 49315,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0",
+     "notes": "English translation patch for Nintama Rantarou GB (Japan), CRC32 BD223184. Patched ROM CRC32 7FBF6670. AI translation; see the game page for details."
+    }
+   ]
   },
   "7FC82432": {
    "crc32": "7FC82432",
@@ -14961,6 +15154,37 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Settings on the title screen. Original ROM CRC32 BC617834.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "BD223184": {
+   "crc32": "BD223184",
+   "size": 262144,
+   "names": [
+    "English translation patch for Nintama Rantarou GB (Japan)",
+    "Nintama Rantarou GB"
+   ],
+   "patches": [
+    {
+     "id": "d13c3a1768f587aa",
+     "game": "Nintama Rantarou GB",
+     "variant": "nintama-rantarou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD223184",
+     "target_crc32": "7FBF6670",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nintama-rantarou-v1.0/nintama-rantarou-en-1.0.bps",
+     "sha256": "d13c3a1768f587aa30f787716f46ac237ee0356422c57d43eaa94ad931fb594c",
+     "size": 49315,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0",
+     "notes": "English translation patch for Nintama Rantarou GB (Japan), CRC32 BD223184. Patched ROM CRC32 7FBF6670. AI translation; see the game page for details."
     }
    ],
    "produced_by": []

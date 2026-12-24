@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7EF2CDAF"
+ },
+ "crc32": "7EF2CDAF",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7e8b612d3162aac4",
+   "game": "Doraemon: You & Your Pet's Story",
+   "variant": "doraemon-pet-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2FA46211",
+   "target_crc32": "7EF2CDAF",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.0/doraemon-pet-en-v1.0.bps",
+   "sha256": "7e8b612d3162aac46cbeba5f59f6df9ffca94f8f8b13d4e11cf01a9f697f73ea",
+   "size": 236653,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0",
+   "notes": "English translation patch for Doraemon: Kimi to Pet no Monogatari (Game Boy Color). Apply doraemon-pet-en-v1.0.bps to the Japanese ROM (CRC32 2FA46211); the patched ROM has CRC32 7EF2CDAF. Details: games/doraemon-pet/README.md."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "545E0DA2"
+ },
+ "crc32": "545E0DA2",
+ "size": 2097152,
+ "names": [
+  "Bomberman Max - Ain Version",
+  "Bomberman Max - Ain Version (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "9131ca85dc25fba1",
+   "game": "Bomberman Max: Ain Version",
+   "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "545E0DA2",
+   "target_crc32": "49B85108",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps",
+   "sha256": "9131ca85dc25fba171179718c47852d482761294a04ca3b8644c17344c8f2971",
+   "size": 65862,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+   "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "eab075eb4e2710ba",
+   "game": "Bomberman Max: Ain Version",
+   "variant": "Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "545E0DA2",
+   "target_crc32": "74D3402D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BombermanMaxAinGBC_0.9/Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "eab075eb4e2710ba9ce7cf6a0f4543656f67c3b05a15c27c485785801148327b",
+   "size": 67967,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
+   "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}
