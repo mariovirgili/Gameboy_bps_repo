@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 80 |
+| Game Boy | 483 | 82 |
 | Game Boy Color | 385 | 112 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (192)
+## Titles with translation patches (194)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -135,6 +135,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
+| ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
 | ✅ | Otogibanashi Taisen | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1) |
@@ -159,6 +160,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
 | ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.2) |
 | ✅ | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
+| ✅ | Rock'n! Monster!! | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9) |
 | ✅ | Rokumon Tengai Mon-Colle-Knight GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mon-colle-knight-v1.0) |
 | ✅ | Sanrio Timenet - Kako Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.0) |
 | ✅ | SD Gundam Gaiden - Lacroan' Heroes | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SDGundamLacroanHeroesGB_0.9) |
@@ -519,7 +521,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Noobow | `8BBCC8BB` | — |
 |  | Oni II - Oni Densetsu | `2F895DF5` | — |
 |  | Oni III - Kuro no Hakaishin | `6CD62FDB` | — |
-|  | Oni IV - Kijin no Ketsuzoku | `BEFF4F57` | — |
+| ✅ | **Oni IV - Kijin no Ketsuzoku** | `BEFF4F57` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0) |
 | ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 |  | Onigashima Pachinkoten | `F54EC8EB` | — |
 | ✅ | **Othello World** | `64D13A6D` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
@@ -588,7 +590,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Rentaiou | `2350922B` | — |
 |  | Roadster | `04453E78` | — |
 | ✅ | **Robot Ponkots - Sun Version - Comic Bom Bom Special Version** | `857B4019` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
-|  | Rock'n! Monster!! | `630299C1` | — |
+| ✅ | **Rock'n! Monster!!** | `630299C1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9) |
 |  | Saigo no Nindou | `B864A3B6` | — |
 |  | Sakigake!! Otoko Juku - Meioutou Kessen | `2F0F7F63` | — |
 |  | Same Game | `70393C0F` | — |

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BEFF4F57"
+ },
+ "crc32": "BEFF4F57",
+ "size": 262144,
+ "names": [
+  "Oni IV - Kijin no Ketsuzoku"
+ ],
+ "patches": [
+  {
+   "id": "bbf69c56c1fb8e2c",
+   "game": "ONI IV: Bloodline of the Demon God",
+   "variant": "oni-iv-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BEFF4F57",
+   "target_crc32": "A56CEA74",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/oni-iv-v1.0/oni-iv-en-1.0.bps",
+   "sha256": "bbf69c56c1fb8e2c713ddf1963b41738979e80b27e83875fbaf118caaf0388c4",
+   "size": 91112,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0",
+   "notes": "English translation of ONI IV: Kijin no Ketsuzoku (Game Boy, Japan), CRC32 `BEFF4F57`. Patched ROM CRC32 `A56CEA74`. See the game page for how to patch.\n\nGame guide and browser patching on Retro Retold · ONI IV"
+  }
+ ],
+ "produced_by": []
+}

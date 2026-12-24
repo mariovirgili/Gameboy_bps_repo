@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2BC5E44E"
+ },
+ "crc32": "2BC5E44E",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6af196074e8e8eda",
+   "game": "Rock'n! Monster!!",
+   "variant": "Rockn.Monster.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "630299C1",
+   "target_crc32": "2BC5E44E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RocknMonsterGB_0.9/Rockn.Monster.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "6af196074e8e8edaf1be543888ed0553e53a3a42d47425020e8158a2fcc5e678",
+   "size": 64479,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
+   "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+  }
+ ]
+}

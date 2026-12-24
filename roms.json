@@ -3301,6 +3301,34 @@
     }
    ]
   },
+  "2BC5E44E": {
+   "crc32": "2BC5E44E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6af196074e8e8eda",
+     "game": "Rock'n! Monster!!",
+     "variant": "Rockn.Monster.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "630299C1",
+     "target_crc32": "2BC5E44E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RocknMonsterGB_0.9/Rockn.Monster.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6af196074e8e8edaf1be543888ed0553e53a3a42d47425020e8158a2fcc5e678",
+     "size": 64479,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
+     "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+    }
+   ]
+  },
   "2BCB5F78": {
    "crc32": "2BCB5F78",
    "size": 4194304,
@@ -7772,6 +7800,57 @@
     }
    ]
   },
+  "630299C1": {
+   "crc32": "630299C1",
+   "size": 524288,
+   "names": [
+    "Rock'n! Monster!!",
+    "Rock'n! Monster!! (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "3fb4368cfe4f7b20",
+     "game": "Rock'n! Monster!!",
+     "variant": "Rockn.Monster.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "630299C1",
+     "target_crc32": "88CE143C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RocknMonsterGB_0.9/Rockn.Monster.GB.EN.v0.9.bps",
+     "sha256": "3fb4368cfe4f7b20a85917c98a07885e67e90fa5ed5e02359177c883a27c10ef",
+     "size": 56242,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
+     "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+    },
+    {
+     "id": "6af196074e8e8eda",
+     "game": "Rock'n! Monster!!",
+     "variant": "Rockn.Monster.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "630299C1",
+     "target_crc32": "2BC5E44E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RocknMonsterGB_0.9/Rockn.Monster.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6af196074e8e8edaf1be543888ed0553e53a3a42d47425020e8158a2fcc5e678",
+     "size": 64479,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
+     "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+    }
+   ],
+   "produced_by": []
+  },
   "63159ACF": {
    "crc32": "63159ACF",
    "size": 2097152,
@@ -10582,6 +10661,34 @@
    ],
    "produced_by": []
   },
+  "88CE143C": {
+   "crc32": "88CE143C",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3fb4368cfe4f7b20",
+     "game": "Rock'n! Monster!!",
+     "variant": "Rockn.Monster.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "630299C1",
+     "target_crc32": "88CE143C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RocknMonsterGB_0.9/Rockn.Monster.GB.EN.v0.9.bps",
+     "sha256": "3fb4368cfe4f7b20a85917c98a07885e67e90fa5ed5e02359177c883a27c10ef",
+     "size": 56242,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
+     "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+    }
+   ]
+  },
   "892797EA": {
    "crc32": "892797EA",
    "size": 4194304,
@@ -12620,6 +12727,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
      "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
+  "A56CEA74": {
+   "crc32": "A56CEA74",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bbf69c56c1fb8e2c",
+     "game": "ONI IV: Bloodline of the Demon God",
+     "variant": "oni-iv-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BEFF4F57",
+     "target_crc32": "A56CEA74",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/oni-iv-v1.0/oni-iv-en-1.0.bps",
+     "sha256": "bbf69c56c1fb8e2c713ddf1963b41738979e80b27e83875fbaf118caaf0388c4",
+     "size": 91112,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0",
+     "notes": "English translation of ONI IV: Kijin no Ketsuzoku (Game Boy, Japan), CRC32 `BEFF4F57`. Patched ROM CRC32 `A56CEA74`. See the game page for how to patch.\n\nGame guide and browser patching on Retro Retold · ONI IV"
     }
    ]
   },
@@ -14774,6 +14909,36 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0",
      "notes": "English translation patch for **Hiryuu no Ken Retsuden GB** (Game Boy Color, Culture Brain 2000), a Flying Dragon action game and one-on-one fighter released only in Japan. Made with AI (Claude); every judgement call was decided by a person.\n\n- The whole action-mode story in English (115 messages), the attract intro and the mission prompts\n- All menus (mode select, controls, game level, style, matches) and the pause screen\n- English staff roll\n- Title logo redrawn as FLYING DRAGON / RETSUDEN GB\n- Official Flying Dragon names (Ryuhi, Gengai, Suzaku, the Tusk Soldiers)\n- Secret: finish Action Mode and press START on the ending screen for a second loop with a hidden final boss\n\nApply `hiryuu-no-ken-retsuden-en-1.0.bps` to `Hiryuu no Ken - Retsuden GB (Japan).gbc` (CRC32 BDAE91E8, SHA-1 75db7acdfa206e539c385b928da07c6b0c776308). Result: CRC32 A58A6450, SHA-1 4d04e7eebdc1ff12954334df76202bd133c4d245.\n\nDetails, screenshots and secrets: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/hiryuu-no-ken-retsuden/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "BEFF4F57": {
+   "crc32": "BEFF4F57",
+   "size": 262144,
+   "names": [
+    "Oni IV - Kijin no Ketsuzoku"
+   ],
+   "patches": [
+    {
+     "id": "bbf69c56c1fb8e2c",
+     "game": "ONI IV: Bloodline of the Demon God",
+     "variant": "oni-iv-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BEFF4F57",
+     "target_crc32": "A56CEA74",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/oni-iv-v1.0/oni-iv-en-1.0.bps",
+     "sha256": "bbf69c56c1fb8e2c713ddf1963b41738979e80b27e83875fbaf118caaf0388c4",
+     "size": 91112,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0",
+     "notes": "English translation of ONI IV: Kijin no Ketsuzoku (Game Boy, Japan), CRC32 `BEFF4F57`. Patched ROM CRC32 `A56CEA74`. See the game page for how to patch.\n\nGame guide and browser patching on Retro Retold · ONI IV"
     }
    ],
    "produced_by": []
