@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 88 |
-| Game Boy Color | 385 | 127 |
+| Game Boy Color | 385 | 128 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (215)
+## Titles with translation patches (216)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -90,6 +90,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Hitori de Dekirumon! - Cooking Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dekirumon-v1.0) |
 | ✅ | Hunter x Hunter - Hunter no Keifu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
+| ✅ | Jaguar Mishin Sashi Senyou Soft - Mario Family | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
@@ -867,7 +868,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | J.League Excite Stage Tactics | `558F4631` | — |
 |  | Jagainu-kun | `AEB634C5` | — |
 |  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
-|  | Jaguar Mishin Sashi Senyou Soft - Mario Family | `AB3F3CEF` | — |
+| ✅ | **Jaguar Mishin Sashi Senyou Soft - Mario Family** | `AB3F3CEF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
 |  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
 | ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |

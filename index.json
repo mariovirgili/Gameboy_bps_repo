@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T17:48:39+00:00",
+  "generated_at": "2026-12-24T18:09:06+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 422,
+  "count": 424,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -10027,6 +10027,114 @@
         "release_notes": "First release. Apply to the original Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken (Japan), CRC32 2D439D0D. Patched CRC32: 10D4DB09. See games/mahoujin-guruguru/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "3a33d924b93a0481",
+      "game": "Mario Family",
+      "variant": "Mario.Family.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AB3F3CEF",
+      "target_crc32": "0A0F7891",
+      "source_rom": {
+        "crc32": "AB3F3CEF",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)"
+      },
+      "target_rom": {
+        "crc32": "0A0F7891",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 33521,
+      "sha256": "3a33d924b93a04815fa0603a78f90c99a3bb525f469db65dbf2ad85c555c8a56",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "C8CE62A4",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MarioFamilyGBC_0.9",
+        "release_name": "[GBC Release] Mario Family (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
+        "published_at": "2026-12-24T18:06:35Z",
+        "prerelease": false,
+        "asset_name": "Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:936003306:2026-12-24T18:06:12Z:33521",
+        "release_notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "c94ccca27ac3f9fd",
+      "game": "Mario Family",
+      "variant": "Mario.Family.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AB3F3CEF",
+      "target_crc32": "14C44A6B",
+      "source_rom": {
+        "crc32": "AB3F3CEF",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)"
+      },
+      "target_rom": {
+        "crc32": "14C44A6B",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Mario.Family.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.bps",
+      "size": 32315,
+      "sha256": "c94ccca27ac3f9fd01eedc1bce5cc90a1e86a5a5dbd9ccbb9121f296d6b1ca2b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "E8594E41",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MarioFamilyGBC_0.9",
+        "release_name": "[GBC Release] Mario Family (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
+        "published_at": "2026-12-24T18:06:35Z",
+        "prerelease": false,
+        "asset_name": "Mario.Family.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:936003256:2026-12-24T18:06:11Z:32315",
+        "release_notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "54e4c6de485e18e4",

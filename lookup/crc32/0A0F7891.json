@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0A0F7891"
+ },
+ "crc32": "0A0F7891",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3a33d924b93a0481",
+   "game": "Mario Family",
+   "variant": "Mario.Family.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AB3F3CEF",
+   "target_crc32": "0A0F7891",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "3a33d924b93a04815fa0603a78f90c99a3bb525f469db65dbf2ad85c555c8a56",
+   "size": 33521,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
+   "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+  }
+ ]
+}
