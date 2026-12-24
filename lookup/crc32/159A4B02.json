@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "159A4B02"
+ },
+ "crc32": "159A4B02",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6cfb0921bebf827f",
+   "game": "Dragon Slayer Gaiden",
+   "variant": "dragon-slayer-gaiden-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "10DCBDC3",
+   "target_crc32": "159A4B02",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.2/dragon-slayer-gaiden-en-1.2.bps",
+   "sha256": "6cfb0921bebf827f01508ee14a87ce6ce604f2d2a2ca94d6c7b56e2777e2b107",
+   "size": 31863,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2",
+   "notes": "A small fix for Dragon Slayer Gaiden. Apply to the original Japanese ROM (not to an already patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is 159A4B02. Saves made with earlier versions carry over.\n\n* One line in the Sun Flame scene now starts with a capital letter (\"Please let me go.\").\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+  }
+ ]
+}

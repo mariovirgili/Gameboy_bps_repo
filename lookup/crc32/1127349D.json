@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1127349D"
+ },
+ "crc32": "1127349D",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "fbdf9288c08ee42d",
+   "game": "Magical Taruruuto-kun",
+   "variant": "Magical.Taruruuto-kun.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9C4F54F1",
+   "target_crc32": "1127349D",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MagicalTaruruutoKunGB_0.9/Magical.Taruruuto-kun.GB.EN.v0.9.bps",
+   "sha256": "fbdf9288c08ee42da5c33f82ce55961c2e83ffd9f8927cae66c504c87f0d1931",
+   "size": 8278,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
+   "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+  }
+ ]
+}

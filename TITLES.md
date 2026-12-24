@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 90 |
+| Game Boy | 483 | 91 |
 | Game Boy Color | 385 | 129 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (219)
+## Titles with translation patches (220)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -57,7 +57,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Dino Breeder 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
-| ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1) |
+| ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2) |
 | ✅ | DT - Lords of Genomes | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.1) |
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 | ✅ | Dungeon Savior | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1) |
@@ -117,6 +117,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
+| ✅ | Magical Taruruuto-kun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
 | ✅ | Mahjong Joou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0) |
 | ✅ | Mahjong Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 | ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
@@ -154,7 +155,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0) |
-| ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0) |
+| ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
 | ✅ | Otogibanashi Taisen | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.1) |
@@ -328,7 +329,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! | `229E9113` | — |
 |  | Dragon Ball Z - Gokuu Gekitouden | `FF3C027D` | — |
 |  | Dragon Ball Z - Gokuu Hishouden | `38DA46D7` | — |
-| ✅ | **Dragon Slayer Gaiden - Nemuri no Oukan** | `10DCBDC3` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.1) |
+| ✅ | **Dragon Slayer Gaiden - Nemuri no Oukan** | `10DCBDC3` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2) |
 |  | Dragon Slayer I | `308A2465` | — |
 |  | Druaga no Tou | `F924BDB1` | — |
 | ✅ | **Dungeon Land** | `11BE4B45` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
@@ -476,7 +477,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **Maerchen Club** | `CDFD660A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 |  | Magic Knight Rayearth | `94838A81` | — |
 |  | Magic Knight Rayearth 2nd. - The Missing Colors | `00202DFA` | — |
-|  | Magical Taruruuto-kun | `9C4F54F1` | — |
+| ✅ | **Magical Taruruuto-kun** | `9C4F54F1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
 |  | Magical Taruruuto-kun 2 - Raibaa Zone Panic!! | `0AAD5217` | — |
 | ✅ | **Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken** | `2D439D0D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 |  | Makaimura Gaiden - The Demon Darkness | `CFA358DE` | — |
@@ -546,7 +547,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Noobow | `8BBCC8BB` | — |
 |  | Oni II - Oni Densetsu | `2F895DF5` | — |
 |  | Oni III - Kuro no Hakaishin | `6CD62FDB` | — |
-| ✅ | **Oni IV - Kijin no Ketsuzoku** | `BEFF4F57` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0) |
+| ✅ | **Oni IV - Kijin no Ketsuzoku** | `BEFF4F57` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1) |
 | ✅ | **Oni V - Oni wo Tsugumono** | `AF030940` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 |  | Onigashima Pachinkoten | `F54EC8EB` | — |
 | ✅ | **Othello World** | `64D13A6D` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |

@@ -1306,9 +1306,30 @@
    "names": [
     "Dragon Slayer Gaiden - Nemuri no Oukan",
     "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan)",
+    "layer Gaiden. Apply to the original Japanese ROM (not to an already patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan)",
     "on Slayer Gaiden. Apply to the original Japanese ROM (not to a v1.0 patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan)"
    ],
    "patches": [
+    {
+     "id": "6cfb0921bebf827f",
+     "game": "Dragon Slayer Gaiden",
+     "variant": "dragon-slayer-gaiden-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "10DCBDC3",
+     "target_crc32": "159A4B02",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.2/dragon-slayer-gaiden-en-1.2.bps",
+     "sha256": "6cfb0921bebf827f01508ee14a87ce6ce604f2d2a2ca94d6c7b56e2777e2b107",
+     "size": 31863,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2",
+     "notes": "A small fix for Dragon Slayer Gaiden. Apply to the original Japanese ROM (not to an already patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is 159A4B02. Saves made with earlier versions carry over.\n\n* One line in the Sun Flame scene now starts with a capital letter (\"Please let me go.\").\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    },
     {
      "id": "1f951ea3994e97e9",
      "game": "Dragon Slayer Gaiden",
@@ -1316,7 +1337,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "10DCBDC3",
@@ -1377,6 +1398,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0",
      "notes": "First release of the English translation of Mahjong Queen (Mahjong Joou, Game Boy Color). Apply to the Japanese ROM with CRC32 7D83A5E8; the patched ROM is 10ECD455. Not tested on real hardware. Not played through by hand. See games/mahjong-joou/README.md for details."
+    }
+   ]
+  },
+  "1127349D": {
+   "crc32": "1127349D",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fbdf9288c08ee42d",
+     "game": "Magical Taruruuto-kun",
+     "variant": "Magical.Taruruuto-kun.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C4F54F1",
+     "target_crc32": "1127349D",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MagicalTaruruutoKunGB_0.9/Magical.Taruruuto-kun.GB.EN.v0.9.bps",
+     "sha256": "fbdf9288c08ee42da5c33f82ce55961c2e83ffd9f8927cae66c504c87f0d1931",
+     "size": 8278,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
+     "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
     }
    ]
   },
@@ -1992,6 +2041,34 @@
    ],
    "produced_by": []
   },
+  "159A4B02": {
+   "crc32": "159A4B02",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6cfb0921bebf827f",
+     "game": "Dragon Slayer Gaiden",
+     "variant": "dragon-slayer-gaiden-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "10DCBDC3",
+     "target_crc32": "159A4B02",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dragon-slayer-gaiden-v1.2/dragon-slayer-gaiden-en-1.2.bps",
+     "sha256": "6cfb0921bebf827f01508ee14a87ce6ce604f2d2a2ca94d6c7b56e2777e2b107",
+     "size": 31863,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2",
+     "notes": "A small fix for Dragon Slayer Gaiden. Apply to the original Japanese ROM (not to an already patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is 159A4B02. Saves made with earlier versions carry over.\n\n* One line in the Sun Flame scene now starts with a capital letter (\"Please let me go.\").\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    }
+   ]
+  },
   "168D7EC8": {
    "crc32": "168D7EC8",
    "size": 2097152,
@@ -2061,7 +2138,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "10DCBDC3",
@@ -3655,6 +3732,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
      "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    }
+   ]
+  },
+  "2B501B01": {
+   "crc32": "2B501B01",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3e27558f2c72e3f9",
+     "game": "ONI IV: Bloodline of the Demon God",
+     "variant": "oni-iv-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BEFF4F57",
+     "target_crc32": "2B501B01",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/oni-iv-v1.0.1/oni-iv-en-1.0.1.bps",
+     "sha256": "3e27558f2c72e3f9870a850b5d832b9f751618e2108e52a501f789656501f0d1",
+     "size": 91146,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1",
+     "notes": "In the armory, fixes a stray mark after \"Speed\" and extra dots after selling the last item of a list. Long names and \"Sword arts\" now stay inside their boxes, the party list keeps names clear of the HP numbers, and a few small wording points are fixed.\n\nApply to the original Japanese ROM, CRC32 `BEFF4F57`. Patched ROM CRC32 `2B501B01`. Not tested on real hardware. Not played through by hand. See the game page for how to patch."
     }
    ]
   },
@@ -13571,6 +13676,57 @@
     }
    ]
   },
+  "9C4F54F1": {
+   "crc32": "9C4F54F1",
+   "size": 131072,
+   "names": [
+    "Magical Taruruuto-kun",
+    "Magical Taruruuto-kun (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "fbdf9288c08ee42d",
+     "game": "Magical Taruruuto-kun",
+     "variant": "Magical.Taruruuto-kun.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C4F54F1",
+     "target_crc32": "1127349D",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MagicalTaruruutoKunGB_0.9/Magical.Taruruuto-kun.GB.EN.v0.9.bps",
+     "sha256": "fbdf9288c08ee42da5c33f82ce55961c2e83ffd9f8927cae66c504c87f0d1931",
+     "size": 8278,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
+     "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    },
+    {
+     "id": "e8ed0bfe542e32f4",
+     "game": "Magical Taruruuto-kun",
+     "variant": "Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C4F54F1",
+     "target_crc32": "BEB30BB2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MagicalTaruruutoKunGB_0.9/Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e8ed0bfe542e32f459e39db273963febce85d9d09f13c1f5bec301345f996c89",
+     "size": 8399,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
+     "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    }
+   ],
+   "produced_by": []
+  },
   "9C56977E": {
    "crc32": "9C56977E",
    "size": 2097152,
@@ -14339,7 +14495,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BEFF4F57",
@@ -16821,6 +16977,34 @@
    ],
    "produced_by": []
   },
+  "BEB30BB2": {
+   "crc32": "BEB30BB2",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e8ed0bfe542e32f4",
+     "game": "Magical Taruruuto-kun",
+     "variant": "Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9C4F54F1",
+     "target_crc32": "BEB30BB2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MagicalTaruruutoKunGB_0.9/Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e8ed0bfe542e32f459e39db273963febce85d9d09f13c1f5bec301345f996c89",
+     "size": 8399,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
+     "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    }
+   ]
+  },
   "BEE3A291": {
    "crc32": "BEE3A291",
    "size": 262144,
@@ -16860,13 +17044,33 @@
    ],
    "patches": [
     {
+     "id": "3e27558f2c72e3f9",
+     "game": "ONI IV: Bloodline of the Demon God",
+     "variant": "oni-iv-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BEFF4F57",
+     "target_crc32": "2B501B01",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/oni-iv-v1.0.1/oni-iv-en-1.0.1.bps",
+     "sha256": "3e27558f2c72e3f9870a850b5d832b9f751618e2108e52a501f789656501f0d1",
+     "size": 91146,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1",
+     "notes": "In the armory, fixes a stray mark after \"Speed\" and extra dots after selling the last item of a list. Long names and \"Sword arts\" now stay inside their boxes, the party list keeps names clear of the HP numbers, and a few small wording points are fixed.\n\nApply to the original Japanese ROM, CRC32 `BEFF4F57`. Patched ROM CRC32 `2B501B01`. Not tested on real hardware. Not played through by hand. See the game page for how to patch."
+    },
+    {
      "id": "bbf69c56c1fb8e2c",
      "game": "ONI IV: Bloodline of the Demon God",
      "variant": "oni-iv-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BEFF4F57",
