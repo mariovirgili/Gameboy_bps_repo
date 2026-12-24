@@ -185,24 +185,24 @@
    ],
    "patches": [
     {
-     "id": "21aebf6ff94b9d2b",
+     "id": "53db058bb326620e",
      "game": "Space-Net: Cosmo Red",
-     "variant": "space-net-cosmo-red-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "space-net-cosmo-red-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
-     "target_crc32": "12C93A5C",
+     "target_crc32": "62EE794D",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.2/space-net-cosmo-red-en-1.0.2.bps",
-     "sha256": "21aebf6ff94b9d2bc3db6a4731bad1362f5efb37248a79438c4fdd4549cc7d88",
-     "size": 486739,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.3/space-net-cosmo-red-en-1.0.3.bps",
+     "sha256": "53db058bb326620eb2ca5405feb993ecc604d2b67e3c42af09ea797804eb798a",
+     "size": 489164,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2",
-     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
     },
     {
      "id": "16e1b0b267bdf4fb",
@@ -223,6 +223,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    },
+    {
+     "id": "21aebf6ff94b9d2b",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "12C93A5C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.2/space-net-cosmo-red-en-1.0.2.bps",
+     "sha256": "21aebf6ff94b9d2bc3db6a4731bad1362f5efb37248a79438c4fdd4549cc7d88",
+     "size": 486739,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
     },
     {
      "id": "f598ac95053380d5",
@@ -1332,6 +1352,34 @@
    ],
    "produced_by": []
   },
+  "10ECD455": {
+   "crc32": "10ECD455",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c593567be947b774",
+     "game": "Mahjong Queen",
+     "variant": "mahjong-joou-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D83A5E8",
+     "target_crc32": "10ECD455",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahjong-joou-v1.0/mahjong-joou-en-v1.0.bps",
+     "sha256": "c593567be947b774f8d552b4186214d71f1ffd82753dee5cc4dcfd0ef5c18ed0",
+     "size": 159246,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0",
+     "notes": "First release of the English translation of Mahjong Queen (Mahjong Joou, Game Boy Color). Apply to the Japanese ROM with CRC32 7D83A5E8; the patched ROM is 10ECD455. Not tested on real hardware. Not played through by hand. See games/mahjong-joou/README.md for details."
+    }
+   ]
+  },
   "1165A4CB": {
    "crc32": "1165A4CB",
    "size": 2097152,
@@ -1480,7 +1528,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -2659,6 +2707,57 @@
    ],
    "produced_by": []
   },
+  "218265B3": {
+   "crc32": "218265B3",
+   "size": 524288,
+   "names": [
+    "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+    "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "2e2b1fc2d77906b0",
+     "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+     "variant": "Momotarou.Dentetsu.jr.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "218265B3",
+     "target_crc32": "9DE8A2B0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDentetsuJrGB_0.9/Momotarou.Dentetsu.jr.GB.EN.v0.9.bps",
+     "sha256": "2e2b1fc2d77906b01768f6eaef9aab91dfb268751c5fc49db9b75be0e648b18e",
+     "size": 319141,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
+     "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
+    },
+    {
+     "id": "c4bdc1182029d299",
+     "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+     "variant": "Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "218265B3",
+     "target_crc32": "D25E6507",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDentetsuJrGB_0.9/Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "c4bdc1182029d299ebe2ddf2b7ec58ca88c7d79aef72260c12bba7891e257610",
+     "size": 318850,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
+     "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "22091ED2": {
    "crc32": "22091ED2",
    "size": 2097152,
@@ -3544,7 +3643,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
@@ -8648,6 +8747,34 @@
     }
    ]
   },
+  "62EE794D": {
+   "crc32": "62EE794D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "53db058bb326620e",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "62EE794D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.3/space-net-cosmo-red-en-1.0.3.bps",
+     "sha256": "53db058bb326620eb2ca5405feb993ecc604d2b67e3c42af09ea797804eb798a",
+     "size": 489164,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+    }
+   ]
+  },
   "630299C1": {
    "crc32": "630299C1",
    "size": 524288,
@@ -9727,6 +9854,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0",
      "notes": "First release. Apply to Mogura de Pon! (Japan), CRC32 E1E3629F. The patched ROM's CRC32 is 6D8794AE. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/mogura-de-pon/README.md"
+    }
+   ]
+  },
+  "6EAF0658": {
+   "crc32": "6EAF0658",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f4d4e7f84680d3a2",
+     "game": "Shonen Ashibe: Amusement Park Panic",
+     "variant": "shounen-ashibe-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3063DB5",
+     "target_crc32": "6EAF0658",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shounen-ashibe-v1.0/shounen-ashibe-en-1.0.bps",
+     "sha256": "f4d4e7f84680d3a2250de38ab73b05ce00890b6ef03f64aed4ba612d22bb0c72",
+     "size": 27349,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0",
+     "notes": "First release of the English translation of Shonen Ashibe: Amusement Park Panic (Shounen Ashibe: Yuuenchi Panic, Game Boy). Apply to the Japanese ROM with CRC32 B3063DB5; the patched ROM is 6EAF0658. Not tested on real hardware. Not played through by hand. See games/shounen-ashibe/README.md for details."
     }
    ]
   },
@@ -10919,6 +11074,36 @@
     }
    ]
   },
+  "7D83A5E8": {
+   "crc32": "7D83A5E8",
+   "size": 1048576,
+   "names": [
+    "Mahjong Joou"
+   ],
+   "patches": [
+    {
+     "id": "c593567be947b774",
+     "game": "Mahjong Queen",
+     "variant": "mahjong-joou-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D83A5E8",
+     "target_crc32": "10ECD455",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahjong-joou-v1.0/mahjong-joou-en-v1.0.bps",
+     "sha256": "c593567be947b774f8d552b4186214d71f1ffd82753dee5cc4dcfd0ef5c18ed0",
+     "size": 159246,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0",
+     "notes": "First release of the English translation of Mahjong Queen (Mahjong Joou, Game Boy Color). Apply to the Japanese ROM with CRC32 7D83A5E8; the patched ROM is 10ECD455. Not tested on real hardware. Not played through by hand. See games/mahjong-joou/README.md for details."
+    }
+   ],
+   "produced_by": []
+  },
   "7E15B3DD": {
    "crc32": "7E15B3DD",
    "size": 2097152,
@@ -11852,6 +12037,34 @@
     }
    ],
    "produced_by": []
+  },
+  "87B88922": {
+   "crc32": "87B88922",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1af14a9eb40c89e2",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "87B88922",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.3/space-net-cosmo-blue-en-1.0.3.bps",
+     "sha256": "1af14a9eb40c89e29ebf6bc03efee445e340c384c5a4cac6f99e54a85386c362",
+     "size": 489007,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+    }
+   ]
   },
   "88C9B350": {
    "crc32": "88C9B350",
@@ -13530,6 +13743,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9",
      "notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
+    }
+   ]
+  },
+  "9DE8A2B0": {
+   "crc32": "9DE8A2B0",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2e2b1fc2d77906b0",
+     "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+     "variant": "Momotarou.Dentetsu.jr.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "218265B3",
+     "target_crc32": "9DE8A2B0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDentetsuJrGB_0.9/Momotarou.Dentetsu.jr.GB.EN.v0.9.bps",
+     "sha256": "2e2b1fc2d77906b01768f6eaef9aab91dfb268751c5fc49db9b75be0e648b18e",
+     "size": 319141,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
+     "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
     }
    ]
   },
@@ -15565,6 +15806,36 @@
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the four .bps patches to *Medarot 3 - Parts Collection - Z kara no Chousenjou (Japan).gbc* (No-Intro, 2 MB, CRC32 EE2D977F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.bps` | mixed case | 67894B21 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 026215A8 |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.DEBUG.bps` | mixed case, with the debug menu | DCA82A9C |\n| `Medarot.3.Parts.Collection.GBC.EN.v0.9.ALL.CAPS.DEBUG.bps` …"
     }
    ]
+  },
+  "B3063DB5": {
+   "crc32": "B3063DB5",
+   "size": 131072,
+   "names": [
+    "Shounen Ashibe - Yuuenchi Panic"
+   ],
+   "patches": [
+    {
+     "id": "f4d4e7f84680d3a2",
+     "game": "Shonen Ashibe: Amusement Park Panic",
+     "variant": "shounen-ashibe-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3063DB5",
+     "target_crc32": "6EAF0658",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shounen-ashibe-v1.0/shounen-ashibe-en-1.0.bps",
+     "sha256": "f4d4e7f84680d3a2250de38ab73b05ce00890b6ef03f64aed4ba612d22bb0c72",
+     "size": 27349,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0",
+     "notes": "First release of the English translation of Shonen Ashibe: Amusement Park Panic (Shounen Ashibe: Yuuenchi Panic, Game Boy). Apply to the Japanese ROM with CRC32 B3063DB5; the patched ROM is 6EAF0658. Not tested on real hardware. Not played through by hand. See games/shounen-ashibe/README.md for details."
+    }
+   ],
+   "produced_by": []
   },
   "B3E8028D": {
    "crc32": "B3E8028D",
@@ -18629,6 +18900,34 @@
    ],
    "produced_by": []
   },
+  "D25E6507": {
+   "crc32": "D25E6507",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c4bdc1182029d299",
+     "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+     "variant": "Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "218265B3",
+     "target_crc32": "D25E6507",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDentetsuJrGB_0.9/Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "c4bdc1182029d299ebe2ddf2b7ec58ca88c7d79aef72260c12bba7891e257610",
+     "size": 318850,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
+     "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
+    }
+   ]
+  },
   "D33B15E5": {
    "crc32": "D33B15E5",
    "size": 4194304,
@@ -21557,24 +21856,24 @@
    ],
    "patches": [
     {
-     "id": "40ac0bac37582932",
+     "id": "1af14a9eb40c89e2",
      "game": "Space-Net: Cosmo Blue",
-     "variant": "space-net-cosmo-blue-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "space-net-cosmo-blue-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
-     "target_crc32": "2B044490",
+     "target_crc32": "87B88922",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.2/space-net-cosmo-blue-en-1.0.2.bps",
-     "sha256": "40ac0bac375829320bc96edebb1f446c2b0ad92b460255a84827eefe6f8f5851",
-     "size": 486582,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.3/space-net-cosmo-blue-en-1.0.3.bps",
+     "sha256": "1af14a9eb40c89e29ebf6bc03efee445e340c384c5a4cac6f99e54a85386c362",
+     "size": 489007,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
-     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
     },
     {
      "id": "edc33da616f2f3ea",
@@ -21595,6 +21894,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    },
+    {
+     "id": "40ac0bac37582932",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "2B044490",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.2/space-net-cosmo-blue-en-1.0.2.bps",
+     "sha256": "40ac0bac375829320bc96edebb1f446c2b0ad92b460255a84827eefe6f8f5851",
+     "size": 486582,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
     },
     {
      "id": "e4cbbfe505f23e1c",

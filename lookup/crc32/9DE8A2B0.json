@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9DE8A2B0"
+ },
+ "crc32": "9DE8A2B0",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2e2b1fc2d77906b0",
+   "game": "Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki",
+   "variant": "Momotarou.Dentetsu.jr.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "218265B3",
+   "target_crc32": "9DE8A2B0",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MomotarouDentetsuJrGB_0.9/Momotarou.Dentetsu.jr.GB.EN.v0.9.bps",
+   "sha256": "2e2b1fc2d77906b01768f6eaef9aab91dfb268751c5fc49db9b75be0e648b18e",
+   "size": 319141,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
+   "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
+  }
+ ]
+}

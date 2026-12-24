@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 88 |
-| Game Boy Color | 385 | 128 |
+| Game Boy | 483 | 90 |
+| Game Boy Color | 385 | 129 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (216)
+## Titles with translation patches (219)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -117,6 +117,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
+| ✅ | Mahjong Joou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0) |
 | ✅ | Mahjong Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 | ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 | ✅ | Masakari Densetsu - Kintarou RPG Hen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0) |
@@ -139,6 +140,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
 | ✅ | Momotarou Densetsu 1-2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2) |
 | ✅ | Momotarou Densetsu Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
+| ✅ | Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9) |
 | ✅ | Money Idol Exchanger | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0) |
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | Monster Maker - Barcode Saga | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9) |
@@ -196,13 +198,14 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
 | ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2) |
+| ✅ | Shounen Ashibe - Yuuenchi Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0) |
 | ✅ | Shutokou Racing, The | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0) |
 | ✅ | Shuyaku Sentai Irem Fighter | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0) |
 | ✅ | Soldam | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0) |
 | ✅ | Soukoban Densetsu - Hikari to Yami no Kuni | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
 | ✅ | Soul Getter - Houkago Bouken RPG | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0) |
-| ✅ | Space-Net - Cosmo Blue | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2) |
-| ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2) |
+| ✅ | Space-Net - Cosmo Blue | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3) |
+| ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3) |
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.0) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
@@ -505,7 +508,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Momotarou Dengeki | `F09B34AB` | — |
 |  | Momotarou Dengeki 2 | `3C1C5EB4` | — |
 | ✅ | **Momotarou Densetsu Gaiden** | `BA5611EF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
-|  | Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki | `218265B3` | — |
+| ✅ | **Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** | `218265B3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9) |
 | ✅ | **Money Idol Exchanger** | `800226A9` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0) |
 | ✅ | **Monster Maker** | `725EE86C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | **Monster Maker - Barcode Saga** | `56BA6A71` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9) |
@@ -640,7 +643,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Shisenshou - Match-Mania | `0CDD8B04` | — |
 |  | Shougi | `4FB44CB4` | — |
 |  | Shougi Saikyou | `2F0F7C6E` `A074BF7E` | — |
-|  | Shounen Ashibe - Yuuenchi Panic | `B3063DB5` | — |
+| ✅ | **Shounen Ashibe - Yuuenchi Panic** | `B3063DB5` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0) |
 | ✅ | **Shuyaku Sentai Irem Fighter** | `ECD61F03` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0) |
 |  | Snoopy no Hajimete no Otsukai | `8900A7C0` | — |
 | ✅ | **Soldam** | `7C5AEC86` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.0) |
@@ -926,7 +929,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **Luca no Puzzle de Daibouken!** | `3AEBFAD8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 |  | Macross 7 - Ginga no Heart o Furuwasero!! | `2B7ABBA4` | — |
 |  | Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e | `15E5D499` | — |
-|  | Mahjong Joou | `7D83A5E8` | — |
+| ✅ | **Mahjong Joou** | `7D83A5E8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0) |
 | ✅ | **Mahjong Quest** | `C870B88F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 |  | Majokko Mari-chan no Kisekae Monogatari | `0D16A545` `934F4B0A` | — |
 |  | Marie no Atelier GB | `6144FC66` | — |
@@ -1055,9 +1058,9 @@ Last change to the patch catalog: 2026-12-24.
 |  | Soreike! Anpanman - Fushigina Nikoniko Album | `A80EEEAD` | — |
 | ✅ | **Soukoban Densetsu - Hikari to Yami no Kuni** | `081D7FCB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SoukobanDensetsuGBC_0.9) |
 | ✅ | **Soul Getter - Houkago Bouken RPG** | `3FFCD45B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.0) |
-| ✅ | **Space-Net - Cosmo Blue** | `F606D369` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2) |
+| ✅ | **Space-Net - Cosmo Blue** | `F606D369` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3) |
 |  | Space-Net - Cosmo Neo | `3A9D791B` | — |
-| ✅ | **Space-Net - Cosmo Red** | `01F96353` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2) |
+| ✅ | **Space-Net - Cosmo Red** | `01F96353` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3) |
 |  | Star Ocean - Blue Sphere | `8C7DDBDA` | — |
 |  | Super Black Bass - Real Fight | `B7F77B6A` | — |
 |  | Super Bombliss DX | `34C8A4A5` | — |

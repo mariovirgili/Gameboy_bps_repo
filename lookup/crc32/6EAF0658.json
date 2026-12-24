@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6EAF0658"
+ },
+ "crc32": "6EAF0658",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f4d4e7f84680d3a2",
+   "game": "Shonen Ashibe: Amusement Park Panic",
+   "variant": "shounen-ashibe-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B3063DB5",
+   "target_crc32": "6EAF0658",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/shounen-ashibe-v1.0/shounen-ashibe-en-1.0.bps",
+   "sha256": "f4d4e7f84680d3a2250de38ab73b05ce00890b6ef03f64aed4ba612d22bb0c72",
+   "size": 27349,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0",
+   "notes": "First release of the English translation of Shonen Ashibe: Amusement Park Panic (Shounen Ashibe: Yuuenchi Panic, Game Boy). Apply to the Japanese ROM with CRC32 B3063DB5; the patched ROM is 6EAF0658. Not tested on real hardware. Not played through by hand. See games/shounen-ashibe/README.md for details."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "62EE794D"
+ },
+ "crc32": "62EE794D",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "53db058bb326620e",
+   "game": "Space-Net: Cosmo Red",
+   "variant": "space-net-cosmo-red-en-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "01F96353",
+   "target_crc32": "62EE794D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.3/space-net-cosmo-red-en-1.0.3.bps",
+   "sha256": "53db058bb326620eb2ca5405feb993ecc604d2b67e3c42af09ea797804eb798a",
+   "size": 489164,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3",
+   "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+  }
+ ]
+}
