@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8CABDCA4"
+ },
+ "crc32": "8CABDCA4",
+ "size": 2097152,
+ "names": [
+  "Hero Hero-kun",
+  "Hero Hero-kun (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "20dc90a3b3bdf36b",
+   "game": "Hero Hero-kun",
+   "variant": "Hero.Hero-kun.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8CABDCA4",
+   "target_crc32": "AF612ABA",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HeroHeroKunGBC_0.9/Hero.Hero-kun.GBC.EN.v0.9.bps",
+   "sha256": "20dc90a3b3bdf36b1a92a7ad6f753550ee18c0c452d10ca3e789263a542625ca",
+   "size": 449624,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9",
+   "notes": "**Hero Hero-kun** (Imagineer, 2001) is a comedy RPG for the Game Boy Color, based on the gag manga *Tokkyuu Herohero-kun*. A new kid moves to Ukiuki Town, meets the limp and dopey Herohero, and gets a Dreampillow from a very shady mouse. With it, the friends travel to the Dream World: pirates, castles, demons, protein shops and a lot of nonsense.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hero Hero-kun (Japan)*, 2 MB, CRC32 8CABDCA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hero.Hero-kun.GBC.EN.v0.9.bps` | normal | AF612ABA |\n| `Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 33E1EFF0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hero.Hero-kun.GBC.EN.v0.9.bps\" \"Hero Hero-kun (Japan).gbc\" \"Hero Hero-kun (EN v0.9).gbc\"\n    flips --apply \"Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hero Hero-kun (Japan).gbc\" \"Hero Hero-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+  },
+  {
+   "id": "f88d1b6b9ae9a51c",
+   "game": "Hero Hero-kun",
+   "variant": "Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8CABDCA4",
+   "target_crc32": "33E1EFF0",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HeroHeroKunGBC_0.9/Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "f88d1b6b9ae9a51c7e6bacbbe677cdd37a1e20515dabb3442d4151b4ec92a1bc",
+   "size": 450790,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9",
+   "notes": "**Hero Hero-kun** (Imagineer, 2001) is a comedy RPG for the Game Boy Color, based on the gag manga *Tokkyuu Herohero-kun*. A new kid moves to Ukiuki Town, meets the limp and dopey Herohero, and gets a Dreampillow from a very shady mouse. With it, the friends travel to the Dream World: pirates, castles, demons, protein shops and a lot of nonsense.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hero Hero-kun (Japan)*, 2 MB, CRC32 8CABDCA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hero.Hero-kun.GBC.EN.v0.9.bps` | normal | AF612ABA |\n| `Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 33E1EFF0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hero.Hero-kun.GBC.EN.v0.9.bps\" \"Hero Hero-kun (Japan).gbc\" \"Hero Hero-kun (EN v0.9).gbc\"\n    flips --apply \"Hero.Hero-kun.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hero Hero-kun (Japan).gbc\" \"Hero Hero-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+  }
+ ],
+ "produced_by": []
+}
