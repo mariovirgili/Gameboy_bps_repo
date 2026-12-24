@@ -1366,6 +1366,34 @@
    ],
    "produced_by": []
   },
+  "132D2932": {
+   "crc32": "132D2932",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d032056b31b039c0",
+     "game": "Super B-Daman: Rising Valkyrie",
+     "variant": "rising-valkyrie-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5C95D5A2",
+     "target_crc32": "132D2932",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/rising-valkyrie-v1.0/rising-valkyrie-en-1.0.bps",
+     "sha256": "d032056b31b039c0455c2fcbbdabbd1ce7725ef98a311313b1507b311065e4cd",
+     "size": 125309,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0",
+     "notes": "English translation patch for Super B-Daman: Gekitan! Rising Valkyrie!! (Game Boy Color). Apply rising-valkyrie-en-1.0.bps to the Japanese ROM (CRC32 5C95D5A2); the patched ROM's CRC32 is 132D2932. Details: games/rising-valkyrie/README.md."
+    }
+   ]
+  },
   "13680DB5": {
    "crc32": "13680DB5",
    "size": 1048576,
@@ -3432,6 +3460,36 @@
      "notes": "English translation of Pocket Golf (Game Boy, Japan), CRC32 `755152BB`. Patched ROM CRC32 `2ED1FF52`. See the game page for how to patch."
     }
    ]
+  },
+  "2F368DA6": {
+   "crc32": "2F368DA6",
+   "size": 2097152,
+   "names": [
+    "Daikaijuu Monogatari - Poyon no Dungeon Room"
+   ],
+   "patches": [
+    {
+     "id": "67855020585a1236",
+     "game": "Poyon's Dungeon Room",
+     "variant": "poyon-dungeon-room-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F368DA6",
+     "target_crc32": "AD7BD1C5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/poyon-dungeon-room-v1.0/poyon-dungeon-room-en-1.0.bps",
+     "sha256": "67855020585a123657529be69e40772f6480fa137ea91e9592b5b203b145e846",
+     "size": 161971,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0",
+     "notes": "English translation patch for Daikaijuu Monogatari: Poyon no Dungeon Room (Game Boy Color). Apply poyon-dungeon-room-en-1.0.bps to the Japanese ROM (CRC32 2F368DA6); the patched ROM's CRC32 is AD7BD1C5. Details: games/poyon-dungeon-room/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "2FE5D3AF": {
    "crc32": "2FE5D3AF",
@@ -6112,6 +6170,37 @@
     }
    ]
   },
+  "53FF8041": {
+   "crc32": "53FF8041",
+   "size": 524288,
+   "names": [
+    "English translation of Koukiatsu Boy (Japan)",
+    "Koukiatsu Boy"
+   ],
+   "patches": [
+    {
+     "id": "d1259bfce29f17fd",
+     "game": "High Pressure Boy",
+     "variant": "koukiatsu-boy-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53FF8041",
+     "target_crc32": "67FC4D52",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/koukiatsu-boy-v1.0/koukiatsu-boy-en-v1.0.bps",
+     "sha256": "d1259bfce29f17fd83ba3f7a6f14be8f3285a1668c81a1e318858ab7bbbf95d0",
+     "size": 45686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0",
+     "notes": "English translation of Koukiatsu Boy (Japan), CRC32 53FF8041. Patched ROM CRC32 67FC4D52. See games/koukiatsu-boy/README.md for how to patch and what is translated."
+    }
+   ],
+   "produced_by": []
+  },
   "547A9A69": {
    "crc32": "547A9A69",
    "size": 2097152,
@@ -7037,6 +7126,36 @@
      "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
     }
    ]
+  },
+  "5C95D5A2": {
+   "crc32": "5C95D5A2",
+   "size": 1048576,
+   "names": [
+    "Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!"
+   ],
+   "patches": [
+    {
+     "id": "d032056b31b039c0",
+     "game": "Super B-Daman: Rising Valkyrie",
+     "variant": "rising-valkyrie-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5C95D5A2",
+     "target_crc32": "132D2932",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/rising-valkyrie-v1.0/rising-valkyrie-en-1.0.bps",
+     "sha256": "d032056b31b039c0455c2fcbbdabbd1ce7725ef98a311313b1507b311065e4cd",
+     "size": 125309,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0",
+     "notes": "English translation patch for Super B-Daman: Gekitan! Rising Valkyrie!! (Game Boy Color). Apply rising-valkyrie-en-1.0.bps to the Japanese ROM (CRC32 5C95D5A2); the patched ROM's CRC32 is 132D2932. Details: games/rising-valkyrie/README.md."
+    }
+   ],
+   "produced_by": []
   },
   "5CA3F55B": {
    "crc32": "5CA3F55B",
@@ -8209,6 +8328,34 @@
     }
    ]
   },
+  "67FC4D52": {
+   "crc32": "67FC4D52",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d1259bfce29f17fd",
+     "game": "High Pressure Boy",
+     "variant": "koukiatsu-boy-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53FF8041",
+     "target_crc32": "67FC4D52",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/koukiatsu-boy-v1.0/koukiatsu-boy-en-v1.0.bps",
+     "sha256": "d1259bfce29f17fd83ba3f7a6f14be8f3285a1668c81a1e318858ab7bbbf95d0",
+     "size": 45686,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0",
+     "notes": "English translation of Koukiatsu Boy (Japan), CRC32 53FF8041. Patched ROM CRC32 67FC4D52. See games/koukiatsu-boy/README.md for how to patch and what is translated."
+    }
+   ]
+  },
   "68848B49": {
    "crc32": "68848B49",
    "size": 1048576,
@@ -8421,6 +8568,34 @@
     }
    ],
    "produced_by": []
+  },
+  "6BC1B015": {
+   "crc32": "6BC1B015",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f0a0f65369c07da0",
+     "game": "Mogu Mogu Gombo",
+     "variant": "mogu-mogu-gombo-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85C984F2",
+     "target_crc32": "6BC1B015",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mogu-mogu-gombo-v1.0/mogu-mogu-gombo-en-v1.0.bps",
+     "sha256": "f0a0f65369c07da0499a125a5fb165109cb69413756c7ce6218d4838382a8306",
+     "size": 63149,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0",
+     "notes": "English translation of Mogu Mogu Gombo (Japan), CRC32 85C984F2. Patched ROM CRC32 6BC1B015. See games/mogu-mogu-gombo/README.md for how to patch and what is translated."
+    }
+   ]
   },
   "6CBBCA10": {
    "crc32": "6CBBCA10",
@@ -10088,6 +10263,34 @@
    ],
    "produced_by": []
   },
+  "8530568E": {
+   "crc32": "8530568E",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "850de270359406be",
+     "game": "Märchen Club",
+     "variant": "Maerchen.Club.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CDFD660A",
+     "target_crc32": "8530568E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.bps",
+     "sha256": "850de270359406be579d5f8829e33ca9bca4f7a110db689b3c49e9dd73fb1ab5",
+     "size": 11266,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+     "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+    }
+   ]
+  },
   "857B4019": {
    "crc32": "857B4019",
    "size": 1048576,
@@ -10238,6 +10441,37 @@
      "notes": "New battle animation skip: in a Robattle, hold START and press RIGHT to turn it on or off (off at power-on). Link battles always play in full. Also fixes six small display faults. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 7B053793 (medarot-pc-en-1.1.bps), 85842C8F (medarot-pc-en-medarot-names-1.1.bps). See games/medarot-pc/README.md."
     }
    ]
+  },
+  "85C984F2": {
+   "crc32": "85C984F2",
+   "size": 262144,
+   "names": [
+    "English translation of Mogu Mogu Gombo (Japan)",
+    "Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu"
+   ],
+   "patches": [
+    {
+     "id": "f0a0f65369c07da0",
+     "game": "Mogu Mogu Gombo",
+     "variant": "mogu-mogu-gombo-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85C984F2",
+     "target_crc32": "6BC1B015",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mogu-mogu-gombo-v1.0/mogu-mogu-gombo-en-v1.0.bps",
+     "sha256": "f0a0f65369c07da0499a125a5fb165109cb69413756c7ce6218d4838382a8306",
+     "size": 63149,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0",
+     "notes": "English translation of Mogu Mogu Gombo (Japan), CRC32 85C984F2. Patched ROM CRC32 6BC1B015. See games/mogu-mogu-gombo/README.md for how to patch and what is translated."
+    }
+   ],
+   "produced_by": []
   },
   "8603A231": {
    "crc32": "8603A231",
@@ -13143,6 +13377,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0",
      "notes": "English title logos for **Densha de Go!** and **Densha de Go! 2**, the Game Boy Color versions of Taito's train driving games. This is a small add-on for the English translations by Cloogr, which leave the title in Japanese. The translation itself is his work: get his patches first.\n\n> **Please read:** this was made **entirely with AI**, as a personal project. It must **never be uploaded to romhacking sites** (romhacking.net and the like).\n\n**How to patch**\n\n1. Apply Cloogr's patch to your Japanese ROM: Densha de Go! v1.1 or Densha de Go! 2 v1.0.\n2. Apply the logo patch to the **translated** ROM, with Floating IPS, beat or ROM Patcher JS.\n\n| Logo patch | Apply to | CRC32 before | CRC32 after |\n| --- | --- | --- | --- |\n| `Densha.de.Go.GBC.EN.title.logo.v1.0.bps` | Densha de Go! with Cloogr's v1.1 | 59F58744 | A0789587 |\n| `Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps` | Densha de Go! 2 with Cloogr's v1.0 | C8E70385 | AD6FF006 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"densha-de-go-en-1.1.bps\" \"Densha de Go! (Japan).gbc\" \"Densha de Go! (EN).gbc\"\n    flips --apply \"Densha.de.Go.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! (EN).gbc\" \"Densha de Go! (EN, English logo).gbc\"\n\n    flips --apply \"densha-de-go-2-en-1.0.bps\" \"Densha de Go! 2 (Japan).gbc\" \"Densha de Go! 2 (EN).gbc\"\n    flips --apply \"Densha.de.Go.2.GBC.EN.title.logo.v1.0.bps\" \"Densha de Go! 2 (EN).gbc\" \"Densha de Go! 2 (EN, English logo).gbc\"\n\nYou must provide your own copies of the original Japanese …"
+    }
+   ]
+  },
+  "AD7BD1C5": {
+   "crc32": "AD7BD1C5",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "67855020585a1236",
+     "game": "Poyon's Dungeon Room",
+     "variant": "poyon-dungeon-room-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F368DA6",
+     "target_crc32": "AD7BD1C5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/poyon-dungeon-room-v1.0/poyon-dungeon-room-en-1.0.bps",
+     "sha256": "67855020585a123657529be69e40772f6480fa137ea91e9592b5b203b145e846",
+     "size": 161971,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0",
+     "notes": "English translation patch for Daikaijuu Monogatari: Poyon no Dungeon Room (Game Boy Color). Apply poyon-dungeon-room-en-1.0.bps to the Japanese ROM (CRC32 2F368DA6); the patched ROM's CRC32 is AD7BD1C5. Details: games/poyon-dungeon-room/README.md."
     }
    ]
   },
@@ -16098,6 +16360,57 @@
     }
    ]
   },
+  "CDFD660A": {
+   "crc32": "CDFD660A",
+   "size": 131072,
+   "names": [
+    "Maerchen Club",
+    "Maerchen Club (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "850de270359406be",
+     "game": "Märchen Club",
+     "variant": "Maerchen.Club.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CDFD660A",
+     "target_crc32": "8530568E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.bps",
+     "sha256": "850de270359406be579d5f8829e33ca9bca4f7a110db689b3c49e9dd73fb1ab5",
+     "size": 11266,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+     "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+    },
+    {
+     "id": "54b6979a8addd9dc",
+     "game": "Märchen Club",
+     "variant": "Maerchen.Club.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CDFD660A",
+     "target_crc32": "E8F01AFA",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "54b6979a8addd9dcb1e08bcc825ae9bc18ecbe594465ed6d4fa9ebd04eb208d3",
+     "size": 11222,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+     "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+    }
+   ],
+   "produced_by": []
+  },
   "CE0DC364": {
    "crc32": "CE0DC364",
    "size": 4194304,
@@ -18305,6 +18618,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E8F01AFA": {
+   "crc32": "E8F01AFA",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "54b6979a8addd9dc",
+     "game": "Märchen Club",
+     "variant": "Maerchen.Club.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CDFD660A",
+     "target_crc32": "E8F01AFA",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "54b6979a8addd9dcb1e08bcc825ae9bc18ecbe594465ed6d4fa9ebd04eb208d3",
+     "size": 11222,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+     "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+    }
+   ]
   },
   "E8FD0F32": {
    "crc32": "E8FD0F32",

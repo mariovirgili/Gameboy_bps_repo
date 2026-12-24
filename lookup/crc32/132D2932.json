@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "132D2932"
+ },
+ "crc32": "132D2932",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d032056b31b039c0",
+   "game": "Super B-Daman: Rising Valkyrie",
+   "variant": "rising-valkyrie-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5C95D5A2",
+   "target_crc32": "132D2932",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/rising-valkyrie-v1.0/rising-valkyrie-en-1.0.bps",
+   "sha256": "d032056b31b039c0455c2fcbbdabbd1ce7725ef98a311313b1507b311065e4cd",
+   "size": 125309,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0",
+   "notes": "English translation patch for Super B-Daman: Gekitan! Rising Valkyrie!! (Game Boy Color). Apply rising-valkyrie-en-1.0.bps to the Japanese ROM (CRC32 5C95D5A2); the patched ROM's CRC32 is 132D2932. Details: games/rising-valkyrie/README.md."
+  }
+ ]
+}

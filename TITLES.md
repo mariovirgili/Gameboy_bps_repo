@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 77 |
-| Game Boy Color | 385 | 110 |
+| Game Boy | 483 | 80 |
+| Game Boy Color | 385 | 112 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (187)
+## Titles with translation patches (192)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -22,6 +22,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Bad Badtz-Maru Robo Battle | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
+| ✅ | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
@@ -38,6 +39,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Cyborg Kuro-chan - Devil Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 | ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
+| ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
@@ -95,9 +97,11 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
 | ✅ | Konchuu Fighters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
+| ✅ | Koukiatsu Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0) |
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
+| ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 | ✅ | Mahjong Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 | ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 | ✅ | Masakari Densetsu - Kintarou RPG Hen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0) |
@@ -115,6 +119,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.1) |
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
 | ✅ | Meitantei Conan - Norowareta Kouro | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
+| ✅ | Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
 | ✅ | Momotarou Densetsu 1-2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2) |
 | ✅ | Momotarou Densetsu Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
@@ -433,7 +438,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Konami GB Collection Vol.4 | `3A43EA33` | — |
 |  | Konchuu Hakase | `05753790` `F6B3E291` | — |
 |  | Koro Dice | `39608C31` | — |
-|  | Koukiatsu Boy | `53FF8041` | — |
+| ✅ | **Koukiatsu Boy** | `53FF8041` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0) |
 |  | Kuma no Puutarou - Takara Sagashi da Ooiri Game Battle! | `F01D0B87` | — |
 |  | Kuusou Kagaku Sekai Gulliver Boy - Kuusou Kagaku Puzzle Purittopon!! | `FB291E78` | — |
 | ✅ | **Legend - Ashita e no Tsubasa** | `FC20EBF0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
@@ -441,7 +446,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Little Master 2 - Raikou no Kishi | `187DE7F8` | — |
 |  | Lunar Lander | `030D2054` | — |
 |  | Mach Go Go Go | `016D230B` | — |
-|  | Maerchen Club | `CDFD660A` | — |
+| ✅ | **Maerchen Club** | `CDFD660A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 |  | Magic Knight Rayearth | `94838A81` | — |
 |  | Magic Knight Rayearth 2nd. - The Missing Colors | `00202DFA` | — |
 |  | Magical Taruruuto-kun | `9C4F54F1` | — |
@@ -468,7 +473,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Mini Yonku GB Let's & Go!! - All-Star Battle Max | `97EBD21D` | — |
 |  | Mini-Putt | `33CD7550` | — |
 |  | Miracle Adventure of Esparks - Ushinawareta Seiseki Perivron | `B3AD9B76` | — |
-|  | Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu | `85C984F2` | — |
+| ✅ | **Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu** | `85C984F2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0) |
 | ✅ | **Mogura de Pon!** | `E1E3629F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0) |
 |  | Momoiro Zousan | `312C48A5` | — |
 |  | Momotarou Collection | `AD376905` | — |
@@ -702,7 +707,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | **Bad Badtz-Maru Robo Battle** | `4DD29B09` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
-|  | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | `5C95D5A2` | — |
+| ✅ | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | `5C95D5A2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
 |  | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | `92C8B9B5` | — |
 |  | Bakuten Shoot Beyblade | `BC306EA4` | — |
 |  | Balloon Fight GB | `D2AF64CE` | — |
@@ -736,7 +741,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **Cyborg Kuro-chan - Devil Fukkatsu** | `392D630F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | **Cyborg Kuro-chan 2 - White Woods no Gyakushuu** | `E86BF12E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 |  | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | `F41BB392` | — |
-|  | Daikaijuu Monogatari - Poyon no Dungeon Room | `2F368DA6` | — |
+| ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room** | `2F368DA6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
 |  | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | `5E312730` | — |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 |  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |

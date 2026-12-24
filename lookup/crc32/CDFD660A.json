@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CDFD660A"
+ },
+ "crc32": "CDFD660A",
+ "size": 131072,
+ "names": [
+  "Maerchen Club",
+  "Maerchen Club (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "850de270359406be",
+   "game": "Märchen Club",
+   "variant": "Maerchen.Club.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CDFD660A",
+   "target_crc32": "8530568E",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.bps",
+   "sha256": "850de270359406be579d5f8829e33ca9bca4f7a110db689b3c49e9dd73fb1ab5",
+   "size": 11266,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+   "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+  },
+  {
+   "id": "54b6979a8addd9dc",
+   "game": "Märchen Club",
+   "variant": "Maerchen.Club.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CDFD660A",
+   "target_crc32": "E8F01AFA",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MaerchenClubGB_0.9/Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "54b6979a8addd9dcb1e08bcc825ae9bc18ecbe594465ed6d4fa9ebd04eb208d3",
+   "size": 11222,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9",
+   "notes": "**Märchen Club** (Naxat Soft, 1992) is a board game a bit like chess, with pieces from fairy tales: King, Knight, Wizard, Mermaid, Dragon, Aladdin, Pegasus, Ninja, a clockwork Tin Man and more. You buy your pieces with power points, set them up on a board of 8x8 squares and try to beat the enemy King. When two pieces meet, they fight: you draw cards, and every piece has three attacks of its own. The Clown tells bad jokes, the Dealer asks quiz questions, and the King orders his servants to attack with false teeth. You can play alone, against a friend with the link cable, or ten stages in Quest mode. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Maerchen Club (Japan)*, 128 KB, CRC32 CDFD660A) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Maerchen.Club.GB.EN.v0.9.bps` | normal | 8530568E |\n| `Maerchen.Club.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E8F01AFA |\n\nWith Floating IPS …"
+  }
+ ],
+ "produced_by": []
+}
