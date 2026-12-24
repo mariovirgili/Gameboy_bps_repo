@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T11:20:17+00:00",
+  "generated_at": "2026-12-24T13:08:24+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 400,
+  "count": 402,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -6317,6 +6317,114 @@
         "release_notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "379e5dd416d4ad21",
+      "game": "Gone Fishin'!! (Tsuriiko!!)",
+      "variant": "Gone.Fishin.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6F2CBD1D",
+      "target_crc32": "8F0EF6F8",
+      "source_rom": {
+        "crc32": "6F2CBD1D",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Tsuriiko!! (Japan)"
+      },
+      "target_rom": {
+        "crc32": "8F0EF6F8",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 335964,
+      "sha256": "379e5dd416d4ad21dbe3c8f82d5ab64552a8a38f2b79f1dccb1cd914af54b81d",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "E72B8449",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoneFishinGBC_0.9",
+        "release_name": "[GBC Release] Gone Fishin'!! (Tsuriiko!!) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9",
+        "published_at": "2026-12-24T13:05:39Z",
+        "prerelease": false,
+        "asset_name": "Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:934571817:2026-12-24T13:05:07Z:335964",
+        "release_notes": "**Tsuriiko!!** (\"Let's go fishing!!\", ASCII, 2001) is a cheerful fishing game with a story. A boy with a net and a bucket meets Mr. Yagi of the L.F.C., gets his first rod and learns to fish: choose a spot, cast, lure the fish with the right depth, then win the fight by pressing the right directions in time. Trade your fish for tackle in the shops of six lakes and rivers, build your own lure, win eight tournaments and fill the books with 60 kinds of fish.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuriiko!! (Japan)*, 2 MB, CRC32 6F2CBD1D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Gone.Fishin.GBC.EN.v0.9.bps` | normal | F8985E25 |\n| `Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8F0EF6F8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.bps\" \"Tsuriiko!! (Japan).gbc\" \"Gone Fishin (EN v0.9).gbc\"\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps\" \"Tsuriiko!! …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "bb6767ebc25e1f29",
+      "game": "Gone Fishin'!! (Tsuriiko!!)",
+      "variant": "Gone.Fishin.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6F2CBD1D",
+      "target_crc32": "F8985E25",
+      "source_rom": {
+        "crc32": "6F2CBD1D",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Tsuriiko!! (Japan)"
+      },
+      "target_rom": {
+        "crc32": "F8985E25",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Gone.Fishin.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.bps",
+      "size": 336121,
+      "sha256": "bb6767ebc25e1f291a03747088c53c0a536b09c5e15ad611d04acdd9c672ded8",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "33082C50",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoneFishinGBC_0.9",
+        "release_name": "[GBC Release] Gone Fishin'!! (Tsuriiko!!) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9",
+        "published_at": "2026-12-24T13:05:39Z",
+        "prerelease": false,
+        "asset_name": "Gone.Fishin.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:934571734:2026-12-24T13:05:06Z:336121",
+        "release_notes": "**Tsuriiko!!** (\"Let's go fishing!!\", ASCII, 2001) is a cheerful fishing game with a story. A boy with a net and a bucket meets Mr. Yagi of the L.F.C., gets his first rod and learns to fish: choose a spot, cast, lure the fish with the right depth, then win the fight by pressing the right directions in time. Trade your fish for tackle in the shops of six lakes and rivers, build your own lure, win eight tournaments and fill the books with 60 kinds of fish.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuriiko!! (Japan)*, 2 MB, CRC32 6F2CBD1D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Gone.Fishin.GBC.EN.v0.9.bps` | normal | F8985E25 |\n| `Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8F0EF6F8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.bps\" \"Tsuriiko!! (Japan).gbc\" \"Gone Fishin (EN v0.9).gbc\"\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps\" \"Tsuriiko!! …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "daa28426adc7ee69",

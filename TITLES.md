@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 86 |
-| Game Boy Color | 385 | 117 |
+| Game Boy Color | 385 | 118 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (203)
+## Titles with translation patches (204)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -206,6 +206,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
 | ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0) |
 | ✅ | Tsuri Sensei 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
+| ✅ | Tsuriiko!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
 | ✅ | Twin | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0) |
 | ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1) |
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
@@ -1074,7 +1075,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Tottoko Hamutarou - Tomodachi Daisakusen Dechu | `19EB4516` `D549E074` | — |
 |  | Trade & Battle Card Hero | `B18CBA2A` `D98A877D` | — |
 | ✅ | **Tsuri Sensei 2** | `1BE00A6E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
-|  | Tsuriiko!! | `6F2CBD1D` | — |
+| ✅ | **Tsuriiko!!** | `6F2CBD1D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
 |  | Uchuujin Tanaka Tarou de - RPG Tsukuru GB 2 | `219E42E3` | — |
 |  | Warau Inu no Bouken - Silly Go Lucky! | `E93F1582` | — |
 |  | Watashi no Kitchen | `584669E4` `BC767B25` | — |

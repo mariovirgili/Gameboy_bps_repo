@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F8985E25"
+ },
+ "crc32": "F8985E25",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "bb6767ebc25e1f29",
+   "game": "Gone Fishin'!! (Tsuriiko!!)",
+   "variant": "Gone.Fishin.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6F2CBD1D",
+   "target_crc32": "F8985E25",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GoneFishinGBC_0.9/Gone.Fishin.GBC.EN.v0.9.bps",
+   "sha256": "bb6767ebc25e1f291a03747088c53c0a536b09c5e15ad611d04acdd9c672ded8",
+   "size": 336121,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9",
+   "notes": "**Tsuriiko!!** (\"Let's go fishing!!\", ASCII, 2001) is a cheerful fishing game with a story. A boy with a net and a bucket meets Mr. Yagi of the L.F.C., gets his first rod and learns to fish: choose a spot, cast, lure the fish with the right depth, then win the fight by pressing the right directions in time. Trade your fish for tackle in the shops of six lakes and rivers, build your own lure, win eight tournaments and fill the books with 60 kinds of fish.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuriiko!! (Japan)*, 2 MB, CRC32 6F2CBD1D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Gone.Fishin.GBC.EN.v0.9.bps` | normal | F8985E25 |\n| `Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8F0EF6F8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.bps\" \"Tsuriiko!! (Japan).gbc\" \"Gone Fishin (EN v0.9).gbc\"\n    flips --apply \"Gone.Fishin.GBC.EN.v0.9.ALL.CAPS.bps\" \"Tsuriiko!! …"
+  }
+ ]
+}
