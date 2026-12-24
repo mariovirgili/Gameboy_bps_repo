@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "58617BBB"
+ },
+ "crc32": "58617BBB",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "87cf8b94a4f2fdf6",
+   "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+   "variant": "gegege-kitarou-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "28E507B0",
+   "target_crc32": "58617BBB",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0.1/gegege-kitarou-en-1.0.1.bps",
+   "sha256": "87cf8b94a4f2fdf69ff74db369283524f482290261ef6ffc76631477d3ef9ddd",
+   "size": 60941,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1",
+   "notes": "Fixes the travel destination box and the roof Yes/No box, which showed garbled characters in v1.0. Apply to the original Japanese ROM (CRC32 28E507B0). Patched ROM CRC32 58617BBB. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gegege-kitarou/README.md"
+  }
+ ]
+}

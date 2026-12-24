@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C751C393"
+ },
+ "crc32": "C751C393",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "eaed565f833c6569",
+   "game": "DX Jinsei Game",
+   "variant": "DX.Jinsei.Game.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7E15B3DD",
+   "target_crc32": "C751C393",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXJinseiGameGBC_0.9/DX.Jinsei.Game.GBC.EN.v0.9.bps",
+   "sha256": "eaed565f833c6569faccab9923a2162402db27c0810d90a677a071129abf9165",
+   "size": 267123,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
+   "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+  }
+ ]
+}

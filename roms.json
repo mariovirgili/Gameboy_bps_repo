@@ -121,6 +121,34 @@
    ],
    "produced_by": []
   },
+  "01BC6692": {
+   "crc32": "01BC6692",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f749267683b888a2",
+     "game": "Animastar GB",
+     "variant": "animastar-gb-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B14920F0",
+     "target_crc32": "01BC6692",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/animastar-gb-v1.0/animastar-gb-en-v1.0.bps",
+     "sha256": "f749267683b888a276cbf651c752a6de47579ecc79ed8d2d03aec3dff2fbfa4f",
+     "size": 361596,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0",
+     "notes": "First release of the English translation of Animastar GB (Game Boy Color). Apply to the Japanese ROM with CRC32 B14920F0; the patched ROM is 01BC6692. Start a new game: a Japanese save keeps its kana player name, which shows as wrong characters. See games/animastar-gb/README.md for details."
+    }
+   ]
+  },
   "01C93507": {
    "crc32": "01C93507",
    "size": 1048576,
@@ -157,24 +185,24 @@
    ],
    "patches": [
     {
-     "id": "f598ac95053380d5",
+     "id": "21aebf6ff94b9d2b",
      "game": "Space-Net: Cosmo Red",
-     "variant": "space-net-cosmo-red-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "space-net-cosmo-red-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
-     "target_crc32": "2B8C1BFB",
+     "target_crc32": "12C93A5C",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.1/space-net-cosmo-red-en-1.0.1.bps",
-     "sha256": "f598ac95053380d5fdc258b197c2ff1a9d45b8c77c940c162c2d4d82261171a0",
-     "size": 477334,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.2/space-net-cosmo-red-en-1.0.2.bps",
+     "sha256": "21aebf6ff94b9d2bc3db6a4731bad1362f5efb37248a79438c4fdd4549cc7d88",
+     "size": 486739,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1",
-     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
     },
     {
      "id": "16e1b0b267bdf4fb",
@@ -195,6 +223,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    },
+    {
+     "id": "f598ac95053380d5",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "2B8C1BFB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.1/space-net-cosmo-red-en-1.0.1.bps",
+     "sha256": "f598ac95053380d5fdc258b197c2ff1a9d45b8c77c940c162c2d4d82261171a0",
+     "size": 477334,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
     }
    ],
    "produced_by": []
@@ -1388,6 +1436,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
      "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  },
+  "12C93A5C": {
+   "crc32": "12C93A5C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "21aebf6ff94b9d2b",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "12C93A5C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.2/space-net-cosmo-red-en-1.0.2.bps",
+     "sha256": "21aebf6ff94b9d2bc3db6a4731bad1362f5efb37248a79438c4fdd4549cc7d88",
+     "size": 486739,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
     }
    ]
   },
@@ -3195,13 +3271,33 @@
    ],
    "patches": [
     {
+     "id": "87cf8b94a4f2fdf6",
+     "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+     "variant": "gegege-kitarou-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "28E507B0",
+     "target_crc32": "58617BBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0.1/gegege-kitarou-en-1.0.1.bps",
+     "sha256": "87cf8b94a4f2fdf69ff74db369283524f482290261ef6ffc76631477d3ef9ddd",
+     "size": 60941,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1",
+     "notes": "Fixes the travel destination box and the roof Yes/No box, which showed garbled characters in v1.0. Apply to the original Japanese ROM (CRC32 28E507B0). Patched ROM CRC32 58617BBB. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gegege-kitarou/README.md"
+    },
+    {
      "id": "7e4b22b35d2f23f9",
      "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
      "variant": "gegege-kitarou-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "28E507B0",
@@ -3379,6 +3475,34 @@
     }
    ]
   },
+  "2B044490": {
+   "crc32": "2B044490",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "40ac0bac37582932",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "2B044490",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.2/space-net-cosmo-blue-en-1.0.2.bps",
+     "sha256": "40ac0bac375829320bc96edebb1f446c2b0ad92b460255a84827eefe6f8f5851",
+     "size": 486582,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    }
+   ]
+  },
   "2B8C1BFB": {
    "crc32": "2B8C1BFB",
    "size": 2097152,
@@ -3392,7 +3516,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -4537,7 +4661,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
@@ -7169,6 +7293,34 @@
    ],
    "produced_by": []
   },
+  "58617BBB": {
+   "crc32": "58617BBB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "87cf8b94a4f2fdf6",
+     "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+     "variant": "gegege-kitarou-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "28E507B0",
+     "target_crc32": "58617BBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0.1/gegege-kitarou-en-1.0.1.bps",
+     "sha256": "87cf8b94a4f2fdf69ff74db369283524f482290261ef6ffc76631477d3ef9ddd",
+     "size": 60941,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1",
+     "notes": "Fixes the travel destination box and the roof Yes/No box, which showed garbled characters in v1.0. Apply to the original Japanese ROM (CRC32 28E507B0). Patched ROM CRC32 58617BBB. Details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gegege-kitarou/README.md"
+    }
+   ]
+  },
   "58B7C4DD": {
    "crc32": "58B7C4DD",
    "size": 1048576,
@@ -8200,7 +8352,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E5520693",
@@ -10303,7 +10455,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "28E507B0",
@@ -10682,6 +10834,57 @@
      "notes": "**Adventure! Dondoko Island** (*Bouken! Dondoko Shima*) is a mix of life simulation and monster raising by Global A Entertainment for the Game Boy Color, released only in Japan in April 2002. A boy who dreams of adventure climbs into a small yacht, gets into a storm and wakes up on an island that is on no map. With the monster Chip he makes friends with other monsters and gives them work: they carry wood and stone, level land, fish, hunt and build. Bridges, stations, a hospital, a train and an airplane make the island grow, and new places open up.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bouken! Dondoko Shima (Japan)*, 2 MB, CRC32 5FE759C7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.bps` | normal | D95C544C |\n| `Adventure.Dondoko.Island.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7D7453AD |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
+  },
+  "7E15B3DD": {
+   "crc32": "7E15B3DD",
+   "size": 2097152,
+   "names": [
+    "DX Jinsei Game",
+    "DX Jinsei Game (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "eaed565f833c6569",
+     "game": "DX Jinsei Game",
+     "variant": "DX.Jinsei.Game.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E15B3DD",
+     "target_crc32": "C751C393",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXJinseiGameGBC_0.9/DX.Jinsei.Game.GBC.EN.v0.9.bps",
+     "sha256": "eaed565f833c6569faccab9923a2162402db27c0810d90a677a071129abf9165",
+     "size": 267123,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
+     "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+    },
+    {
+     "id": "7981aa841108dd63",
+     "game": "DX Jinsei Game",
+     "variant": "DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E15B3DD",
+     "target_crc32": "88C9B350",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXJinseiGameGBC_0.9/DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7981aa841108dd6321002945a0f123b9c16f010e0ce67175d217b267fe44059b",
+     "size": 267380,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
+     "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+    }
+   ],
+   "produced_by": []
   },
   "7EAEEEAC": {
    "crc32": "7EAEEEAC",
@@ -11565,6 +11768,34 @@
     }
    ],
    "produced_by": []
+  },
+  "88C9B350": {
+   "crc32": "88C9B350",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7981aa841108dd63",
+     "game": "DX Jinsei Game",
+     "variant": "DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E15B3DD",
+     "target_crc32": "88C9B350",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXJinseiGameGBC_0.9/DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7981aa841108dd6321002945a0f123b9c16f010e0ce67175d217b267fe44059b",
+     "size": 267380,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
+     "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+    }
+   ]
   },
   "88CE143C": {
    "crc32": "88CE143C",
@@ -14941,6 +15172,36 @@
    ],
    "produced_by": []
   },
+  "B14920F0": {
+   "crc32": "B14920F0",
+   "size": 2097152,
+   "names": [
+    "Animastar GB"
+   ],
+   "patches": [
+    {
+     "id": "f749267683b888a2",
+     "game": "Animastar GB",
+     "variant": "animastar-gb-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B14920F0",
+     "target_crc32": "01BC6692",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/animastar-gb-v1.0/animastar-gb-en-v1.0.bps",
+     "sha256": "f749267683b888a276cbf651c752a6de47579ecc79ed8d2d03aec3dff2fbfa4f",
+     "size": 361596,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0",
+     "notes": "First release of the English translation of Animastar GB (Game Boy Color). Apply to the Japanese ROM with CRC32 B14920F0; the patched ROM is 01BC6692. Start a new game: a Japanese save keeps its kana player name, which shows as wrong characters. See games/animastar-gb/README.md for details."
+    }
+   ],
+   "produced_by": []
+  },
   "B17DC263": {
    "crc32": "B17DC263",
    "size": 4194304,
@@ -17048,6 +17309,34 @@
     }
    ],
    "produced_by": []
+  },
+  "C751C393": {
+   "crc32": "C751C393",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eaed565f833c6569",
+     "game": "DX Jinsei Game",
+     "variant": "DX.Jinsei.Game.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E15B3DD",
+     "target_crc32": "C751C393",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXJinseiGameGBC_0.9/DX.Jinsei.Game.GBC.EN.v0.9.bps",
+     "sha256": "eaed565f833c6569faccab9923a2162402db27c0810d90a677a071129abf9165",
+     "size": 267123,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
+     "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+    }
+   ]
   },
   "C79F683A": {
    "crc32": "C79F683A",
@@ -19424,6 +19713,34 @@
    ],
    "produced_by": []
   },
+  "E20557B9": {
+   "crc32": "E20557B9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f8737e0ed40aee3e",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
+     "variant": "wataru-mazekko-2-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5520693",
+     "target_crc32": "E20557B9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0.1/wataru-mazekko-2-en-v1.0.1.bps",
+     "sha256": "f8737e0ed40aee3e9e3fab339d11726dfa2604e6da824101de50f33bb2137199",
+     "size": 110569,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0.1",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 E20557B9 (1 MB, MBC5, keep .gb). Fixes garbled lists when turning the MonPet Dex and Food Dex contents pages, and puts the Item Dex contents back in the game's order. Apply to the original ROM. See the game page for details."
+    }
+   ]
+  },
   "E3A5DDB8": {
    "crc32": "E3A5DDB8",
    "size": 1048576,
@@ -19783,13 +20100,33 @@
    ],
    "patches": [
     {
+     "id": "f8737e0ed40aee3e",
+     "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
+     "variant": "wataru-mazekko-2-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5520693",
+     "target_crc32": "E20557B9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/wataru-mazekko-2-v1.0.1/wataru-mazekko-2-en-v1.0.1.bps",
+     "sha256": "f8737e0ed40aee3e9e3fab339d11726dfa2604e6da824101de50f33bb2137199",
+     "size": 110569,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0.1",
+     "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 E20557B9 (1 MB, MBC5, keep .gb). Fixes garbled lists when turning the MonPet Dex and Food Dex contents pages, and puts the Item Dex contents back in the game's order. Apply to the original ROM. See the game page for details."
+    },
+    {
      "id": "cb820711c035cf87",
      "game": "Super Mashin Hero Wataru: Mix-Up Monsters 2",
      "variant": "wataru-mazekko-2-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E5520693",
@@ -21006,24 +21343,24 @@
    ],
    "patches": [
     {
-     "id": "e4cbbfe505f23e1c",
+     "id": "40ac0bac37582932",
      "game": "Space-Net: Cosmo Blue",
-     "variant": "space-net-cosmo-blue-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "space-net-cosmo-blue-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
-     "target_crc32": "3F8960E5",
+     "target_crc32": "2B044490",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.1/space-net-cosmo-blue-en-1.0.1.bps",
-     "sha256": "e4cbbfe505f23e1ca4da8080ff312c11b9215dc57ca0e4ac2415aedd21778ae1",
-     "size": 477248,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.2/space-net-cosmo-blue-en-1.0.2.bps",
+     "sha256": "40ac0bac375829320bc96edebb1f446c2b0ad92b460255a84827eefe6f8f5851",
+     "size": 486582,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1",
-     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
+     "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
     },
     {
      "id": "edc33da616f2f3ea",
@@ -21044,6 +21381,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    },
+    {
+     "id": "e4cbbfe505f23e1c",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "3F8960E5",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.1/space-net-cosmo-blue-en-1.0.1.bps",
+     "sha256": "e4cbbfe505f23e1ca4da8080ff312c11b9215dc57ca0e4ac2415aedd21778ae1",
+     "size": 477248,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.1",
+     "notes": "Fixes the cut-off \"Home Page\" menu entry (now \"Homepage\") and a stray \"Rex:\" in the link battle question. Saves from v1.0 carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
     }
    ],
    "produced_by": []
