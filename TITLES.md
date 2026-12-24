@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 86 |
-| Game Boy Color | 385 | 116 |
+| Game Boy Color | 385 | 117 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (202)
+## Titles with translation patches (203)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -110,6 +110,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Mahjong Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 | ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
 | ✅ | Masakari Densetsu - Kintarou RPG Hen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.0) |
+| ✅ | McDonald's Monogatari - Honobono Tenchou Ikusei Game | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9) |
 | ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2) |
 | ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1) |
 | ✅ | Medarot 2 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
@@ -916,7 +917,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | **Mahjong Quest** | `C870B88F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 |  | Majokko Mari-chan no Kisekae Monogatari | `0D16A545` `934F4B0A` | — |
 |  | Marie no Atelier GB | `6144FC66` | — |
-|  | McDonald's Monogatari - Honobono Tenchou Ikusei Game | `66328695` | — |
+| ✅ | **McDonald's Monogatari - Honobono Tenchou Ikusei Game** | `66328695` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9) |
 | ✅ | **Medarot 2 - Kabuto Version** | `BF6BD446` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
 | ✅ | **Medarot 2 - Kuwagata Version** | `5B8FFD37` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0) |
 | ✅ | **Medarot 2 - Parts Collection** | `159673DB` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |

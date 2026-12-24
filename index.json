@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-24T10:32:54+00:00",
+  "generated_at": "2026-12-24T11:20:17+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 398,
+  "count": 400,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -9223,6 +9223,114 @@
         "release_notes": "First release. Apply to the original Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken (Japan), CRC32 2D439D0D. Patched CRC32: 10D4DB09. See games/mahoujin-guruguru/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "54e4c6de485e18e4",
+      "game": "McDonald's Story (McDonald's Monogatari)",
+      "variant": "McDonalds.Story.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "66328695",
+      "target_crc32": "30A2BE74",
+      "source_rom": {
+        "crc32": "66328695",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "McDonald's Monogatari - Honobono Tenchou Ikusei Game (Japan)"
+      },
+      "target_rom": {
+        "crc32": "30A2BE74",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 58233,
+      "sha256": "54e4c6de485e18e41f924f7326e031ecd15bd8a65b796381cbd65542c44a45be",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "E78F1C23",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "McDonaldsStoryGBC_0.9",
+        "release_name": "[GBC Release] McDonald's Story (McDonald's Monogatari) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9",
+        "published_at": "2026-12-24T11:16:49Z",
+        "prerelease": false,
+        "asset_name": "McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:934063221:2026-12-24T11:16:32Z:58233",
+        "release_notes": "**McDonald's Monogatari - Honobono Tenchou Ikusei Game** (\"McDonald's Story\", TDK Core, 2001) is a cosy work simulation. You start as a trainee in the new McDonald's of Happy Town and have one year to become its manager. Get to know your five crew members, help them in five mini games (burgers, drinks, fries, cash register and table service), write e-mails, visit the town on your free days and don't miss the parties, trips and festivals of the year. Perhaps you will even find love.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *McDonald's Monogatari - Honobono Tenchou Ikusei Game (Japan)*, 2 MB, CRC32 66328695) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `McDonalds.Story.GBC.EN.v0.9.bps` | normal | B01052AD |\n| `McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 30A2BE74 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"McDonalds.Story.GBC.EN.v0.9.bps\" \"McDonald's Monogatari - Honobono Tenchou …"
+      },
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "1c392c4bac1af618",
+      "game": "McDonald's Story (McDonald's Monogatari)",
+      "variant": "McDonalds.Story.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "66328695",
+      "target_crc32": "B01052AD",
+      "source_rom": {
+        "crc32": "66328695",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "McDonald's Monogatari - Honobono Tenchou Ikusei Game (Japan)"
+      },
+      "target_rom": {
+        "crc32": "B01052AD",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "McDonalds.Story.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.bps",
+      "size": 58071,
+      "sha256": "1c392c4bac1af6183c1b3d2e90bf1025bbc0643db5a2ef08a1b8b5daaaeccdbd",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "925B8A68",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "McDonaldsStoryGBC_0.9",
+        "release_name": "[GBC Release] McDonald's Story (McDonald's Monogatari) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9",
+        "published_at": "2026-12-24T11:16:49Z",
+        "prerelease": false,
+        "asset_name": "McDonalds.Story.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/McDonaldsStoryGBC_0.9/McDonalds.Story.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:934062928:2026-12-24T11:16:30Z:58071",
+        "release_notes": "**McDonald's Monogatari - Honobono Tenchou Ikusei Game** (\"McDonald's Story\", TDK Core, 2001) is a cosy work simulation. You start as a trainee in the new McDonald's of Happy Town and have one year to become its manager. Get to know your five crew members, help them in five mini games (burgers, drinks, fries, cash register and table service), write e-mails, visit the town on your free days and don't miss the parties, trips and festivals of the year. Perhaps you will even find love.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *McDonald's Monogatari - Honobono Tenchou Ikusei Game (Japan)*, 2 MB, CRC32 66328695) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `McDonalds.Story.GBC.EN.v0.9.bps` | normal | B01052AD |\n| `McDonalds.Story.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 30A2BE74 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"McDonalds.Story.GBC.EN.v0.9.bps\" \"McDonald's Monogatari - Honobono Tenchou …"
+      },
+      "first_seen": "2026-12-24"
     },
     {
       "id": "18fd9fdaacc9ef39",
