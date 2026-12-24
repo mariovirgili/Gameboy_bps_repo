@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4E05537E"
+ },
+ "crc32": "4E05537E",
+ "size": 65536,
+ "names": [
+  "Ranma 1-2",
+  "Ranma 1-2 (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "2684842bf2812c35",
+   "game": "Ranma 1/2",
+   "variant": "Ranma.Half.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4E05537E",
+   "target_crc32": "0B6EA3D7",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RanmaHalfGB_0.9/Ranma.Half.GB.EN.v0.9.bps",
+   "sha256": "2684842bf2812c35342506c5d2710b1939d188fd19ed1ab03965b3c2004ca2fd",
+   "size": 8343,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9",
+   "notes": "**Ranma 1/2** (Banpresto, 1990) is an action puzzle game with the characters of Rumiko Takahashi's manga. Push the blocks, hit your opponents, get kettles and water to change between boy and girl, and clear the 10 rounds of the five stages. Two players can fight with the link cable. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Ranma 1-2 (Japan)*, 64 KB, CRC32 4E05537E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Ranma.Half.GB.EN.v0.9.bps` | normal | 0B6EA3D7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ranma.Half.GB.EN.v0.9.bps\" \"Ranma 1-2 (Japan).gb\" \"Ranma Half (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is translated**\n\n* Everything that was still Japanese (menus and …"
+  }
+ ],
+ "produced_by": []
+}

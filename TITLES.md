@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 83 |
+| Game Boy | 483 | 84 |
 | Game Boy Color | 385 | 112 |
 
 Last change to the patch catalog: 2026-12-24.
 
-## Titles with translation patches (195)
+## Titles with translation patches (196)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -155,6 +155,7 @@ Last change to the patch catalog: 2026-12-24.
 | ✅ | Puyo Puyo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0) |
 | ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
+| ✅ | Ranma 1-2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
 | ✅ | Ranma 1-2 - Kakugeki Mondou!! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0) |
 | ✅ | Renju Club - Gomoku Narabe | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
 | ✅ | Robot Poncots - Comic Bom Bom Special Version | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
@@ -583,7 +584,7 @@ Last change to the patch catalog: 2026-12-24.
 |  | Quiz Nihon Mukashibanashi - Athena no Hatena | `471C237B` | — |
 |  | Quiz Sekai wa Show by Shoubai!! | `D8C33DCD` | — |
 |  | Racing Damashii | `796FBB66` | — |
-|  | Ranma 1-2 | `4E05537E` | — |
+| ✅ | **Ranma 1-2** | `4E05537E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
 | ✅ | **Ranma 1-2 - Kakugeki Mondou!!** | `613E657A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0) |
 |  | Ranma 1-2 - Netsuretsu Kakutou Hen | `D9D57151` | — |
 |  | Ray-Thunder | `A00A9468` | — |
