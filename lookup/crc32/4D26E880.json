@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4D26E880"
+ },
+ "crc32": "4D26E880",
+ "size": 1048576,
+ "names": [
+  "Pocket Densha 2",
+  "Pocket Densha 2 (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "607f5553fc5e84fc",
+   "game": "Pocket Densha 2",
+   "variant": "Pocket.Densha.2.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4D26E880",
+   "target_crc32": "47633366",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.bps",
+   "sha256": "607f5553fc5e84fca5616602f1844752f5a5edeb0dad6c834d02880fefbd41f2",
+   "size": 159167,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9",
+   "notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.bps` | normal | 47633366 |\n| `Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 03B2C73A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha 2 (Japan).gbc\" …"
+  },
+  {
+   "id": "3aace797307d00c9",
+   "game": "Pocket Densha 2",
+   "variant": "Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4D26E880",
+   "target_crc32": "03B2C73A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "3aace797307d00c96a9705eb83b03b1fef1a4ba1bb8f4b1ec6bc92ad007b2dfe",
+   "size": 161304,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9",
+   "notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.bps` | normal | 47633366 |\n| `Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 03B2C73A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha 2 (Japan).gbc\" …"
+  }
+ ],
+ "produced_by": []
+}

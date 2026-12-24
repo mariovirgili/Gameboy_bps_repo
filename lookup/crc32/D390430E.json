@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D390430E"
+ },
+ "crc32": "D390430E",
+ "size": 2097152,
+ "names": [
+  "Konchuu Hakase 2"
+ ],
+ "patches": [
+  {
+   "id": "7192ced6d2628bde",
+   "game": "Bug Professor 2 (Konchuu Hakase 2)",
+   "variant": "konchuu-hakase-2-rev1-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D390430E",
+   "target_crc32": "40FCB644",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-hakase-2-v1.0/konchuu-hakase-2-rev1-en-1.0.bps",
+   "sha256": "7192ced6d2628bde6a40be4e985e603855779fc3876f8fe8ebab84606476bcc1",
+   "size": 493321,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0",
+   "notes": "English translation of Konchuu Hakase 2 (Game Boy Color, J-Wing 1999), made with AI.\n\n- konchuu-hakase-2-en-1.0.bps: for CRC32 B6381744 (first cartridge release). Result 9D3B1B75.\n- konchuu-hakase-2-rev1-en-1.0.bps: for CRC32 D390430E (Rev 1). Result 40FCB644.\n\nNo debug menu, sound test or cheat codes were found. A + B + Select + Start restarts the game.\nYou must provide your own copy of the Japanese game. Details: games/konchuu-hakase-2/README.md."
+  }
+ ],
+ "produced_by": []
+}
