@@ -7,9 +7,30 @@
  "size": 2097152,
  "names": [
   "Command Master",
-  "First release. Apply to the original Command Master (Japan)"
+  "First release. Apply to the original Command Master (Japan)",
+  "ctures and list lines, striped logos, and 19 lines corrected by a second proofread. Apply to the original Command Master (Japan)"
  ],
  "patches": [
+  {
+   "id": "b19ec6dec142c813",
+   "game": "Command Master",
+   "variant": "command-master-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D10B5645",
+   "target_crc32": "EE388B17",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/command-master-v1.0.1/command-master-en-1.0.1.bps",
+   "sha256": "b19ec6dec142c813447a10be8df1fa8be5e40b37dd53f1bc71778fc701952a26",
+   "size": 356951,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0.1",
+   "notes": "Fixes for faults found in a re-check of v1.0: a Practice mode freeze and garbled Practice menu, cut-off profiles in the attract mode, names running into pictures and list lines, striped logos, and 19 lines corrected by a second proofread. Apply to the original Command Master (Japan), CRC32 D10B5645. Patched CRC32: EE388B17. See games/command-master/README.md."
+  },
   {
    "id": "a197ba877d4f20af",
    "game": "Command Master",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "D10B5645",

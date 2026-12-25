@@ -40,7 +40,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0.1) |
 | ✅ | Columns GB - Tezuka Osamu Characters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
-| ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
+| ✅ | Command Master | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0.1) |
 | ✅ | Cross Hunter - Monster Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cross Hunter - Treasure Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cross Hunter - X Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
@@ -131,10 +131,10 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Medarot - Parts Collection 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1) |
 | ✅ | Medarot 2 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
 | ✅ | Medarot 2 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0) |
-| ✅ | Medarot 2 - Parts Collection | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
+| ✅ | Medarot 2 - Parts Collection | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 | ✅ | Medarot 3 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1) |
 | ✅ | Medarot 3 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1) |
-| ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
+| ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
 | ✅ | Medarot 4 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0) |
 | ✅ | Medarot 4 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0) |
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kabuto | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1) |
@@ -183,7 +183,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 | ✅ | Ranma 1-2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
-| ✅ | Ranma 1-2 - Kakugeki Mondou!! | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0) |
+| ✅ | Ranma 1-2 - Kakugeki Mondou!! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1) |
 | ✅ | Renju Club - Gomoku Narabe | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
 | ✅ | Robot Poncots - Comic Bom Bom Special Version | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
 | ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
@@ -618,7 +618,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Quiz Sekai wa Show by Shoubai!! | `D8C33DCD` | — |
 |  | Racing Damashii | `796FBB66` | — |
 | ✅ | **Ranma 1-2** | `4E05537E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
-| ✅ | **Ranma 1-2 - Kakugeki Mondou!!** | `613E657A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0) |
+| ✅ | **Ranma 1-2 - Kakugeki Mondou!!** | `613E657A` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1) |
 |  | Ranma 1-2 - Netsuretsu Kakutou Hen | `D9D57151` | — |
 |  | Ray-Thunder | `A00A9468` | — |
 | ✅ | **Renju Club - Gomoku Narabe** | `52F5E960` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
@@ -771,7 +771,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Chibi Maruko-chan - Go Chounai Minna de Game Da yo! | `20FAA0D1` | — |
 |  | Choro Q - Hyper Customable GB | `65610CA4` | — |
 | ✅ | **Columns GB - Tezuka Osamu Characters** | `FBE5DE37` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0) |
-| ✅ | **Command Master** | `D10B5645` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0) |
+| ✅ | **Command Master** | `D10B5645` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/command-master-v1.0.1) |
 | ✅ | **Cross Hunter - Monster Hunter Version** | `48E1BA7D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | **Cross Hunter - Treasure Hunter Version** | `623C1516` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | **Cross Hunter - X Hunter Version** | `858010E0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
@@ -946,10 +946,10 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **McDonald's Monogatari - Honobono Tenchou Ikusei Game** | `66328695` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9) |
 | ✅ | **Medarot 2 - Kabuto Version** | `BF6BD446` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0) |
 | ✅ | **Medarot 2 - Kuwagata Version** | `5B8FFD37` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0) |
-| ✅ | **Medarot 2 - Parts Collection** | `159673DB` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
+| ✅ | **Medarot 2 - Parts Collection** | `159673DB` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9) |
 | ✅ | **Medarot 3 - Kabuto Version** | `E655632C` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.1) |
 | ✅ | **Medarot 3 - Kuwagata Version** | `BC617834` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1) |
-| ✅ | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | `EE2D977F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
+| ✅ | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | `EE2D977F` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
 | ✅ | **Medarot 4 - Kabuto Version** | `C192A368` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0) |
 | ✅ | **Medarot 4 - Kuwagata Version** | `6A29B9D8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0) |
 | ✅ | **Medarot 5 - Susutake Mura no Tenkousei - Kabuto** | `A3C1756E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.1) |

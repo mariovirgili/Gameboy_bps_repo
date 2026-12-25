@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D0088740"
+ },
+ "crc32": "D0088740",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8495ac08ab9c49ac",
+   "game": "Ranma 1/2: Kakugeki Mondou!!",
+   "variant": "ranma-1-2-kakugeki-mondou-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "613E657A",
+   "target_crc32": "D0088740",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ranma-1-2-kakugeki-mondou-v1.0.1/ranma-1-2-kakugeki-mondou-en-1.0.1.bps",
+   "sha256": "8495ac08ab9c49ac0e59a79e0026a711f5feaff957513f552eb5f93d83c2f152",
+   "size": 63571,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1",
+   "notes": "Fixes over v1.0. Passwords from v1.0 still work.\n\n* Tsubasa's shout in the Charge! (Pole) cut-in was still in Japanese. It now reads YAH!\n* In damage messages, Pantyhose Taro's and Mariko Konjo's names no longer run into the number.\n* Two \"up\" and \"down\" kanji left in the graphics, which the English screens do not use, are now arrows.\n* Stray pixels left over from the old lettering in Genma's lullaby picture are gone.\n\nApply to the original Ranma 1/2 - Kakugeki Mondou!! (Japan), CRC32 613E657A, not to a v1.0 patched ROM. Patched CRC32: D0088740.\n\nNot tested on real hardware. Not played through by hand. See games/ranma-1-2-kakugeki-mondou/README.md."
+  }
+ ]
+}
