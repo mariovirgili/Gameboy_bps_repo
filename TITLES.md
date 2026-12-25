@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 147 |
+| Game Boy Color | 385 | 148 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (252)
+## Titles with translation patches (253)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -157,6 +157,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
 | ✅ | Meitantei Conan - Norowareta Kouro | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
 | ✅ | Mini 4 Boy II | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Mini4Boy2GB_0.9) |
+| ✅ | Minnie & Friends - Yume no Kuni o Sagashite | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9) |
 | ✅ | Mogu Mogu Gombo - Harukanaru Chou Ryouri Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogu-mogu-gombo-v1.0) |
 | ✅ | Mogura de Pon! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0.1) |
 | ✅ | Momotarou Dengeki 2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9) |
@@ -985,7 +986,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Meitantei Conan - Norowareta Kouro** | `CABDD802` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
 |  | Metamode | `A76EED5B` | — |
 |  | Minna no Shougi - Shokyuu Hen | `5CB4FC8A` `F766015A` | — |
-|  | Minnie & Friends - Yume no Kuni o Sagashite | `D47AE577` | — |
+| ✅ | **Minnie & Friends - Yume no Kuni o Sagashite** | `D47AE577` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9) |
 |  | Mizuki Shigeru no Shin Youkaiden | `FC1F100F` | — |
 |  | Mobile Golf | `35FC5B32` | — |
 |  | Mobile Trainer | `7226EAD0` | — |

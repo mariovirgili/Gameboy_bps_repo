@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T22:20:30+00:00",
+  "generated_at": "2026-12-25T23:34:04+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 572,
+  "count": 574,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -17373,6 +17373,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:939122457:2026-12-25T07:03:55Z:125430",
         "release_notes": "**Mini 4 Boy II - Final Evolution** (J-Wing, 1997) is a racing game about little motor cars that run by themselves. You build a machine from hundreds of parts, choose one of four partners, train in the shop races and take on the champions, a masked man and the Four Kings. Every partner has a story of his or her own, and most of it is very silly.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mini 4 Boy II - Final Evolution (Japan)*, 512 KB, CRC32 D6962241) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mini.4.Boy.II.GB.EN.v0.9.bps` | normal | 5D59C6ED |\n| `Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7EAD4A05 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - Final Evolution (EN v0.9).gb\"\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "14d803e929363c09",
+      "game": "Minnie & Friends - In Search of the Dream Country",
+      "variant": "Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "D47AE577",
+      "target_crc32": "4DD00678",
+      "source_rom": {
+        "crc32": "D47AE577",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Minnie & Friends - Yume no Kuni o Sagashite (Japan)"
+      },
+      "target_rom": {
+        "crc32": "4DD00678",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 118478,
+      "sha256": "14d803e929363c09233e7cd19f3f386e3f35faca093f010b5bf131a257441b5a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "05E6E55C",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MinnieFriendsGBC_0.9",
+        "release_name": "[GBC Release] Minnie & Friends - In Search of the Dream Country (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9",
+        "published_at": "2026-12-25T23:31:45Z",
+        "prerelease": false,
+        "asset_name": "Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:943324232:2026-12-25T23:31:27Z:118478",
+        "release_notes": "**Minnie & Friends - Yume no Kuni o Sagashite** (Hudson, 2001) is an adventure for younger players. Minnie and Mickey had the same dream about a Dream Country. She says it lies in the light, he says it lies in the clouds. They quarrel, and each of them sets out alone. Minnie travels through forest, snow, desert, flower and water countries, helps Pluto, Chip, Dale, Donald, Goofy, Morty and Ferdie, and stays in touch with everyone by mail: ask questions, ask for items, give items away. On the way there are more than ten mini-games. You can also write your own mails and send them to a friend with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minnie & Friends - Yume no Kuni o Sagashite (Japan)*, 2 MB, CRC32 D47AE577) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Minnie.and.Friends.GBC.EN.v0.9.bps` | normal | CD6476FC |\n| `Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4DD00678 |\n\nWith …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "d73cc6d37d8c2311",
+      "game": "Minnie & Friends - In Search of the Dream Country",
+      "variant": "Minnie.and.Friends.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "D47AE577",
+      "target_crc32": "CD6476FC",
+      "source_rom": {
+        "crc32": "D47AE577",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Minnie & Friends - Yume no Kuni o Sagashite (Japan)"
+      },
+      "target_rom": {
+        "crc32": "CD6476FC",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Minnie.and.Friends.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.bps",
+      "size": 118107,
+      "sha256": "d73cc6d37d8c2311dd7dda7051dc497a9caba84c9c3408c69ffe7bf025079dca",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "FFAC9F72",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MinnieFriendsGBC_0.9",
+        "release_name": "[GBC Release] Minnie & Friends - In Search of the Dream Country (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9",
+        "published_at": "2026-12-25T23:31:45Z",
+        "prerelease": false,
+        "asset_name": "Minnie.and.Friends.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MinnieFriendsGBC_0.9/Minnie.and.Friends.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:943324264:2026-12-25T23:31:27Z:118107",
+        "release_notes": "**Minnie & Friends - Yume no Kuni o Sagashite** (Hudson, 2001) is an adventure for younger players. Minnie and Mickey had the same dream about a Dream Country. She says it lies in the light, he says it lies in the clouds. They quarrel, and each of them sets out alone. Minnie travels through forest, snow, desert, flower and water countries, helps Pluto, Chip, Dale, Donald, Goofy, Morty and Ferdie, and stays in touch with everyone by mail: ask questions, ask for items, give items away. On the way there are more than ten mini-games. You can also write your own mails and send them to a friend with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minnie & Friends - Yume no Kuni o Sagashite (Japan)*, 2 MB, CRC32 D47AE577) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Minnie.and.Friends.GBC.EN.v0.9.bps` | normal | CD6476FC |\n| `Minnie.and.Friends.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4DD00678 |\n\nWith …"
       },
       "first_seen": "2026-12-25"
     },
