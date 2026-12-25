@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 143 |
+| Game Boy Color | 385 | 144 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (248)
+## Titles with translation patches (249)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -108,6 +108,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
+| ✅ | Jinsei Game - Tomodachi Takusan Tsukurou yo! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) |
 | ✅ | Jisedai Begoma Battle Beyblade | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
 | ✅ | Jungle no Ouja Tar-chan | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tar-chan-v1.0) |
@@ -904,7 +905,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
 | ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
-|  | Jinsei Game - Tomodachi Takusan Tsukurou yo! | `C8D46E99` | — |
+| ✅ | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | `C8D46E99` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
 | ✅ | **Jisedai Begoma Battle Beyblade** | `9C56977E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
 |  | Jissen ni Yakudatsu Tsumego | `55EFA05E` | — |
 |  | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | `9FA5CDB5` | — |

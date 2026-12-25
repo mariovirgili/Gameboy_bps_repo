@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C8D46E99"
+ },
+ "crc32": "C8D46E99",
+ "size": 1048576,
+ "names": [
+  "Jinsei Game - Tomodachi Takusan Tsukurou yo!",
+  "Jinsei Game - Tomodachi Takusan Tsukurou yo! (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "6e58c9c4be0b62b5",
+   "game": "The Game of Life - Make Lots of Friends!",
+   "variant": "The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C8D46E99",
+   "target_crc32": "4EC67433",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JinseiGameTomodachiGBC_0.9/The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.bps",
+   "sha256": "6e58c9c4be0b62b590962ed69b5cc29ea29ed841705f1a65ced28be94ed8f7a7",
+   "size": 336692,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9",
+   "notes": "**Jinsei Game - Tomodachi Takusan Tsukurou yo!** (Takara, 1999), \"The Game of Life - Make Lots of Friends!\", is the Japanese Game of Life as a party game for one to four players. Spin the wheel and go through school, exams, jobs, love, weddings, children, real estate, pets, mini-games and quizzes, with a detour to Heaven, Hell or the palace under the sea. An angel and a devil comment on everything. You make characters with their own face, birthday, blood type and phone number, and keep the ones of your friends.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jinsei Game - Tomodachi Takusan Tsukurou yo! (Japan)*, 1 MB, CRC32 C8D46E99) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.bps` | normal | 4EC67433 |\n| `The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9DE4B2A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "efa5f21454d4662d",
+   "game": "The Game of Life - Make Lots of Friends!",
+   "variant": "The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C8D46E99",
+   "target_crc32": "9DE4B2A1",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JinseiGameTomodachiGBC_0.9/The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "efa5f21454d4662dc49c75a2be931c7d411277d90f1a45b093a70e4031d7ef05",
+   "size": 336622,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9",
+   "notes": "**Jinsei Game - Tomodachi Takusan Tsukurou yo!** (Takara, 1999), \"The Game of Life - Make Lots of Friends!\", is the Japanese Game of Life as a party game for one to four players. Spin the wheel and go through school, exams, jobs, love, weddings, children, real estate, pets, mini-games and quizzes, with a detour to Heaven, Hell or the palace under the sea. An angel and a devil comment on everything. You make characters with their own face, birthday, blood type and phone number, and keep the ones of your friends.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jinsei Game - Tomodachi Takusan Tsukurou yo! (Japan)*, 1 MB, CRC32 C8D46E99) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.bps` | normal | 4EC67433 |\n| `The.Game.of.Life.Make.Lots.of.Friends.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9DE4B2A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}
