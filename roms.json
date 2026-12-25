@@ -6312,6 +6312,34 @@
     }
    ]
   },
+  "3FE1821E": {
+   "crc32": "3FE1821E",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9107f5a23750e215",
+     "game": "Super Doll Licca-chan - Dress-Up Mission",
+     "variant": "Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF50473F",
+     "target_crc32": "3FE1821E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperDollLiccaGBC_0.9/Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps",
+     "sha256": "9107f5a23750e215fbbccd625b36512e9022a5c1e69ce9b1dee5f1ac2e94e467",
+     "size": 199341,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9",
+     "notes": "**Super Doll Licca-chan - Kisekae Daisakusen** (VR1 Japan, 2000) is an adventure after the TV anime of 1998. Licca gets a ring from her grandmother and learns that her family comes from Doll Land. With her friends and the three Doll Knights she looks for her missing father and stands up to Dr. Scarecrow, Misty and Devaul. In between you win points in seven mini-games, buy clothes in the shops and dress Licca with more than ninety pieces and outfits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Doll Licca-chan - Kisekae Daisakusen (Japan)*, 1 MB, CRC32 DF50473F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps` | normal | 3FE1821E |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CBCF7A7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps\" \"Super Doll …"
+    }
+   ]
+  },
   "3FFCD45B": {
    "crc32": "3FFCD45B",
    "size": 2097152,
@@ -23742,6 +23770,34 @@
     }
    ]
   },
+  "CBCF7A7A": {
+   "crc32": "CBCF7A7A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0363fb8c0af68e2c",
+     "game": "Super Doll Licca-chan - Dress-Up Mission",
+     "variant": "Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF50473F",
+     "target_crc32": "CBCF7A7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperDollLiccaGBC_0.9/Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0363fb8c0af68e2c3b58e4a198d853ddb0b5bf779b077af6ee3840799d0dea10",
+     "size": 199711,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9",
+     "notes": "**Super Doll Licca-chan - Kisekae Daisakusen** (VR1 Japan, 2000) is an adventure after the TV anime of 1998. Licca gets a ring from her grandmother and learns that her family comes from Doll Land. With her friends and the three Doll Knights she looks for her missing father and stands up to Dr. Scarecrow, Misty and Devaul. In between you win points in seven mini-games, buy clothes in the shops and dress Licca with more than ninety pieces and outfits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Doll Licca-chan - Kisekae Daisakusen (Japan)*, 1 MB, CRC32 DF50473F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps` | normal | 3FE1821E |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CBCF7A7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps\" \"Super Doll …"
+    }
+   ]
+  },
   "CBD388CA": {
    "crc32": "CBD388CA",
    "size": 8388608,
@@ -26084,6 +26140,57 @@
      "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
     }
    ]
+  },
+  "DF50473F": {
+   "crc32": "DF50473F",
+   "size": 1048576,
+   "names": [
+    "Super Doll Licca-chan - Kisekae Daisakusen",
+    "Super Doll Licca-chan - Kisekae Daisakusen (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9107f5a23750e215",
+     "game": "Super Doll Licca-chan - Dress-Up Mission",
+     "variant": "Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF50473F",
+     "target_crc32": "3FE1821E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperDollLiccaGBC_0.9/Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps",
+     "sha256": "9107f5a23750e215fbbccd625b36512e9022a5c1e69ce9b1dee5f1ac2e94e467",
+     "size": 199341,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9",
+     "notes": "**Super Doll Licca-chan - Kisekae Daisakusen** (VR1 Japan, 2000) is an adventure after the TV anime of 1998. Licca gets a ring from her grandmother and learns that her family comes from Doll Land. With her friends and the three Doll Knights she looks for her missing father and stands up to Dr. Scarecrow, Misty and Devaul. In between you win points in seven mini-games, buy clothes in the shops and dress Licca with more than ninety pieces and outfits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Doll Licca-chan - Kisekae Daisakusen (Japan)*, 1 MB, CRC32 DF50473F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps` | normal | 3FE1821E |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CBCF7A7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps\" \"Super Doll …"
+    },
+    {
+     "id": "0363fb8c0af68e2c",
+     "game": "Super Doll Licca-chan - Dress-Up Mission",
+     "variant": "Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF50473F",
+     "target_crc32": "CBCF7A7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperDollLiccaGBC_0.9/Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0363fb8c0af68e2c3b58e4a198d853ddb0b5bf779b077af6ee3840799d0dea10",
+     "size": 199711,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9",
+     "notes": "**Super Doll Licca-chan - Kisekae Daisakusen** (VR1 Japan, 2000) is an adventure after the TV anime of 1998. Licca gets a ring from her grandmother and learns that her family comes from Doll Land. With her friends and the three Doll Knights she looks for her missing father and stands up to Dr. Scarecrow, Misty and Devaul. In between you win points in seven mini-games, buy clothes in the shops and dress Licca with more than ninety pieces and outfits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Doll Licca-chan - Kisekae Daisakusen (Japan)*, 1 MB, CRC32 DF50473F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps` | normal | 3FE1821E |\n| `Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CBCF7A7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Doll.Licca-chan.Dress-Up.Mission.GBC.EN.v0.9.bps\" \"Super Doll …"
+    }
+   ],
+   "produced_by": []
   },
   "DF8B2B20": {
    "crc32": "DF8B2B20",

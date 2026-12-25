@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 146 |
+| Game Boy Color | 385 | 147 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (251)
+## Titles with translation patches (252)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -237,6 +237,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
 | ✅ | Super Chinese Land 3 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0) |
+| ✅ | Super Doll Licca-chan - Kisekae Daisakusen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |
 | ✅ | Super Gals! Kotobuki Ran | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
 | ✅ | Super Gals! Kotobuki Ran 2 - Miracle Getting | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
 | ✅ | Super Momotarou Dentetsu II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0) |
@@ -1097,7 +1098,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Super Black Bass - Real Fight | `B7F77B6A` | — |
 |  | Super Bombliss DX | `34C8A4A5` | — |
 |  | Super Chinese Fighter EX | `DCDAA333` | — |
-|  | Super Doll Licca-chan - Kisekae Daisakusen | `DF50473F` | — |
+| ✅ | **Super Doll Licca-chan - Kisekae Daisakusen** | `DF50473F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |
 | ✅ | **Super Gals! Kotobuki Ran** | `90379C16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
 | ✅ | **Super Gals! Kotobuki Ran 2 - Miracle Getting** | `E77FA0F2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
 |  | Super Me-Mail GB - Me-Mail Bear no Happy Mail Town | `315CAA18` | — |
