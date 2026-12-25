@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 145 |
+| Game Boy Color | 385 | 146 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (250)
+## Titles with translation patches (251)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -132,6 +132,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Konchuu Hakase 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 | ✅ | Koukiatsu Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.0) |
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
+| ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
@@ -947,7 +948,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Koto Battle - Tengai no Moribito | `430EB1E1` | — |
 |  | Koushien Pocket | `6910FF3A` | — |
 |  | Little Magic | `CA38283D` | — |
-|  | Lode Runner - Domudomu Dan no Yabou | `ECEAB84E` | — |
+| ✅ | **Lode Runner - Domudomu Dan no Yabou** | `ECEAB84E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | **Lodoss-tou Senki - Eiyuu Kishiden GB** | `66E166BB` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
 |  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou | `29E193C5` `D54D5836` | — |
 |  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou | `065A3BF5` `E078D9F8` | — |

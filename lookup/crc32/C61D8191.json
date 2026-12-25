@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C61D8191"
+ },
+ "crc32": "C61D8191",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "60926b3708da33c7",
+   "game": "Lode Runner - DomDom Gang's Ambition",
+   "variant": "Lode.Runner.DomDom.Gangs.Ambition.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ECEAB84E",
+   "target_crc32": "C61D8191",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LodeRunnerDomDomGBC_0.9/Lode.Runner.DomDom.Gangs.Ambition.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "60926b3708da33c7628f55f2a891dbdb710a171fdd561dd4049a7d7bdc890414",
+   "size": 36814,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9",
+   "notes": "**Lode Runner - Domudomu Dan no Yabou** (XING, 2000) is a Lode Runner with a story. The DomDom Gang catches rare and extinct animals and sells them. Remy and the old Professor break into their towers, pyramids and castles, collect the keys and free the animals, which then live in the houses next door, where you feed them until they are grown up. There is also Original Mode with 50 stages against the clock and Edit Mode for stages of your own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Lode Runner - Domudomu Dan no Yabou (Japan)*, 1 MB, CRC32 ECEAB84E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Lode.Runner.DomDom.Gangs.Ambition.GBC.EN.v0.9.bps` | normal | 93E5A245 |\n| `Lode.Runner.DomDom.Gangs.Ambition.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C61D8191 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Lode.Runner.DomDom.Gangs.Ambition.GBC.EN.v0.9.bps\" \"Lode Runner - Domudomu Dan no Yabou …"
+  }
+ ]
+}
