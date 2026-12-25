@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 104 |
-| Game Boy Color | 385 | 133 |
+| Game Boy Color | 385 | 134 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (237)
+## Titles with translation patches (238)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -17,6 +17,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Animal Breeder | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9) |
 | ✅ | Animal Breeder 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |
 | ✅ | Animastar GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0) |
+| ✅ | Aqualife | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.2) |
 | ✅ | B-Daman Bakugaiden - Victory e no Michi | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
@@ -746,7 +747,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Animal Breeder 3** | `C62A4C30` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |
 |  | Animal Breeder 4 | `83D838C3` | — |
 | ✅ | **Animastar GB** | `B14920F0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0) |
-|  | Aqualife | `E243FEB4` | — |
+| ✅ | **Aqualife** | `E243FEB4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
 |  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
 |  | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | `98F63BD4` | — |
 | ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C7EED199"
+ },
+ "crc32": "C7EED199",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "be05a9cadb48a9ad",
+   "game": "Aqualife",
+   "variant": "Aqualife.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E243FEB4",
+   "target_crc32": "C7EED199",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AqualifeGBC_0.9/Aqualife.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "be05a9cadb48a9ad1aa23b9e350ca6762932a0635ddfaba1d8bc30b5b3ab60e6",
+   "size": 30592,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9",
+   "notes": "**Aqualife** (Tam, 1999) is an aquarium for the Game Boy Color. Tokio has saved up his money and can finally keep the tropical fish of his dreams. The owner of the shop Aqualife gives him a tank, his first fish and a task: bring back healthy young ones. You feed the fish, clean the tank, change the water, treat diseases and look after the eggs, and Miho helps with advice. There are three scenarios, a free mode with twelve tanks and a big guide to fish, plants, diseases and aquarium care.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Aqualife (Japan)*, 1 MB, CRC32 E243FEB4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Aqualife.GBC.EN.v0.9.bps` | normal | BFCBE7F3 |\n| `Aqualife.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C7EED199 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Aqualife.GBC.EN.v0.9.bps\" \"Aqualife (Japan).gbc\" \"Aqualife (EN v0.9).gbc\"\n    flips --apply \"Aqualife.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+  }
+ ]
+}
