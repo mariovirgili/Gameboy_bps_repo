@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 142 |
+| Game Boy Color | 385 | 143 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (247)
+## Titles with translation patches (248)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -103,6 +103,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Hitori de Dekirumon! - Cooking Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dekirumon-v1.0) |
 | ✅ | Hunter x Hunter - Hunter no Keifu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
+| ✅ | J.League Excite Stage Tactics | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Mario Family | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
@@ -896,7 +897,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Ide Yousuke no Mahjong Kyoushitsu GB | `61DF88CA` | — |
 |  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |
 |  | J.League Excite Stage GB | `B3F38F16` | — |
-|  | J.League Excite Stage Tactics | `558F4631` | — |
+| ✅ | **J.League Excite Stage Tactics** | `558F4631` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
 |  | Jagainu-kun | `AEB634C5` | — |
 |  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
 | ✅ | **Jaguar Mishin Sashi Senyou Soft - Mario Family** | `AB3F3CEF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |

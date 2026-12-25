@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T17:23:36+00:00",
+  "generated_at": "2026-12-25T19:11:21+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 562,
+  "count": 564,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -9495,6 +9495,114 @@
         "release_notes": "English translation patch for Hunter x Hunter: Hunter no Keifu (Game Boy Color). Apply hunter-x-hunter-keifu-en-1.0.bps to the Japanese ROM (CRC32 A1361642); the patched ROM's CRC32 is 13FF0F23. Details: games/hunter-x-hunter-keifu/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "98d68fc1e5875bd5",
+      "game": "J.League Excite Stage Tactics",
+      "variant": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "558F4631",
+      "target_crc32": "C5574882",
+      "source_rom": {
+        "crc32": "558F4631",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "J.League Excite Stage Tactics (Japan)"
+      },
+      "target_rom": {
+        "crc32": "C5574882",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 139445,
+      "sha256": "98d68fc1e5875bd561f2ee9469035222d8cf9feda40f30fbad6cb14ae3d4f3fd",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "C5E511E0",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JLeagueTacticsGBC_0.9",
+        "release_name": "[GBC Release] J.League Excite Stage Tactics (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9",
+        "published_at": "2026-12-25T19:08:51Z",
+        "prerelease": false,
+        "asset_name": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:942283049:2026-12-25T19:08:29Z:139445",
+        "release_notes": "**J.League Excite Stage Tactics** (Epoch / Natsume, 2001) is a football manager game. You coach one of the clubs of the 2001 J.League: training plans, scouting, signings and transfers, formation and tactics, a week by week season with two stages, the J1 Cup, the championship and international cups. You make a coach and a player of your own, answer the questions of a reporter and watch the matches, where you can only give orders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage Tactics (Japan)*, 2 MB, CRC32 558F4631) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps` | normal | 0DA82E6D |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C5574882 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps\" \"J.League Excite Stage Tactics (Japan).gbc\" \"J.League Excite Stage Tactics (EN …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "253476bc637a38e9",
+      "game": "J.League Excite Stage Tactics",
+      "variant": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "558F4631",
+      "target_crc32": "0DA82E6D",
+      "source_rom": {
+        "crc32": "558F4631",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "J.League Excite Stage Tactics (Japan)"
+      },
+      "target_rom": {
+        "crc32": "0DA82E6D",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps",
+      "size": 137301,
+      "sha256": "253476bc637a38e9a26ad2a45953afca22938e4b0974efcd95e2dff9c9bf3ac7",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "3B135A77",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JLeagueTacticsGBC_0.9",
+        "release_name": "[GBC Release] J.League Excite Stage Tactics (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9",
+        "published_at": "2026-12-25T19:08:51Z",
+        "prerelease": false,
+        "asset_name": "J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/JLeagueTacticsGBC_0.9/J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:942282952:2026-12-25T19:08:28Z:137301",
+        "release_notes": "**J.League Excite Stage Tactics** (Epoch / Natsume, 2001) is a football manager game. You coach one of the clubs of the 2001 J.League: training plans, scouting, signings and transfers, formation and tactics, a week by week season with two stages, the J1 Cup, the championship and international cups. You make a coach and a player of your own, answer the questions of a reporter and watch the matches, where you can only give orders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage Tactics (Japan)*, 2 MB, CRC32 558F4631) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps` | normal | 0DA82E6D |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C5574882 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps\" \"J.League Excite Stage Tactics (Japan).gbc\" \"J.League Excite Stage Tactics (EN …"
+      },
+      "first_seen": "2026-12-25"
     },
     {
       "id": "7b3bb5afd28e1191",
