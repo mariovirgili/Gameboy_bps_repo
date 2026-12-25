@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 140 |
+| Game Boy Color | 385 | 141 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (245)
+## Titles with translation patches (246)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -62,6 +62,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | Dino Breeder 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
+| ✅ | Doraemon - Aruke Aruke Labyrinth | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
 | ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
 | ✅ | Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/daiundoukai-v1.0) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2) |
@@ -815,7 +816,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Doki x Doki Sasete!! | `19A73F60` | — |
 |  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
 |  | Donkey Kong GB - Dinky Kong & Dixie Kong | `28D7E8D3` | — |
-|  | Doraemon - Aruke Aruke Labyrinth | `F6D79A79` | — |
+| ✅ | **Doraemon - Aruke Aruke Labyrinth** | `F6D79A79` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
 | ✅ | **Doraemon - Kimi to Pet no Monogatari** | `2FA46211` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
 |  | Doraemon Kart 2 | `CF1A2038` | — |
 |  | Doraemon Memories - Nobita no Omoide Daibouken | `D187CEC4` | — |

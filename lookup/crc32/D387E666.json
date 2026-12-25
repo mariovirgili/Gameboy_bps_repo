@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D387E666"
+ },
+ "crc32": "D387E666",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0a21a02d28cc6034",
+   "game": "Doraemon - Walk! Walk! Labyrinth",
+   "variant": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F6D79A79",
+   "target_crc32": "D387E666",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+   "sha256": "0a21a02d28cc6034910b3c4ff23d6d795c6110322d16c71939e5c7ed7401b584",
+   "size": 179982,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9",
+   "notes": "**Doraemon - Aruke Aruke Labyrinth** (\"Walk! Walk! Labyrinth\", Epoch, 1999) is a puzzle game. Nobita keeps walking on his own. You turn him around, touch clouds and use gadgets, so that he reaches the goal in time. In the story the Smoke Robot from Arabin's Lamp is hit by lightning, runs off with Shizuka, and Doraemon and the others go after him through five areas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)*, 1 MB, CRC32 F6D79A79) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps` | normal | D387E666 |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 732F948D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps\" \"Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible).gbc\" \"Doraemon - Walk Walk Labyrinth (EN v0.9).gbc\"\n    flips …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "732F948D"
+ },
+ "crc32": "732F948D",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "55b814fd6b62a340",
+   "game": "Doraemon - Walk! Walk! Labyrinth",
+   "variant": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F6D79A79",
+   "target_crc32": "732F948D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "55b814fd6b62a340b19aa98fa55281ceef3a521d0bc95c34d9b2426595a48047",
+   "size": 181071,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9",
+   "notes": "**Doraemon - Aruke Aruke Labyrinth** (\"Walk! Walk! Labyrinth\", Epoch, 1999) is a puzzle game. Nobita keeps walking on his own. You turn him around, touch clouds and use gadgets, so that he reaches the goal in time. In the story the Smoke Robot from Arabin's Lamp is hit by lightning, runs off with Shizuka, and Doraemon and the others go after him through five areas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)*, 1 MB, CRC32 F6D79A79) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps` | normal | D387E666 |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 732F948D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps\" \"Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible).gbc\" \"Doraemon - Walk Walk Labyrinth (EN v0.9).gbc\"\n    flips …"
+  }
+ ]
+}

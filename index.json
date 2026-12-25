@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T16:38:07+00:00",
+  "generated_at": "2026-12-25T16:51:21+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 558,
+  "count": 560,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -5029,6 +5029,114 @@
         "release_notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
       },
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "55b814fd6b62a340",
+      "game": "Doraemon - Walk! Walk! Labyrinth",
+      "variant": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F6D79A79",
+      "target_crc32": "732F948D",
+      "source_rom": {
+        "crc32": "F6D79A79",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "732F948D",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 181071,
+      "sha256": "55b814fd6b62a340b19aa98fa55281ceef3a521d0bc95c34d9b2426595a48047",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "1F43DF9B",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DoraemonLabyrinthGBC_0.9",
+        "release_name": "[GBC Release] Doraemon - Walk! Walk! Labyrinth (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9",
+        "published_at": "2026-12-25T16:49:03Z",
+        "prerelease": false,
+        "asset_name": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941668030:2026-12-25T16:48:46Z:181071",
+        "release_notes": "**Doraemon - Aruke Aruke Labyrinth** (\"Walk! Walk! Labyrinth\", Epoch, 1999) is a puzzle game. Nobita keeps walking on his own. You turn him around, touch clouds and use gadgets, so that he reaches the goal in time. In the story the Smoke Robot from Arabin's Lamp is hit by lightning, runs off with Shizuka, and Doraemon and the others go after him through five areas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)*, 1 MB, CRC32 F6D79A79) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps` | normal | D387E666 |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 732F948D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps\" \"Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible).gbc\" \"Doraemon - Walk Walk Labyrinth (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "0a21a02d28cc6034",
+      "game": "Doraemon - Walk! Walk! Labyrinth",
+      "variant": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F6D79A79",
+      "target_crc32": "D387E666",
+      "source_rom": {
+        "crc32": "F6D79A79",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "D387E666",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+      "size": 179982,
+      "sha256": "0a21a02d28cc6034910b3c4ff23d6d795c6110322d16c71939e5c7ed7401b584",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "D65D53E4",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DoraemonLabyrinthGBC_0.9",
+        "release_name": "[GBC Release] Doraemon - Walk! Walk! Labyrinth (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9",
+        "published_at": "2026-12-25T16:49:03Z",
+        "prerelease": false,
+        "asset_name": "Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DoraemonLabyrinthGBC_0.9/Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941668144:2026-12-25T16:48:47Z:179982",
+        "release_notes": "**Doraemon - Aruke Aruke Labyrinth** (\"Walk! Walk! Labyrinth\", Epoch, 1999) is a puzzle game. Nobita keeps walking on his own. You turn him around, touch clouds and use gadgets, so that he reaches the goal in time. In the story the Smoke Robot from Arabin's Lamp is hit by lightning, runs off with Shizuka, and Doraemon and the others go after him through five areas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)*, 1 MB, CRC32 F6D79A79) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps` | normal | D387E666 |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 732F948D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.bps\" \"Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible).gbc\" \"Doraemon - Walk Walk Labyrinth (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2026-12-25"
     },
     {
       "id": "7e8b612d3162aac4",
