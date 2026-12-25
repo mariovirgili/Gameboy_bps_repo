@@ -17837,6 +17837,36 @@
     }
    ]
   },
+  "A4DDE805": {
+   "crc32": "A4DDE805",
+   "size": 4194304,
+   "names": [
+    "From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!"
+   ],
+   "patches": [
+    {
+     "id": "6ac2ac1535e279a5",
+     "game": "One Piece: Luffy's Dream Crew",
+     "variant": "OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805",
+     "version": "11",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A4DDE805",
+     "target_crc32": "B2207ABE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps",
+     "sha256": "6ac2ac1535e279a5d542ec635ad43d9056bb5e8c179e93cc3bde9ae7979fcd57",
+     "size": 563611,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
+    }
+   ],
+   "produced_by": []
+  },
   "A56CEA74": {
    "crc32": "A56CEA74",
    "size": 524288,
@@ -18298,7 +18328,9 @@
   "AA5A55A4": {
    "crc32": "AA5A55A4",
    "size": 4194304,
-   "names": [],
+   "names": [
+    "One Piece (Japan).gbc"
+   ],
    "patches": [
     {
      "id": "b92f1eca6b952c14",
@@ -18318,7 +18350,7 @@
      "size": 1278,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
-     "notes": "A small fix patch **on top of the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n1. Get the v11 patch (romhacking.net, translation 7365) and apply it to the Japanese ROM. Both Japanese versions work (CRC32 C693AA37 and A4DDE805). The result must have the CRC32 **AA5A55A4**.\n2. Apply the fix to this v11 ROM:\n\n       flips --apply \"OnePieceDreamCrew.GBC.v11.fix1.bps\" \"One Piece v11.gbc\" \"One Piece v11 fix1.gbc\"\n\nThe final ROM has the CRC32 **B2207ABE**. Save files of v11 can still be used.\n\nYou must provide your own copy of the original Japanese game.\n\n**How it was made**\n\n**Claude** (AI) compared both ROMs, wrote the fixes and tested the messages in battles in an emulator. …"
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
     }
    ],
    "produced_by": []
@@ -19506,6 +19538,46 @@
    "patches": [],
    "produced_by": [
     {
+     "id": "6ac2ac1535e279a5",
+     "game": "One Piece: Luffy's Dream Crew",
+     "variant": "OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805",
+     "version": "11",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A4DDE805",
+     "target_crc32": "B2207ABE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps",
+     "sha256": "6ac2ac1535e279a5d542ec635ad43d9056bb5e8c179e93cc3bde9ae7979fcd57",
+     "size": 563611,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
+    },
+    {
+     "id": "20df935b8f1977da",
+     "game": "One Piece: Luffy's Dream Crew",
+     "variant": "OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37",
+     "version": "11",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C693AA37",
+     "target_crc32": "B2207ABE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps",
+     "sha256": "20df935b8f1977dafbda7577ee7aaf0e265780c12d0c28ed95147b132da555f1",
+     "size": 595039,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
+    },
+    {
      "id": "b92f1eca6b952c14",
      "game": "One Piece: Luffy's Dream Crew",
      "variant": "OnePieceDreamCrew.GBC.v11.fix1",
@@ -19523,7 +19595,7 @@
      "size": 1278,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
-     "notes": "A small fix patch **on top of the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n1. Get the v11 patch (romhacking.net, translation 7365) and apply it to the Japanese ROM. Both Japanese versions work (CRC32 C693AA37 and A4DDE805). The result must have the CRC32 **AA5A55A4**.\n2. Apply the fix to this v11 ROM:\n\n       flips --apply \"OnePieceDreamCrew.GBC.v11.fix1.bps\" \"One Piece v11.gbc\" \"One Piece v11 fix1.gbc\"\n\nThe final ROM has the CRC32 **B2207ABE**. Save files of v11 can still be used.\n\nYou must provide your own copy of the original Japanese game.\n\n**How it was made**\n\n**Claude** (AI) compared both ROMs, wrote the fixes and tested the messages in battles in an emulator. …"
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
     }
    ]
   },
@@ -22286,6 +22358,36 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0",
      "notes": "First release. Apply to the original Konchuu Fighters (Japan), CRC32 C6758B0B. Patched CRC32: 088E5803. See games/konchuu-fighters/README.md."
+    }
+   ],
+   "produced_by": []
+  },
+  "C693AA37": {
+   "crc32": "C693AA37",
+   "size": 4194304,
+   "names": [
+    "From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!"
+   ],
+   "patches": [
+    {
+     "id": "20df935b8f1977da",
+     "game": "One Piece: Luffy's Dream Crew",
+     "variant": "OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37",
+     "version": "11",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C693AA37",
+     "target_crc32": "B2207ABE",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps",
+     "sha256": "20df935b8f1977dafbda7577ee7aaf0e265780c12d0c28ed95147b132da555f1",
+     "size": 595039,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+     "notes": "A fixed edition of **the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n**Simplest way:** apply **one** patch directly to the original Japanese ROM. It contains the v11 translation (Star Trinket, Parmentation) and the fixes. Two versions of the Japanese ROM are known, so take the file with the CRC32 of yours:\n\n| Your Japanese ROM (4 MB) | Patch |\n| --- | --- |\n| CRC32 C693AA37 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps` |\n| CRC32 A4DDE805 | `OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.A4DDE805.bps` |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OnePieceDreamCrew.GBC.EN.v11.fix1.from.Japanese.C693AA37.bps\" \"One Piece (Japan).gbc\" \"One …"
     }
    ],
    "produced_by": []

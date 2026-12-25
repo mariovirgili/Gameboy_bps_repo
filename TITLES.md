@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 104 |
-| Game Boy Color | 385 | 139 |
+| Game Boy Color | 385 | 140 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (243)
+## Titles with translation patches (244)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -70,6 +70,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Dungeon Savior | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1) |
 | ✅ | DX Jinsei Game | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9) |
 | ✅ | Family Jockey | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0) |
+| ✅ | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | Game Boy Color | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
 | ✅ | From TV Animation Slam Dunk - Gakeppuchi no Kesshou League | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SlamDunkFinalsGB_0.9) |
 | ✅ | Gaiamaster Duel - Card Attackers | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2) |
 | ✅ | Gakkyuu Ou Yamazaki | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0) |
@@ -831,7 +832,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou | `B59A51C4` `C4D3628F` | — |
 |  | Ferret Monogatari | `8B742FB5` | — |
 |  | From TV Animation One Piece - Maboroshi no Grand Line Boukenki! | `A7317BB8` | — |
-|  | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | `A4DDE805` `C693AA37` | — |
+| ✅ | **From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!** | `A4DDE805` `C693AA37` | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
 |  | Front Row | `6EEA9243` | — |
 |  | Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou | `2C97E90F` `F3C20FBE` | — |
 | ✅ | **Gaiamaster Duel - Card Attackers** | `78206460` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2) |
