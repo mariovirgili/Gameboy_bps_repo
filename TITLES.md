@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 97 |
+| Game Boy | 483 | 98 |
 | Game Boy Color | 385 | 131 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (228)
+## Titles with translation patches (229)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -51,6 +51,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
+| ✅ | Daiku no Gen-san - Robot Teikoku no Yabou | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
@@ -231,7 +232,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Tsuri Sensei 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
 | ✅ | Tsuriiko!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
 | ✅ | Twin | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/twin-v1.0) |
-| ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1) |
+| ✅ | Umi no Nushi Tsuri 2 | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.2) |
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
 | ✅ | Uno 2 - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |
 | ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0) |
@@ -314,7 +315,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Cult Master - Ultraman ni Miserarete | `C3EB82EF` | — |
 | ✅ | **Dai-2-ji Super Robot Taisen G** | `DF8B2B20` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone** | `26D2D5C2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
-|  | Daiku no Gen-san - Robot Teikoku no Yabou | `70819E03` | — |
+| ✅ | **Daiku no Gen-san - Robot Teikoku no Yabou** | `70819E03` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |
 |  | Daisenryaku | `C8F80D90` | — |
 |  | Dino Breeder | `3F0AAFEC` `5B289AB4` | — |
 |  | Dino Breeder 2 | `05A3AB7A` | — |
@@ -700,7 +701,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Ultraman Ball | `468D1A2E` | — |
 |  | Ultraman Chou Toushi Gekiden | `B904230D` | — |
 |  | Ultraman Club - Tekikaijuu o Hakken seyo! | `91EDA860` | — |
-| ✅ | **Umi no Nushi Tsuri 2** | `19FF5B3E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.1) |
+| ✅ | **Umi no Nushi Tsuri 2** | `19FF5B3E` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/umi-no-nushi-tsuri-2-v1.2) |
 |  | Undercover Cops Gaiden - Hakaishin Garumaa | `B7AF37F5` | — |
 | ✅ | **Uno - Small World** | `A37C022D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
 | ✅ | **Uno 2 - Small World** | `A7AD65EF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |

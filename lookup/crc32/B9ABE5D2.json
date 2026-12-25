@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B9ABE5D2"
+ },
+ "crc32": "B9ABE5D2",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2ae6f66c29f66d0d",
+   "game": "Daiku no Gen-san - Robot Teikoku no Yabou",
+   "variant": "Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "70819E03",
+   "target_crc32": "B9ABE5D2",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaikuNoGensanGB_0.9/Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "2ae6f66c29f66d0db95d028884e508bfa9b3480e93384edf51f81e9b084a5546",
+   "size": 51978,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9",
+   "notes": "**Daiku no Gen-san - Robot Teikoku no Yabou** (\"Carpenter Gen: Robot Empire's Ambition\", Irem, 1994) is the third Game Boy action game with the hot-headed carpenter and his giant mallet, whose series is known in English as *Hammerin' Harry*. This time Gen and Kanna end up in space, in the ship of an army of robots that wants to conquer the Earth.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daiku no Gen-san - Robot Teikoku no Yabou (Japan)*, 256 KB, CRC32 70819E03) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.bps` | normal | BF8E4B4E |\n| `Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B9ABE5D2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.bps\" \"Daiku no Gen-san - Robot Teikoku no Yabou (Japan).gb\" \"Daiku no Gen-san - Robot Teikoku no Yabou (EN v0.9).gb\"\n    flips …"
+  }
+ ]
+}
