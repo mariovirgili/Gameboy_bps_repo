@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T11:10:48+00:00",
+  "generated_at": "2026-12-25T12:51:35+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 537,
+  "count": 539,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1464,6 +1464,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:939938235:2026-12-25T10:15:20Z:258206",
         "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.bps` | normal | D2586180 |\n| `BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50366DEC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.bps\" \"Bakusou Dekotora Densetsu GB …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "9af37ced55a23860",
+      "game": "Bakuten Shoot Beyblade",
+      "variant": "Beyblade.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BC306EA4",
+      "target_crc32": "5E284AFC",
+      "source_rom": {
+        "crc32": "BC306EA4",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Bakuten Shoot Beyblade (Japan)"
+      },
+      "target_rom": {
+        "crc32": "5E284AFC",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 276740,
+      "sha256": "9af37ced55a23860414a59b396f32c2760bc9a550475e3b025dd5abaac0caa2b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "4E13E4C4",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BeybladeGBC_0.9",
+        "release_name": "[GBC Release] Bakuten Shoot Beyblade (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+        "published_at": "2026-12-25T12:49:30Z",
+        "prerelease": false,
+        "asset_name": "Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:940602694:2026-12-25T12:49:07Z:276740",
+        "release_notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "0d82f51d07cc1575",
+      "game": "Bakuten Shoot Beyblade",
+      "variant": "Beyblade.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BC306EA4",
+      "target_crc32": "B6A780E6",
+      "source_rom": {
+        "crc32": "BC306EA4",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Bakuten Shoot Beyblade (Japan)"
+      },
+      "target_rom": {
+        "crc32": "B6A780E6",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Beyblade.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.bps",
+      "size": 274327,
+      "sha256": "0d82f51d07cc157599a5582639ab88709b8b42cd86372edc5376f51a6cf84da9",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "EA51AC49",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BeybladeGBC_0.9",
+        "release_name": "[GBC Release] Bakuten Shoot Beyblade (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+        "published_at": "2026-12-25T12:49:30Z",
+        "prerelease": false,
+        "asset_name": "Beyblade.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:940602626:2026-12-25T12:49:07Z:274327",
+        "release_notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
       },
       "first_seen": "2026-12-25"
     },

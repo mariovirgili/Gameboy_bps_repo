@@ -9957,6 +9957,34 @@
     }
    ]
   },
+  "5E284AFC": {
+   "crc32": "5E284AFC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9af37ced55a23860",
+     "game": "Bakuten Shoot Beyblade",
+     "variant": "Beyblade.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC306EA4",
+     "target_crc32": "5E284AFC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9af37ced55a23860414a59b396f32c2760bc9a550475e3b025dd5abaac0caa2b",
+     "size": 276740,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+     "notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "5E312730": {
    "crc32": "5E312730",
    "size": 2097152,
@@ -19470,6 +19498,34 @@
     }
    ]
   },
+  "B6A780E6": {
+   "crc32": "B6A780E6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0d82f51d07cc1575",
+     "game": "Bakuten Shoot Beyblade",
+     "variant": "Beyblade.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC306EA4",
+     "target_crc32": "B6A780E6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.bps",
+     "sha256": "0d82f51d07cc157599a5582639ab88709b8b42cd86372edc5376f51a6cf84da9",
+     "size": 274327,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+     "notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "B6BF6E29": {
    "crc32": "B6BF6E29",
    "size": 4194304,
@@ -20020,6 +20076,57 @@
      "notes": "**Mahjong Quest** is a riichi mahjong game by J-Wing for the Game Boy Color, released only in Japan in 1998. You choose a fantasy character (a knight, a dragon, a robot, a ball of foam...) and fight at the mahjong table. The winner steals a Skill or a piece of Life from the loser, characters grow in level, and who loses the last Life is gone for good. There are three modes for 2 to 4 players: 100 matches, endless win streak and free match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mahjong Quest (Japan)*, 1 MB, CRC32 C870B88F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mahjong.Quest.GBC.EN.v0.9.bps` | normal | 735079ED |\n| `Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BC14F107 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.bps\" \"Mahjong Quest (Japan).gbc\" \"Mahjong Quest (EN v0.9).gbc\"\n    flips --apply \"Mahjong.Quest.GBC.EN.v0.9.ALL.CAPS.bps\" \"Mahjong Quest …"
     }
    ]
+  },
+  "BC306EA4": {
+   "crc32": "BC306EA4",
+   "size": 2097152,
+   "names": [
+    "Bakuten Shoot Beyblade",
+    "Bakuten Shoot Beyblade (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "0d82f51d07cc1575",
+     "game": "Bakuten Shoot Beyblade",
+     "variant": "Beyblade.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC306EA4",
+     "target_crc32": "B6A780E6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.bps",
+     "sha256": "0d82f51d07cc157599a5582639ab88709b8b42cd86372edc5376f51a6cf84da9",
+     "size": 274327,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+     "notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "9af37ced55a23860",
+     "game": "Bakuten Shoot Beyblade",
+     "variant": "Beyblade.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC306EA4",
+     "target_crc32": "5E284AFC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeybladeGBC_0.9/Beyblade.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9af37ced55a23860414a59b396f32c2760bc9a550475e3b025dd5abaac0caa2b",
+     "size": 276740,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9",
+     "notes": "**Bakuten Shoot Beyblade** (Broccoli / Rokumendo, published by Hudson Soft, 2001) is an adventure with spinning tops, based on the manga and the anime. You are Daichi, the little cousin of Takao (Tyson in the English series), and you want to become as strong as he is. You walk through the town, look for opponents, swap and tune the parts of your Bey, and shoot your way from the park up to the world tournament against China, America, Russia and other teams.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakuten Shoot Beyblade (Japan)*, 2 MB, CRC32 BC306EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beyblade.GBC.EN.v0.9.bps` | normal | B6A780E6 |\n| `Beyblade.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E284AFC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beyblade.GBC.EN.v0.9.bps\" \"Bakuten Shoot Beyblade (Japan).gbc\" \"Bakuten Shoot Beyblade (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "BC4A428F": {
    "crc32": "BC4A428F",
