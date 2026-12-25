@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D0E5D03F"
+ },
+ "crc32": "D0E5D03F",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "fa83a44300ce4c5d",
+   "game": "Sanrio Timenet: Kako Hen",
+   "variant": "sanrio-timenet-kako-en-debug-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "458B579D",
+   "target_crc32": "D0E5D03F",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/sanrio-timenet-kako-v1.1/sanrio-timenet-kako-en-debug-1.1.bps",
+   "sha256": "fa83a44300ce4c5d25b31b961791b629d5623d4c1e82c9fe4db381488b5ca575",
+   "size": 184080,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sanrio-timenet-kako-v1.1",
+   "notes": "Sanrio Timenet: Kako Hen v1.1 (Game Boy Color). Fixes found by a re-check of v1.0 against the original:\n\n- Slot machine messages, Quit box and POINTS/BITS labels showed garbage; winning lines painted white blocks over the reels.\n- The 161-monster certificate, the \"Sanrio Characters\" line under monster descriptions and the staff roll were unreadable; after the ending dialogue the staff roll's role titles were garbled.\n- Leftover letters, white strips and money digits over Hello Kitty and the shop counter around the Buy and Sell lists.\n- Shop lists and menus redraw faster, and quick presses are no longer lost.\n- Race TIME counter and Retire question showed leftover letters.\n- Monster descriptions end with a full stop instead of a small arrow; remove-all box, two hint wraps and one ending comment fixed.\n\nApply `sanrio-timenet-kako-en-1.1.bps` to Sanrio Timenet - Kako Hen (Japan), CRC32 458B579D. Result: CRC32 D1C8ADAA.\nOptional debug patch `sanrio-timenet-kako-en-debug-1.1.bps` (apply to the original instead): CRC32 D0E5D03F."
+  }
+ ]
+}

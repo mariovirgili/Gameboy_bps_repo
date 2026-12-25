@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "490A7FF8"
+ },
+ "crc32": "490A7FF8",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5208957f39afb112",
+   "game": "Otogibanashi Taisen",
+   "variant": "otogibanashi-taisen-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "98500521",
+   "target_crc32": "490A7FF8",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/otogibanashi-taisen-v1.0.2/otogibanashi-taisen-en-1.0.2.bps",
+   "sha256": "5208957f39afb1123b3e8979b11e0f39112c6316f0a663a1d948a4ade0db596e",
+   "size": 80924,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.2",
+   "notes": "This update fixes menu and list display problems, keeps the first line of a story message visible, aligns prices and stats, and corrects three text errors. Saves from v1.0 and v1.0.1 carry over.\n\nApply the BPS to the original Japanese Game Boy ROM (CRC32 `98500521`). The patched ROM has CRC32 `490A7FF8`.\n\nNot tested on real hardware. Not played through by hand. The scripted playthrough covers the opening and the first stretch of the hills. Later scenes were checked directly in an emulator.\n\nSee the game page for patching instructions, changes and details of the AI translation.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:"
+  }
+ ]
+}

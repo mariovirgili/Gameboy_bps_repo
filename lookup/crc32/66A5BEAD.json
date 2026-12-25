@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "66A5BEAD"
+ },
+ "crc32": "66A5BEAD",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9409709e31cef635",
+   "game": "Super Gals! Kotobuki Ran",
+   "variant": "Super.Gals.1.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "90379C16",
+   "target_crc32": "66A5BEAD",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperGals1GBC_0.9/Super.Gals.1.GBC.EN.v0.9.bps",
+   "sha256": "9409709e31cef6358f0cee89c5168e3b2decaf4bbf74fef630fa9857f73af37a",
+   "size": 185419,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9",
+   "notes": "**Super Gals! Kotobuki Ran** (Konami, 2001) is a typing and quiz game after the manga and anime *GALS!* by Mihona Fujii. In the summer of 2001 all of Shibuya is crazy about speed typing on cell phones. Ran, the strongest gal of Shibuya, has to answer quiz questions faster than her opponents: read the question, type the answer with the letters on the phone and send it before the battery is empty. There is a story in four chapters, a solo mode, a dress-up mode with more than 200 clothes, sign cards, mails, a fortune teller and an album.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Gals! Kotobuki Ran (Japan)*, 4 MB, CRC32 90379C16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Gals.1.GBC.EN.v0.9.bps` | normal | 66A5BEAD |\n| `Super.Gals.1.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A8D8E536 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Gals.1.GBC.EN.v0.9.bps\" \"Super Gals! Kotobuki Ran …"
+  }
+ ]
+}

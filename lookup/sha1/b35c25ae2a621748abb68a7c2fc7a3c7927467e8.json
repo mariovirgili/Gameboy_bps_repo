@@ -8,28 +8,29 @@
  "sha1": "b35c25ae2a621748abb68a7c2fc7a3c7927467e8",
  "names": [
   "1. Get your own copy of the original Japanese ROM: Pocket Love 2 (Japan)",
-  "Pocket Love 2"
+  "Pocket Love 2",
+  "Pocket Love 2 (Japan)"
  ],
  "patches": [
   {
-   "id": "804486917cf7785a",
+   "id": "c29b8f2bdac0acd1",
    "game": "Pocket Love 2",
-   "variant": "pocket-love-2-en-1.0.2",
-   "version": "1.0.2",
+   "variant": "pocket-love-2-en-1.0.3",
+   "version": "1.0.3",
    "language": "en",
    "platform": "gb",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "9F8440B5",
-   "target_crc32": "451476D2",
+   "target_crc32": "45F1AE95",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.2/pocket-love-2-en-1.0.2.bps",
-   "sha256": "804486917cf7785ab26daf76eeaccbe63e22276ce3b74798fdbcceafd5330d88",
-   "size": 561697,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.3/pocket-love-2-en-1.0.3.bps",
+   "sha256": "c29b8f2bdac0acd1f51a461316599c943fe46fb218b077df5ab9810c0d1b92eb",
+   "size": 562974,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.2",
-   "notes": "v1.0.2 shows your whole last name on phone calls (it was cut to four letters), and fixes the map that opens a date: the line reads \"Today with ...\" without a stray letter, and the figure marking the place is back on the map. Saves from earlier versions work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.2\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday …"
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3",
+   "notes": "Pocket Love 2 (Game Boy) English patch, version 1.0.3.\n\nApply `pocket-love-2-en-1.0.3.bps` to the Japanese ROM: Pocket Love 2 (Japan), CRC32 `9F8440B5`. The patched ROM has CRC32 `45F1AE95`. Saves from earlier versions work.\n\nChanges:\n\n- The school newspaper shown after losing the tournament is now in English.\n- Two lines in the opening no longer show pieces of the next picture as the background changes (a fault since v1.0).\n- The opening keeps step with the CD voice track.\n- Two quit choices for the clubs and the job are corrected, and a movie listing in the town magazine is translated.\n- Two lines no longer run onto the window frame, the station on the town map is labelled better, two signs are tidied, and punctuation, shouts and a few lines are polished.\n\nNot tested on real hardware.\n\nNot played through by hand. The playthrough from the first day to the credits was scripted."
   },
   {
    "id": "ad2d1366fa7ea674",
@@ -50,6 +51,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0",
    "notes": "# Pocket Love 2 (Game Boy) - AI English translation patch v1.0\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday entry, the weekly schedule, clubs and part-time jobs, shops, belongings, the girls' profiles, the phone, save, load and delete, the sticker booth and sticker album.\n* A variable-width English font. Name entry takes Latin letters, up to 6 for each name.\n* Graphics: the title logo, the Super Game Boy border logo and the …"
+  },
+  {
+   "id": "804486917cf7785a",
+   "game": "Pocket Love 2",
+   "variant": "pocket-love-2-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9F8440B5",
+   "target_crc32": "451476D2",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.2/pocket-love-2-en-1.0.2.bps",
+   "sha256": "804486917cf7785ab26daf76eeaccbe63e22276ce3b74798fdbcceafd5330d88",
+   "size": 561697,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.2",
+   "notes": "v1.0.2 shows your whole last name on phone calls (it was cut to four letters), and fixes the map that opens a date: the line reads \"Today with ...\" without a stray letter, and the figure marking the place is back on the map. Saves from earlier versions work. Patch your original Japanese ROM again with this file.\n\n# Pocket Love 2 (Game Boy) - AI English translation patch v1.0.2\n\n**Pocket Love 2** (ポケットラブ2) is KID's 1998 high-school dating sim for the Game Boy, with Super Game Boy support, released only in Japan. It starts on Valentine's Day weekend with an unsigned letter in your shoe locker. From there you plan each week's study, club, part-time job and rest, raise your stats, shop, phone the girls, ask them out and give them presents, for about a year of school.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\nSuper Game Boy border:\n\n**What's translated**\n\n* The whole script: 7,084 messages, including dates, phone calls, gifts, school events, choices, endings and staff credits.\n* Menus and system text: name and birthday …"
   },
   {
    "id": "6e30c0516c4b1373",

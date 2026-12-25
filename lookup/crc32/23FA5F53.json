@@ -7,9 +7,30 @@
  "size": 1048576,
  "names": [
   "First release. Apply to the original Senkai Ibunroku Juntei Taisen (Japan)",
-  "Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori"
+  "Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori",
+  "or off their boxes, and a name that slid off screen in the opening. Apply to the original Senkai Ibunroku Juntei Taisen (Japan)"
  ],
  "patches": [
+  {
+   "id": "379941cbeace4956",
+   "game": "Senkai Ibunroku: Juntei Taisen",
+   "variant": "senkai-ibunroku-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "23FA5F53",
+   "target_crc32": "D46A35C8",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/senkai-ibunroku-v1.0.1/senkai-ibunroku-en-v1.0.1.bps",
+   "sha256": "379941cbeace4956c8f6b882bcf53a93aba7cccb50552484ba29a8694a37e4fd",
+   "size": 281278,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1",
+   "notes": "Fixes from a re-check: stray and cut-off text, a Japanese counter mark and icon leftovers, a few labels that ran together or off their boxes, and a name that slid off screen in the opening. Apply to the original Senkai Ibunroku Juntei Taisen (Japan), CRC32 23FA5F53, not to an already patched ROM. Patched CRC32: D46A35C8. Saves made with v1.0 keep working. See games/senkai-ibunroku/README.md."
+  },
   {
    "id": "7694121631e11b3b",
    "game": "Senkai Ibunroku: Juntei Taisen",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "23FA5F53",

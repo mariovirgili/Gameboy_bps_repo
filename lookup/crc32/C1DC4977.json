@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C1DC4977"
+ },
+ "crc32": "C1DC4977",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "16b112e99f7aaf0b",
+   "game": "Power Pro Kun Pocket 2",
+   "variant": "power-pro-kun-pocket-2-en-1.4",
+   "version": "1.4",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C2A4A3EB",
+   "target_crc32": "C1DC4977",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-2-v1.4/power-pro-kun-pocket-2-en-1.4.bps",
+   "sha256": "16b112e99f7aaf0bdc266d5e904bd584b3eb72893c30b92c226c8e10128d7fb5",
+   "size": 843572,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4",
+   "notes": "# Power Pro Kun Pocket 2 (Game Boy Color) - AI English translation patch v1.4\n\nTranslates text that v1.2 showed in Japanese (v1.3 was not released, so its changes are included here):\n\n- the New Year's event (16 scripts);\n- two short event messages (a scheduled message event and War mode);\n- Bonda's ski invitation;\n- the war mode \"the ship has not come\" conversation and headquarters return lines;\n- the travel screens, which read \"Traveling\";\n- a phone call from Kasumi asking you out;\n- five \"illness is cured\" messages;\n- \"breaking ball points went down\";\n- \"You did not use the item\" and fourteen \"item is gone\" messages;\n- an event counter line and a random event line;\n- the abilities \"Average Hitter\" and \"Head-First Slide\";\n- the developer notices and test menus.\n\nAlso fixes the \"Game time!\" line, which showed half in Japanese when loaded as a script.\n\nA save made in v1.2 was continued on an earlier v1.4 build.\n\nApply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 C1DC4977.\n\n## What was not tested\n\n- Most of the game was not reached in automatic play: matches in natural play, war mode to its end, endings, Versus and link play. That play showed 51 of 2082 translated scripts.\n- Lists and popups (items, abilities, shop, player names) were not opened entry by entry.\n- Of 481 groups of screens flagged for possible leftover picture pieces, 48 were looked at (no fault) and 433 were not looked at.\n- Text that moves on by itself: 96 scripts were …"
+  }
+ ]
+}

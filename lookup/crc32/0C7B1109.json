@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0C7B1109"
+ },
+ "crc32": "0C7B1109",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d483abb3e48d0229",
+   "game": "Power Pro Kun Pocket",
+   "variant": "power-pro-kun-pocket-en-1.3",
+   "version": "1.3",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "894D88F2",
+   "target_crc32": "0C7B1109",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/power-pro-kun-pocket-v1.3/power-pro-kun-pocket-en-1.3.bps",
+   "sha256": "d483abb3e48d022927ab3922db75ba82e99586181875c20eebca8e67418f4de3",
+   "size": 629186,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3",
+   "notes": "# Power Pro Kun Pocket (Game Boy Color) - AI English translation patch v1.3\n\nTranslates text that v1.1 showed in Japanese (v1.2 was not released, so its changes are included here):\n\n- the last wrong-answer line of the cup quiz date question;\n- one very rare random event line;\n- \"All right, it's game time!\";\n- \"A scheduled message event occurred\".\n\nA save made in v1.1 was continued on an earlier v1.3 build.\n\nApply to the original Power Pro Kun Pocket (Japan) (Rev 1), CRC32 894D88F2. Patched ROM CRC32 0C7B1109.\n\n## What was not tested\n\n- Most of the game was not reached in automatic play: shop buying, the late story, endings, Versus and link play. That play showed 49 of 1164 translated scripts.\n- Lists and popups (items, abilities, shop, player names) were not opened entry by entry.\n- Of 468 groups of screens flagged for possible leftover picture pieces, 48 were looked at (no fault) and 420 were not looked at.\n- Text that moves on by itself: 99 scripts were watched on screen, the rest of the dialogue was checked only by a simulator. Match banners were not watched.\n- One small stat label (the \"kita\" tile) has never been seen on screen.\n- The last wrong-answer line of the cup quiz was seen on screen on an earlier build, not on this one.\n- A save from an earlier version was not tried on this exact build. It worked on the one before.\n\n## Testing\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee …"
+  }
+ ]
+}

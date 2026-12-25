@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8DCBD175"
+ },
+ "crc32": "8DCBD175",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4d79bd8bcd03b0de",
+   "game": "Medarot 5: Kabuto Version",
+   "variant": "medarot-5-kabuto-en-medarot-names-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A3C1756E",
+   "target_crc32": "8DCBD175",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.2/medarot-5-kabuto-en-medarot-names-1.2.bps",
+   "sha256": "4d79bd8bcd03b0de50c299cc0e1db8d529440051cd10c970757df477ee744078",
+   "size": 508593,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2",
+   "notes": "# Medarot 5: Kabuto Version - English v1.2\n\nFix: the climbing minigame no longer turns the screen white and freezes after a few seconds.\nVersions 1.0 and 1.1 had this fault. The translation itself is unchanged.\n\nSaves made with 1.1 carry over. Save states made with 1.1 should not be used: save in the game instead.\n\nApply one patch to the original Japanese Kabuto ROM, CRC32 A3C1756E. `-medarot-names` keeps the Japanese series names.\nThe `-for-F8A6FEE2` files are for dumps with that CRC32, which differ only in the header title.\n\n| Patch | Result CRC32 |\n|---|---|\n| medarot-5-kabuto-en-1.2 | 0ED075B0 |\n| medarot-5-kabuto-en-medarot-names-1.2 | 8DCBD175 |\n\nKnown: a name in kana kept from an older save can show wrong letters. Opening the hidden developer menu\n(only possible by editing memory or with cheats) can leave garbled text on the screen behind it.\n\n## What was not tested\n\n- The story after the first school hallway, the tutorials, and the ending with its staff roll have not been seen on screen.\n- Link play screens, popups in the two minigames and the part won or part lost screens have not been seen.\n- Part sell lists, part and medal detail pages, 9 of the 12 sweets names and popups outside the opening are unseen.\n- Only one robattle was checked in the list sweep, started from a saved state: other foes, skills, terrains and the results are unseen.\n- Messages that close by themselves were checked by page count only, not watched on screen.\n- The text-reading (OCR) scan and the …"
+  },
+  {
+   "id": "0a81a3532d2e8d13",
+   "game": "Medarot 5: Kabuto Version",
+   "variant": "medarot-5-kabuto-en-medarot-names-1.2-for-F8A6FEE2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F8A6FEE2",
+   "target_crc32": "8DCBD175",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-5-kabuto-v1.2/medarot-5-kabuto-en-medarot-names-1.2-for-F8A6FEE2.bps",
+   "sha256": "0a81a3532d2e8d1334d8f824f25a19ec305c5de6ca2aee26c4469100cdc66eef",
+   "size": 508612,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2",
+   "notes": "# Medarot 5: Kabuto Version - English v1.2\n\nFix: the climbing minigame no longer turns the screen white and freezes after a few seconds.\nVersions 1.0 and 1.1 had this fault. The translation itself is unchanged.\n\nSaves made with 1.1 carry over. Save states made with 1.1 should not be used: save in the game instead.\n\nApply one patch to the original Japanese Kabuto ROM, CRC32 A3C1756E. `-medarot-names` keeps the Japanese series names.\nThe `-for-F8A6FEE2` files are for dumps with that CRC32, which differ only in the header title.\n\n| Patch | Result CRC32 |\n|---|---|\n| medarot-5-kabuto-en-1.2 | 0ED075B0 |\n| medarot-5-kabuto-en-medarot-names-1.2 | 8DCBD175 |\n\nKnown: a name in kana kept from an older save can show wrong letters. Opening the hidden developer menu\n(only possible by editing memory or with cheats) can leave garbled text on the screen behind it.\n\n## What was not tested\n\n- The story after the first school hallway, the tutorials, and the ending with its staff roll have not been seen on screen.\n- Link play screens, popups in the two minigames and the part won or part lost screens have not been seen.\n- Part sell lists, part and medal detail pages, 9 of the 12 sweets names and popups outside the opening are unseen.\n- Only one robattle was checked in the list sweep, started from a saved state: other foes, skills, terrains and the results are unseen.\n- Messages that close by themselves were checked by page count only, not watched on screen.\n- The text-reading (OCR) scan and the …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "568454C5"
+ },
+ "crc32": "568454C5",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7b4c7a22ccef0ebf",
+   "game": "Medarot 3: Kabuto Version",
+   "variant": "medarot-3-kabuto-en-medarot-names-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E655632C",
+   "target_crc32": "568454C5",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-3-kabuto-v1.0.2/medarot-3-kabuto-en-medarot-names-1.0.2.bps",
+   "sha256": "7b4c7a22ccef0ebfd00fd1432adb14a152515c6eb45da9e2595257d8393ab0d1",
+   "size": 473419,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.2",
+   "notes": "v1.0.2: the Drive A, B and C labels of a transformed Medabot no longer show garbled letters, the right page arrow on the medal pages no longer covers the last letter of long medal names, and attack announcements stay on screen longer with battle animations off. A few small labels are also fixed. Saves from earlier versions carry over. Apply it to the original ROM (CRC32 E655632C).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kabuto/README.md"
+  }
+ ]
+}

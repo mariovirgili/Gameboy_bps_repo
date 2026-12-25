@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "73EE31B4"
+ },
+ "crc32": "73EE31B4",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c3f7a9b3486bd2cf",
+   "game": "Aretha III",
+   "variant": "aretha-3-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "430D3D6B",
+   "target_crc32": "73EE31B4",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-3-v1.2/aretha-3-en-1.2.bps",
+   "sha256": "c3f7a9b3486bd2cf04ae97efba67889028bc7b8d7db37f2919148c807292e364",
+   "size": 105991,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.2",
+   "notes": "In battle, long party names now show in full and condition labels no longer cover the H.P number. The money you win stays on screen as long as in Japanese, broken gear keeps its full name, and a few debug and choice boxes now fit their text. Saves from earlier versions carry over. Apply to Aretha III (Japan), CRC32 430D3D6B; the patched ROM's CRC32 is 73EE31B4. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-3/README.md"
+  }
+ ]
+}

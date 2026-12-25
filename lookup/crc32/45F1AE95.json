@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "45F1AE95"
+ },
+ "crc32": "45F1AE95",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c29b8f2bdac0acd1",
+   "game": "Pocket Love 2",
+   "variant": "pocket-love-2-en-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9F8440B5",
+   "target_crc32": "45F1AE95",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-love-2-v1.0.3/pocket-love-2-en-1.0.3.bps",
+   "sha256": "c29b8f2bdac0acd1f51a461316599c943fe46fb218b077df5ab9810c0d1b92eb",
+   "size": 562974,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3",
+   "notes": "Pocket Love 2 (Game Boy) English patch, version 1.0.3.\n\nApply `pocket-love-2-en-1.0.3.bps` to the Japanese ROM: Pocket Love 2 (Japan), CRC32 `9F8440B5`. The patched ROM has CRC32 `45F1AE95`. Saves from earlier versions work.\n\nChanges:\n\n- The school newspaper shown after losing the tournament is now in English.\n- Two lines in the opening no longer show pieces of the next picture as the background changes (a fault since v1.0).\n- The opening keeps step with the CD voice track.\n- Two quit choices for the clubs and the job are corrected, and a movie listing in the town magazine is translated.\n- Two lines no longer run onto the window frame, the station on the town map is labelled better, two signs are tidied, and punctuation, shouts and a few lines are polished.\n\nNot tested on real hardware.\n\nNot played through by hand. The playthrough from the first day to the credits was scripted."
+  }
+ ]
+}

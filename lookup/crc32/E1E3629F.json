@@ -7,9 +7,30 @@
  "size": 32768,
  "names": [
   "First release. Apply to Mogura de Pon! (Japan)",
-  "Mogura de Pon!"
+  "Mogura de Pon!",
+  "to the original Mogura de Pon! (Japan)"
  ],
  "patches": [
+  {
+   "id": "362a520f0130a22d",
+   "game": "Mogura de Pon!",
+   "variant": "mogura-de-pon-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E1E3629F",
+   "target_crc32": "C957D6DA",
+   "target_size": 65536,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mogura-de-pon-v1.0.1/mogura-de-pon-en-1.0.1.bps",
+   "sha256": "362a520f0130a22d7c26d97c3c9e8bcdde37496e2a0eeed7615d64c7c017d6c0",
+   "size": 10389,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mogura-de-pon-v1.0.1",
+   "notes": "In Quest and two-player matches, the AGAIN? prompt now has a clear gap between YES and the arrow when you select NO.\n\nApply `mogura-de-pon-en-1.0.1.bps` to the original Mogura de Pon! (Japan) ROM (CRC32 `E1E3629F`). The patched ROM has CRC32 `C957D6DA`. Start from the Japanese ROM even if you already have v1.0.\n\nScripted emulator runs completed all three Quest endings and linked two-player matches.\n\n* Not tested on real hardware.\n* Not played through by hand.\n\nSee screenshots, secrets and AI translation credits."
+  },
   {
    "id": "9591cc99f1dc5fc1",
    "game": "Mogura de Pon!",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "E1E3629F",

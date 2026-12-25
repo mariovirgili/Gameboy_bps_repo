@@ -5,11 +5,32 @@
  },
  "crc32": "449CF2E4",
  "size": 131072,
+ "sha1": "ac60beecccea7537ad6c6779176d92056c1436fe",
  "names": [
   "Versus Hero - Kakutou Ou e no Michi",
   "Versus Hero - Kakutou Ou e no Michi (Japan)"
  ],
  "patches": [
+  {
+   "id": "e0a59180d99c2873",
+   "game": "Versus Hero: Kakutou Ou e no Michi",
+   "variant": "versus-hero-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "449CF2E4",
+   "target_crc32": "4950FAE8",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/versus-hero-v1.0.1/versus-hero-en-1.0.1.bps",
+   "sha256": "e0a59180d99c28732a9ea5a2d01f084ff733eec1a82dd8868fd181140c23f053",
+   "size": 9745,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0.1",
+   "notes": "# Versus Hero: Kakutou Ou e no Michi (Game Boy) - AI English translation patch v1.0.1\n\n**Versus Hero: Kakutou Ou e no Michi** (バーサスヒーロー 格闘王への道, \"Versus Hero: The Road to Fighting King\") is Banpresto's 1992 Game Boy fighting game, released only in Japan. Six super-deformed heroes from three Japanese franchises face off: Gundam F91 and Knight Gundam, Kamen Rider Black RX and Kamen Rider V3, and Ultraman Great and Ultraman Taro. Fight through a single or a tag tournament to become world champion, or link two Game Boys for one-on-one and 3-on-3 team matches. This is the first English patch for it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\nThe game has very little text, almost all of it in pictures, so the patch is mostly redrawn graphics:\n\n* **Title logo:** VERSUS HERO, hand-drawn in the original logo's chrome style, with the subtitle ROAD TO FIGHTING KING.\n* **Mode menu:** SINGLE and TAG, and the SINGLE TOURNAMENT and TAG TOURNAMENT banners.\n* **Character names** on the select, winner and champion screens, and the WORLD CHAMPION banner.\n* **Link-cable VS mode:** the menus (SINGLE / 3 …"
+  },
   {
    "id": "1a921c61664d54fb",
    "game": "Versus Hero: Kakutou Ou e no Michi",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "449CF2E4",

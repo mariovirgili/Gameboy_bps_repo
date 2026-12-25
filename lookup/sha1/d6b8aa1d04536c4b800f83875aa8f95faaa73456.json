@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "d6b8aa1d04536c4b800f83875aa8f95faaa73456"
+ },
+ "crc32": "132F1139",
+ "size": 262144,
+ "sha1": "d6b8aa1d04536c4b800f83875aa8f95faaa73456",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6416260f23a7cb30",
+   "game": "Pocket Hanafuda",
+   "variant": "pocket-hanafuda-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AF0C51B8",
+   "target_crc32": "132F1139",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-hanafuda-v1.1/pocket-hanafuda-en-1.1.bps",
+   "sha256": "6416260f23a7cb3067c0a6c63258f53478f195e7f5889755d3050b3135bba3d7",
+   "size": 28733,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1",
+   "notes": "# Pocket Hanafuda (Game Boy Color) - AI English translation patch v1.1\n\n**Pocket Hanafuda** (ポケット花札) is Bottom Up's 1999 hanafuda game for the Game Boy Color, released only in Japan. It has two classic games, **Hana-Awase** and **Koi-Koi**, played against a ladder of 13 computer opponents (5, 7, 10 or 12 rounds). Each opponent greets you with a line of their own; beat one and the next takes their seat.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What changed in v1.1**\n\nIn v1.0, a 10- or 12-round match could crash when round 9 began. This update fixes the crash in both games. It also translates the warning shown on a monochrome Game Boy and lines up scoring labels and the Chaff count with their numbers.\n\n**Download the v1.1 patch** and apply it to a clean Japanese copy. If you played v1.0, start again from the original ROM.\n\n**What's translated**\n\n* **Title logo:** redrawn as \"POCKET / HANA FUDA\" in the original's yellow, red and black.\n* **Menus:** \"Which game?\" with Hana-Awase and Koi-Koi, and \"How many rounds?\" with 5, 7, 10 and 12 Rds.\n* **Dialogue:** all 13 opponents' opening lines and the four …"
+  }
+ ]
+}

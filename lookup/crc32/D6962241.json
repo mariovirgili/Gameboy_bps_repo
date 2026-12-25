@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D6962241"
+ },
+ "crc32": "D6962241",
+ "size": 524288,
+ "names": [
+  "Mini 4 Boy II",
+  "Mini 4 Boy II - Final Evolution (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "9875c9d00fe3055b",
+   "game": "Mini 4 Boy II - Final Evolution",
+   "variant": "Mini.4.Boy.II.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D6962241",
+   "target_crc32": "5D59C6ED",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Mini4Boy2GB_0.9/Mini.4.Boy.II.GB.EN.v0.9.bps",
+   "sha256": "9875c9d00fe3055bd06cbfaffbd295275d0d9e75679de3c0592f165140561148",
+   "size": 125430,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Mini4Boy2GB_0.9",
+   "notes": "**Mini 4 Boy II - Final Evolution** (J-Wing, 1997) is a racing game about little motor cars that run by themselves. You build a machine from hundreds of parts, choose one of four partners, train in the shop races and take on the champions, a masked man and the Four Kings. Every partner has a story of his or her own, and most of it is very silly.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mini 4 Boy II - Final Evolution (Japan)*, 512 KB, CRC32 D6962241) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mini.4.Boy.II.GB.EN.v0.9.bps` | normal | 5D59C6ED |\n| `Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7EAD4A05 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - Final Evolution (EN v0.9).gb\"\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - …"
+  },
+  {
+   "id": "45a95597eff1c372",
+   "game": "Mini 4 Boy II - Final Evolution",
+   "variant": "Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D6962241",
+   "target_crc32": "7EAD4A05",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Mini4Boy2GB_0.9/Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "45a95597eff1c372fc3c82f9878521a2ee22e295aa6f97588a9d87de20221db0",
+   "size": 125545,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Mini4Boy2GB_0.9",
+   "notes": "**Mini 4 Boy II - Final Evolution** (J-Wing, 1997) is a racing game about little motor cars that run by themselves. You build a machine from hundreds of parts, choose one of four partners, train in the shop races and take on the champions, a masked man and the Four Kings. Every partner has a story of his or her own, and most of it is very silly.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mini 4 Boy II - Final Evolution (Japan)*, 512 KB, CRC32 D6962241) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mini.4.Boy.II.GB.EN.v0.9.bps` | normal | 5D59C6ED |\n| `Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 7EAD4A05 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - Final Evolution (EN v0.9).gb\"\n    flips --apply \"Mini.4.Boy.II.GB.EN.v0.9.ALL.CAPS.bps\" \"Mini 4 Boy II - Final Evolution (Japan).gb\" \"Mini 4 Boy II - …"
+  }
+ ],
+ "produced_by": []
+}
