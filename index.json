@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T10:17:58+00:00",
+  "generated_at": "2026-12-25T11:10:48+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 535,
+  "count": 537,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -22871,6 +22871,114 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:937964523:2026-12-25T02:10:47Z:81391",
         "release_notes": "First release. Apply to the original Sakigake!! Otoko Juku - Meioutou Kessen (Japan), CRC32 2F0F7F63. Patched CRC32: 7D3013A9. See games/otoko-juku/README.md for what is translated."
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "f3573ff8e5d14215",
+      "game": "Sangokushi - Game Boy Ban 2",
+      "variant": "Sangokushi2.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E787B44C",
+      "target_crc32": "E78FC327",
+      "source_rom": {
+        "crc32": "E787B44C",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Sangokushi - Game Boy Ban 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "E78FC327",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 58829,
+      "sha256": "f3573ff8e5d14215e00954f4f64118def94d0bb4b5dd2fee0c5a1c716a26031b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "12D3AA22",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Sangokushi2GBC_0.9",
+        "release_name": "[GBC Release] Sangokushi - Game Boy Ban 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Sangokushi2GBC_0.9",
+        "published_at": "2026-12-25T11:08:35Z",
+        "prerelease": false,
+        "asset_name": "Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:940165949:2026-12-25T11:08:11Z:58829",
+        "release_notes": "**Sangokushi - Game Boy Ban 2** (Koei, 1999; \"Romance of the Three Kingdoms - Game Boy Edition 2\" in this translation) is the pocket version of Koei's famous strategy series, designed by Kou Shibusawa. China falls apart, and you are one of its rulers. In six eras from 189 to 220 you develop your lands, look for officers, send envoys, spies and forged letters, and lead your army into battles and duels until all of China is yours.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sangokushi - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 E787B44C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sangokushi2.GBC.EN.v0.9.bps` | normal | 4319259C |\n| `Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E78FC327 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sangokushi2.GBC.EN.v0.9.bps\" \"Sangokushi - Game Boy Ban 2 (Japan).gbc\" \"Sangokushi - Game Boy Ban 2 (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "cadd6aac5ff33bce",
+      "game": "Sangokushi - Game Boy Ban 2",
+      "variant": "Sangokushi2.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E787B44C",
+      "target_crc32": "4319259C",
+      "source_rom": {
+        "crc32": "E787B44C",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Sangokushi - Game Boy Ban 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "4319259C",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Sangokushi2.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.bps",
+      "size": 58881,
+      "sha256": "cadd6aac5ff33bce2d06342eb5beef7bb5ed6fc004b68e67fd791a02605bdb39",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "EBBC7C2A",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Sangokushi2GBC_0.9",
+        "release_name": "[GBC Release] Sangokushi - Game Boy Ban 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Sangokushi2GBC_0.9",
+        "published_at": "2026-12-25T11:08:35Z",
+        "prerelease": false,
+        "asset_name": "Sangokushi2.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/Sangokushi2GBC_0.9/Sangokushi2.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:940165922:2026-12-25T11:08:10Z:58881",
+        "release_notes": "**Sangokushi - Game Boy Ban 2** (Koei, 1999; \"Romance of the Three Kingdoms - Game Boy Edition 2\" in this translation) is the pocket version of Koei's famous strategy series, designed by Kou Shibusawa. China falls apart, and you are one of its rulers. In six eras from 189 to 220 you develop your lands, look for officers, send envoys, spies and forged letters, and lead your army into battles and duels until all of China is yours.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sangokushi - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 E787B44C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sangokushi2.GBC.EN.v0.9.bps` | normal | 4319259C |\n| `Sangokushi2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E78FC327 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sangokushi2.GBC.EN.v0.9.bps\" \"Sangokushi - Game Boy Ban 2 (Japan).gbc\" \"Sangokushi - Game Boy Ban 2 (EN v0.9).gbc\"\n    flips --apply …"
       },
       "first_seen": "2026-12-25"
     },
