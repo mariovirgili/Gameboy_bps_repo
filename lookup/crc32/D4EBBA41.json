@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D4EBBA41"
+ },
+ "crc32": "D4EBBA41",
+ "size": 2097152,
+ "names": [
+  "Pocket Pro Wrestling - Perfect Wrestler",
+  "Pocket Pro Wrestling - Perfect Wrestler (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "d711888dfb458373",
+   "game": "Pocket Pro Wrestling - Perfect Wrestler",
+   "variant": "Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D4EBBA41",
+   "target_crc32": "2EF85E33",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketProWrestlingGBC_0.9/Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps",
+   "sha256": "d711888dfb4583733bff4b77f3c93d9ecfce9d4b210af689bc8612b102f3ca22",
+   "size": 57413,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9",
+   "notes": "**Pocket Pro Wrestling - Perfect Wrestler** (J-Wing, 2000) is a wrestling game with twelve fighters, two of them hidden, on a ring that scrolls in all directions. Champion Road takes you through all rivals to the belt, Exhibition Match is a single fight, Elimination Match a battle of two teams of three, and Challenge Match counts how many opponents you beat in a row.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Pro Wrestling - Perfect Wrestler (Japan)*, 2 MB, CRC32 D4EBBA41) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps` | normal | 2EF85E33 |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2FF9084C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps\" \"Pocket Pro Wrestling - Perfect Wrestler (Japan).gbc\" \"Pocket Pro Wrestling - Perfect Wrestler (EN …"
+  },
+  {
+   "id": "925d89a7cee86464",
+   "game": "Pocket Pro Wrestling - Perfect Wrestler",
+   "variant": "Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D4EBBA41",
+   "target_crc32": "2FF9084C",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketProWrestlingGBC_0.9/Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "925d89a7cee864648f23fb78b92f5b61fa1d6ec4f219dd40a6ab8b2efdb6a0ad",
+   "size": 58640,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9",
+   "notes": "**Pocket Pro Wrestling - Perfect Wrestler** (J-Wing, 2000) is a wrestling game with twelve fighters, two of them hidden, on a ring that scrolls in all directions. Champion Road takes you through all rivals to the belt, Exhibition Match is a single fight, Elimination Match a battle of two teams of three, and Challenge Match counts how many opponents you beat in a row.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Pro Wrestling - Perfect Wrestler (Japan)*, 2 MB, CRC32 D4EBBA41) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps` | normal | 2EF85E33 |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2FF9084C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps\" \"Pocket Pro Wrestling - Perfect Wrestler (Japan).gbc\" \"Pocket Pro Wrestling - Perfect Wrestler (EN …"
+  }
+ ],
+ "produced_by": []
+}

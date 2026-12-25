@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 144 |
+| Game Boy Color | 385 | 145 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (249)
+## Titles with translation patches (250)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -191,6 +191,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 | ✅ | Pocket Lure Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
+| ✅ | Pocket Pro Wrestling - Perfect Wrestler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
 | ✅ | Pocket Stadium | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
@@ -1034,7 +1035,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Pocket King | `DEE71D44` | — |
 | ✅ | **Pocket Lure Boy** | `35A29628` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
 |  | Pocket no Naka no Oukoku | `1EED33C6` | — |
-|  | Pocket Pro Wrestling - Perfect Wrestler | `D4EBBA41` | — |
+| ✅ | **Pocket Pro Wrestling - Perfect Wrestler** | `D4EBBA41` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
 |  | Pocket Pro Yakyuu | `2A6EF6A8` | — |
 |  | Pocket Puyo Puyo Sun | `45661EC3` | — |
 |  | Pocket Puyo Puyo-n | `573613D7` `870DB337` `C884037A` | — |
