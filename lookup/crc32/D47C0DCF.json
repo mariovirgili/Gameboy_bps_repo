@@ -10,24 +10,24 @@
  ],
  "patches": [
   {
-   "id": "f8ea41db6f2dd99e",
+   "id": "de4b93d65fafdf3e",
    "game": "Ou Dorobou Jing: Angel Version",
-   "variant": "ou-dorobou-jing-angel-en-v1.0.1",
-   "version": "1.0.1",
+   "variant": "ou-dorobou-jing-angel-en-v1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "D47C0DCF",
-   "target_crc32": "715E32CC",
+   "target_crc32": "74EAE99A",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.1/ou-dorobou-jing-angel-en-v1.0.1.bps",
-   "sha256": "f8ea41db6f2dd99e55d556fba28936a208f2dae98573e919da9bcf996ef8f0f6",
-   "size": 206576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.2/ou-dorobou-jing-angel-en-v1.0.2.bps",
+   "sha256": "de4b93d65fafdf3ed39611b894dd3c93db71082b1f059ad1bdbba31574f576c2",
+   "size": 206564,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1",
-   "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.1.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 715E32CC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2",
+   "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.2.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 74EAE99A.\n\nFixes long skill names breaking the border of the skill name box (two are now called \"Under Thumb\" and \"King Skillsteal\"), the training day number covering the \"y\" of \"Day\", and the name entry cursor stopping on blank spots. Monster names now show in full in messages and on the training screen, and the At and Df labels no longer touch the icons beside them. Your in-game save carries over. New players should start a new save instead of reusing one from the Japanese game. Not tested on real hardware. Not played through by hand. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
   },
   {
    "id": "65e983c3e2158361",
@@ -48,6 +48,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0",
    "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.bps to the Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is C495A9E6.\n\nStart a new save. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
+  },
+  {
+   "id": "f8ea41db6f2dd99e",
+   "game": "Ou Dorobou Jing: Angel Version",
+   "variant": "ou-dorobou-jing-angel-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D47C0DCF",
+   "target_crc32": "715E32CC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-angel-v1.0.1/ou-dorobou-jing-angel-en-v1.0.1.bps",
+   "sha256": "f8ea41db6f2dd99e55d556fba28936a208f2dae98573e919da9bcf996ef8f0f6",
+   "size": 206576,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.1",
+   "notes": "English translation patch for Ou Dorobou Jing: Angel Version (Game Boy Color). Apply ou-dorobou-jing-angel-en-v1.0.1.bps to the original Japanese ROM (CRC32 D47C0DCF); the patched ROM's CRC32 is 715E32CC.\n\nFixes stray characters next to \"TTP\" on the party select screen, and translates the note pinned to one monster. Your in-game save from v1.0 carries over. New players should start a new save instead of reusing one from the Japanese game. Made with AI (Claude). Details: games/ou-dorobou-jing-angel/README.md."
   }
  ],
  "produced_by": []

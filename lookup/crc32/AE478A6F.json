@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AE478A6F"
+ },
+ "crc32": "AE478A6F",
+ "size": 262144,
+ "names": [
+  "From TV Animation - Slam Dunk - Gakeppuchi no Kesshou League (Japan)",
+  "From TV Animation Slam Dunk - Gakeppuchi no Kesshou League"
+ ],
+ "patches": [
+  {
+   "id": "adf9610d360c7010",
+   "game": "From TV Animation Slam Dunk - Gakeppuchi no Kesshou League",
+   "variant": "Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AE478A6F",
+   "target_crc32": "DC51CE6B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SlamDunkFinalsGB_0.9/Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.bps",
+   "sha256": "adf9610d360c70101d187b29ab6cdc0e163be9fa57b32ea9eecdf7e684d2deff",
+   "size": 27631,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SlamDunkFinalsGB_0.9",
+   "notes": "**From TV Animation Slam Dunk - Gakeppuchi no Kesshou League** (\"Finals on the Brink\", Bandai, 1994) is a basketball game with the teams of the anime. Choose what every player does with and without the ball, and take Shohoku from the practice game against Ryonan through the qualifiers to the final league. Two players can play against each other with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *From TV Animation - Slam Dunk - Gakeppuchi no Kesshou League (Japan)*, 256 KB, CRC32 AE478A6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.bps` | normal | DC51CE6B |\n| `Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F0A09451 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.bps\" \"From TV Animation - Slam Dunk - Gakeppuchi no Kesshou League (Japan).gb\" \"Slam Dunk - …"
+  },
+  {
+   "id": "7b3b3bd9deabf097",
+   "game": "From TV Animation Slam Dunk - Gakeppuchi no Kesshou League",
+   "variant": "Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AE478A6F",
+   "target_crc32": "F0A09451",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SlamDunkFinalsGB_0.9/Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "7b3b3bd9deabf097b78885eeb605aaff5f472fe9142c9b8ecd66b784b5569915",
+   "size": 27656,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SlamDunkFinalsGB_0.9",
+   "notes": "**From TV Animation Slam Dunk - Gakeppuchi no Kesshou League** (\"Finals on the Brink\", Bandai, 1994) is a basketball game with the teams of the anime. Choose what every player does with and without the ball, and take Shohoku from the practice game against Ryonan through the qualifiers to the final league. Two players can play against each other with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *From TV Animation - Slam Dunk - Gakeppuchi no Kesshou League (Japan)*, 256 KB, CRC32 AE478A6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.bps` | normal | DC51CE6B |\n| `Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F0A09451 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Slam.Dunk.Gakeppuchi.no.Kesshou.League.GB.EN.v0.9.bps\" \"From TV Animation - Slam Dunk - Gakeppuchi no Kesshou League (Japan).gb\" \"Slam Dunk - …"
+  }
+ ],
+ "produced_by": []
+}

@@ -6,9 +6,30 @@
  "crc32": "7C5AEC86",
  "size": 131072,
  "names": [
-  "Soldam"
+  "Soldam",
+  "Soldam (Japan)"
  ],
  "patches": [
+  {
+   "id": "f76b84af9277738b",
+   "game": "Soldam",
+   "variant": "soldam-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7C5AEC86",
+   "target_crc32": "8FB24E08",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soldam-v1.1/soldam-en-1.1.bps",
+   "sha256": "f76b84af9277738b60408a4162c41a36aa97bb47f9b3e4b02017e4c30ad49a02",
+   "size": 9933,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soldam-v1.1",
+   "notes": "Fix: the enemy name CLANGCLACK no longer touches the frame of its name box. Apply soldam-en-1.1.bps to the Japanese ROM \"Soldam (Japan)\" (CRC32 7C5AEC86). Result: CRC32 8FB24E08. Details and screenshots: games/soldam/README.md"
+  },
   {
    "id": "1e4f78c2cf475f58",
    "game": "Soldam",
@@ -16,7 +37,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "7C5AEC86",

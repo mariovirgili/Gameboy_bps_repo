@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1A9AED51"
+ },
+ "crc32": "1A9AED51",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "59e412b006b89306",
+   "game": "Ou Dorobou Jing: Devil Version",
+   "variant": "ou-dorobou-jing-devil-en-v1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2A39A874",
+   "target_crc32": "1A9AED51",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/ou-dorobou-jing-devil-v1.0.2/ou-dorobou-jing-devil-en-v1.0.2.bps",
+   "sha256": "59e412b006b8930614c48ccc6e928e3599e65c94ae0f890df51f9d6e9db74905",
+   "size": 206496,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2",
+   "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.2.bps to the original Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is 1A9AED51.\n\nFixes long skill names breaking the border of the skill name box (two are now called \"Under Thumb\" and \"King Skillsteal\"), the training day number covering the \"y\" of \"Day\", and the name entry cursor stopping on blank spots. Monster names now show in full in messages and on the training screen, and the At and Df labels no longer touch the icons beside them. Your in-game save carries over. New players should start a new save instead of reusing one from the Japanese game. Not tested on real hardware. Not played through by hand. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+  }
+ ]
+}

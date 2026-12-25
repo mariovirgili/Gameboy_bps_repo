@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "87026C91"
+ },
+ "crc32": "87026C91",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "854ed6cae5c228f9",
+   "game": "Super Chinese Fighter GB",
+   "variant": "super-chinese-fighter-gb-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B526A116",
+   "target_crc32": "87026C91",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-fighter-gb-v1.1/super-chinese-fighter-gb-en-1.1.bps",
+   "sha256": "854ed6cae5c228f96a4872c9af98da5961a140c0e359ea53d2d197cd05d0349b",
+   "size": 7831,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1",
+   "notes": "Version 1.1 of the English translation patch for **Super Chinese Fighter GB** (スーパーチャイニーズファイターGB, Culture Brain, 1996), made with AI (Claude).\n\n* Fixes the VS result screen, where the win and loss line was garbled and CONTINUE read \"ONTINUE\".\n* The curtain in GENZIRO's ending, still in Japanese in 1.0, now reads ODEN.\n\nApply `super-chinese-fighter-gb-en-1.1.bps` to the original Japanese ROM (CRC32 B526A116), not to a ROM already patched with 1.0. The result should be CRC32 87026C91.\n\nNot tested on real hardware. Not played through by hand.\n\nDetails: games/super-chinese-fighter-gb"
+  }
+ ]
+}

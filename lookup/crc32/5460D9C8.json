@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5460D9C8"
+ },
+ "crc32": "5460D9C8",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a3c4ce0d23c6879a",
+   "game": "Medarot 2: Kabuto Version",
+   "variant": "medarot-2-kabuto-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BF6BD446",
+   "target_crc32": "5460D9C8",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-2-kabuto-v1.0.1/medarot-2-kabuto-en-1.0.1.bps",
+   "sha256": "a3c4ce0d23c6879a40c96b0fd3f286b124b83f99a127ded92a3f83dca91770fb",
+   "size": 486534,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kabuto-v1.0.1",
+   "notes": "v1.0.1: fixes text that did not fit or was left behind (Part stats, Medaforce and Medal pages, shop headings) and puts the Part-grab screen after a serious link Robattle into English. Apply to the original ROM. CRC32 BF6BD446.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-2-kabuto/README.md"
+  }
+ ]
+}

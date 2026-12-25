@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1E2EBAA0"
+ },
+ "crc32": "1E2EBAA0",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5fc311bb5b556182",
+   "game": "Granduel: Treasure of Deep Dungeon",
+   "variant": "granduel-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D589C501",
+   "target_crc32": "1E2EBAA0",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/granduel-v1.0.1/granduel-en-1.0.1.bps",
+   "sha256": "5fc311bb5b55618236db5a1c04d6b7fd1059cb2977e888187ee72f7d2ef0a920",
+   "size": 86546,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0.1",
+   "notes": "Bug fixes. Apply to the original Gran Duel - Shinki Dungeon no Hihou (Japan), CRC32 D589C501. Patched CRC32: 1E2EBAA0. See games/granduel/README.md for the list of fixes."
+  }
+ ]
+}
