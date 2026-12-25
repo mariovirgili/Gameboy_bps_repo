@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 104 |
-| Game Boy Color | 385 | 138 |
+| Game Boy Color | 385 | 139 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (242)
+## Titles with translation patches (243)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -49,6 +49,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Cross Hunter - X Hunter Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | Cyborg Kuro-chan - Devil Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
+| ✅ | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9) |
 | ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
@@ -194,10 +195,10 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Ranma 1-2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
 | ✅ | Ranma 1-2 - Kakugeki Mondou!! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1) |
 | ✅ | Renju Club - Gomoku Narabe | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
-| ✅ | Robot Poncots - Comic Bom Bom Special Version | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
-| ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
-| ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4) |
-| ✅ | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
+| ✅ | Robot Poncots - Comic Bom Bom Special Version | Game Boy Color | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
+| ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
+| ✅ | Robot Poncots - Star Version | Game Boy Color | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4) |
+| ✅ | Robot Ponkots - Sun Version - Comic Bom Bom Special Version | Game Boy | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
 | ✅ | Rock'n! Monster!! | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9) |
 | ✅ | Rokumon Tengai Mon-Colle-Knight GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mon-colle-knight-v1.0.1) |
 | ✅ | Sakigake!! Otoko Juku - Meioutou Kessen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otoko-juku-v1.0) |
@@ -637,7 +638,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Renju Club - Gomoku Narabe** | `52F5E960` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
 |  | Rentaiou | `2350922B` | — |
 |  | Roadster | `04453E78` | — |
-| ✅ | **Robot Ponkots - Sun Version - Comic Bom Bom Special Version** | `857B4019` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
+| ✅ | **Robot Ponkots - Sun Version - Comic Bom Bom Special Version** | `857B4019` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2) |
 | ✅ | **Rock'n! Monster!!** | `630299C1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9) |
 |  | Saigo no Nindou | `B864A3B6` | — |
 | ✅ | **Sakigake!! Otoko Juku - Meioutou Kessen** | `2F0F7F63` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otoko-juku-v1.0) |
@@ -790,7 +791,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Cross Hunter - X Hunter Version** | `858010E0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CrossHunterGBC_0.9) |
 | ✅ | **Cyborg Kuro-chan - Devil Fukkatsu** | `392D630F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | **Cyborg Kuro-chan 2 - White Woods no Gyakushuu** | `E86BF12E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
-|  | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | `F41BB392` | — |
+| ✅ | **Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de!** | `F41BB392` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9) |
 | ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room** | `2F368DA6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
 | ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | `5E312730` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
@@ -1050,9 +1051,9 @@ Last change to the patch catalog: 2026-12-25.
 |  | Raku x Raku - Moji | `ABE58A8B` | — |
 |  | Real Pro Yakyuu! - Central League Hen | `AFFF6BB9` | — |
 |  | Real Pro Yakyuu! - Pacific League Hen | `16B81C36` | — |
-| ✅ | **Robot Poncots - Comic Bom Bom Special Version** | `4AA209CD` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
-| ✅ | **Robot Poncots - Moon Version** | `87A29030` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
-| ✅ | **Robot Poncots - Star Version** | `B28F32AC` | **English**: [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4) |
+| ✅ | **Robot Poncots - Comic Bom Bom Special Version** | `4AA209CD` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3) |
+| ✅ | **Robot Poncots - Moon Version** | `87A29030` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1) |
+| ✅ | **Robot Poncots - Star Version** | `B28F32AC` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4) |
 | ✅ | **Rokumon Tengai Mon-Colle-Knight GB** | `E48ADF8D` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mon-colle-knight-v1.0.1) |
 |  | RPG Tsukuru GB | `0B614307` | — |
 |  | Sakata Gorou Kudan no Renju Kyoushitsu | `B5412C6F` | — |
@@ -1134,7 +1135,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
 | ✅ | **Zok Zok Heroes** | `C09F9E1B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |
 
-## Other ROM versions with patches (3)
+## Other ROM versions with patches (6)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
@@ -1143,3 +1144,6 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Game Boy Wars 2 | `E3B0319E` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.2) |
 | Medarot 5: Kabuto Version | `F8A6FEE2` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2) |
 | Medarot 5: Kuwagata Version | `A6A7D206` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
+| Robopon Sun / Star / Moon / BomBom | `CF5F0A63` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |
+| Robopon Sun / Star / Moon / BomBom | `32CAEF11` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |
+| Robopon Sun / Star / Moon / BomBom | `CB0B8003` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |

@@ -1074,6 +1074,35 @@
     }
    ]
   },
+  "09DD309E": {
+   "crc32": "09DD309E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cc0ad7d244259244",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "94615099",
+     "target_crc32": "09DD309E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0.bps",
+     "sha256": "cc0ad7d2442592443a39fd0606780a63bd5a92240b5a7653afecb5ff6929f1b9",
+     "size": 478,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
   "0A0F7891": {
    "crc32": "0A0F7891",
    "size": 2097152,
@@ -2984,6 +3013,34 @@
     }
    ]
   },
+  "1E105ABF": {
+   "crc32": "1E105ABF",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4a9f4c19bf00f2bf",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Star.USA.Proto.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CF5F0A63",
+     "target_crc32": "1E105ABF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Star.USA.Proto.IR.v1.0.bps",
+     "sha256": "4a9f4c19bf00f2bf23be31d949f7ddf99dda95679cab8568e3bd270ad25beb8c",
+     "size": 505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
   "1E2EBAA0": {
    "crc32": "1E2EBAA0",
    "size": 2097152,
@@ -4175,7 +4232,29 @@
    "crc32": "2A30D50B",
    "size": 2097152,
    "names": [],
-   "patches": [],
+   "patches": [
+    {
+     "id": "079af5e7e75ccf1b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Star.EN.v1.0.4.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "2A30D50B",
+     "target_crc32": "A3C1DE1D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Star.EN.v1.0.4.IR.v1.0.bps",
+     "sha256": "079af5e7e75ccf1b4db0ec1ba1b1371f88e84751a463e2f35ccb51224ffa7f1d",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
    "produced_by": [
     {
      "id": "1ddebacc6e1b77b6",
@@ -4273,7 +4352,29 @@
    "crc32": "2AAB438B",
    "size": 2097152,
    "names": [],
-   "patches": [],
+   "patches": [
+    {
+     "id": "d373fda96e1503c8",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.BomBom.GBC.EN.v1.0.3.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "2AAB438B",
+     "target_crc32": "AAD503A2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.BomBom.GBC.EN.v1.0.3.IR.v1.0.bps",
+     "sha256": "d373fda96e1503c82ac3d5916e4b13e2dbfeb564ea54640a92e03726c5e01d27",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
    "produced_by": [
     {
      "id": "24acf12f8b611eed",
@@ -5040,6 +5141,34 @@
     }
    ]
   },
+  "3237ACC5": {
+   "crc32": "3237ACC5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6e992c5e12d52120",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Star.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "3237ACC5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Star.JP.IR.v1.0.bps",
+     "sha256": "6e992c5e12d5212084e861b01736a1f9883ad63824eb897eb6d2f0977b8c4697",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
   "32906C8B": {
    "crc32": "32906C8B",
    "size": 524288,
@@ -5067,6 +5196,34 @@
      "notes": "**Oni V: Innin wo Tsugumono** (\"The Heir of the Hidden Oni\") is the fifth and last Game Boy RPG of Banpresto's Oni series, developed by Pandora Box and released only in Japan in 1995. The night before his 16th birthday, the young swordsman Kogan sees his mother Yayoi carried off by yokai as a sacrifice for the Demon King. Her last words send him to Mikazuki Mountain, where he learns that oni blood runs in his veins. With friends like Kyara, Tokiwamaru, Mikoto and Tenchimaru, Kogan travels across a feudal Japan overrun by yokai, fights them in turn-based battles and learns to change his form with the power of the oni.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Oni V - Innin wo Tsugumono (Japan).gb* (No-Intro, 256 KB, CRC32 AF030940) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text and the new font use new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Oni.V.GB.EN.v0.9.4.bps` | mixed case | 5AB8D233 |\n| `Oni.V.GB.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 32906C8B |\n\nWith Floating IPS on the command line:\n\n    flips …"
     }
    ]
+  },
+  "32CAEF11": {
+   "crc32": "32CAEF11",
+   "size": 1048576,
+   "names": [],
+   "patches": [
+    {
+     "id": "cd43ba061cdba382",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Sun.USA.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "32CAEF11",
+     "target_crc32": "4F526FDF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Sun.USA.IR.v1.0.bps",
+     "sha256": "cd43ba061cdba382cadb9d6cdd6c1451c4756a89add3336952e40c5c733e7f70",
+     "size": 505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
+   "produced_by": []
   },
   "335DE81D": {
    "crc32": "335DE81D",
@@ -5178,6 +5335,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9",
      "notes": "**Momotarou Dengeki 2** (Hudson Soft, 1994) is a comic platform game about Momotarou, the Peach Boy. He fights the oni in eight worlds and borrows the powers of the dog, the monkey and the pheasant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dengeki 2 (Japan) (SGB Enhanced)*, 512 KB, CRC32 3C1C5EB4) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.bps` | normal | B7692221 |\n| `Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 347ADF6B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9).gb\"\n    flips --apply \"Momotarou.Dengeki.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Momotarou Dengeki 2 (Japan) (SGB Enhanced).gb\" \"Momotarou Dengeki 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be …"
+    }
+   ]
+  },
+  "35061315": {
+   "crc32": "35061315",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9b4d8271c4b2b501",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.BomBom.GBC.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "35061315",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.BomBom.GBC.JP.IR.v1.0.bps",
+     "sha256": "9b4d8271c4b2b50152909811d2065361851c44e5cf9bad0dfbd13914630a2502",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
   },
@@ -7492,6 +7677,26 @@
    ],
    "patches": [
     {
+     "id": "9b4d8271c4b2b501",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.BomBom.GBC.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "35061315",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.BomBom.GBC.JP.IR.v1.0.bps",
+     "sha256": "9b4d8271c4b2b50152909811d2065361851c44e5cf9bad0dfbd13914630a2502",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    },
+    {
      "id": "24acf12f8b611eed",
      "game": "Robopon: Comic Bom Bom Special Version",
      "variant": "robopon-bombom-gbc-en-1.0.3",
@@ -7970,6 +8175,34 @@
    ],
    "produced_by": []
   },
+  "4E6D228A": {
+   "crc32": "4E6D228A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dde481238b48c7fa",
+     "game": "Daa! Daa! Daa!",
+     "variant": "DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F41BB392",
+     "target_crc32": "4E6D228A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaaDaaDaaGBC_0.9/DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dde481238b48c7fa779f31efc68d04de6c557c07749eaf6eac3a7896abfc4826",
+     "size": 421383,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9",
+     "notes": "**Daa! Daa! Daa! Totsuzen Card de Battle de Uranai de!?** (\"Sudden Card Battles & Fortunes!?\", Video System, 2000) is based on the manga by Mika Kawamura and its anime. Miyu and Kanata live in an old temple with Ruu, a baby from the planet Otto, and Wannya, his cat-like sitter pet. In the story mode Ruu has disappeared, and whoever knows something first wants to play a round of cards. Besides that Wannya tells fortunes: for the day, for the week, and how well two people match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)*, 1 MB, CRC32 F41BB392) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DaaDaaDaa.GBC.EN.v0.9.bps` | normal | 698E7930 |\n| `DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4E6D228A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DaaDaaDaa.GBC.EN.v0.9.bps\" \"Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! …"
+    }
+   ]
+  },
   "4E8D7174": {
    "crc32": "4E8D7174",
    "size": 262144,
@@ -8023,6 +8256,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    }
+   ]
+  },
+  "4F526FDF": {
+   "crc32": "4F526FDF",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cd43ba061cdba382",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Sun.USA.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "32CAEF11",
+     "target_crc32": "4F526FDF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Sun.USA.IR.v1.0.bps",
+     "sha256": "cd43ba061cdba382cadb9d6cdd6c1451c4756a89add3336952e40c5c733e7f70",
+     "size": 505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
   },
@@ -8209,6 +8470,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.0",
      "notes": "# Special Forces Plan A (Final Fantasy VIII) – Game Boy Color English patch v1.0\n\n**Special Forces Plan A** is Waixing's unlicensed Chinese adaptation of Final Fantasy VIII. The original title screen reads 特种部队A计划. Squall wakes up at Balamb Garden and sets off with Quistis, but the handheld game has its own dialogue, battles and equipment rules. This standard edition preserves the original difficulty.\n\n> **Please read** — This is a hobby translation made with AI (OpenAI Codex). The project owner chose the centered title artwork. The translation and independent language checks were done by AI. Please don't upload the patch to ROM hacking sites. Feedback on Swan Revival is welcome.\n\nEach comparison shows the original Chinese game on the left and the English patch on the right.\n\n**How to patch**\n\n1. Use your own copy of the Chinese ROM: Tezhong budui A jihua - Final Fantasy VIII (China) (Unl).gbc, CRC32 `C13653C5`, 1 MiB.\n2. Apply the BPS patch with the Swan Revival browser patcher, Floating IPS, beat or ROM Patcher JS. Save the result as a new .gbc file.\n3. The English game is 2 MiB, CRC32 `5061E641`. Back up existing battery saves. Avoid loading emulator snapshots from a different version.\n\n**Download:** `tezhong-budui-en-1.0.bps` on the release page.\n\n**What's translated**\n\nThe English patch covers 1,668 dialogue and interaction entries and 198 menu entries. It retains 57 existing Latin labels. It also translates the publisher screen, title, equipment and battle graphics, …"
+    }
+   ]
+  },
+  "5075D2CA": {
+   "crc32": "5075D2CA",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "514db3321fa2c60b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Moon.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "5075D2CA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Moon.JP.IR.v1.0.bps",
+     "sha256": "514db3321fa2c60bdd53fe95893b50bed01b962399fcf0e7c9a00e04d325233d",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
   },
@@ -11573,6 +11862,34 @@
     }
    ]
   },
+  "698E7930": {
+   "crc32": "698E7930",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "119c67875fb81187",
+     "game": "Daa! Daa! Daa!",
+     "variant": "DaaDaaDaa.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F41BB392",
+     "target_crc32": "698E7930",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaaDaaDaaGBC_0.9/DaaDaaDaa.GBC.EN.v0.9.bps",
+     "sha256": "119c67875fb811871d60da0319321ccdf12095e0bbe6eb267390b55b1aa969c1",
+     "size": 421220,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9",
+     "notes": "**Daa! Daa! Daa! Totsuzen Card de Battle de Uranai de!?** (\"Sudden Card Battles & Fortunes!?\", Video System, 2000) is based on the manga by Mika Kawamura and its anime. Miyu and Kanata live in an old temple with Ruu, a baby from the planet Otto, and Wannya, his cat-like sitter pet. In the story mode Ruu has disappeared, and whoever knows something first wants to play a round of cards. Besides that Wannya tells fortunes: for the day, for the week, and how well two people match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)*, 1 MB, CRC32 F41BB392) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DaaDaaDaa.GBC.EN.v0.9.bps` | normal | 698E7930 |\n| `DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4E6D228A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DaaDaaDaa.GBC.EN.v0.9.bps\" \"Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! …"
+    }
+   ]
+  },
   "6A29B9D8": {
    "crc32": "6A29B9D8",
    "size": 4194304,
@@ -14221,6 +14538,26 @@
    ],
    "patches": [
     {
+     "id": "053c9e8fe7a7c857",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.BomBom.GB.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "88016D6C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.BomBom.GB.JP.IR.v1.0.bps",
+     "sha256": "053c9e8fe7a7c8572c14371e3feaf0352ba5770ec5fd5b5a9ca8084c8e1423c8",
+     "size": 478,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    },
+    {
      "id": "d00525644805e7c9",
      "game": "Robopon: Sun Version",
      "variant": "robopon-bombom-en-1.0.2",
@@ -14484,9 +14821,30 @@
    "size": 1048576,
    "names": [
     "English translation patch for Robot Ponkottsu - Moon Version (Japan)",
-    "Robot Poncots - Moon Version"
+    "Robot Poncots - Moon Version",
+    "Robot Ponkottsu - Moon Version (Japan)"
    ],
    "patches": [
+    {
+     "id": "514db3321fa2c60b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Moon.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "5075D2CA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Moon.JP.IR.v1.0.bps",
+     "sha256": "514db3321fa2c60bdd53fe95893b50bed01b962399fcf0e7c9a00e04d325233d",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    },
     {
      "id": "34fb6820808f7927",
      "game": "Robopon: Moon Version",
@@ -14555,6 +14913,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3",
      "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+    }
+   ]
+  },
+  "88016D6C": {
+   "crc32": "88016D6C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "053c9e8fe7a7c857",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.BomBom.GB.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "88016D6C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.BomBom.GB.JP.IR.v1.0.bps",
+     "sha256": "053c9e8fe7a7c8572c14371e3feaf0352ba5770ec5fd5b5a9ca8084c8e1423c8",
+     "size": 478,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
   },
@@ -15741,7 +16127,29 @@
    "crc32": "94615099",
    "size": 1048576,
    "names": [],
-   "patches": [],
+   "patches": [
+    {
+     "id": "cc0ad7d244259244",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "94615099",
+     "target_crc32": "09DD309E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0.bps",
+     "sha256": "cc0ad7d2442592443a39fd0606780a63bd5a92240b5a7653afecb5ff6929f1b9",
+     "size": 478,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
    "produced_by": [
     {
      "id": "d00525644805e7c9",
@@ -17316,6 +17724,35 @@
    ],
    "produced_by": []
   },
+  "A3C1DE1D": {
+   "crc32": "A3C1DE1D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "079af5e7e75ccf1b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Star.EN.v1.0.4.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "2A30D50B",
+     "target_crc32": "A3C1DE1D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Star.EN.v1.0.4.IR.v1.0.bps",
+     "sha256": "079af5e7e75ccf1b4db0ec1ba1b1371f88e84751a463e2f35ccb51224ffa7f1d",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
   "A3FFA7C2": {
    "crc32": "A3FFA7C2",
    "size": 4194304,
@@ -18041,6 +18478,35 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9",
      "notes": "**Monster Maker 2: Uru no Hiken** (\"The Secret Sword of Uru\") is SOFEL's 1993 Game Boy RPG, the sequel to Monster Maker, released only in Japan. The demon lord Zohl dreams of eight falling stars and of a sword piercing his chest, and sends his priests to find the sword stuck in its pedestal. Far away in Beng Castle, the tomboy Princess Vina wakes up the morning after a meteor shower and sets off with the knight Roland and her pet to look for the fallen stars. On the way she explores towns, towers and dungeons, where the areas are grids of cards to turn over, and fights monsters with her party.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Monster Maker 2 - Uru no Hiken (Japan).gb* (No-Intro, 256 KB, CRC32 66E708FC) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 512 KB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Monster.Maker.2.GB.EN.v0.9.5.bps` | mixed case | 2FE5D3AF |\n| `Monster.Maker.2.GB.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | AABAFDE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "AAD503A2": {
+   "crc32": "AAD503A2",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d373fda96e1503c8",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.BomBom.GBC.EN.v1.0.3.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "2AAB438B",
+     "target_crc32": "AAD503A2",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.BomBom.GBC.EN.v1.0.3.IR.v1.0.bps",
+     "sha256": "d373fda96e1503c82ac3d5916e4b13e2dbfeb564ea54640a92e03726c5e01d27",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
   },
@@ -19010,9 +19476,30 @@
    "size": 1048576,
    "names": [
     "English translation patch for Robot Ponkottsu - Star Version (Japan)",
-    "Robot Poncots - Star Version"
+    "Robot Poncots - Star Version",
+    "Robot Ponkottsu - Star Version (Japan)"
    ],
    "patches": [
+    {
+     "id": "6e992c5e12d52120",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Star.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "3237ACC5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Star.JP.IR.v1.0.bps",
+     "sha256": "6e992c5e12d5212084e861b01736a1f9883ad63824eb897eb6d2f0977b8c4697",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    },
     {
      "id": "1ddebacc6e1b77b6",
      "game": "Robopon: Star Version",
@@ -21458,6 +21945,34 @@
     }
    ]
   },
+  "C43918F6": {
+   "crc32": "C43918F6",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "af8d585d880bff3c",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Sun.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CB0B8003",
+     "target_crc32": "C43918F6",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Sun.JP.IR.v1.0.bps",
+     "sha256": "af8d585d880bff3c1bd0db6c8f39ad2a74cee1ea160f9d093b5387d1ce4f1f57",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
   "C495A9E6": {
    "crc32": "C495A9E6",
    "size": 2097152,
@@ -22494,6 +23009,36 @@
    ],
    "produced_by": []
   },
+  "CB0B8003": {
+   "crc32": "CB0B8003",
+   "size": 1048576,
+   "names": [
+    "Robot Ponkottsu - Sun Version (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "af8d585d880bff3c",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robot.Ponkottsu.Sun.JP.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CB0B8003",
+     "target_crc32": "C43918F6",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robot.Ponkottsu.Sun.JP.IR.v1.0.bps",
+     "sha256": "af8d585d880bff3c1bd0db6c8f39ad2a74cee1ea160f9d093b5387d1ce4f1f57",
+     "size": 522,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
+   "produced_by": []
+  },
   "CB7D5505": {
    "crc32": "CB7D5505",
    "size": 4194304,
@@ -22768,7 +23313,29 @@
    "crc32": "CE27844A",
    "size": 2097152,
    "names": [],
-   "patches": [],
+   "patches": [
+    {
+     "id": "56ae2cf64bc1120b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Moon.EN.v1.0.1.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "CE27844A",
+     "target_crc32": "D87B0DC4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Moon.EN.v1.0.1.IR.v1.0.bps",
+     "sha256": "56ae2cf64bc1120becb62f17c439c24865ccaa09772459b6edd116b6662995a5",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
    "produced_by": [
     {
      "id": "34fb6820808f7927",
@@ -22903,6 +23470,34 @@
      "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
     }
    ]
+  },
+  "CF5F0A63": {
+   "crc32": "CF5F0A63",
+   "size": 1048576,
+   "names": [],
+   "patches": [
+    {
+     "id": "4a9f4c19bf00f2bf",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Star.USA.Proto.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CF5F0A63",
+     "target_crc32": "1E105ABF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Star.USA.Proto.IR.v1.0.bps",
+     "sha256": "4a9f4c19bf00f2bf23be31d949f7ddf99dda95679cab8568e3bd270ad25beb8c",
+     "size": 505,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ],
+   "produced_by": []
   },
   "CF656781": {
    "crc32": "CF656781",
@@ -24062,6 +24657,35 @@
     }
    ],
    "produced_by": []
+  },
+  "D87B0DC4": {
+   "crc32": "D87B0DC4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "56ae2cf64bc1120b",
+     "game": "Robopon Sun / Star / Moon / BomBom",
+     "variant": "Robopon.Moon.EN.v1.0.1.IR.v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "requires_patched_rom": true,
+     "source_crc32": "CE27844A",
+     "target_crc32": "D87B0DC4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.Moon.EN.v1.0.1.IR.v1.0.bps",
+     "sha256": "56ae2cf64bc1120becb62f17c439c24865ccaa09772459b6edd116b6662995a5",
+     "size": 523,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
+     "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
   },
   "D8BAB8E0": {
    "crc32": "D8BAB8E0",
@@ -26881,6 +27505,57 @@
      "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
     }
    ]
+  },
+  "F41BB392": {
+   "crc32": "F41BB392",
+   "size": 1048576,
+   "names": [
+    "Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de!",
+    "Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "119c67875fb81187",
+     "game": "Daa! Daa! Daa!",
+     "variant": "DaaDaaDaa.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F41BB392",
+     "target_crc32": "698E7930",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaaDaaDaaGBC_0.9/DaaDaaDaa.GBC.EN.v0.9.bps",
+     "sha256": "119c67875fb811871d60da0319321ccdf12095e0bbe6eb267390b55b1aa969c1",
+     "size": 421220,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9",
+     "notes": "**Daa! Daa! Daa! Totsuzen Card de Battle de Uranai de!?** (\"Sudden Card Battles & Fortunes!?\", Video System, 2000) is based on the manga by Mika Kawamura and its anime. Miyu and Kanata live in an old temple with Ruu, a baby from the planet Otto, and Wannya, his cat-like sitter pet. In the story mode Ruu has disappeared, and whoever knows something first wants to play a round of cards. Besides that Wannya tells fortunes: for the day, for the week, and how well two people match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)*, 1 MB, CRC32 F41BB392) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DaaDaaDaa.GBC.EN.v0.9.bps` | normal | 698E7930 |\n| `DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4E6D228A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DaaDaaDaa.GBC.EN.v0.9.bps\" \"Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! …"
+    },
+    {
+     "id": "dde481238b48c7fa",
+     "game": "Daa! Daa! Daa!",
+     "variant": "DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F41BB392",
+     "target_crc32": "4E6D228A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaaDaaDaaGBC_0.9/DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dde481238b48c7fa779f31efc68d04de6c557c07749eaf6eac3a7896abfc4826",
+     "size": 421383,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9",
+     "notes": "**Daa! Daa! Daa! Totsuzen Card de Battle de Uranai de!?** (\"Sudden Card Battles & Fortunes!?\", Video System, 2000) is based on the manga by Mika Kawamura and its anime. Miyu and Kanata live in an old temple with Ruu, a baby from the planet Otto, and Wannya, his cat-like sitter pet. In the story mode Ruu has disappeared, and whoever knows something first wants to play a round of cards. Besides that Wannya tells fortunes: for the day, for the week, and how well two people match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)*, 1 MB, CRC32 F41BB392) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DaaDaaDaa.GBC.EN.v0.9.bps` | normal | 698E7930 |\n| `DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4E6D228A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DaaDaaDaa.GBC.EN.v0.9.bps\" \"Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! …"
+    }
+   ],
+   "produced_by": []
   },
   "F44599E3": {
    "crc32": "F44599E3",

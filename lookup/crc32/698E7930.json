@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "698E7930"
+ },
+ "crc32": "698E7930",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "119c67875fb81187",
+   "game": "Daa! Daa! Daa!",
+   "variant": "DaaDaaDaa.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F41BB392",
+   "target_crc32": "698E7930",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DaaDaaDaaGBC_0.9/DaaDaaDaa.GBC.EN.v0.9.bps",
+   "sha256": "119c67875fb811871d60da0319321ccdf12095e0bbe6eb267390b55b1aa969c1",
+   "size": 421220,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9",
+   "notes": "**Daa! Daa! Daa! Totsuzen Card de Battle de Uranai de!?** (\"Sudden Card Battles & Fortunes!?\", Video System, 2000) is based on the manga by Mika Kawamura and its anime. Miyu and Kanata live in an old temple with Ruu, a baby from the planet Otto, and Wannya, his cat-like sitter pet. In the story mode Ruu has disappeared, and whoever knows something first wants to play a round of cards. Besides that Wannya tells fortunes: for the day, for the week, and how well two people match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)*, 1 MB, CRC32 F41BB392) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DaaDaaDaa.GBC.EN.v0.9.bps` | normal | 698E7930 |\n| `DaaDaaDaa.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4E6D228A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DaaDaaDaa.GBC.EN.v0.9.bps\" \"Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! …"
+  }
+ ]
+}
