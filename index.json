@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T15:55:27+00:00",
+  "generated_at": "2026-12-25T16:38:07+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -20927,10 +20927,10 @@
       "first_seen": "2026-12-25"
     },
     {
-      "id": "6a68903a65c9110d",
+      "id": "cc4e5e4923016591",
       "game": "Pocket Love",
-      "variant": "Pocket.Love.GB.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Pocket.Love.GB.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gb",
       "latest": true,
@@ -20940,7 +20940,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "D570A9DF",
-      "target_crc32": "76362563",
+      "target_crc32": "7261FB51",
       "source_rom": {
         "crc32": "D570A9DF",
         "size": 524288,
@@ -20948,19 +20948,19 @@
         "name": "Pocket Love (Japan) (SGB Enhanced)"
       },
       "target_rom": {
-        "crc32": "76362563",
+        "crc32": "7261FB51",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps",
-      "size": 232939,
-      "sha256": "6a68903a65c9110d43645df3f236780d522858a1c19cb2bd0fecc1fda49642af",
+      "file_name": "Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 233835,
+      "sha256": "cc4e5e4923016591ff72717c03e8141cc72e7557a562339e19891d622268a810",
       "patch_crc32": "2144DF1C",
       "source_size": 524288,
       "target_size": 1048576,
-      "patch_crc32_footer": "30B8F8A7",
+      "patch_crc32_footer": "3856B0A2",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -20968,23 +20968,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PocketLoveGB_0.9",
-        "release_name": "[GB Release] Pocket Love (Game Boy) - English v0.9.c",
+        "release_name": "[GB Release] Pocket Love (Game Boy) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
         "published_at": "2026-12-25T15:53:00Z",
         "prerelease": false,
-        "asset_name": "Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:941422861:2026-12-25T15:52:39Z:232939",
-        "release_notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.bps` | normal | 6876C7CE |\n| `Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76362563 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941608187:2026-12-25T16:35:48Z:233835",
+        "release_notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
       },
       "first_seen": "2026-12-25"
     },
     {
-      "id": "b2cca6a82a1feebd",
+      "id": "a87ac98161daa195",
       "game": "Pocket Love",
-      "variant": "Pocket.Love.GB.EN.v0.9",
-      "version": "0.9",
+      "variant": "Pocket.Love.GB.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gb",
       "latest": true,
@@ -20994,7 +20994,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "D570A9DF",
-      "target_crc32": "6876C7CE",
+      "target_crc32": "0D65D1A2",
       "source_rom": {
         "crc32": "D570A9DF",
         "size": 524288,
@@ -21002,19 +21002,19 @@
         "name": "Pocket Love (Japan) (SGB Enhanced)"
       },
       "target_rom": {
-        "crc32": "6876C7CE",
+        "crc32": "0D65D1A2",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "Pocket.Love.GB.EN.v0.9.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.bps",
-      "size": 232953,
-      "sha256": "b2cca6a82a1feebd8b2438b1368256d3e30bc73e22d9d89069f5773ec42f9576",
+      "file_name": "Pocket.Love.GB.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.bps",
+      "size": 233849,
+      "sha256": "a87ac98161daa195a751a5fca93f77eabd69a0018f5f4f96713b5d2ee775db9e",
       "patch_crc32": "2144DF1C",
       "source_size": 524288,
       "target_size": 1048576,
-      "patch_crc32_footer": "8FD3207C",
+      "patch_crc32_footer": "DBE4BEFC",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -21022,15 +21022,15 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PocketLoveGB_0.9",
-        "release_name": "[GB Release] Pocket Love (Game Boy) - English v0.9.c",
+        "release_name": "[GB Release] Pocket Love (Game Boy) - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
         "published_at": "2026-12-25T15:53:00Z",
         "prerelease": false,
-        "asset_name": "Pocket.Love.GB.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.bps",
+        "asset_name": "Pocket.Love.GB.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:941422774:2026-12-25T15:52:38Z:232953",
-        "release_notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.bps` | normal | 6876C7CE |\n| `Pocket.Love.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76362563 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941608266:2026-12-25T16:35:49Z:233849",
+        "release_notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
       },
       "first_seen": "2026-12-25"
     },
