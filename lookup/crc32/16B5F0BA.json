@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "16B5F0BA"
+ },
+ "crc32": "16B5F0BA",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f82a16252312667b",
+   "game": "Golf Ou - The King of Golf",
+   "variant": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "634B2D43",
+   "target_crc32": "16B5F0BA",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+   "sha256": "f82a16252312667b4c4b93e4ac9c4e50563a32490961dc697148c9eac2488385",
+   "size": 35272,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9",
+   "notes": "**Golf Ou - The King of Golf** (\"Golf King\", Digital Kids, 1999) is a golf game with three courses, a training mode with old master Bobby, stroke play, match play over the link cable, and a career: win the tournaments in Japan, the U.S.A. and the world, buy better clubs with the prize money, and become the Golf King or the Golf Queen.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 634B2D43) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps` | normal | 16B5F0BA |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EA73AC65 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps\" \"Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Golf Ou - The King of Golf (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}

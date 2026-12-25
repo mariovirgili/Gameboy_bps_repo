@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 141 |
+| Game Boy Color | 385 | 142 |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (246)
+## Titles with translation patches (247)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -90,6 +90,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0) |
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) |
+| ✅ | Golf Ou - The King of Golf | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 | ✅ | Granduel - Shinki Dungeon no Hihou | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0.1) |
 | ✅ | Great Battle Pocket, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | Guruguru Garakutas | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
@@ -856,7 +857,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Get!! Loto Club | `910E6FDE` | — |
 |  | Gimmick Land | `228D0B0C` | — |
 |  | Golf Daisuki! | `80444A86` | — |
-|  | Golf Ou - The King of Golf | `634B2D43` | — |
+| ✅ | **Golf Ou - The King of Golf** | `634B2D43` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 |  | Gonta no Okiraku Daibouken | `E45E99D2` | — |
 |  | Goraku Ou Tango! | `81FB43E1` | — |
 |  | Grand Casino | `8BA3988B` | — |

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T16:51:21+00:00",
+  "generated_at": "2026-12-25T17:23:36+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 560,
+  "count": 562,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -8201,6 +8201,114 @@
         "release_notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "f0998f227b7468a1",
+      "game": "Golf Ou - The King of Golf",
+      "variant": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "634B2D43",
+      "target_crc32": "EA73AC65",
+      "source_rom": {
+        "crc32": "634B2D43",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "EA73AC65",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 35403,
+      "sha256": "f0998f227b7468a10f4bd20d5a9bd5af8da3c6f1fe9860d275b651e22ad63de4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "459D1521",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GolfOuGBC_0.9",
+        "release_name": "[GBC Release] Golf Ou - The King of Golf (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9",
+        "published_at": "2026-12-25T17:21:29Z",
+        "prerelease": false,
+        "asset_name": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941812032:2026-12-25T17:21:09Z:35403",
+        "release_notes": "**Golf Ou - The King of Golf** (\"Golf King\", Digital Kids, 1999) is a golf game with three courses, a training mode with old master Bobby, stroke play, match play over the link cable, and a career: win the tournaments in Japan, the U.S.A. and the world, buy better clubs with the prize money, and become the Golf King or the Golf Queen.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 634B2D43) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps` | normal | 16B5F0BA |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EA73AC65 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps\" \"Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Golf Ou - The King of Golf (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "f82a16252312667b",
+      "game": "Golf Ou - The King of Golf",
+      "variant": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "634B2D43",
+      "target_crc32": "16B5F0BA",
+      "source_rom": {
+        "crc32": "634B2D43",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "16B5F0BA",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+      "size": 35272,
+      "sha256": "f82a16252312667b4c4b93e4ac9c4e50563a32490961dc697148c9eac2488385",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "49338C0D",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GolfOuGBC_0.9",
+        "release_name": "[GBC Release] Golf Ou - The King of Golf (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9",
+        "published_at": "2026-12-25T17:21:29Z",
+        "prerelease": false,
+        "asset_name": "Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/GolfOuGBC_0.9/Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941812095:2026-12-25T17:21:09Z:35272",
+        "release_notes": "**Golf Ou - The King of Golf** (\"Golf King\", Digital Kids, 1999) is a golf game with three courses, a training mode with old master Bobby, stroke play, match play over the link cable, and a career: win the tournaments in Japan, the U.S.A. and the world, buy better clubs with the prize money, and become the Golf King or the Golf Queen.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 634B2D43) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps` | normal | 16B5F0BA |\n| `Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EA73AC65 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golf.Ou.The.King.of.Golf.GBC.EN.v0.9.bps\" \"Golf Ou - The King of Golf (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Golf Ou - The King of Golf (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2026-12-25"
     },
     {
       "id": "379e5dd416d4ad21",
