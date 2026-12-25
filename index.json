@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T08:10:59+00:00",
+  "generated_at": "2026-12-25T09:18:05+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 531,
+  "count": 533,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -10891,6 +10891,114 @@
         "release_notes": "First release. Apply to the original Konchuu Fighters (Japan), CRC32 C6758B0B. Patched CRC32: 088E5803. See games/konchuu-fighters/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "bafc2a2270878040",
+      "game": "Konchuu Hakase 3",
+      "variant": "KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "380F19ED",
+      "target_crc32": "07CAA293",
+      "source_rom": {
+        "crc32": "380F19ED",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Konchuu Hakase 3 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "07CAA293",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 224496,
+      "sha256": "bafc2a22708780400a4c051bde8b15fa4aba79bc07136a4df617ec23e0929347",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "4D0A64E9",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KonchuuHakase3GBC_0.9",
+        "release_name": "[GBC Release] Konchuu Hakase 3 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9",
+        "published_at": "2026-12-25T09:15:01Z",
+        "prerelease": false,
+        "asset_name": "KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:939676993:2026-12-25T09:14:44Z:224496",
+        "release_notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "6c36e4bd570230b7",
+      "game": "Konchuu Hakase 3",
+      "variant": "KonchuuHakase3.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "380F19ED",
+      "target_crc32": "FA420FCA",
+      "source_rom": {
+        "crc32": "380F19ED",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Konchuu Hakase 3 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "FA420FCA",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "KonchuuHakase3.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.bps",
+      "size": 218553,
+      "sha256": "6c36e4bd570230b764cf098b244d8b2903c35f517627ef542e1b3ff3e82922fd",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "515D5F84",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KonchuuHakase3GBC_0.9",
+        "release_name": "[GBC Release] Konchuu Hakase 3 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9",
+        "published_at": "2026-12-25T09:15:01Z",
+        "prerelease": false,
+        "asset_name": "KonchuuHakase3.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:939676878:2026-12-25T09:14:43Z:218553",
+        "release_notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+      },
+      "first_seen": "2026-12-25"
     },
     {
       "id": "a03688c54364c004",

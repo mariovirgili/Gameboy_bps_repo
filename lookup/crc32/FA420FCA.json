@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FA420FCA"
+ },
+ "crc32": "FA420FCA",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6c36e4bd570230b7",
+   "game": "Konchuu Hakase 3",
+   "variant": "KonchuuHakase3.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "380F19ED",
+   "target_crc32": "FA420FCA",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KonchuuHakase3GBC_0.9/KonchuuHakase3.GBC.EN.v0.9.bps",
+   "sha256": "6c36e4bd570230b764cf098b244d8b2903c35f517627ef542e1b3ff3e82922fd",
+   "size": 218553,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9",
+   "notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+  }
+ ]
+}
