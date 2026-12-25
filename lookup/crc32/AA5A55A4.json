@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AA5A55A4"
+ },
+ "crc32": "AA5A55A4",
+ "size": 4194304,
+ "names": [],
+ "patches": [
+  {
+   "id": "b92f1eca6b952c14",
+   "game": "One Piece: Luffy's Dream Crew",
+   "variant": "OnePieceDreamCrew.GBC.v11.fix1",
+   "version": "11",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AA5A55A4",
+   "target_crc32": "B2207ABE",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.v11.fix1.bps",
+   "sha256": "b92f1eca6b952c144e0828b872a5b1c4ace1f6ac9e7c43af9ed9350f100189e0",
+   "size": 1278,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+   "notes": "A small fix patch **on top of the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n1. Get the v11 patch (romhacking.net, translation 7365) and apply it to the Japanese ROM. Both Japanese versions work (CRC32 C693AA37 and A4DDE805). The result must have the CRC32 **AA5A55A4**.\n2. Apply the fix to this v11 ROM:\n\n       flips --apply \"OnePieceDreamCrew.GBC.v11.fix1.bps\" \"One Piece v11.gbc\" \"One Piece v11 fix1.gbc\"\n\nThe final ROM has the CRC32 **B2207ABE**. Save files of v11 can still be used.\n\nYou must provide your own copy of the original Japanese game.\n\n**How it was made**\n\n**Claude** (AI) compared both ROMs, wrote the fixes and tested the messages in battles in an emulator. …"
+  }
+ ],
+ "produced_by": []
+}

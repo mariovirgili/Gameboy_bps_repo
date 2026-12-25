@@ -1135,7 +1135,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
 | ✅ | **Zok Zok Heroes** | `C09F9E1B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |
 
-## Other ROM versions with patches (6)
+## Other ROM versions with patches (7)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
@@ -1144,6 +1144,7 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Game Boy Wars 2 | `E3B0319E` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.2) |
 | Medarot 5: Kabuto Version | `F8A6FEE2` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2) |
 | Medarot 5: Kuwagata Version | `A6A7D206` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
+| One Piece: Luffy's Dream Crew | `AA5A55A4` | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
 | Robopon Sun / Star / Moon / BomBom | `CF5F0A63` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |
 | Robopon Sun / Star / Moon / BomBom | `32CAEF11` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |
 | Robopon Sun / Star / Moon / BomBom | `CB0B8003` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) |

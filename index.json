@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-25T14:51:14+00:00",
+  "generated_at": "2026-12-25T15:08:40+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 552,
+  "count": 553,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -19315,6 +19315,59 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/gameboy-english-patches:937976289:2026-12-25T02:13:29Z:49147",
         "release_notes": "English translation patch for Nintama Rantarou GB (Japan), CRC32 BD223184. Patched ROM CRC32 D22FDC77. Fixes two-player names, four cut armor and boss names and some split battle and shop messages. Apply to the original Japanese ROM. AI translation; see the game page for details."
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "b92f1eca6b952c14",
+      "game": "One Piece: Luffy's Dream Crew",
+      "variant": "OnePieceDreamCrew.GBC.v11.fix1",
+      "version": "11",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AA5A55A4",
+      "target_crc32": "B2207ABE",
+      "source_rom": {
+        "crc32": "AA5A55A4",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "B2207ABE",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "OnePieceDreamCrew.GBC.v11.fix1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.v11.fix1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.v11.fix1.bps",
+      "size": 1278,
+      "sha256": "b92f1eca6b952c144e0828b872a5b1c4ace1f6ac9e7c43af9ed9350f100189e0",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "E5493DB8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "OnePieceGBC_v11_fix1",
+        "release_name": "[GBC Release] One Piece: Luffy's Dream Crew (Game Boy Color) - fix patch for the English v11",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1",
+        "published_at": "2026-12-25T15:06:14Z",
+        "prerelease": false,
+        "asset_name": "OnePieceDreamCrew.GBC.v11.fix1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/OnePieceGBC_v11_fix1/OnePieceDreamCrew.GBC.v11.fix1.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:941210973:2026-12-25T15:05:54Z:1278",
+        "release_notes": "A small fix patch **on top of the existing English translation v11** of *From TV Animation One Piece: Yume no Luffy Kaizokudan Tanjou!* (Banpresto, 2001). The translation itself is **not mine**: it was made by **Star Trinket** (v9) and updated by **Parmentation** (v10 and v11, title screen).\n\nI compared the v11 patch with the Japanese game, because players had reported wrong texts for skills and items. The story, the 148 skill names and the menus are translated. These things were wrong and are fixed here:\n\n* Seven messages in battle all said \"... was learned!\": SP fully restored, max HP +5, max SP +3, POW +1, DEF +1, SPD +1, and \"Waiting for the link...\".\n* The message for restored SP did not show how much.\n* The headline of the Goods screen was broken. It is drawn again.\n* Two different kinds of meat had the same name \"BestMeat\". The first one is now \"FineMeat\".\n\n**How to patch**\n\n1. Get the v11 patch (romhacking.net, translation 7365) and apply it to the Japanese ROM. Both Japanese versions work (CRC32 C693AA37 and A4DDE805). The result must have the CRC32 **AA5A55A4**.\n2. Apply the fix to this v11 ROM:\n\n       flips --apply \"OnePieceDreamCrew.GBC.v11.fix1.bps\" \"One Piece v11.gbc\" \"One Piece v11 fix1.gbc\"\n\nThe final ROM has the CRC32 **B2207ABE**. Save files of v11 can still be used.\n\nYou must provide your own copy of the original Japanese game.\n\n**How it was made**\n\n**Claude** (AI) compared both ROMs, wrote the fixes and tested the messages in battles in an emulator. …"
       },
       "first_seen": "2026-12-25"
     },
