@@ -6,10 +6,31 @@
  "crc32": "BD3039E5",
  "size": 524288,
  "names": [
+  "Apply to Monster Race Okawari (Japan) (SGB Enhanced)",
   "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan)",
   "Monster Race Okawari"
  ],
  "patches": [
+  {
+   "id": "aa7be0e7c1c27147",
+   "game": "Monster Race Okawari",
+   "variant": "monster-race-okawari-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BD3039E5",
+   "target_crc32": "0769233C",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.1/monster-race-okawari-en-v1.0.1.bps",
+   "sha256": "aa7be0e7c1c27147f7f00894c9050956fc7a5da2e681424a46f50b425e978b35",
+   "size": 201054,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
+   "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
+  },
   {
    "id": "bceb61bc07a2ed4c",
    "game": "Monster Race Okawari",
@@ -17,7 +38,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "gb",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "BD3039E5",

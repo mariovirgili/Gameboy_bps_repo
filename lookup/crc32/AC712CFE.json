@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AC712CFE"
+ },
+ "crc32": "AC712CFE",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "35269234b25efa10",
+   "game": "Animal Breeder",
+   "variant": "Animal.Breeder.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C2EEC22F",
+   "target_crc32": "AC712CFE",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreederGB_0.9/Animal.Breeder.GB.EN.v0.9.bps",
+   "sha256": "35269234b25efa10ef7ac20abeda15737f6f795eb480d1be5b74af6707195903",
+   "size": 59335,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9",
+   "notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
+  }
+ ]
+}

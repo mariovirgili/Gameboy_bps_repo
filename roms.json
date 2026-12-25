@@ -185,24 +185,24 @@
    ],
    "patches": [
     {
-     "id": "53db058bb326620e",
+     "id": "5d9d557600a8d210",
      "game": "Space-Net: Cosmo Red",
-     "variant": "space-net-cosmo-red-en-1.0.3",
-     "version": "1.0.3",
+     "variant": "space-net-cosmo-red-en-1.0.4",
+     "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
-     "target_crc32": "62EE794D",
+     "target_crc32": "AD2C85BC",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.3/space-net-cosmo-red-en-1.0.3.bps",
-     "sha256": "53db058bb326620eb2ca5405feb993ecc604d2b67e3c42af09ea797804eb798a",
-     "size": 489164,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.4/space-net-cosmo-red-en-1.0.4.bps",
+     "sha256": "5d9d557600a8d210833a42265ed3d26e9adc7fe9507ce866657ab87d79c588c5",
+     "size": 489451,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3",
-     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     },
     {
      "id": "16e1b0b267bdf4fb",
@@ -223,6 +223,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    },
+    {
+     "id": "53db058bb326620e",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "62EE794D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.3/space-net-cosmo-red-en-1.0.3.bps",
+     "sha256": "53db058bb326620eb2ca5405feb993ecc604d2b67e3c42af09ea797804eb798a",
+     "size": 489164,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
     },
     {
      "id": "21aebf6ff94b9d2b",
@@ -266,6 +286,34 @@
     }
    ],
    "produced_by": []
+  },
+  "021495CD": {
+   "crc32": "021495CD",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a7ae50289e7951b6",
+     "game": "Welcome Nakayoshi Park",
+     "variant": "Welcome.Nakayoshi.Park.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F6E2BAAE",
+     "target_crc32": "021495CD",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WelcomeNakayoshiParkGB_0.9/Welcome.Nakayoshi.Park.GB.EN.v0.9.bps",
+     "sha256": "a7ae50289e7951b68b5b575a2e258d4f1f293a8af76db1b86154040f63c09cc6",
+     "size": 113651,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9",
+     "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
+    }
+   ]
   },
   "025E65F4": {
    "crc32": "025E65F4",
@@ -572,6 +620,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.1",
      "notes": "Data > Password now shows in English characters, the health bar is called HP (so \"Stamina\" means only the pitching ability), and the pitch Shoot and the Running stat each have one name everywhere. Saves from v1.0 carry over. Apply to the original Power Pro Kun Pocket 2 (Japan), CRC32 C2A4A3EB. Patched ROM CRC32 071BF0B6. See games/power-pro-kun-pocket-2/README.md for instructions."
+    }
+   ]
+  },
+  "0769233C": {
+   "crc32": "0769233C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "aa7be0e7c1c27147",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "0769233C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.1/monster-race-okawari-en-v1.0.1.bps",
+     "sha256": "aa7be0e7c1c27147f7f00894c9050956fc7a5da2e681424a46f50b425e978b35",
+     "size": 201054,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
+     "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
     }
    ]
   },
@@ -3629,6 +3705,34 @@
     }
    ]
   },
+  "2A30D50B": {
+   "crc32": "2A30D50B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1ddebacc6e1b77b6",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "2A30D50B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.4/robopon-star-en-1.0.4.bps",
+     "sha256": "1ddebacc6e1b77b6f2a5c34ce2d345a60b9b734e88c6ebceb5df3f57977ad468",
+     "size": 183475,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4",
+     "notes": "Fixes a hidden fault from v1.0.3: the lab's upgrade message was read from the wrong place. Apply to a fresh copy of the original ROM; in-game saves still work. See games/robopon-star/README.md."
+    }
+   ]
+  },
   "2A39A874": {
    "crc32": "2A39A874",
    "size": 1048576,
@@ -3732,6 +3836,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.2",
      "notes": "At 13 places a message printed over or ran into the one before it, or vanished before it could be read; each now starts on a new page. The \"No\" of the Yes/No box is readable, and Japanese left in the two unused minigames, an unused sample page and a dimmed search button is now English. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    }
+   ]
+  },
+  "2B401787": {
+   "crc32": "2B401787",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b1ce790d8e9e1ab8",
+     "game": "Pocket Densha",
+     "variant": "Pocket.Densha.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "845BB677",
+     "target_crc32": "2B401787",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.bps",
+     "sha256": "b1ce790d8e9e1ab82dd49cdbcc7b905e49bec4a8a1c06f4f0c421a080753c113",
+     "size": 58820,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+     "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
     }
    ]
   },
@@ -3897,6 +4029,34 @@
     }
    ],
    "produced_by": []
+  },
+  "2BF4BE88": {
+   "crc32": "2BF4BE88",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a5de89d98a306ed",
+     "game": "Super Momotarou Dentetsu II",
+     "variant": "super-momotarou-dentetsu-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E8B4891F",
+     "target_crc32": "2BF4BE88",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-momotarou-dentetsu-2-v1.0/super-momotarou-dentetsu-2-en-1.0.bps",
+     "sha256": "5a5de89d98a306eda6903334a1696030fd3237f8fe7eac79bd7a005bdd12751f",
+     "size": 107043,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0",
+     "notes": "First release. Apply to the original Super Momotarou Dentetsu II (Japan), CRC32 E8B4891F. Patched CRC32: 2BF4BE88. See games/super-momotarou-dentetsu-2/README.md."
+    }
+   ]
   },
   "2D439D0D": {
    "crc32": "2D439D0D",
@@ -4809,7 +4969,7 @@
      "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B28F32AC",
@@ -5623,7 +5783,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78206460",
@@ -6186,6 +6346,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9",
      "notes": "**Bomberman Max: Ain Version** (Hudson, 2000) is the rare third version of Bomberman Max, made for the pencil lead brand Ain of the company Pentel. The evil computer Brain has taken over five stars, and Bomberman and his rival Max race to rescue the Charaboms who live there. Every area has its own order: destroy all soft blocks, defeat only one kind of enemy, ride every mine cart. The rescued Charaboms can fight each other and can be merged into new ones. The other two versions also came out in America, this one stayed in Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bomberman Max - Ain Version (Japan)*, 2 MB, CRC32 545E0DA2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.bps` | normal | 49B85108 |\n| `Bomberman.Max.Ain.Version.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 74D3402D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "49C1E1CB": {
+   "crc32": "49C1E1CB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "58e96b0591cf9df4",
+     "game": "Pocket Densha",
+     "variant": "Pocket.Densha.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "845BB677",
+     "target_crc32": "49C1E1CB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "58e96b0591cf9df430428d0efabcfcb4994409d8c0440a9b22c1789ad7747357",
+     "size": 62038,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+     "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
     }
    ]
   },
@@ -7376,6 +7564,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/columns-gb-v1.0",
      "notes": "First release. Apply to the original Columns GB - Tezuka Osamu Characters (Japan), CRC32 FBE5DE37. Patched CRC32: 5645197B. See games/columns-gb/README.md."
+    }
+   ]
+  },
+  "56ADCD41": {
+   "crc32": "56ADCD41",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "581c46bfa4249db3",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "56ADCD41",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.4/space-net-cosmo-blue-en-1.0.4.bps",
+     "sha256": "581c46bfa4249db30fac10af9038a29626bf4bb10f91afbb216a03fd227c1b2d",
+     "size": 489294,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     }
    ]
   },
@@ -8599,6 +8815,34 @@
     }
    ]
   },
+  "5F8BF44E": {
+   "crc32": "5F8BF44E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "148b90d38638b46f",
+     "game": "Tsuri Sensei",
+     "variant": "Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DC324100",
+     "target_crc32": "5F8BF44E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TsuriSenseiGB_0.9/Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "148b90d38638b46f6c47f5ba66a3444e3ec984816e93613948990a6b80e2c59a",
+     "size": 87245,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
+     "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+    }
+   ]
+  },
   "5FE759C7": {
    "crc32": "5FE759C7",
    "size": 2097152,
@@ -8972,7 +9216,7 @@
      "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -10607,6 +10851,34 @@
    ],
    "produced_by": []
   },
+  "76F0BB15": {
+   "crc32": "76F0BB15",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1fbfe3797f087c32",
+     "game": "Animal Breeder",
+     "variant": "Animal.Breeder.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2EEC22F",
+     "target_crc32": "76F0BB15",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreederGB_0.9/Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1fbfe3797f087c32e9234e698b950523dd583de7a7f46e25f7530dcf47c6c3bf",
+     "size": 58992,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9",
+     "notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
+    }
+   ]
+  },
   "777E102B": {
    "crc32": "777E102B",
    "size": 4194304,
@@ -10642,9 +10914,30 @@
     "First release. Apply to Gaiamaster Duel - Card Attackers (Japan)",
     "Gaiamaster Duel - Card Attackers",
     "e shouts that were left in romanized Japanese are now in English. Apply to the original Gaiamaster Duel - Card Attackers (Japan)",
-    "ng in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan)"
+    "ng in some text pages (Jiggar's and Tiara's story introductions). Apply to the original Gaiamaster Duel - Card Attackers (Japan)",
+    "orks. Not tested on real hardware and not played through by hand. Apply to the original Gaiamaster Duel - Card Attackers (Japan)"
    ],
    "patches": [
+    {
+     "id": "3fad763dea5ea6fc",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "A77404B4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.2/gaiamaster-duel-en-1.2.bps",
+     "sha256": "3fad763dea5ea6fc1ce9d8e9347b60a06613caef80ae67496529aa0b8841e469",
+     "size": 231865,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2",
+     "notes": "The letters l, n, v and x can now be typed on the deck name keyboard. Card descriptions, Meg-Meg's profile and the Versus Rules window no longer write over their frames. Dante, Sun Goku and Belial now show \"None\" for their favorite weapon, and Dante's and Sun Goku's name plates are no longer swapped. Extra blank pages in some endings, a few line breaks, the mission 41 title and some small wordings are fixed. Existing save data still works. Not tested on real hardware and not played through by hand. Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is A77404B4."
+    },
     {
      "id": "330385abc4b605df",
      "game": "Gaiamaster Duel: Card Attackers",
@@ -10652,7 +10945,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78206460",
@@ -10821,7 +11114,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BD3039E5",
@@ -11796,6 +12089,57 @@
     }
    ]
   },
+  "845BB677": {
+   "crc32": "845BB677",
+   "size": 524288,
+   "names": [
+    "Pocket Densha",
+    "Pocket Densha (Japan) (SGB Enhanced)"
+   ],
+   "patches": [
+    {
+     "id": "b1ce790d8e9e1ab8",
+     "game": "Pocket Densha",
+     "variant": "Pocket.Densha.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "845BB677",
+     "target_crc32": "2B401787",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.bps",
+     "sha256": "b1ce790d8e9e1ab82dd49cdbcc7b905e49bec4a8a1c06f4f0c421a080753c113",
+     "size": 58820,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+     "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    },
+    {
+     "id": "58e96b0591cf9df4",
+     "game": "Pocket Densha",
+     "variant": "Pocket.Densha.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "845BB677",
+     "target_crc32": "49C1E1CB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "58e96b0591cf9df430428d0efabcfcb4994409d8c0440a9b22c1789ad7747357",
+     "size": 62038,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+     "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    }
+   ],
+   "produced_by": []
+  },
   "8470CF1A": {
    "crc32": "8470CF1A",
    "size": 4194304,
@@ -12263,7 +12607,7 @@
      "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
@@ -14199,6 +14543,34 @@
    ],
    "produced_by": []
   },
+  "9F87F7B2": {
+   "crc32": "9F87F7B2",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "00eacebc7d2140cc",
+     "game": "Gakkyuu Ou Yamazaki",
+     "variant": "gakkyuu-yamazaki-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EF2CFD99",
+     "target_crc32": "9F87F7B2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gakkyuu-yamazaki-v1.0/gakkyuu-yamazaki-en-1.0.bps",
+     "sha256": "00eacebc7d2140cc4320ee6bcbac5728570d625b75a0473237d4f8ddc6662289",
+     "size": 86980,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0",
+     "notes": "First release of the English patch. Apply to Gakkyuu Ou Yamazaki (Japan) (Rev 1), CRC32 EF2CFD99. Patched CRC32 9F87F7B2.\n\nNot tested on real hardware. Not played through by hand."
+    }
+   ]
+  },
   "9F8B1ABE": {
    "crc32": "9F8B1ABE",
    "size": 2097152,
@@ -14853,6 +15225,34 @@
     }
    ]
   },
+  "A77404B4": {
+   "crc32": "A77404B4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3fad763dea5ea6fc",
+     "game": "Gaiamaster Duel: Card Attackers",
+     "variant": "gaiamaster-duel-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78206460",
+     "target_crc32": "A77404B4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gaiamaster-duel-v1.2/gaiamaster-duel-en-1.2.bps",
+     "sha256": "3fad763dea5ea6fc1ce9d8e9347b60a06613caef80ae67496529aa0b8841e469",
+     "size": 231865,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2",
+     "notes": "The letters l, n, v and x can now be typed on the deck name keyboard. Card descriptions, Meg-Meg's profile and the Versus Rules window no longer write over their frames. Dante, Sun Goku and Belial now show \"None\" for their favorite weapon, and Dante's and Sun Goku's name plates are no longer swapped. Extra blank pages in some endings, a few line breaks, the mission 41 title and some small wordings are fixed. Existing save data still works. Not tested on real hardware and not played through by hand. Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is A77404B4."
+    }
+   ]
+  },
   "A7AD65EF": {
    "crc32": "A7AD65EF",
    "size": 131072,
@@ -15399,6 +15799,34 @@
    ],
    "produced_by": []
   },
+  "AC712CFE": {
+   "crc32": "AC712CFE",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "35269234b25efa10",
+     "game": "Animal Breeder",
+     "variant": "Animal.Breeder.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2EEC22F",
+     "target_crc32": "AC712CFE",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreederGB_0.9/Animal.Breeder.GB.EN.v0.9.bps",
+     "sha256": "35269234b25efa10ef7ac20abeda15737f6f795eb480d1be5b74af6707195903",
+     "size": 59335,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9",
+     "notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
+    }
+   ]
+  },
   "AC7C5E38": {
    "crc32": "AC7C5E38",
    "size": 2097152,
@@ -15452,6 +15880,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0",
      "notes": "First release. Apply to the original Go Go Ackman (Japan), CRC32 61D80946. Patched CRC32: AD291251. See games/go-go-ackman/README.md."
+    }
+   ]
+  },
+  "AD2C85BC": {
+   "crc32": "AD2C85BC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5d9d557600a8d210",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "AD2C85BC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.4/space-net-cosmo-red-en-1.0.4.bps",
+     "sha256": "5d9d557600a8d210833a42265ed3d26e9adc7fe9507ce866657ab87d79c588c5",
+     "size": 489451,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     }
    ]
   },
@@ -16011,24 +16467,24 @@
    ],
    "patches": [
     {
-     "id": "7f86aa60d8c179ee",
+     "id": "1ddebacc6e1b77b6",
      "game": "Robopon: Star Version",
-     "variant": "robopon-star-en-1.0.3",
-     "version": "1.0.3",
+     "variant": "robopon-star-en-1.0.4",
+     "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B28F32AC",
-     "target_crc32": "3AF21C9F",
+     "target_crc32": "2A30D50B",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.3/robopon-star-en-1.0.3.bps",
-     "sha256": "7f86aa60d8c179eeed4c76bb680b8b67f63a916f03550f8fabc5abbe2af9152c",
-     "size": 183479,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.4/robopon-star-en-1.0.4.bps",
+     "sha256": "1ddebacc6e1b77b6f2a5c34ce2d345a60b9b734e88c6ebceb5df3f57977ad468",
+     "size": 183475,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.3",
-     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 3AF21C9F.\n\nv1.0.3 fixes the battle question covering the Trade and Status choices, software names losing their \"v\", leftover letters in the Move list, and a few boxes and messages that did not fit. Apply it to a fresh copy of the original ROM; in-game saves still work.\n\nSee the game page for the full list, how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4",
+     "notes": "Fixes a hidden fault from v1.0.3: the lab's upgrade message was read from the wrong place. Apply to a fresh copy of the original ROM; in-game saves still work. See games/robopon-star/README.md."
     },
     {
      "id": "d257a7c51e2c6f0e",
@@ -16049,6 +16505,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 E7530EF3. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "7f86aa60d8c179ee",
+     "game": "Robopon: Star Version",
+     "variant": "robopon-star-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B28F32AC",
+     "target_crc32": "3AF21C9F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-star-v1.0.3/robopon-star-en-1.0.3.bps",
+     "sha256": "7f86aa60d8c179eeed4c76bb680b8b67f63a916f03550f8fabc5abbe2af9152c",
+     "size": 183479,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.3",
+     "notes": "English translation patch for Robot Ponkottsu - Star Version (Japan), CRC32 B28F32AC. Patched ROM CRC32 3AF21C9F.\n\nv1.0.3 fixes the battle question covering the Trade and Status choices, software names losing their \"v\", leftover letters in the Move list, and a few boxes and messages that did not fit. Apply it to a fresh copy of the original ROM; in-game saves still work.\n\nSee the game page for the full list, how to patch and known issues."
     },
     {
      "id": "49efc5a958be0231",
@@ -17104,10 +17580,31 @@
    "crc32": "BD3039E5",
    "size": 524288,
    "names": [
+    "Apply to Monster Race Okawari (Japan) (SGB Enhanced)",
     "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan)",
     "Monster Race Okawari"
    ],
    "patches": [
+    {
+     "id": "aa7be0e7c1c27147",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "0769233C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.1/monster-race-okawari-en-v1.0.1.bps",
+     "sha256": "aa7be0e7c1c27147f7f00894c9050956fc7a5da2e681424a46f50b425e978b35",
+     "size": 201054,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
+     "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
+    },
     {
      "id": "bceb61bc07a2ed4c",
      "game": "Monster Race Okawari",
@@ -17115,7 +17612,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BD3039E5",
@@ -17507,6 +18004,34 @@
    ],
    "produced_by": []
   },
+  "C0BFEED9": {
+   "crc32": "C0BFEED9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "31f9571a1e3dac2e",
+     "game": "Tsuri Sensei",
+     "variant": "Tsuri.Sensei.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DC324100",
+     "target_crc32": "C0BFEED9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TsuriSenseiGB_0.9/Tsuri.Sensei.GB.EN.v0.9.bps",
+     "sha256": "31f9571a1e3dac2e7d33ca07d01d747cdf1fe63a3beead36fbcf531731ecc67a",
+     "size": 86988,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
+     "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+    }
+   ]
+  },
   "C13653C5": {
    "crc32": "C13653C5",
    "size": 1048576,
@@ -17837,6 +18362,57 @@
      "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
     }
    ]
+  },
+  "C2EEC22F": {
+   "crc32": "C2EEC22F",
+   "size": 524288,
+   "names": [
+    "Animal Breeder",
+    "Animal Breeder (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "35269234b25efa10",
+     "game": "Animal Breeder",
+     "variant": "Animal.Breeder.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2EEC22F",
+     "target_crc32": "AC712CFE",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreederGB_0.9/Animal.Breeder.GB.EN.v0.9.bps",
+     "sha256": "35269234b25efa10ef7ac20abeda15737f6f795eb480d1be5b74af6707195903",
+     "size": 59335,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9",
+     "notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
+    },
+    {
+     "id": "1fbfe3797f087c32",
+     "game": "Animal Breeder",
+     "variant": "Animal.Breeder.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C2EEC22F",
+     "target_crc32": "76F0BB15",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreederGB_0.9/Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1fbfe3797f087c32e9234e698b950523dd583de7a7f46e25f7530dcf47c6c3bf",
+     "size": 58992,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9",
+     "notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
+    }
+   ],
+   "produced_by": []
   },
   "C3FB4B25": {
    "crc32": "C3FB4B25",
@@ -20248,6 +20824,57 @@
    ],
    "produced_by": []
   },
+  "DC324100": {
+   "crc32": "DC324100",
+   "size": 524288,
+   "names": [
+    "Tsuri Sensei",
+    "Tsuri Sensei (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "31f9571a1e3dac2e",
+     "game": "Tsuri Sensei",
+     "variant": "Tsuri.Sensei.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DC324100",
+     "target_crc32": "C0BFEED9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TsuriSenseiGB_0.9/Tsuri.Sensei.GB.EN.v0.9.bps",
+     "sha256": "31f9571a1e3dac2e7d33ca07d01d747cdf1fe63a3beead36fbcf531731ecc67a",
+     "size": 86988,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
+     "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+    },
+    {
+     "id": "148b90d38638b46f",
+     "game": "Tsuri Sensei",
+     "variant": "Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DC324100",
+     "target_crc32": "5F8BF44E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TsuriSenseiGB_0.9/Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "148b90d38638b46f6c47f5ba66a3444e3ec984816e93613948990a6b80e2c59a",
+     "size": 87245,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
+     "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+    }
+   ],
+   "produced_by": []
+  },
   "DCA01036": {
    "crc32": "DCA01036",
    "size": 1048576,
@@ -20447,6 +21074,34 @@
     }
    ],
    "produced_by": []
+  },
+  "DF1F6744": {
+   "crc32": "DF1F6744",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "abfc098a161714bf",
+     "game": "Welcome Nakayoshi Park",
+     "variant": "Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F6E2BAAE",
+     "target_crc32": "DF1F6744",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WelcomeNakayoshiParkGB_0.9/Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "abfc098a161714bff7abff1e8e40f6ee0ce66326d1a325079d752a968a3c78d7",
+     "size": 115604,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9",
+     "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
+    }
+   ]
   },
   "DF8B2B20": {
    "crc32": "DF8B2B20",
@@ -21326,6 +21981,37 @@
    ],
    "produced_by": []
   },
+  "E8B4891F": {
+   "crc32": "E8B4891F",
+   "size": 262144,
+   "names": [
+    "First release. Apply to the original Super Momotarou Dentetsu II (Japan)",
+    "Super Momotarou Dentetsu II"
+   ],
+   "patches": [
+    {
+     "id": "5a5de89d98a306ed",
+     "game": "Super Momotarou Dentetsu II",
+     "variant": "super-momotarou-dentetsu-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E8B4891F",
+     "target_crc32": "2BF4BE88",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-momotarou-dentetsu-2-v1.0/super-momotarou-dentetsu-2-en-1.0.bps",
+     "sha256": "5a5de89d98a306eda6903334a1696030fd3237f8fe7eac79bd7a005bdd12751f",
+     "size": 107043,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0",
+     "notes": "First release. Apply to the original Super Momotarou Dentetsu II (Japan), CRC32 E8B4891F. Patched CRC32: 2BF4BE88. See games/super-momotarou-dentetsu-2/README.md."
+    }
+   ],
+   "produced_by": []
+  },
   "E8F01AFA": {
    "crc32": "E8F01AFA",
    "size": 262144,
@@ -21726,6 +22412,37 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9",
      "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan)*, 4 MB, CRC32 EF10272E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps` | normal | 98AACD1A |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FE1EFF7B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan).gbc\" \"Shaman King Card …"
+    }
+   ],
+   "produced_by": []
+  },
+  "EF2CFD99": {
+   "crc32": "EF2CFD99",
+   "size": 1048576,
+   "names": [
+    "First release of the English patch. Apply to Gakkyuu Ou Yamazaki (Japan) (Rev 1)",
+    "Gakkyuu Ou Yamazaki"
+   ],
+   "patches": [
+    {
+     "id": "00eacebc7d2140cc",
+     "game": "Gakkyuu Ou Yamazaki",
+     "variant": "gakkyuu-yamazaki-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EF2CFD99",
+     "target_crc32": "9F87F7B2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gakkyuu-yamazaki-v1.0/gakkyuu-yamazaki-en-1.0.bps",
+     "sha256": "00eacebc7d2140cc4320ee6bcbac5728570d625b75a0473237d4f8ddc6662289",
+     "size": 86980,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0",
+     "notes": "First release of the English patch. Apply to Gakkyuu Ou Yamazaki (Japan) (Rev 1), CRC32 EF2CFD99. Patched CRC32 9F87F7B2.\n\nNot tested on real hardware. Not played through by hand."
     }
    ],
    "produced_by": []
@@ -22274,24 +22991,24 @@
    ],
    "patches": [
     {
-     "id": "1af14a9eb40c89e2",
+     "id": "581c46bfa4249db3",
      "game": "Space-Net: Cosmo Blue",
-     "variant": "space-net-cosmo-blue-en-1.0.3",
-     "version": "1.0.3",
+     "variant": "space-net-cosmo-blue-en-1.0.4",
+     "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
-     "target_crc32": "87B88922",
+     "target_crc32": "56ADCD41",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.3/space-net-cosmo-blue-en-1.0.3.bps",
-     "sha256": "1af14a9eb40c89e29ebf6bc03efee445e340c384c5a4cac6f99e54a85386c362",
-     "size": 489007,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.4/space-net-cosmo-blue-en-1.0.4.bps",
+     "sha256": "581c46bfa4249db30fac10af9038a29626bf4bb10f91afbb216a03fd227c1b2d",
+     "size": 489294,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3",
-     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     },
     {
      "id": "edc33da616f2f3ea",
@@ -22312,6 +23029,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    },
+    {
+     "id": "1af14a9eb40c89e2",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "87B88922",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.3/space-net-cosmo-blue-en-1.0.3.bps",
+     "sha256": "1af14a9eb40c89e29ebf6bc03efee445e340c384c5a4cac6f99e54a85386c362",
+     "size": 489007,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.3",
+     "notes": "Fixes garbled alien description pages after scrolling, the flash of wrong letters when a list redraws, cut-off words and news headlines, long names cut off on the Team > Skills page, Japanese story names in saves begun in Japanese, and an opponent that could be shown under another character's name. The page now lists the Lab codes. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot fully checked on screen: the name, profile and nickname keyboards, replying to mail, the points exchange, partner and profile screens, level-up and the call options."
     },
     {
      "id": "40ac0bac37582932",
@@ -22462,6 +23199,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0",
      "notes": "English translation patch for Barcode Taisen Bardigun (Japan) (Rev 1), CRC32 F6D291A9. The patched ROM's CRC32 is 1DAAB1CD. No barcode reader? See the debug code on the game page: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/barcode-bardigun/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "F6E2BAAE": {
+   "crc32": "F6E2BAAE",
+   "size": 262144,
+   "names": [
+    "Welcome Nakayoshi Park",
+    "Welcome Nakayoshi Park (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "a7ae50289e7951b6",
+     "game": "Welcome Nakayoshi Park",
+     "variant": "Welcome.Nakayoshi.Park.GB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F6E2BAAE",
+     "target_crc32": "021495CD",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WelcomeNakayoshiParkGB_0.9/Welcome.Nakayoshi.Park.GB.EN.v0.9.bps",
+     "sha256": "a7ae50289e7951b68b5b575a2e258d4f1f293a8af76db1b86154040f63c09cc6",
+     "size": 113651,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9",
+     "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
+    },
+    {
+     "id": "abfc098a161714bf",
+     "game": "Welcome Nakayoshi Park",
+     "variant": "Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F6E2BAAE",
+     "target_crc32": "DF1F6744",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WelcomeNakayoshiParkGB_0.9/Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "abfc098a161714bff7abff1e8e40f6ee0ce66326d1a325079d752a968a3c78d7",
+     "size": 115604,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9",
+     "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
     }
    ],
    "produced_by": []

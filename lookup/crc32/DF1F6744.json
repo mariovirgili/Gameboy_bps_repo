@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DF1F6744"
+ },
+ "crc32": "DF1F6744",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "abfc098a161714bf",
+   "game": "Welcome Nakayoshi Park",
+   "variant": "Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F6E2BAAE",
+   "target_crc32": "DF1F6744",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WelcomeNakayoshiParkGB_0.9/Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "abfc098a161714bff7abff1e8e40f6ee0ce66326d1a325079d752a968a3c78d7",
+   "size": 115604,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9",
+   "notes": "**Welcome Nakayoshi Park** (Bandai / Kodansha, 1994) is a day in an amusement park with the characters of the magazine *Nakayoshi*, Sailor Moon among them. Walk through the park, play 12 attractions, collect the autograph of every host and get to the Nakayoshi Party at 6 o'clock.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Welcome Nakayoshi Park (Japan)*, 256 KB, CRC32 F6E2BAAE) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.bps` | normal | 021495CD |\n| `Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | DF1F6744 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9).gb\"\n    flips --apply \"Welcome.Nakayoshi.Park.GB.EN.v0.9.ALL.CAPS.bps\" \"Welcome Nakayoshi Park (Japan).gb\" \"Welcome Nakayoshi Park (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of …"
+  }
+ ]
+}

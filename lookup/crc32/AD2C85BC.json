@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AD2C85BC"
+ },
+ "crc32": "AD2C85BC",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5d9d557600a8d210",
+   "game": "Space-Net: Cosmo Red",
+   "variant": "space-net-cosmo-red-en-1.0.4",
+   "version": "1.0.4",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "01F96353",
+   "target_crc32": "AD2C85BC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.4/space-net-cosmo-red-en-1.0.4.bps",
+   "sha256": "5d9d557600a8d210833a42265ed3d26e9adc7fe9507ce866657ab87d79c588c5",
+   "size": 489451,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
+   "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
+  }
+ ]
+}

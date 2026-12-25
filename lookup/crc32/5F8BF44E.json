@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5F8BF44E"
+ },
+ "crc32": "5F8BF44E",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "148b90d38638b46f",
+   "game": "Tsuri Sensei",
+   "variant": "Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DC324100",
+   "target_crc32": "5F8BF44E",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TsuriSenseiGB_0.9/Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "148b90d38638b46f6c47f5ba66a3444e3ec984816e93613948990a6b80e2c59a",
+   "size": 87245,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
+   "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+  }
+ ]
+}

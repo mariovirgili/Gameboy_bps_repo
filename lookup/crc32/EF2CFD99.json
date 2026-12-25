@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EF2CFD99"
+ },
+ "crc32": "EF2CFD99",
+ "size": 1048576,
+ "names": [
+  "First release of the English patch. Apply to Gakkyuu Ou Yamazaki (Japan) (Rev 1)",
+  "Gakkyuu Ou Yamazaki"
+ ],
+ "patches": [
+  {
+   "id": "00eacebc7d2140cc",
+   "game": "Gakkyuu Ou Yamazaki",
+   "variant": "gakkyuu-yamazaki-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EF2CFD99",
+   "target_crc32": "9F87F7B2",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gakkyuu-yamazaki-v1.0/gakkyuu-yamazaki-en-1.0.bps",
+   "sha256": "00eacebc7d2140cc4320ee6bcbac5728570d625b75a0473237d4f8ddc6662289",
+   "size": 86980,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0",
+   "notes": "First release of the English patch. Apply to Gakkyuu Ou Yamazaki (Japan) (Rev 1), CRC32 EF2CFD99. Patched CRC32 9F87F7B2.\n\nNot tested on real hardware. Not played through by hand."
+  }
+ ],
+ "produced_by": []
+}

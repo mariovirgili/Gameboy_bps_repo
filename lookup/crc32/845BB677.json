@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "845BB677"
+ },
+ "crc32": "845BB677",
+ "size": 524288,
+ "names": [
+  "Pocket Densha",
+  "Pocket Densha (Japan) (SGB Enhanced)"
+ ],
+ "patches": [
+  {
+   "id": "b1ce790d8e9e1ab8",
+   "game": "Pocket Densha",
+   "variant": "Pocket.Densha.GB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "845BB677",
+   "target_crc32": "2B401787",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.bps",
+   "sha256": "b1ce790d8e9e1ab82dd49cdbcc7b905e49bec4a8a1c06f4f0c421a080753c113",
+   "size": 58820,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+   "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+  },
+  {
+   "id": "58e96b0591cf9df4",
+   "game": "Pocket Densha",
+   "variant": "Pocket.Densha.GB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "845BB677",
+   "target_crc32": "49C1E1CB",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDenshaGB_0.9/Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "58e96b0591cf9df430428d0efabcfcb4994409d8c0440a9b22c1789ad7747357",
+   "size": 62038,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
+   "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+  }
+ ],
+ "produced_by": []
+}
