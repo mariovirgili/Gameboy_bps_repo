@@ -1324,6 +1324,57 @@
     }
    ]
   },
+  "0BAB7A61": {
+   "crc32": "0BAB7A61",
+   "size": 2097152,
+   "names": [
+    "Muteki Ou Tri-Zenon",
+    "Muteki Ou Tri-Zenon (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "4992f6b78dee3d4a",
+     "game": "Invincible King Tri-Zenon",
+     "variant": "Invincible.King.Tri-Zenon.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BAB7A61",
+     "target_crc32": "A1B9F3E6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TriZenonGBC_0.9/Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps",
+     "sha256": "4992f6b78dee3d4a735ddb221c511f505f5987cacbf601ee2f55b1ba8f0042b8",
+     "size": 133218,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9",
+     "notes": "**Muteki Ou Tri-Zenon** (Marvelous Entertainment, 2001) is a turn-based strategy game after the TV anime of 2000. Akira Kamui, his little brother Ai and their classmate Kanna fly three machines that combine into the giant robot Tri-Zenon. With the battleship Shinonome and an always hungry crew they travel through Japan, look for food, for Akira's lost father and for a dog, and keep running into the army of General Boryaku. On the map you move your units, attack, transform, split up and combine. Before each attack a slot machine with the faces of the pilots decides how focused they are.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Muteki Ou Tri-Zenon (Japan)*, 2 MB, CRC32 0BAB7A61) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps` | normal | A1B9F3E6 |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 744E8273 |\n\nWith Floating IPS on the command line:\n\n    …"
+    },
+    {
+     "id": "dc96ce48d270dce8",
+     "game": "Invincible King Tri-Zenon",
+     "variant": "Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BAB7A61",
+     "target_crc32": "744E8273",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TriZenonGBC_0.9/Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dc96ce48d270dce8e3a62031358c2d9a9f68a9834b25929c12f3aafeefe731fd",
+     "size": 131904,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9",
+     "notes": "**Muteki Ou Tri-Zenon** (Marvelous Entertainment, 2001) is a turn-based strategy game after the TV anime of 2000. Akira Kamui, his little brother Ai and their classmate Kanna fly three machines that combine into the giant robot Tri-Zenon. With the battleship Shinonome and an always hungry crew they travel through Japan, look for food, for Akira's lost father and for a dog, and keep running into the army of General Boryaku. On the map you move your units, attack, transform, split up and combine. Before each attack a slot machine with the faces of the pilots decides how focused they are.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Muteki Ou Tri-Zenon (Japan)*, 2 MB, CRC32 0BAB7A61) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps` | normal | A1B9F3E6 |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 744E8273 |\n\nWith Floating IPS on the command line:\n\n    …"
+    }
+   ],
+   "produced_by": []
+  },
   "0C7B1109": {
    "crc32": "0C7B1109",
    "size": 4194304,
@@ -13402,6 +13453,34 @@
     }
    ]
   },
+  "744E8273": {
+   "crc32": "744E8273",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dc96ce48d270dce8",
+     "game": "Invincible King Tri-Zenon",
+     "variant": "Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BAB7A61",
+     "target_crc32": "744E8273",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TriZenonGBC_0.9/Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dc96ce48d270dce8e3a62031358c2d9a9f68a9834b25929c12f3aafeefe731fd",
+     "size": 131904,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9",
+     "notes": "**Muteki Ou Tri-Zenon** (Marvelous Entertainment, 2001) is a turn-based strategy game after the TV anime of 2000. Akira Kamui, his little brother Ai and their classmate Kanna fly three machines that combine into the giant robot Tri-Zenon. With the battleship Shinonome and an always hungry crew they travel through Japan, look for food, for Akira's lost father and for a dog, and keep running into the army of General Boryaku. On the map you move your units, attack, transform, split up and combine. Before each attack a slot machine with the faces of the pilots decides how focused they are.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Muteki Ou Tri-Zenon (Japan)*, 2 MB, CRC32 0BAB7A61) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps` | normal | A1B9F3E6 |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 744E8273 |\n\nWith Floating IPS on the command line:\n\n    …"
+    }
+   ]
+  },
   "74684883": {
    "crc32": "74684883",
    "size": 524288,
@@ -18143,6 +18222,34 @@
     }
    ],
    "produced_by": []
+  },
+  "A1B9F3E6": {
+   "crc32": "A1B9F3E6",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4992f6b78dee3d4a",
+     "game": "Invincible King Tri-Zenon",
+     "variant": "Invincible.King.Tri-Zenon.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BAB7A61",
+     "target_crc32": "A1B9F3E6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TriZenonGBC_0.9/Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps",
+     "sha256": "4992f6b78dee3d4a735ddb221c511f505f5987cacbf601ee2f55b1ba8f0042b8",
+     "size": 133218,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9",
+     "notes": "**Muteki Ou Tri-Zenon** (Marvelous Entertainment, 2001) is a turn-based strategy game after the TV anime of 2000. Akira Kamui, his little brother Ai and their classmate Kanna fly three machines that combine into the giant robot Tri-Zenon. With the battleship Shinonome and an always hungry crew they travel through Japan, look for food, for Akira's lost father and for a dog, and keep running into the army of General Boryaku. On the map you move your units, attack, transform, split up and combine. Before each attack a slot machine with the faces of the pilots decides how focused they are.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Muteki Ou Tri-Zenon (Japan)*, 2 MB, CRC32 0BAB7A61) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.bps` | normal | A1B9F3E6 |\n| `Invincible.King.Tri-Zenon.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 744E8273 |\n\nWith Floating IPS on the command line:\n\n    …"
+    }
+   ]
   },
   "A262004C": {
    "crc32": "A262004C",
