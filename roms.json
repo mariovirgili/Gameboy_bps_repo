@@ -6332,6 +6332,57 @@
    ],
    "produced_by": []
   },
+  "395003EF": {
+   "crc32": "395003EF",
+   "size": 1048576,
+   "names": [
+    "Watashi no Restaurant",
+    "Watashi no Restaurant (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e9989379b9729f92",
+     "game": "My Restaurant (Watashi no Restaurant)",
+     "variant": "Watashi.no.Restaurant.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "395003EF",
+     "target_crc32": "4904E9DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoRestaurantGBC_0.9/Watashi.no.Restaurant.GBC.EN.v0.9.bps",
+     "sha256": "e9989379b9729f92eee3203c5f36ceeba85f4cf609b5cf6b159bceb1bc004790",
+     "size": 110354,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9",
+     "notes": "**Watashi no Restaurant** (Kiratto / Ludic, 2002) is the second game about Yumemi, the girl from *My Kitchen*. Now she can cook, and she is going to open a restaurant of her own in two weeks. A famous chef teaches her a new dish each day: 13 dishes from French toast, pizza and cabbage rolls to beefsteak and strawberry mousse. She buys the food at the market, cooks, gets marks from the chef and mail from her friend Akira. Three small games (washing dishes, slicing, shaking the frying pan) can also be played on their own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Restaurant (Japan)*, 1 MB, CRC32 395003EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.bps` | normal | 4904E9DA |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 876163DB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Watashi.no.Restaurant.GBC.EN.v0.9.bps\" \"Watashi no …"
+    },
+    {
+     "id": "12ce52bebb5af0c7",
+     "game": "My Restaurant (Watashi no Restaurant)",
+     "variant": "Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "395003EF",
+     "target_crc32": "876163DB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoRestaurantGBC_0.9/Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "12ce52bebb5af0c75155b9289bdd9a93f037b778d60404da35d1c479fa67dbfc",
+     "size": 111630,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9",
+     "notes": "**Watashi no Restaurant** (Kiratto / Ludic, 2002) is the second game about Yumemi, the girl from *My Kitchen*. Now she can cook, and she is going to open a restaurant of her own in two weeks. A famous chef teaches her a new dish each day: 13 dishes from French toast, pizza and cabbage rolls to beefsteak and strawberry mousse. She buys the food at the market, cooks, gets marks from the chef and mail from her friend Akira. Three small games (washing dishes, slicing, shaking the frying pan) can also be played on their own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Restaurant (Japan)*, 1 MB, CRC32 395003EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.bps` | normal | 4904E9DA |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 876163DB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Watashi.no.Restaurant.GBC.EN.v0.9.bps\" \"Watashi no …"
+    }
+   ],
+   "produced_by": []
+  },
   "39A10855": {
    "crc32": "39A10855",
    "size": 2097152,
@@ -8162,6 +8213,34 @@
    ],
    "produced_by": []
   },
+  "4904E9DA": {
+   "crc32": "4904E9DA",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e9989379b9729f92",
+     "game": "My Restaurant (Watashi no Restaurant)",
+     "variant": "Watashi.no.Restaurant.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "395003EF",
+     "target_crc32": "4904E9DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoRestaurantGBC_0.9/Watashi.no.Restaurant.GBC.EN.v0.9.bps",
+     "sha256": "e9989379b9729f92eee3203c5f36ceeba85f4cf609b5cf6b159bceb1bc004790",
+     "size": 110354,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9",
+     "notes": "**Watashi no Restaurant** (Kiratto / Ludic, 2002) is the second game about Yumemi, the girl from *My Kitchen*. Now she can cook, and she is going to open a restaurant of her own in two weeks. A famous chef teaches her a new dish each day: 13 dishes from French toast, pizza and cabbage rolls to beefsteak and strawberry mousse. She buys the food at the market, cooks, gets marks from the chef and mail from her friend Akira. Three small games (washing dishes, slicing, shaking the frying pan) can also be played on their own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Restaurant (Japan)*, 1 MB, CRC32 395003EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.bps` | normal | 4904E9DA |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 876163DB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Watashi.no.Restaurant.GBC.EN.v0.9.bps\" \"Watashi no …"
+    }
+   ]
+  },
   "490A7FF8": {
    "crc32": "490A7FF8",
    "size": 524288,
@@ -8198,13 +8277,33 @@
    ],
    "patches": [
     {
+     "id": "9acf6fd8cadc3e7d",
+     "game": "Zerd no Densetsu",
+     "variant": "zerd-no-densetsu-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "492EDB36",
+     "target_crc32": "ECDBC79A",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-v1.0.1/zerd-no-densetsu-en-v1.0.1.bps",
+     "sha256": "9acf6fd8cadc3e7d02eb99f5b27d92fd70106b98192b918fcdbd2844d0e05223",
+     "size": 44121,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1",
+     "notes": "Version 1.0.1 fixes eight display problems in Legend of Zerd. Sea Stone, Sky Stone and Mage Robe now appear in full. Long names and prompts leave the window borders intact. Unlimited items show two dashes in equipment, shop and storage lists. The battle Run icon and save error screen are also fixed.\n\nApply `zerd-no-densetsu-en-v1.0.1.bps` to the original Japanese ROM (CRC32 `492EDB36`), even if you already have v1.0. The patched ROM has CRC32 `ECDBC79A` and SHA-1 `a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62`. Your v1.0 English save carries over. Start a new game if you previously played in Japanese, since kana names can display incorrectly.\n\nThe patch retains the fix for the Japanese game's blank screen on Game Boy Color and Game Boy Advance. Both were checked in SameBoy.\n\nA script played 59 story scenes from a new save with boosted stats and shortened fights. The later story text and ending were checked with forced setups.\n\n* Not tested on real hardware.\n* Not played through by hand.\n\nSee screenshots, sound test instructions and AI translation credits."
+    },
+    {
      "id": "cfcbdedf4a47e45d",
      "game": "Zerd no Densetsu",
      "variant": "zerd-no-densetsu-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "492EDB36",
@@ -8563,7 +8662,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "492EDB36",
@@ -10283,6 +10382,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9",
      "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.1.bps` | mixed case | AA77499F |\n| `The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F808CBCA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide …"
+    }
+   ],
+   "produced_by": []
+  },
+  "584669E4": {
+   "crc32": "584669E4",
+   "size": 1048576,
+   "names": [
+    "Watashi no Kitchen",
+    "Watashi no Kitchen (Japan) (Rev 1)"
+   ],
+   "patches": [
+    {
+     "id": "d867a8bf006390eb",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "584669E4",
+     "target_crc32": "F062089E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.bps",
+     "sha256": "d867a8bf006390eb6049ef493882e230800b986fb5b37e35aca499a476268ba2",
+     "size": 118426,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "1f9517fdb2d14a49",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "584669E4",
+     "target_crc32": "86406572",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f9517fdb2d14a49cf1f762928517dbecfc7a01e9aebe52319189cbf331cece2",
+     "size": 120080,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -15898,6 +16048,54 @@
     }
    ]
   },
+  "86406572": {
+   "crc32": "86406572",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1f9517fdb2d14a49",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "584669E4",
+     "target_crc32": "86406572",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f9517fdb2d14a49cf1f762928517dbecfc7a01e9aebe52319189cbf331cece2",
+     "size": 120080,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "208ede14dd1b03cb",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC767B25",
+     "target_crc32": "86406572",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.208ede14.bps",
+     "sha256": "208ede14dd1b03cbac774e60f60691cf258c98d66dbbc06443372a4365b0f41c",
+     "size": 284224,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "8656874F": {
    "crc32": "8656874F",
    "size": 131072,
@@ -16009,6 +16207,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9",
      "notes": "**Kawaii Pet Shop Monogatari 2** (\"Cute Pet Shop Story 2\", Taito, 2000) is a pet shop adventure. While her father, a sea captain, is missing after a storm, a girl runs the family's pet shop in Ribbon Town together with the robot Hatchan. She takes jobs from her customers, catches 56 kinds of animals all over the Kingdom of Animahl, cares for them and trains them, heals them in her mother's clinic, and enters ten kinds of contests - from races and quizzes to fast eating and running a power plant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kawaii Pet Shop Monogatari 2 (Japan)*, 2 MB, CRC32 3791DCA1) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kawaii.Pet.Shop.Monogatari.2.GBC.EN.v0.9.bps` | normal | BF328F5A |\n| `Kawaii.Pet.Shop.Monogatari.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 87173706 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kawaii.Pet.Shop.Monogatari.2.GBC.EN.v0.9.bps\" \"Kawaii Pet …"
+    }
+   ]
+  },
+  "876163DB": {
+   "crc32": "876163DB",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "12ce52bebb5af0c7",
+     "game": "My Restaurant (Watashi no Restaurant)",
+     "variant": "Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "395003EF",
+     "target_crc32": "876163DB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoRestaurantGBC_0.9/Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "12ce52bebb5af0c75155b9289bdd9a93f037b778d60404da35d1c479fa67dbfc",
+     "size": 111630,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9",
+     "notes": "**Watashi no Restaurant** (Kiratto / Ludic, 2002) is the second game about Yumemi, the girl from *My Kitchen*. Now she can cook, and she is going to open a restaurant of her own in two weeks. A famous chef teaches her a new dish each day: 13 dishes from French toast, pizza and cabbage rolls to beefsteak and strawberry mousse. She buys the food at the market, cooks, gets marks from the chef and mail from her friend Akira. Three small games (washing dishes, slicing, shaking the frying pan) can also be played on their own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Restaurant (Japan)*, 1 MB, CRC32 395003EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.bps` | normal | 4904E9DA |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 876163DB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Watashi.no.Restaurant.GBC.EN.v0.9.bps\" \"Watashi no …"
     }
    ]
   },
@@ -22333,6 +22559,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.1",
      "notes": "v1.0.1: quoted words and titles now use English quotation marks instead of the Japanese corner brackets, and nine battle quips have a colon after the speaker's name. Nothing else changed, and saves from v1.0 carry over. Apply it to the original ROM (CRC32 BC617834).\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-3-kuwagata/README.md"
+    }
+   ],
+   "produced_by": []
+  },
+  "BC767B25": {
+   "crc32": "BC767B25",
+   "size": 1048576,
+   "names": [
+    "Watashi no Kitchen",
+    "Watashi no Kitchen (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "da61457f5ca18771",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC767B25",
+     "target_crc32": "F062089E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.da61457f.bps",
+     "sha256": "da61457f5ca18771ee69adff04a775af45e3eacea55c577bd02c92a36f607882",
+     "size": 282748,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "208ede14dd1b03cb",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC767B25",
+     "target_crc32": "86406572",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.208ede14.bps",
+     "sha256": "208ede14dd1b03cbac774e60f60691cf258c98d66dbbc06443372a4365b0f41c",
+     "size": 284224,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -28969,6 +29246,35 @@
    ],
    "produced_by": []
   },
+  "ECDBC79A": {
+   "crc32": "ECDBC79A",
+   "size": 262144,
+   "sha1": "a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9acf6fd8cadc3e7d",
+     "game": "Zerd no Densetsu",
+     "variant": "zerd-no-densetsu-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "492EDB36",
+     "target_crc32": "ECDBC79A",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-v1.0.1/zerd-no-densetsu-en-v1.0.1.bps",
+     "sha256": "9acf6fd8cadc3e7d02eb99f5b27d92fd70106b98192b918fcdbd2844d0e05223",
+     "size": 44121,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1",
+     "notes": "Version 1.0.1 fixes eight display problems in Legend of Zerd. Sea Stone, Sky Stone and Mage Robe now appear in full. Long names and prompts leave the window borders intact. Unlimited items show two dashes in equipment, shop and storage lists. The battle Run icon and save error screen are also fixed.\n\nApply `zerd-no-densetsu-en-v1.0.1.bps` to the original Japanese ROM (CRC32 `492EDB36`), even if you already have v1.0. The patched ROM has CRC32 `ECDBC79A` and SHA-1 `a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62`. Your v1.0 English save carries over. Start a new game if you previously played in Japanese, since kana names can display incorrectly.\n\nThe patch retains the fix for the Japanese game's blank screen on Game Boy Color and Game Boy Advance. Both were checked in SameBoy.\n\nA script played 59 story scenes from a new save with boosted stats and shortened fights. The later story text and ending were checked with forced setups.\n\n* Not tested on real hardware.\n* Not played through by hand.\n\nSee screenshots, sound test instructions and AI translation credits."
+    }
+   ]
+  },
   "ECEAB84E": {
    "crc32": "ECEAB84E",
    "size": 1048576,
@@ -29439,6 +29745,54 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4",
      "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `4AA209CD`). The patched ROM should have CRC32 `EFB9D121`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
+    }
+   ]
+  },
+  "F062089E": {
+   "crc32": "F062089E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d867a8bf006390eb",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "584669E4",
+     "target_crc32": "F062089E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.bps",
+     "sha256": "d867a8bf006390eb6049ef493882e230800b986fb5b37e35aca499a476268ba2",
+     "size": 118426,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "da61457f5ca18771",
+     "game": "My Kitchen (Watashi no Kitchen)",
+     "variant": "Watashi.no.Kitchen.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC767B25",
+     "target_crc32": "F062089E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoKitchenGBC_0.9/Watashi.no.Kitchen.GBC.EN.v0.9.da61457f.bps",
+     "sha256": "da61457f5ca18771ee69adff04a775af45e3eacea55c577bd02c92a36f607882",
+     "size": 282748,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9",
+     "notes": "**Watashi no Kitchen** (Kiratto / Ludic, 2001) is a cooking game for children. Yumemi loves to eat and wants to learn how to cook. Her mom teaches her step by step: go to the supermarket with a list, wash and cut the vegetables, break the eggs, watch the pan and the clock. Dad and her brother taste the result and give up to three stars. There are 15 dishes, from bacon and eggs to Hamburg steak, a quiz about the things in the kitchen, tests and three cooking contests in front of a real chef. The story goes on in *My Restaurant*, which has its own patch.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Kitchen (Japan) (Rev 1)*, 1 MB, CRC32 584669E4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.bps` | normal | F062089E |\n| `Watashi.no.Kitchen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 86406572 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },
@@ -31212,6 +31566,7 @@
   "9a0958f71c1660f49f984e576d1428791b7ef13c": "4950FAE8",
   "9b6ebc6d5c861411708ec258341db5d0f51fb736": "7C4B929D",
   "9b6f5e723a8a9399c2f3160feb1160299c2b2d87": "797CFF2B",
+  "a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62": "ECDBC79A",
   "ac60beecccea7537ad6c6779176d92056c1436fe": "449CF2E4",
   "ad0c9fb994bd591dd24fffa7644d976d27d829fe": "BC4A428F",
   "aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f": "BA678010",

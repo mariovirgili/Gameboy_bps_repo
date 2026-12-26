@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4904E9DA"
+ },
+ "crc32": "4904E9DA",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e9989379b9729f92",
+   "game": "My Restaurant (Watashi no Restaurant)",
+   "variant": "Watashi.no.Restaurant.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "395003EF",
+   "target_crc32": "4904E9DA",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WatashiNoRestaurantGBC_0.9/Watashi.no.Restaurant.GBC.EN.v0.9.bps",
+   "sha256": "e9989379b9729f92eee3203c5f36ceeba85f4cf609b5cf6b159bceb1bc004790",
+   "size": 110354,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9",
+   "notes": "**Watashi no Restaurant** (Kiratto / Ludic, 2002) is the second game about Yumemi, the girl from *My Kitchen*. Now she can cook, and she is going to open a restaurant of her own in two weeks. A famous chef teaches her a new dish each day: 13 dishes from French toast, pizza and cabbage rolls to beefsteak and strawberry mousse. She buys the food at the market, cooks, gets marks from the chef and mail from her friend Akira. Three small games (washing dishes, slicing, shaking the frying pan) can also be played on their own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Watashi no Restaurant (Japan)*, 1 MB, CRC32 395003EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.bps` | normal | 4904E9DA |\n| `Watashi.no.Restaurant.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 876163DB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Watashi.no.Restaurant.GBC.EN.v0.9.bps\" \"Watashi no …"
+  }
+ ]
+}

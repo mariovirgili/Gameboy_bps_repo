@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62"
+ },
+ "crc32": "ECDBC79A",
+ "size": 262144,
+ "sha1": "a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9acf6fd8cadc3e7d",
+   "game": "Zerd no Densetsu",
+   "variant": "zerd-no-densetsu-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "492EDB36",
+   "target_crc32": "ECDBC79A",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/zerd-no-densetsu-v1.0.1/zerd-no-densetsu-en-v1.0.1.bps",
+   "sha256": "9acf6fd8cadc3e7d02eb99f5b27d92fd70106b98192b918fcdbd2844d0e05223",
+   "size": 44121,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1",
+   "notes": "Version 1.0.1 fixes eight display problems in Legend of Zerd. Sea Stone, Sky Stone and Mage Robe now appear in full. Long names and prompts leave the window borders intact. Unlimited items show two dashes in equipment, shop and storage lists. The battle Run icon and save error screen are also fixed.\n\nApply `zerd-no-densetsu-en-v1.0.1.bps` to the original Japanese ROM (CRC32 `492EDB36`), even if you already have v1.0. The patched ROM has CRC32 `ECDBC79A` and SHA-1 `a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62`. Your v1.0 English save carries over. Start a new game if you previously played in Japanese, since kana names can display incorrectly.\n\nThe patch retains the fix for the Japanese game's blank screen on Game Boy Color and Game Boy Advance. Both were checked in SameBoy.\n\nA script played 59 story scenes from a new save with boosted stats and shortened fights. The later story text and ending were checked with forced setups.\n\n* Not tested on real hardware.\n* Not played through by hand.\n\nSee screenshots, sound test instructions and AI translation credits."
+  }
+ ]
+}

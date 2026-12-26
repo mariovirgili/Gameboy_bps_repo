@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 158 |
+| Game Boy Color | 385 | 160 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (263)
+## Titles with translation patches (265)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -270,9 +270,11 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
 | ✅ | Uno 2 - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |
 | ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0.1) |
+| ✅ | Watashi no Kitchen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9) |
+| ✅ | Watashi no Restaurant | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 | ✅ | Welcome Nakayoshi Park | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9) |
 | ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
-| ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) |
+| ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1) |
 | ✅ | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) |
 | ✅ | Zoids - Jashin Fukkatsu! Genobreaker Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
 | ✅ | Zok Zok Heroes | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |
@@ -760,7 +762,7 @@ Last change to the patch catalog: 2026-12-26.
 |  | Yu Yu Hakusho Dai-4-dan - Makai Touitsu Hen | `3E7C6B2B` | — |
 |  | Yu-Gi-Oh! Duel Monsters | `8875EC54` | — |
 |  | Zen-Nihon Pro Wrestling Jet | `119BCAD5` | — |
-| ✅ | **Zerd no Densetsu** | `492EDB36` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0) |
+| ✅ | **Zerd no Densetsu** | `492EDB36` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1) |
 | ✅ | **Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki** | `A197BDB7` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) |
 |  | Zettai Muteki Raijin-Oh | `7D03727D` | — |
 |  | Zoids Densetsu | `C32DCA06` | — |
@@ -1137,8 +1139,8 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Tsuriiko!!** | `6F2CBD1D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
 |  | Uchuujin Tanaka Tarou de - RPG Tsukuru GB 2 | `219E42E3` | — |
 |  | Warau Inu no Bouken - Silly Go Lucky! | `E93F1582` | — |
-|  | Watashi no Kitchen | `584669E4` `BC767B25` | — |
-|  | Watashi no Restaurant | `395003EF` | — |
+| ✅ | **Watashi no Kitchen** | `584669E4` `BC767B25` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9) |
+| ✅ | **Watashi no Restaurant** | `395003EF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 |  | Wizardry Empire | `7ADC90E1` `FA82620F` | — |
 |  | Wizardry Empire - Fukkatsu no Tsue | `1A10552B` | — |
 |  | Wizardry I - Proving Grounds of the Mad Overlord | `A99A33DC` | — |
