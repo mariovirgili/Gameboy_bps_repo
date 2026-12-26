@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FECC8EE8"
+ },
+ "crc32": "FECC8EE8",
+ "size": 2097152,
+ "names": [
+  "Hajimari no Mori",
+  "Hajimari no Mori (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "9421cb4fc27f36eb",
+   "game": "Forest of Beginnings",
+   "variant": "HajimarinoMori.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FECC8EE8",
+   "target_crc32": "66BB4CAE",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.bps",
+   "sha256": "9421cb4fc27f36eb1b28f4fd07a1b4a4fc822c873694cc7e7c86df4bd8764cfa",
+   "size": 333992,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9",
+   "notes": "**Hajimari no Mori** (\"Forest of Beginnings\", Nintendo and Pax Softnica, 2000) is a text adventure of the \"Game Boy Bunko\" series, for all ages. A city boy spends his summer vacation with his grandfather, the priest of a small temple in the mountains. On the first evening he gets lost in the woods and a girl in a yukata saves him, but nobody in the village knows her. He looks for her, hears the old tales of the ayakashi who live deep in the forest, catches fish, plays hide-and-seek and menko, and at last sets out for the forest where all forests begin.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hajimari no Mori (Japan)*, 2 MB, CRC32 FECC8EE8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HajimarinoMori.GBC.EN.v0.9.bps` | normal | 66BB4CAE |\n| `HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C652C788 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HajimarinoMori.GBC.EN.v0.9.bps\" \"Hajimari …"
+  },
+  {
+   "id": "dcbd52c3fa76bb95",
+   "game": "Forest of Beginnings",
+   "variant": "HajimarinoMori.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FECC8EE8",
+   "target_crc32": "C652C788",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "dcbd52c3fa76bb95d22efd09006e0e1da593e347921e1f367813ee115ea2ade0",
+   "size": 334003,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9",
+   "notes": "**Hajimari no Mori** (\"Forest of Beginnings\", Nintendo and Pax Softnica, 2000) is a text adventure of the \"Game Boy Bunko\" series, for all ages. A city boy spends his summer vacation with his grandfather, the priest of a small temple in the mountains. On the first evening he gets lost in the woods and a girl in a yukata saves him, but nobody in the village knows her. He looks for her, hears the old tales of the ayakashi who live deep in the forest, catches fish, plays hide-and-seek and menko, and at last sets out for the forest where all forests begin.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hajimari no Mori (Japan)*, 2 MB, CRC32 FECC8EE8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HajimarinoMori.GBC.EN.v0.9.bps` | normal | 66BB4CAE |\n| `HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C652C788 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HajimarinoMori.GBC.EN.v0.9.bps\" \"Hajimari …"
+  }
+ ],
+ "produced_by": []
+}

@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 166 |
+| Game Boy Color | 385 | 167 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (271)
+## Titles with translation patches (272)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -100,6 +100,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Great Battle Pocket, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | Guruguru Garakutas | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
 | ✅ | Gyouten Ningen Batseelor - Doctor Guy no Yabou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
+| ✅ | Hajimari no Mori | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) |
@@ -891,7 +892,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Guruguru Garakutas** | `7EAEEEAC` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
 |  | Guruguru Town Hanamaru-kun | `03FBFC9E` | — |
 | ✅ | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | `B17DC263` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
-|  | Hajimari no Mori | `FECC8EE8` | — |
+| ✅ | **Hajimari no Mori** | `FECC8EE8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 |  | Hamster Club | `8A4D86A0` | — |
 | ✅ | **Hamster Club - Awasete Chuu** | `D56D68FF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | **Hamster Club - Oshiema Chuu** | `79CEEF4E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |

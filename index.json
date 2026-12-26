@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T20:37:43+00:00",
+  "generated_at": "2026-12-26T22:32:35+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 626,
+  "count": 628,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -6916,6 +6916,114 @@
         "release_notes": "English translation patch for Tsuri Sensei 2 (Game Boy Color). Apply tsuri-sensei-2-en-1.0.bps to the Japanese ROM (CRC32 1BE00A6E); the patched ROM's CRC32 is 915CDB2E. Details: games/tsuri-sensei-2/README.md."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "dcbd52c3fa76bb95",
+      "game": "Forest of Beginnings",
+      "variant": "HajimarinoMori.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "FECC8EE8",
+      "target_crc32": "C652C788",
+      "source_rom": {
+        "crc32": "FECC8EE8",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Hajimari no Mori (Japan)"
+      },
+      "target_rom": {
+        "crc32": "C652C788",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 334003,
+      "sha256": "dcbd52c3fa76bb95d22efd09006e0e1da593e347921e1f367813ee115ea2ade0",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "DF545768",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HajimarinoMoriGBC_0.9",
+        "release_name": "[GBC Release] Forest of Beginnings (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9",
+        "published_at": "2026-12-26T22:30:37Z",
+        "prerelease": false,
+        "asset_name": "HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:948965139:2026-12-26T22:30:26Z:334003",
+        "release_notes": "**Hajimari no Mori** (\"Forest of Beginnings\", Nintendo and Pax Softnica, 2000) is a text adventure of the \"Game Boy Bunko\" series, for all ages. A city boy spends his summer vacation with his grandfather, the priest of a small temple in the mountains. On the first evening he gets lost in the woods and a girl in a yukata saves him, but nobody in the village knows her. He looks for her, hears the old tales of the ayakashi who live deep in the forest, catches fish, plays hide-and-seek and menko, and at last sets out for the forest where all forests begin.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hajimari no Mori (Japan)*, 2 MB, CRC32 FECC8EE8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HajimarinoMori.GBC.EN.v0.9.bps` | normal | 66BB4CAE |\n| `HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C652C788 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HajimarinoMori.GBC.EN.v0.9.bps\" \"Hajimari …"
+      },
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "9421cb4fc27f36eb",
+      "game": "Forest of Beginnings",
+      "variant": "HajimarinoMori.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "FECC8EE8",
+      "target_crc32": "66BB4CAE",
+      "source_rom": {
+        "crc32": "FECC8EE8",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Hajimari no Mori (Japan)"
+      },
+      "target_rom": {
+        "crc32": "66BB4CAE",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "HajimarinoMori.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.bps",
+      "size": 333992,
+      "sha256": "9421cb4fc27f36eb1b28f4fd07a1b4a4fc822c873694cc7e7c86df4bd8764cfa",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "265BE4B9",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HajimarinoMoriGBC_0.9",
+        "release_name": "[GBC Release] Forest of Beginnings (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9",
+        "published_at": "2026-12-26T22:30:37Z",
+        "prerelease": false,
+        "asset_name": "HajimarinoMori.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HajimarinoMoriGBC_0.9/HajimarinoMori.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:948965176:2026-12-26T22:30:27Z:333992",
+        "release_notes": "**Hajimari no Mori** (\"Forest of Beginnings\", Nintendo and Pax Softnica, 2000) is a text adventure of the \"Game Boy Bunko\" series, for all ages. A city boy spends his summer vacation with his grandfather, the priest of a small temple in the mountains. On the first evening he gets lost in the woods and a girl in a yukata saves him, but nobody in the village knows her. He looks for her, hears the old tales of the ayakashi who live deep in the forest, catches fish, plays hide-and-seek and menko, and at last sets out for the forest where all forests begin.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hajimari no Mori (Japan)*, 2 MB, CRC32 FECC8EE8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HajimarinoMori.GBC.EN.v0.9.bps` | normal | 66BB4CAE |\n| `HajimarinoMori.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C652C788 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HajimarinoMori.GBC.EN.v0.9.bps\" \"Hajimari …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "7b3b3bd9deabf097",
