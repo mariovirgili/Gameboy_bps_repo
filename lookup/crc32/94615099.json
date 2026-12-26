@@ -6,29 +6,7 @@
  "crc32": "94615099",
  "size": 1048576,
  "names": [],
- "patches": [
-  {
-   "id": "cc0ad7d244259244",
-   "game": "Robopon Sun / Star / Moon / BomBom",
-   "variant": "Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0",
-   "version": "1.0",
-   "language": "en",
-   "platform": "gbc",
-   "latest": true,
-   "superseded": false,
-   "format": "bps",
-   "requires_patched_rom": true,
-   "source_crc32": "94615099",
-   "target_crc32": "09DD309E",
-   "target_size": 1048576,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RoboponIR_1.0/Robopon.BomBom.GB.EN.v1.0.2.IR.v1.0.bps",
-   "sha256": "cc0ad7d2442592443a39fd0606780a63bd5a92240b5a7653afecb5ff6929f1b9",
-   "size": 478,
-   "source": "mariovirgili/Gameboy-AI_Translation",
-   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
-   "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
-  }
- ],
+ "patches": [],
  "produced_by": [
   {
    "id": "d00525644805e7c9",
