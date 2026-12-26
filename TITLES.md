@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 165 |
+| Game Boy Color | 385 | 166 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (270)
+## Titles with translation patches (271)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -165,6 +165,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
 | ✅ | Meitantei Conan - Norowareta Kouro | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
+| ✅ | Metamode | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9) |
 | ✅ | Mini 4 Boy II | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Mini4Boy2GB_0.9) |
 | ✅ | Minnie & Friends - Yume no Kuni o Sagashite | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9) |
 | ✅ | Mizuki Shigeru no Shin Youkaiden | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShinYokaidenGBC_0.9) |
@@ -1001,7 +1002,7 @@ Last change to the patch catalog: 2026-12-26.
 |  | Meitantei Conan - Karakuri Jiin Satsujin Jiken | `3B5F24FC` | — |
 |  | Meitantei Conan - Kigantou Hihou Densetsu | `E620FAE2` | — |
 | ✅ | **Meitantei Conan - Norowareta Kouro** | `CABDD802` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
-|  | Metamode | `A76EED5B` | — |
+| ✅ | **Metamode** | `A76EED5B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9) |
 |  | Minna no Shougi - Shokyuu Hen | `5CB4FC8A` `F766015A` | — |
 | ✅ | **Minnie & Friends - Yume no Kuni o Sagashite** | `D47AE577` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnieFriendsGBC_0.9) |
 | ✅ | **Mizuki Shigeru no Shin Youkaiden** | `FC1F100F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShinYokaidenGBC_0.9) |

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T19:25:35+00:00",
+  "generated_at": "2026-12-26T20:37:43+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 624,
+  "count": 626,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -18612,6 +18612,114 @@
         "release_notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "b3c5d53d5fced89b",
+      "game": "MetaMode",
+      "variant": "MetaMode.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "A76EED5B",
+      "target_crc32": "FABFC319",
+      "source_rom": {
+        "crc32": "A76EED5B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Metamode (Japan)"
+      },
+      "target_rom": {
+        "crc32": "FABFC319",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 261963,
+      "sha256": "b3c5d53d5fced89b5c7f14e558a8450ea8da29b43f41a8f478c6c6f538d5e064",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "E467F0B5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MetaModeGBC_0.9",
+        "release_name": "[GBC Release] MetaMode (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9",
+        "published_at": "2026-12-26T20:36:12Z",
+        "prerelease": false,
+        "asset_name": "MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:948503461:2026-12-26T20:35:54Z:261963",
+        "release_notes": "**MetaMode** (Koei, 2000) is an action RPG for all ages. Long ago a family of inventors built the MetaMode, a device that lets you change into other people: a chef, a samurai, a nurse, a ninja, an archer and many more, each with their own skills, clothes and hints from the people in town. The guards who use it are called KOOLS, and you are the newest trainee. Beat monsters, learn the skills of each form, and find out who is behind the trouble in the towns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Metamode (Japan)*, 2 MB, CRC32 A76EED5B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MetaMode.GBC.EN.v0.9.bps` | normal | 408DEB9D |\n| `MetaMode.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FABFC319 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MetaMode.GBC.EN.v0.9.bps\" \"Metamode (Japan).gbc\" \"Metamode (EN v0.9).gbc\"\n    flips --apply \"MetaMode.GBC.EN.v0.9.ALL.CAPS.bps\" \"Metamode (Japan).gbc\" \"Metamode …"
+      },
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "269dc4877e7f5978",
+      "game": "MetaMode",
+      "variant": "MetaMode.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "A76EED5B",
+      "target_crc32": "408DEB9D",
+      "source_rom": {
+        "crc32": "A76EED5B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Metamode (Japan)"
+      },
+      "target_rom": {
+        "crc32": "408DEB9D",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "MetaMode.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.bps",
+      "size": 261833,
+      "sha256": "269dc4877e7f59785a89c499146887b236a3f3bdf1627817816ca47f514eab31",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "FF77BCBA",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MetaModeGBC_0.9",
+        "release_name": "[GBC Release] MetaMode (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9",
+        "published_at": "2026-12-26T20:36:12Z",
+        "prerelease": false,
+        "asset_name": "MetaMode.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:948503511:2026-12-26T20:35:55Z:261833",
+        "release_notes": "**MetaMode** (Koei, 2000) is an action RPG for all ages. Long ago a family of inventors built the MetaMode, a device that lets you change into other people: a chef, a samurai, a nurse, a ninja, an archer and many more, each with their own skills, clothes and hints from the people in town. The guards who use it are called KOOLS, and you are the newest trainee. Beat monsters, learn the skills of each form, and find out who is behind the trouble in the towns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Metamode (Japan)*, 2 MB, CRC32 A76EED5B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MetaMode.GBC.EN.v0.9.bps` | normal | 408DEB9D |\n| `MetaMode.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FABFC319 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MetaMode.GBC.EN.v0.9.bps\" \"Metamode (Japan).gbc\" \"Metamode (EN v0.9).gbc\"\n    flips --apply \"MetaMode.GBC.EN.v0.9.ALL.CAPS.bps\" \"Metamode (Japan).gbc\" \"Metamode …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "45a95597eff1c372",

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A76EED5B"
+ },
+ "crc32": "A76EED5B",
+ "size": 2097152,
+ "names": [
+  "Metamode",
+  "Metamode (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "269dc4877e7f5978",
+   "game": "MetaMode",
+   "variant": "MetaMode.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A76EED5B",
+   "target_crc32": "408DEB9D",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.bps",
+   "sha256": "269dc4877e7f59785a89c499146887b236a3f3bdf1627817816ca47f514eab31",
+   "size": 261833,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9",
+   "notes": "**MetaMode** (Koei, 2000) is an action RPG for all ages. Long ago a family of inventors built the MetaMode, a device that lets you change into other people: a chef, a samurai, a nurse, a ninja, an archer and many more, each with their own skills, clothes and hints from the people in town. The guards who use it are called KOOLS, and you are the newest trainee. Beat monsters, learn the skills of each form, and find out who is behind the trouble in the towns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Metamode (Japan)*, 2 MB, CRC32 A76EED5B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MetaMode.GBC.EN.v0.9.bps` | normal | 408DEB9D |\n| `MetaMode.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FABFC319 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MetaMode.GBC.EN.v0.9.bps\" \"Metamode (Japan).gbc\" \"Metamode (EN v0.9).gbc\"\n    flips --apply \"MetaMode.GBC.EN.v0.9.ALL.CAPS.bps\" \"Metamode (Japan).gbc\" \"Metamode …"
+  },
+  {
+   "id": "b3c5d53d5fced89b",
+   "game": "MetaMode",
+   "variant": "MetaMode.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A76EED5B",
+   "target_crc32": "FABFC319",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MetaModeGBC_0.9/MetaMode.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b3c5d53d5fced89b5c7f14e558a8450ea8da29b43f41a8f478c6c6f538d5e064",
+   "size": 261963,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9",
+   "notes": "**MetaMode** (Koei, 2000) is an action RPG for all ages. Long ago a family of inventors built the MetaMode, a device that lets you change into other people: a chef, a samurai, a nurse, a ninja, an archer and many more, each with their own skills, clothes and hints from the people in town. The guards who use it are called KOOLS, and you are the newest trainee. Beat monsters, learn the skills of each form, and find out who is behind the trouble in the towns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Metamode (Japan)*, 2 MB, CRC32 A76EED5B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MetaMode.GBC.EN.v0.9.bps` | normal | 408DEB9D |\n| `MetaMode.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FABFC319 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MetaMode.GBC.EN.v0.9.bps\" \"Metamode (Japan).gbc\" \"Metamode (EN v0.9).gbc\"\n    flips --apply \"MetaMode.GBC.EN.v0.9.ALL.CAPS.bps\" \"Metamode (Japan).gbc\" \"Metamode …"
+  }
+ ],
+ "produced_by": []
+}
