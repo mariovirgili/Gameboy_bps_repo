@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T09:01:06+00:00",
+  "generated_at": "2026-12-26T09:32:09+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 607,
+  "count": 609,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -2596,6 +2596,114 @@
         "release_notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "a9752b82a2f011f6",
+      "game": "Burger Paradise International",
+      "variant": "Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "9092B0EB",
+      "target_crc32": "D0F1260A",
+      "source_rom": {
+        "crc32": "9092B0EB",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Burger Paradise International (Japan)"
+      },
+      "target_rom": {
+        "crc32": "D0F1260A",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 38571,
+      "sha256": "a9752b82a2f011f6528fb64818c0e85c5d19d838a9ac60d4600690ec3862f88f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "78479B95",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BurgerParadiseGBC_0.9",
+        "release_name": "[GBC Release] Burger Paradise International (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9",
+        "published_at": "2026-12-26T09:30:05Z",
+        "prerelease": false,
+        "asset_name": "Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:945574794:2026-12-26T09:29:44Z:38571",
+        "release_notes": "**Burger Paradise International** (Biox / Gaps) is a business game about hamburgers. You run a small burger chain in the country town of Salt City. One day the mighty SHOGUN Group comes along: join us or be crushed! So you open restaurants on the town map, buy up your rivals, invent recipes in the kitchen from nearly 140 ingredients and fight for the title \"Burger of the Year\". Ten towns wait for you, each with a rival of its own: a clown, a haughty queen, a pirate, a geisha, a tengu, a ninja and at last the SHOGUN himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Paradise International (Japan)*, 1 MB, CRC32 9092B0EB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Burger.Paradise.International.GBC.EN.v0.9.bps` | normal | 9E8F0037 |\n| `Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0F1260A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "f6b9f85c34f87167",
+      "game": "Burger Paradise International",
+      "variant": "Burger.Paradise.International.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "9092B0EB",
+      "target_crc32": "9E8F0037",
+      "source_rom": {
+        "crc32": "9092B0EB",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Burger Paradise International (Japan)"
+      },
+      "target_rom": {
+        "crc32": "9E8F0037",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Burger.Paradise.International.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.bps",
+      "size": 36993,
+      "sha256": "f6b9f85c34f87167b1010506025698c08c78c4c5cf4fbd6b22a04e7aa2fe1ad5",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "0BA18F77",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "BurgerParadiseGBC_0.9",
+        "release_name": "[GBC Release] Burger Paradise International (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9",
+        "published_at": "2026-12-26T09:30:05Z",
+        "prerelease": false,
+        "asset_name": "Burger.Paradise.International.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:945574910:2026-12-26T09:29:45Z:36993",
+        "release_notes": "**Burger Paradise International** (Biox / Gaps) is a business game about hamburgers. You run a small burger chain in the country town of Salt City. One day the mighty SHOGUN Group comes along: join us or be crushed! So you open restaurants on the town map, buy up your rivals, invent recipes in the kitchen from nearly 140 ingredients and fight for the title \"Burger of the Year\". Ten towns wait for you, each with a rival of its own: a clown, a haughty queen, a pirate, a geisha, a tengu, a ninja and at last the SHOGUN himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Paradise International (Japan)*, 1 MB, CRC32 9092B0EB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Burger.Paradise.International.GBC.EN.v0.9.bps` | normal | 9E8F0037 |\n| `Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0F1260A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "791215d869b1ffe9",

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9092B0EB"
+ },
+ "crc32": "9092B0EB",
+ "size": 1048576,
+ "names": [
+  "Burger Paradise International",
+  "Burger Paradise International (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "f6b9f85c34f87167",
+   "game": "Burger Paradise International",
+   "variant": "Burger.Paradise.International.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9092B0EB",
+   "target_crc32": "9E8F0037",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.bps",
+   "sha256": "f6b9f85c34f87167b1010506025698c08c78c4c5cf4fbd6b22a04e7aa2fe1ad5",
+   "size": 36993,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9",
+   "notes": "**Burger Paradise International** (Biox / Gaps) is a business game about hamburgers. You run a small burger chain in the country town of Salt City. One day the mighty SHOGUN Group comes along: join us or be crushed! So you open restaurants on the town map, buy up your rivals, invent recipes in the kitchen from nearly 140 ingredients and fight for the title \"Burger of the Year\". Ten towns wait for you, each with a rival of its own: a clown, a haughty queen, a pirate, a geisha, a tengu, a ninja and at last the SHOGUN himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Paradise International (Japan)*, 1 MB, CRC32 9092B0EB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Burger.Paradise.International.GBC.EN.v0.9.bps` | normal | 9E8F0037 |\n| `Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0F1260A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "a9752b82a2f011f6",
+   "game": "Burger Paradise International",
+   "variant": "Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9092B0EB",
+   "target_crc32": "D0F1260A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerParadiseGBC_0.9/Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "a9752b82a2f011f6528fb64818c0e85c5d19d838a9ac60d4600690ec3862f88f",
+   "size": 38571,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9",
+   "notes": "**Burger Paradise International** (Biox / Gaps) is a business game about hamburgers. You run a small burger chain in the country town of Salt City. One day the mighty SHOGUN Group comes along: join us or be crushed! So you open restaurants on the town map, buy up your rivals, invent recipes in the kitchen from nearly 140 ingredients and fight for the title \"Burger of the Year\". Ten towns wait for you, each with a rival of its own: a clown, a haughty queen, a pirate, a geisha, a tengu, a ninja and at last the SHOGUN himself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Paradise International (Japan)*, 1 MB, CRC32 9092B0EB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Burger.Paradise.International.GBC.EN.v0.9.bps` | normal | 9E8F0037 |\n| `Burger.Paradise.International.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0F1260A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}
