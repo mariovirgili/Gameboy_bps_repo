@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A5D8122D"
+ },
+ "crc32": "A5D8122D",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "36c338a326b3112b",
+   "game": "Koguru Guruguru - Friends with Guruguru",
+   "variant": "Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D6050F64",
+   "target_crc32": "A5D8122D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoguruGuruguruGBC_0.9/Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "36c338a326b3112b3d3f379bc710f8567d45e0dedd4dbcef8c4711a49929cfd7",
+   "size": 283986,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9",
+   "notes": "**Koguru Guruguru - Guruguru to Nakayoshi** (Sting, 2001) is a silly pet game. Guru, a plump creature that looks a bit like a cat, wakes up in your Game Boy and remembers nothing. He chats with you all day, asks questions, sleeps, dreams and picks up words that you teach him. When he goes out, he meets the other members of the Guru family, collects 101 little Koguru, answers their odd questions, and lets them fight in quick battles with teams of three. There are also gifts to collect (and to eat), licenses, a point card and two small games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koguru Guruguru - Guruguru to Nakayoshi (Japan)*, 1 MB, CRC32 D6050F64) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Koguru.Guruguru.GBC.EN.v0.9.bps` | normal | 53CE5C17 |\n| `Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A5D8122D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}

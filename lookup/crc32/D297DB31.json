@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D297DB31"
+ },
+ "crc32": "D297DB31",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "78e6d1cadfc7fb8d",
+   "game": "Robopon: Sun Version",
+   "variant": "robopon-bombom-en-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "857B4019",
+   "target_crc32": "D297DB31",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.3/robopon-bombom-en-1.0.3.bps",
+   "sha256": "78e6d1cadfc7fb8db9f0a2ef6289252674a1e519be7123ced8b22e5589c62a9f",
+   "size": 158841,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.3",
+   "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `857B4019`). The patched ROM should have CRC32 `D297DB31`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
+  }
+ ]
+}

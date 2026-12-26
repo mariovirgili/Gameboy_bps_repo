@@ -32,24 +32,24 @@
    "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
   },
   {
-   "id": "34fb6820808f7927",
+   "id": "387a88382f0cabf1",
    "game": "Robopon: Moon Version",
-   "variant": "robopon-moon-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "robopon-moon-en-1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "87A29030",
-   "target_crc32": "CE27844A",
+   "target_crc32": "A8E00225",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
-   "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
-   "size": 183401,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.2/robopon-moon-en-1.0.2.bps",
+   "sha256": "387a88382f0cabf1ffd24f518a7aafada7520f30fe99e081d15c9516760b0f14",
+   "size": 183660,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
-   "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2",
+   "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `87A29030`). The patched ROM should have CRC32 `A8E00225`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
   },
   {
    "id": "e6f03566945b7642",
@@ -70,6 +70,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
    "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+  },
+  {
+   "id": "34fb6820808f7927",
+   "game": "Robopon: Moon Version",
+   "variant": "robopon-moon-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "87A29030",
+   "target_crc32": "CE27844A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
+   "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
+   "size": 183401,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
+   "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
   }
  ],
  "produced_by": []

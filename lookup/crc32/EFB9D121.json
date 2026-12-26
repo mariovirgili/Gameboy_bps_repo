@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EFB9D121"
+ },
+ "crc32": "EFB9D121",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4017a71840203fc9",
+   "game": "Robopon: Comic Bom Bom Special Version (Game Boy Color)",
+   "variant": "robopon-bombom-gbc-en-1.0.4",
+   "version": "1.0.4",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4AA209CD",
+   "target_crc32": "EFB9D121",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.4/robopon-bombom-gbc-en-1.0.4.bps",
+   "sha256": "4017a71840203fc958d1138ee9ba8bb2ac599feee3d4bd2754f309ebf1e41a7c",
+   "size": 183670,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4",
+   "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `4AA209CD`). The patched ROM should have CRC32 `EFB9D121`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
+  }
+ ]
+}

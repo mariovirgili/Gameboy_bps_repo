@@ -4760,7 +4760,7 @@
      "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4AA209CD",
@@ -8420,24 +8420,24 @@
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     },
     {
-     "id": "24acf12f8b611eed",
-     "game": "Robopon: Comic Bom Bom Special Version",
-     "variant": "robopon-bombom-gbc-en-1.0.3",
-     "version": "1.0.3",
+     "id": "4017a71840203fc9",
+     "game": "Robopon: Comic Bom Bom Special Version (Game Boy Color)",
+     "variant": "robopon-bombom-gbc-en-1.0.4",
+     "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4AA209CD",
-     "target_crc32": "2AAB438B",
+     "target_crc32": "EFB9D121",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.3/robopon-bombom-gbc-en-1.0.3.bps",
-     "sha256": "24acf12f8b611eedb4d9272053fa87f0e040cec4f85f5340afc79013075aaa5a",
-     "size": 183372,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.4/robopon-bombom-gbc-en-1.0.4.bps",
+     "sha256": "4017a71840203fc958d1138ee9ba8bb2ac599feee3d4bd2754f309ebf1e41a7c",
+     "size": 183670,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3",
-     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), the Game Boy Color edition, CRC32 4AA209CD. Patched ROM CRC32 2AAB438B. v1.0.3 matches the wording of the other Robopon patches. See the game page for the full list, how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `4AA209CD`). The patched ROM should have CRC32 `EFB9D121`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     },
     {
      "id": "11c380bb2597091c",
@@ -8458,6 +8458,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 CDC1D5DC. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "24acf12f8b611eed",
+     "game": "Robopon: Comic Bom Bom Special Version",
+     "variant": "robopon-bombom-gbc-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "2AAB438B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.3/robopon-bombom-gbc-en-1.0.3.bps",
+     "sha256": "24acf12f8b611eedb4d9272053fa87f0e040cec4f85f5340afc79013075aaa5a",
+     "size": 183372,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.3",
+     "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), the Game Boy Color edition, CRC32 4AA209CD. Patched ROM CRC32 2AAB438B. v1.0.3 matches the wording of the other Robopon patches. See the game page for the full list, how to patch and known issues."
     },
     {
      "id": "5188124d2de67eed",
@@ -9491,6 +9511,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.0",
      "notes": "English translation of Family Jockey (Game Boy, Japan), CRC32 `D6EF1450`. Patched ROM CRC32 `53CA4B03`. See the game page for how to patch."
+    }
+   ]
+  },
+  "53CE5C17": {
+   "crc32": "53CE5C17",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fbae5db43037d3bb",
+     "game": "Koguru Guruguru - Friends with Guruguru",
+     "variant": "Koguru.Guruguru.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6050F64",
+     "target_crc32": "53CE5C17",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoguruGuruguruGBC_0.9/Koguru.Guruguru.GBC.EN.v0.9.bps",
+     "sha256": "fbae5db43037d3bb7ac605b01c04dd95da34b1757888f6d37e1f24734d62cec5",
+     "size": 283882,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9",
+     "notes": "**Koguru Guruguru - Guruguru to Nakayoshi** (Sting, 2001) is a silly pet game. Guru, a plump creature that looks a bit like a cat, wakes up in your Game Boy and remembers nothing. He chats with you all day, asks questions, sleeps, dreams and picks up words that you teach him. When he goes out, he meets the other members of the Guru family, collects 101 little Koguru, answers their odd questions, and lets them fight in quick battles with teams of three. There are also gifts to collect (and to eat), licenses, a point card and two small games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koguru Guruguru - Guruguru to Nakayoshi (Japan)*, 1 MB, CRC32 D6050F64) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Koguru.Guruguru.GBC.EN.v0.9.bps` | normal | 53CE5C17 |\n| `Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A5D8122D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },
@@ -15630,24 +15678,24 @@
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     },
     {
-     "id": "d00525644805e7c9",
+     "id": "78e6d1cadfc7fb8d",
      "game": "Robopon: Sun Version",
-     "variant": "robopon-bombom-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "robopon-bombom-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "857B4019",
-     "target_crc32": "94615099",
+     "target_crc32": "D297DB31",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.2/robopon-bombom-en-1.0.2.bps",
-     "sha256": "d00525644805e7c91b84a5c63c276bb6aaac58e7dd1b46c48ca803d97ec50b95",
-     "size": 158550,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.3/robopon-bombom-en-1.0.3.bps",
+     "sha256": "78e6d1cadfc7fb8db9f0a2ef6289252674a1e519be7123ced8b22e5589c62a9f",
+     "size": 158841,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
-     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.3",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `857B4019`). The patched ROM should have CRC32 `D297DB31`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     },
     {
      "id": "d656a2cca86dcc26",
@@ -15668,6 +15716,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "d00525644805e7c9",
+     "game": "Robopon: Sun Version",
+     "variant": "robopon-bombom-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "94615099",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.2/robopon-bombom-en-1.0.2.bps",
+     "sha256": "d00525644805e7c91b84a5c63c276bb6aaac58e7dd1b46c48ca803d97ec50b95",
+     "size": 158550,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
+     "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
     },
     {
      "id": "c449ba0fdc6479ec",
@@ -15974,24 +16042,24 @@
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     },
     {
-     "id": "34fb6820808f7927",
+     "id": "387a88382f0cabf1",
      "game": "Robopon: Moon Version",
-     "variant": "robopon-moon-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "robopon-moon-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "87A29030",
-     "target_crc32": "CE27844A",
+     "target_crc32": "A8E00225",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
-     "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
-     "size": 183401,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.2/robopon-moon-en-1.0.2.bps",
+     "sha256": "387a88382f0cabf1ffd24f518a7aafada7520f30fe99e081d15c9516760b0f14",
+     "size": 183660,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
-     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `87A29030`). The patched ROM should have CRC32 `A8E00225`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     },
     {
      "id": "e6f03566945b7642",
@@ -16012,6 +16080,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0",
      "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 6089E905. See the game page for how to patch and known issues."
+    },
+    {
+     "id": "34fb6820808f7927",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "CE27844A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.1/robopon-moon-en-1.0.1.bps",
+     "sha256": "34fb6820808f792750a57e53bad1b38d1a9c1249463dd2e48108910a289e074b",
+     "size": 183401,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.1",
+     "notes": "English translation patch for Robot Ponkottsu - Moon Version (Japan), CRC32 87A29030. Patched ROM CRC32 CE27844A. v1.0.1 fixes the level-up box, the part screen, the software list, several battle lines and a few other things. See the game page for the full list, how to patch and known issues."
     }
    ],
    "produced_by": []
@@ -17314,7 +17402,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "857B4019",
@@ -19164,6 +19252,34 @@
     }
    ]
   },
+  "A5D8122D": {
+   "crc32": "A5D8122D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "36c338a326b3112b",
+     "game": "Koguru Guruguru - Friends with Guruguru",
+     "variant": "Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6050F64",
+     "target_crc32": "A5D8122D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoguruGuruguruGBC_0.9/Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "36c338a326b3112b3d3f379bc710f8567d45e0dedd4dbcef8c4711a49929cfd7",
+     "size": 283986,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9",
+     "notes": "**Koguru Guruguru - Guruguru to Nakayoshi** (Sting, 2001) is a silly pet game. Guru, a plump creature that looks a bit like a cat, wakes up in your Game Boy and remembers nothing. He chats with you all day, asks questions, sleeps, dreams and picks up words that you teach him. When he goes out, he meets the other members of the Guru family, collects 101 little Koguru, answers their odd questions, and lets them fight in quick battles with teams of three. There are also gifts to collect (and to eat), licenses, a point card and two small games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koguru Guruguru - Guruguru to Nakayoshi (Japan)*, 1 MB, CRC32 D6050F64) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Koguru.Guruguru.GBC.EN.v0.9.bps` | normal | 53CE5C17 |\n| `Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A5D8122D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "A64A8710": {
    "crc32": "A64A8710",
    "size": 65536,
@@ -19511,6 +19627,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9",
      "notes": "**Super Gals! Kotobuki Ran** (Konami, 2001) is a typing and quiz game after the manga and anime *GALS!* by Mihona Fujii. In the summer of 2001 all of Shibuya is crazy about speed typing on cell phones. Ran, the strongest gal of Shibuya, has to answer quiz questions faster than her opponents: read the question, type the answer with the letters on the phone and send it before the battery is empty. There is a story in four chapters, a solo mode, a dress-up mode with more than 200 clothes, sign cards, mails, a fortune teller and an album.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Gals! Kotobuki Ran (Japan)*, 4 MB, CRC32 90379C16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Gals.1.GBC.EN.v0.9.bps` | normal | 66A5BEAD |\n| `Super.Gals.1.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A8D8E536 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Super.Gals.1.GBC.EN.v0.9.bps\" \"Super Gals! Kotobuki Ran …"
+    }
+   ]
+  },
+  "A8E00225": {
+   "crc32": "A8E00225",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "387a88382f0cabf1",
+     "game": "Robopon: Moon Version",
+     "variant": "robopon-moon-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "87A29030",
+     "target_crc32": "A8E00225",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-moon-v1.0.2/robopon-moon-en-1.0.2.bps",
+     "sha256": "387a88382f0cabf1ffd24f518a7aafada7520f30fe99e081d15c9516760b0f14",
+     "size": 183660,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `87A29030`). The patched ROM should have CRC32 `A8E00225`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     }
    ]
   },
@@ -24984,7 +25128,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "87A29030",
@@ -25463,6 +25607,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9",
      "notes": "**Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** (Hudson Soft, 1998) is the Game Boy entry of the famous railway board game. You are the president of a railway company: roll the dice, race the others to the next destination, buy properties all over Japan, use cards, and try not to get stuck with the Poverty God.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced)*, 512 KB, CRC32 218265B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.bps` | normal | 9DE8A2B0 |\n| `Momotarou.Dentetsu.jr.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D25E6507 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Momotarou.Dentetsu.jr.GB.EN.v0.9.bps\" \"Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki (Japan) (SGB Enhanced).gb\" \"Momotarou Dentetsu jr (EN v0.9).gb\"\n    flips --apply …"
+    }
+   ]
+  },
+  "D297DB31": {
+   "crc32": "D297DB31",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "78e6d1cadfc7fb8d",
+     "game": "Robopon: Sun Version",
+     "variant": "robopon-bombom-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "857B4019",
+     "target_crc32": "D297DB31",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-v1.0.3/robopon-bombom-en-1.0.3.bps",
+     "sha256": "78e6d1cadfc7fb8db9f0a2ef6289252674a1e519be7123ced8b22e5589c62a9f",
+     "size": 158841,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.3",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `857B4019`). The patched ROM should have CRC32 `D297DB31`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     }
    ]
   },
@@ -26093,6 +26265,57 @@
      "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
     }
    ]
+  },
+  "D6050F64": {
+   "crc32": "D6050F64",
+   "size": 1048576,
+   "names": [
+    "Koguru Guruguru - Guruguru to Nakayoshi",
+    "Koguru Guruguru - Guruguru to Nakayoshi (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "fbae5db43037d3bb",
+     "game": "Koguru Guruguru - Friends with Guruguru",
+     "variant": "Koguru.Guruguru.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6050F64",
+     "target_crc32": "53CE5C17",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoguruGuruguruGBC_0.9/Koguru.Guruguru.GBC.EN.v0.9.bps",
+     "sha256": "fbae5db43037d3bb7ac605b01c04dd95da34b1757888f6d37e1f24734d62cec5",
+     "size": 283882,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9",
+     "notes": "**Koguru Guruguru - Guruguru to Nakayoshi** (Sting, 2001) is a silly pet game. Guru, a plump creature that looks a bit like a cat, wakes up in your Game Boy and remembers nothing. He chats with you all day, asks questions, sleeps, dreams and picks up words that you teach him. When he goes out, he meets the other members of the Guru family, collects 101 little Koguru, answers their odd questions, and lets them fight in quick battles with teams of three. There are also gifts to collect (and to eat), licenses, a point card and two small games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koguru Guruguru - Guruguru to Nakayoshi (Japan)*, 1 MB, CRC32 D6050F64) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Koguru.Guruguru.GBC.EN.v0.9.bps` | normal | 53CE5C17 |\n| `Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A5D8122D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "36c338a326b3112b",
+     "game": "Koguru Guruguru - Friends with Guruguru",
+     "variant": "Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D6050F64",
+     "target_crc32": "A5D8122D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoguruGuruguruGBC_0.9/Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "36c338a326b3112b3d3f379bc710f8567d45e0dedd4dbcef8c4711a49929cfd7",
+     "size": 283986,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9",
+     "notes": "**Koguru Guruguru - Guruguru to Nakayoshi** (Sting, 2001) is a silly pet game. Guru, a plump creature that looks a bit like a cat, wakes up in your Game Boy and remembers nothing. He chats with you all day, asks questions, sleeps, dreams and picks up words that you teach him. When he goes out, he meets the other members of the Guru family, collects 101 little Koguru, answers their odd questions, and lets them fight in quick battles with teams of three. There are also gifts to collect (and to eat), licenses, a point card and two small games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koguru Guruguru - Guruguru to Nakayoshi (Japan)*, 1 MB, CRC32 D6050F64) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Koguru.Guruguru.GBC.EN.v0.9.bps` | normal | 53CE5C17 |\n| `Koguru.Guruguru.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A5D8122D |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "D60E1C0A": {
    "crc32": "D60E1C0A",
@@ -29188,6 +29411,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9",
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Two editions**\n\n* **Medabots edition** (`Medabots.3...`): the names of the English Medabots games and cartoon. The title says MEDABOTS, and you get Medabots, the Medawatch, Erika, Henry, Koji, Karin, Samantha, the Phantom Renegade, the Rubberrobo Gang and the English names of the robots.\n* **Medarot edition** (`Medarot.3...`): the Japanese names. The title says MEDAROT, with Medarots, the Medarotch, Arika, Hikaru, Phantom Retort, the RoboRobo Gang and Robottles.\n\nThe story and the rest of the text are the same. Each edition comes in mixed case and in ALL CAPS, with or without the developers' debug menu.\n\n**How to patch**\n\nApply **one** of the eight …"
+    }
+   ]
+  },
+  "EFB9D121": {
+   "crc32": "EFB9D121",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4017a71840203fc9",
+     "game": "Robopon: Comic Bom Bom Special Version (Game Boy Color)",
+     "variant": "robopon-bombom-gbc-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4AA209CD",
+     "target_crc32": "EFB9D121",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/robopon-bombom-gbc-v1.0.4/robopon-bombom-gbc-en-1.0.4.bps",
+     "sha256": "4017a71840203fc958d1138ee9ba8bb2ac599feee3d4bd2754f309ebf1e41a7c",
+     "size": 183670,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4",
+     "notes": "This update fixes the lab upgrade prompt, gives six-letter names room in the party list, and corrects software names and Move list scrolling.\n\nApply the BPS to a fresh copy of the Japanese original (CRC32 `4AA209CD`). The patched ROM should have CRC32 `EFB9D121`. Existing in-game saves still work.\n\nNot tested on real hardware. Not played through by hand.\n\nSee the game page for screenshots, the full changelog, and testing limits."
     }
    ]
   },
