@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "193D7110"
+ },
+ "crc32": "193D7110",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2e6ad76dc2ac613f",
+   "game": "Jankyuusei - Cosplay Paradise",
+   "variant": "Jankyuusei.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D60E1C0A",
+   "target_crc32": "193D7110",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/Jankyuusei.GBC.EN.v0.9.bps",
+   "sha256": "2e6ad76dc2ac613f0ec47a99292e44ae42f7aad05305461a6c14f3d349c88d64",
+   "size": 244757,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+   "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+  }
+ ]
+}

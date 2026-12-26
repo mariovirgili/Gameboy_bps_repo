@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "06FD3EDE"
+ },
+ "crc32": "06FD3EDE",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "246586172bb8fa34",
+   "game": "Super Me-Mail GB - Me-Mail Bear's Happy Mail Town",
+   "variant": "Super.Me-Mail.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "315CAA18",
+   "target_crc32": "06FD3EDE",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperMeMailGBC_0.9/Super.Me-Mail.GBC.EN.v0.9.bps",
+   "sha256": "246586172bb8fa34507a2462015d36e4eda582d9ce73ff3f081cecaa5f348667",
+   "size": 151728,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9",
+   "notes": "**Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** (Tomy, 2000) is a cheerful town game made after Tomy's little toy mail computer. Me-Mail Bear moves into a brand-new town that carries your name. He knows nobody there, so he writes mails: every new friend sends a letter back, tells him about others, or challenges him to a game in the castle, the forest, the lake, the meadow, the mountains or by the sea. Friends give stamps and mail addresses, letters give Hearts, and the King trades Hearts for better IC cards with room for more friends. There are 104 friends, small games (cards, slots, moles, puzzles, memory), three fortune-tellers, a TV and a ringtone composer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)*, 1 MB, CRC32 315CAA18) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Me-Mail.GBC.EN.v0.9.bps` | normal | 06FD3EDE |\n| …"
+  }
+ ]
+}

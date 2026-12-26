@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "077E5615"
+ },
+ "crc32": "077E5615",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a8e52d8758393046",
+   "game": "Jankyuusei - Cosplay Paradise",
+   "variant": "ui",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D60E1C0A",
+   "target_crc32": "077E5615",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/ui.bps",
+   "sha256": "a8e52d8758393046afe8d4e0a894665fdb92e2d0891d891c2fd220c31787801b",
+   "size": 69836,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+   "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+  }
+ ]
+}

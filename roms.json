@@ -411,6 +411,57 @@
     }
    ]
   },
+  "034D2686": {
+   "crc32": "034D2686",
+   "size": 2097152,
+   "names": [
+    "Love Hina Party",
+    "Love Hina Party (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "a60fd5db1b32ef38",
+     "game": "Love Hina Party",
+     "variant": "English_base",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "034D2686",
+     "target_crc32": "5DD0B765",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPartyGBC_0.9/English_base.bps",
+     "sha256": "a60fd5db1b32ef3881955085ddfccc26ad6e7c3dd6844b27525539a40cd0ea4d",
+     "size": 116087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
+     "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
+    },
+    {
+     "id": "3f949076b274b68f",
+     "game": "Love Hina Party",
+     "variant": "Love.Hina.Party.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "034D2686",
+     "target_crc32": "4A87911A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPartyGBC_0.9/Love.Hina.Party.GBC.EN.v0.9.bps",
+     "sha256": "3f949076b274b68f45696554f0624984de3a014466293385509f47590af2f4ba",
+     "size": 158688,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
+     "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
+    }
+   ],
+   "produced_by": []
+  },
   "03535710": {
    "crc32": "03535710",
    "size": 4194304,
@@ -635,6 +686,34 @@
     }
    ]
   },
+  "06FD3EDE": {
+   "crc32": "06FD3EDE",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "246586172bb8fa34",
+     "game": "Super Me-Mail GB - Me-Mail Bear's Happy Mail Town",
+     "variant": "Super.Me-Mail.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "315CAA18",
+     "target_crc32": "06FD3EDE",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperMeMailGBC_0.9/Super.Me-Mail.GBC.EN.v0.9.bps",
+     "sha256": "246586172bb8fa34507a2462015d36e4eda582d9ce73ff3f081cecaa5f348667",
+     "size": 151728,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9",
+     "notes": "**Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** (Tomy, 2000) is a cheerful town game made after Tomy's little toy mail computer. Me-Mail Bear moves into a brand-new town that carries your name. He knows nobody there, so he writes mails: every new friend sends a letter back, tells him about others, or challenges him to a game in the castle, the forest, the lake, the meadow, the mountains or by the sea. Friends give stamps and mail addresses, letters give Hearts, and the King trades Hearts for better IC cards with room for more friends. There are 104 friends, small games (cards, slots, moles, puzzles, memory), three fortune-tellers, a TV and a ringtone composer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)*, 1 MB, CRC32 315CAA18) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Me-Mail.GBC.EN.v0.9.bps` | normal | 06FD3EDE |\n| …"
+    }
+   ]
+  },
   "071BF0B6": {
    "crc32": "071BF0B6",
    "size": 4194304,
@@ -688,6 +767,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
      "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
+    }
+   ]
+  },
+  "077E5615": {
+   "crc32": "077E5615",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a8e52d8758393046",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "ui",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "077E5615",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/ui.bps",
+     "sha256": "a8e52d8758393046afe8d4e0a894665fdb92e2d0891d891c2fd220c31787801b",
+     "size": 69836,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
     }
    ]
   },
@@ -1270,34 +1377,6 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.0",
      "notes": "English translation patch v1.0 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). Apply nettou-samurai-zankurou-en-1.0.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 0CFF5F29, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
-    }
-   ]
-  },
-  "0D65D1A2": {
-   "crc32": "0D65D1A2",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "a87ac98161daa195",
-     "game": "Pocket Love",
-     "variant": "Pocket.Love.GB.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "D570A9DF",
-     "target_crc32": "0D65D1A2",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.bps",
-     "sha256": "a87ac98161daa195a751a5fca93f77eabd69a0018f5f4f96713b5d2ee775db9e",
-     "size": 233849,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
-     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
     }
    ]
   },
@@ -2668,6 +2747,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1",
      "notes": "Fixes for problems a player reported, and one more found while checking them.\n\n- The Guardian's line after you name a unit no longer writes over the letter grid, and the name no longer shows under it.\n- Part descriptions in the dungeon editor now fit their one-line box.\n- The missing top-left corner of the blue text box is back.\n- Long win and loss lines after battles now show in full. In 1.0 they were cut off and could break the game.\n\nApply `dungeon-savior-en-1.0.1.bps` to a clean Japanese ROM (CRC32 `2BCB5F78`), not to a ROM already patched with 1.0. The result has CRC32 `183AEDA2`. Keep your save file."
+    }
+   ]
+  },
+  "193D7110": {
+   "crc32": "193D7110",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2e6ad76dc2ac613f",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "Jankyuusei.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "193D7110",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/Jankyuusei.GBC.EN.v0.9.bps",
+     "sha256": "2e6ad76dc2ac613f0ec47a99292e44ae42f7aad05305461a6c14f3d349c88d64",
+     "size": 244757,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
     }
    ]
   },
@@ -5253,6 +5360,57 @@
     }
    ]
   },
+  "315CAA18": {
+   "crc32": "315CAA18",
+   "size": 1048576,
+   "names": [
+    "Super Me-Mail GB - Me-Mail Bear no Happy Mail Town",
+    "Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "246586172bb8fa34",
+     "game": "Super Me-Mail GB - Me-Mail Bear's Happy Mail Town",
+     "variant": "Super.Me-Mail.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "315CAA18",
+     "target_crc32": "06FD3EDE",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperMeMailGBC_0.9/Super.Me-Mail.GBC.EN.v0.9.bps",
+     "sha256": "246586172bb8fa34507a2462015d36e4eda582d9ce73ff3f081cecaa5f348667",
+     "size": 151728,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9",
+     "notes": "**Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** (Tomy, 2000) is a cheerful town game made after Tomy's little toy mail computer. Me-Mail Bear moves into a brand-new town that carries your name. He knows nobody there, so he writes mails: every new friend sends a letter back, tells him about others, or challenges him to a game in the castle, the forest, the lake, the meadow, the mountains or by the sea. Friends give stamps and mail addresses, letters give Hearts, and the King trades Hearts for better IC cards with room for more friends. There are 104 friends, small games (cards, slots, moles, puzzles, memory), three fortune-tellers, a TV and a ringtone composer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)*, 1 MB, CRC32 315CAA18) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Me-Mail.GBC.EN.v0.9.bps` | normal | 06FD3EDE |\n| …"
+    },
+    {
+     "id": "b6fef683e14daff3",
+     "game": "Super Me-Mail GB - Me-Mail Bear's Happy Mail Town",
+     "variant": "Super.Me-Mail.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "315CAA18",
+     "target_crc32": "9575FB8B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperMeMailGBC_0.9/Super.Me-Mail.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b6fef683e14daff3085feb432c47a65549067ca9a13bd590c3c45a12d3c0dd0a",
+     "size": 151264,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9",
+     "notes": "**Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** (Tomy, 2000) is a cheerful town game made after Tomy's little toy mail computer. Me-Mail Bear moves into a brand-new town that carries your name. He knows nobody there, so he writes mails: every new friend sends a letter back, tells him about others, or challenges him to a game in the castle, the forest, the lake, the meadow, the mountains or by the sea. Friends give stamps and mail addresses, letters give Hearts, and the King trades Hearts for better IC cards with room for more friends. There are 104 friends, small games (cards, slots, moles, puzzles, memory), three fortune-tellers, a TV and a ringtone composer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)*, 1 MB, CRC32 315CAA18) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Me-Mail.GBC.EN.v0.9.bps` | normal | 06FD3EDE |\n| …"
+    }
+   ],
+   "produced_by": []
+  },
   "3169F741": {
    "crc32": "3169F741",
    "size": 2097152,
@@ -5619,6 +5777,34 @@
     }
    ],
    "produced_by": []
+  },
+  "35E6D4CB": {
+   "crc32": "35E6D4CB",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9f11c2b13220f26c",
+     "game": "Pocket Love",
+     "variant": "Pocket.Love.GB.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D570A9DF",
+     "target_crc32": "35E6D4CB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.2.bps",
+     "sha256": "9f11c2b13220f26c434672211a034a5510b2f6a8a9681f866a391eb86f5c950e",
+     "size": 237472,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
+     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2** restores dialogue that was softened or shortened in v0.9.1. Both editions include the same corrections.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.2.bps` | normal | 35E6D4CB |\n| `Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 5FAE784B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.2.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.2).gb\"\n    flips …"
+    }
+   ]
   },
   "360D8186": {
    "crc32": "360D8186",
@@ -7831,6 +8017,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9",
      "notes": "**Kanzume Monsters Parfait** (\"Canned Monsters Parfait\", Star-Fish, 1999) is a virtual pet game: your monster comes out of a can. Feed it, play with it, praise or scold it, take it to the hospital, and listen to the lectures of Master Samohan. Once it has grown up it can go to Olive Town: fight in four arenas with a deck of 20 gems, race at the Minimum Circuit, help Cool Joe at the circus, and win gems at the GemPon machine. Two small puzzle games are on the cartridge, too.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanzume Monsters Parfait (Japan)*, 1 MB, CRC32 6D5B59C0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps` | normal | 4949825C |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49FEF650 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps\" \"Kanzume Monsters Parfait (Japan).gbc\" \"Kanzume …"
+    }
+   ]
+  },
+  "4A87911A": {
+   "crc32": "4A87911A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3f949076b274b68f",
+     "game": "Love Hina Party",
+     "variant": "Love.Hina.Party.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "034D2686",
+     "target_crc32": "4A87911A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPartyGBC_0.9/Love.Hina.Party.GBC.EN.v0.9.bps",
+     "sha256": "3f949076b274b68f45696554f0624984de3a014466293385509f47590af2f4ba",
+     "size": 158688,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
+     "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
     }
    ]
   },
@@ -10493,6 +10707,34 @@
     }
    ]
   },
+  "5DD0B765": {
+   "crc32": "5DD0B765",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a60fd5db1b32ef38",
+     "game": "Love Hina Party",
+     "variant": "English_base",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "034D2686",
+     "target_crc32": "5DD0B765",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPartyGBC_0.9/English_base.bps",
+     "sha256": "a60fd5db1b32ef3881955085ddfccc26ad6e7c3dd6844b27525539a40cd0ea4d",
+     "size": 116087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
+     "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
+    }
+   ]
+  },
   "5DD6D5E5": {
    "crc32": "5DD6D5E5",
    "size": 2097152,
@@ -10717,6 +10959,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9",
      "notes": "**Tsuri Sensei** (\"Fishing Sensei\", J-Wing, 1998) is a fishing adventure. You have three days or more on an island to win the Iron Man Fishing Tournament. Walk around, listen to the anglers, buy bait and gear, cook your catch, and bring the rarest fish back to the tournament site alive. There are 64 kinds of fish, some of them prehistoric.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tsuri Sensei (Japan)*, 512 KB, CRC32 DC324100) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Tsuri.Sensei.GB.EN.v0.9.bps` | normal | C0BFEED9 |\n| `Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5F8BF44E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9).gb\"\n    flips --apply \"Tsuri.Sensei.GB.EN.v0.9.ALL.CAPS.bps\" \"Tsuri Sensei (Japan).gb\" \"Tsuri Sensei (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to …"
+    }
+   ]
+  },
+  "5FAE784B": {
+   "crc32": "5FAE784B",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "73f0d05e64b6f1a3",
+     "game": "Pocket Love",
+     "variant": "Pocket.Love.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D570A9DF",
+     "target_crc32": "5FAE784B",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "73f0d05e64b6f1a3aff07e454b050c23ebb1821f665905088c38c2c51c7f88b5",
+     "size": 237458,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
+     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2** restores dialogue that was softened or shortened in v0.9.1. Both editions include the same corrections.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.2.bps` | normal | 35E6D4CB |\n| `Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 5FAE784B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.2.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.2).gb\"\n    flips …"
     }
    ]
   },
@@ -12917,34 +13187,6 @@
     }
    ],
    "produced_by": []
-  },
-  "7261FB51": {
-   "crc32": "7261FB51",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "cc4e5e4923016591",
-     "game": "Pocket Love",
-     "variant": "Pocket.Love.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gb",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "D570A9DF",
-     "target_crc32": "7261FB51",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "cc4e5e4923016591ff72717c03e8141cc72e7557a562339e19891d622268a810",
-     "size": 233835,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
-     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
-    }
-   ]
   },
   "73250DD4": {
    "crc32": "73250DD4",
@@ -16580,6 +16822,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
      "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
+  "9575FB8B": {
+   "crc32": "9575FB8B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b6fef683e14daff3",
+     "game": "Super Me-Mail GB - Me-Mail Bear's Happy Mail Town",
+     "variant": "Super.Me-Mail.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "315CAA18",
+     "target_crc32": "9575FB8B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperMeMailGBC_0.9/Super.Me-Mail.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b6fef683e14daff3085feb432c47a65549067ca9a13bd590c3c45a12d3c0dd0a",
+     "size": 151264,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9",
+     "notes": "**Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** (Tomy, 2000) is a cheerful town game made after Tomy's little toy mail computer. Me-Mail Bear moves into a brand-new town that carries your name. He knows nobody there, so he writes mails: every new friend sends a letter back, tells him about others, or challenges him to a game in the castle, the forest, the lake, the meadow, the mountains or by the sea. Friends give stamps and mail addresses, letters give Hearts, and the King trades Hearts for better IC cards with room for more friends. There are 104 friends, small games (cards, slots, moles, puzzles, memory), three fortune-tellers, a TV and a ringtone composer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Me-Mail GB - Me-Mail Bear no Happy Mail Town (Japan)*, 1 MB, CRC32 315CAA18) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Super.Me-Mail.GBC.EN.v0.9.bps` | normal | 06FD3EDE |\n| …"
     }
    ]
   },
@@ -25091,44 +25361,44 @@
    ],
    "patches": [
     {
-     "id": "a87ac98161daa195",
+     "id": "9f11c2b13220f26c",
      "game": "Pocket Love",
-     "variant": "Pocket.Love.GB.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Pocket.Love.GB.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D570A9DF",
-     "target_crc32": "0D65D1A2",
+     "target_crc32": "35E6D4CB",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.bps",
-     "sha256": "a87ac98161daa195a751a5fca93f77eabd69a0018f5f4f96713b5d2ee775db9e",
-     "size": 233849,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.2.bps",
+     "sha256": "9f11c2b13220f26c434672211a034a5510b2f6a8a9681f866a391eb86f5c950e",
+     "size": 237472,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
-     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
+     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2** restores dialogue that was softened or shortened in v0.9.1. Both editions include the same corrections.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.2.bps` | normal | 35E6D4CB |\n| `Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 5FAE784B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.2.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.2).gb\"\n    flips …"
     },
     {
-     "id": "cc4e5e4923016591",
+     "id": "73f0d05e64b6f1a3",
      "game": "Pocket Love",
-     "variant": "Pocket.Love.GB.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Pocket.Love.GB.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D570A9DF",
-     "target_crc32": "7261FB51",
+     "target_crc32": "5FAE784B",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "cc4e5e4923016591ff72717c03e8141cc72e7557a562339e19891d622268a810",
-     "size": 233835,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "73f0d05e64b6f1a3aff07e454b050c23ebb1821f665905088c38c2c51c7f88b5",
+     "size": 237458,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
-     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1**: the whole text has now also been checked by ChatGPT (see the changelog).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.1.bps` | normal | 0D65D1A2 |\n| `Pocket.Love.GB.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 7261FB51 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.1.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.1).gb\"\n    flips --apply …"
+     "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2** restores dialogue that was softened or shortened in v0.9.1. Both editions include the same corrections.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.2.bps` | normal | 35E6D4CB |\n| `Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 5FAE784B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.2.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.2).gb\"\n    flips …"
     }
    ],
    "produced_by": []
@@ -25212,6 +25482,56 @@
      "notes": "**Sokoban Legend: Land of Light & Dark** (*Soukoban Densetsu - Hikari to Yami no Kuni*) is a Sokoban puzzle game by J-Wing for the Game Boy Color, released only in Japan in 1999. It tells a small fairy tale like a play in six acts: Prince Sophia goes after the Demon King Blood, who has carried off Princess Ciel. There is also an Original mode with more puzzles and an editor for your own stages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 081D7FCB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Soukoban.Densetsu.GBC.EN.v0.9.bps` | normal | D5EB3F35 |\n| `Soukoban.Densetsu.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D5486BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Soukoban.Densetsu.GBC.EN.v0.9.bps\" \"Soukoban Densetsu - Hikari to Yami no Kuni (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Soukoban Densetsu …"
     }
    ]
+  },
+  "D60E1C0A": {
+   "crc32": "D60E1C0A",
+   "size": 4194304,
+   "names": [
+    "Jankyuusei - Cosplay Paradise"
+   ],
+   "patches": [
+    {
+     "id": "2e6ad76dc2ac613f",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "Jankyuusei.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "193D7110",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/Jankyuusei.GBC.EN.v0.9.bps",
+     "sha256": "2e6ad76dc2ac613f0ec47a99292e44ae42f7aad05305461a6c14f3d349c88d64",
+     "size": 244757,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+    },
+    {
+     "id": "a8e52d8758393046",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "ui",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "077E5615",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/ui.bps",
+     "sha256": "a8e52d8758393046afe8d4e0a894665fdb92e2d0891d891c2fd220c31787801b",
+     "size": 69836,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+    }
+   ],
+   "produced_by": []
   },
   "D6962241": {
    "crc32": "D6962241",

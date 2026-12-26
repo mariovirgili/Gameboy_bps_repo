@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 148 |
+| Game Boy Color | 385 | 151 |
 
-Last change to the patch catalog: 2026-12-25.
+Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (253)
+## Titles with translation patches (256)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -105,6 +105,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 | ✅ | J.League Excite Stage Tactics | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Mario Family | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
+| ✅ | Jankyuusei - Cosplay Paradise | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9) |
 | ✅ | Jet de Go! - Let's Go by Airliner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | Jibaku-kun - Rei no Itsuki no Kajitsu | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
@@ -134,6 +135,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
 | ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
+| ✅ | Love Hina Party | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 | ✅ | Magical Taruruuto-kun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
@@ -190,7 +192,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 | ✅ | Pocket Golf | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1) |
-| ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
+| ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 | ✅ | Pocket Lure Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
 | ✅ | Pocket Pro Wrestling - Perfect Wrestler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
@@ -241,6 +243,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Super Doll Licca-chan - Kisekae Daisakusen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |
 | ✅ | Super Gals! Kotobuki Ran | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
 | ✅ | Super Gals! Kotobuki Ran 2 - Miracle Getting | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
+| ✅ | Super Me-Mail GB - Me-Mail Bear no Happy Mail Town | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9) |
 | ✅ | Super Momotarou Dentetsu II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0) |
 | ✅ | Sutte Hakkun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9) |
 | ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
@@ -618,7 +621,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Pocket Golf** | `755152BB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
 |  | Pocket Kanjirou | `E18AEDAF` | — |
 |  | Pocket Kyoro-chan | `C034ECE1` | — |
-| ✅ | **Pocket Love** | `D570A9DF` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
+| ✅ | **Pocket Love** | `D570A9DF` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
 | ✅ | **Pocket Love 2** | `9F8440B5` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 |  | Pocket Mahjong | `90F026D4` | — |
 |  | Pocket Monsters - Ao | `E4468D14` | — |
@@ -906,7 +909,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Jagainu-kun | `AEB634C5` | — |
 |  | Jaguar Mishin Sashi Senyou Soft - Kirby Family | `BD65B109` | — |
 | ✅ | **Jaguar Mishin Sashi Senyou Soft - Mario Family** | `AB3F3CEF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
-|  | Jankyuusei - Cosplay Paradise | `D60E1C0A` | — |
+| ✅ | **Jankyuusei - Cosplay Paradise** | `D60E1C0A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9) |
 | ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | `C8D46E99` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
@@ -958,7 +961,7 @@ Last change to the patch catalog: 2026-12-25.
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou | `27AB2187` `D457CC6C` | — |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-3-gou | `3EF25533` `62D3F1E5` | — |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou | `094FFD1E` `88CE5C13` | — |
-|  | Love Hina Party | `034D2686` | — |
+| ✅ | **Love Hina Party** | `034D2686` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
 |  | Love Hina Pocket | `1C877ABD` `55DD0BA6` | — |
 | ✅ | **Luca no Puzzle de Daibouken!** | `3AEBFAD8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 |  | Macross 7 - Ginga no Heart o Furuwasero!! | `2B7ABBA4` | — |
@@ -1102,7 +1105,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Super Doll Licca-chan - Kisekae Daisakusen** | `DF50473F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |
 | ✅ | **Super Gals! Kotobuki Ran** | `90379C16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
 | ✅ | **Super Gals! Kotobuki Ran 2 - Miracle Getting** | `E77FA0F2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
-|  | Super Me-Mail GB - Me-Mail Bear no Happy Mail Town | `315CAA18` | — |
+| ✅ | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | `315CAA18` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9) |
 |  | Super Real Fishing | `00865161` | — |
 |  | Super Robot Pinball | `6E330FCD` | — |
 |  | Super Robot Taisen - Link Battler | `D24E592D` | — |

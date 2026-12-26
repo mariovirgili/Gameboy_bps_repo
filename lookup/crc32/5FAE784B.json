@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5FAE784B"
+ },
+ "crc32": "5FAE784B",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "73f0d05e64b6f1a3",
+   "game": "Pocket Love",
+   "variant": "Pocket.Love.GB.EN.v0.9.2.ALL.CAPS",
+   "version": "0.9.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D570A9DF",
+   "target_crc32": "5FAE784B",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketLoveGB_0.9/Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps",
+   "sha256": "73f0d05e64b6f1a3aff07e454b050c23ebb1821f665905088c38c2c51c7f88b5",
+   "size": 237458,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9",
+   "notes": "**Pocket Love** (KID, 1997) is a school romance game. You play a boy at Koigahara High for nearly one year. Each week you plan what to do after school: study, sing, take a job or join a club. On days off you go to town, buy presents, or call one of seven girls: Ruruna, Mizuki, Yumi, the twins Millie and Marie, Suzune and Momoyo. On Christmas Day you find out if one of them likes you back.\n\nThis is a new translation made directly from the Japanese text. It uses nothing from the earlier English patch by jgensler8.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2** restores dialogue that was softened or shortened in v0.9.1. Both editions include the same corrections.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Love (Japan) (SGB Enhanced)*, 512 KB, CRC32 D570A9DF) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Love.GB.EN.v0.9.2.bps` | normal | 35E6D4CB |\n| `Pocket.Love.GB.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | 5FAE784B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Love.GB.EN.v0.9.2.bps\" \"Pocket Love (Japan) (SGB Enhanced).gb\" \"Pocket Love (EN v0.9.2).gb\"\n    flips …"
+  }
+ ]
+}

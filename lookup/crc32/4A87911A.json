@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4A87911A"
+ },
+ "crc32": "4A87911A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3f949076b274b68f",
+   "game": "Love Hina Party",
+   "variant": "Love.Hina.Party.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "034D2686",
+   "target_crc32": "4A87911A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPartyGBC_0.9/Love.Hina.Party.GBC.EN.v0.9.bps",
+   "sha256": "3f949076b274b68f45696554f0624984de3a014466293385509f47590af2f4ba",
+   "size": 158688,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
+   "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
+  }
+ ]
+}
