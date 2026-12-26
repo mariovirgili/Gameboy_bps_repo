@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C884037A"
+ },
+ "crc32": "C884037A",
+ "size": 1048576,
+ "names": [
+  "Pocket Puyo Puyo-n"
+ ],
+ "patches": [
+  {
+   "id": "2687b25646d002c2",
+   "game": "Pocket Puyo Puyo~n",
+   "variant": "Pocket.Puyo.Puyo-n.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C884037A",
+   "target_crc32": "9B4BC1C0",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketPuyoPuyonGBC_0.9/Pocket.Puyo.Puyo-n.GBC.EN.v0.9.2687b256.bps",
+   "sha256": "2687b25646d002c2fb1cb224552820873f589f17f36e1910b5dc5cbbbc0e24da",
+   "size": 99354,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9",
+   "notes": "**Pocket Puyo Puyo~n** (Compile, 2000) is the Game Boy Color version of Puyo Puyo 4. Arle and Carbuncle visit a circus, and the ringmaster makes Carbuncle disappear in his magic show. Arle goes after them and fights the whole circus with Puyo: Skeleton-T and his tea, Kikimora who is no cleaning lady, Suketoudara, Rulue, Schezo and many more. New in this part are the skills: each fighter has one, and you can win them for yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Puyo Puyo-n (Japan) (Rev 2)*, 1 MB, CRC32 573613D7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Puyo.Puyo-n.GBC.EN.v0.9.bps` | normal | 9B4BC1C0 |\n| `Pocket.Puyo.Puyo-n.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A68867FD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Puyo.Puyo-n.GBC.EN.v0.9.bps\" \"Pocket Puyo Puyo-n (Japan) (Rev 2).gbc\" \"Pocket Puyo Puyo-n (EN v0.9).gbc\"\n    flips --apply …"
+  },
+  {
+   "id": "7ef8d00e06f8b327",
+   "game": "Pocket Puyo Puyo~n",
+   "variant": "Pocket.Puyo.Puyo-n.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C884037A",
+   "target_crc32": "A68867FD",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketPuyoPuyonGBC_0.9/Pocket.Puyo.Puyo-n.GBC.EN.v0.9.ALL.CAPS.7ef8d00e.bps",
+   "sha256": "7ef8d00e06f8b327bafd56c287cf607031d33e8147600992d537f57a590cdc19",
+   "size": 99414,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9",
+   "notes": "**Pocket Puyo Puyo~n** (Compile, 2000) is the Game Boy Color version of Puyo Puyo 4. Arle and Carbuncle visit a circus, and the ringmaster makes Carbuncle disappear in his magic show. Arle goes after them and fights the whole circus with Puyo: Skeleton-T and his tea, Kikimora who is no cleaning lady, Suketoudara, Rulue, Schezo and many more. New in this part are the skills: each fighter has one, and you can win them for yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Puyo Puyo-n (Japan) (Rev 2)*, 1 MB, CRC32 573613D7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Puyo.Puyo-n.GBC.EN.v0.9.bps` | normal | 9B4BC1C0 |\n| `Pocket.Puyo.Puyo-n.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A68867FD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Puyo.Puyo-n.GBC.EN.v0.9.bps\" \"Pocket Puyo Puyo-n (Japan) (Rev 2).gbc\" \"Pocket Puyo Puyo-n (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}

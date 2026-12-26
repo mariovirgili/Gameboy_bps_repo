@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 164 |
+| Game Boy Color | 385 | 165 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (269)
+## Titles with translation patches (270)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -206,6 +206,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 | ✅ | Pocket Lure Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
 | ✅ | Pocket Pro Wrestling - Perfect Wrestler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
+| ✅ | Pocket Puyo Puyo-n | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
 | ✅ | Pocket Stadium | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
@@ -1057,7 +1058,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Pocket Pro Wrestling - Perfect Wrestler** | `D4EBBA41` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
 |  | Pocket Pro Yakyuu | `2A6EF6A8` | — |
 |  | Pocket Puyo Puyo Sun | `45661EC3` | — |
-|  | Pocket Puyo Puyo-n | `573613D7` `870DB337` `C884037A` | — |
+| ✅ | **Pocket Puyo Puyo-n** | `573613D7` `870DB337` `C884037A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
 |  | Pokemon Card GB 2 - GR Dan Sanjou! | `6C933A14` | — |
 |  | Pokemon Picross | `CF647F4B` | — |
 |  | Pop'n Music GB | `07E6CA95` | — |
