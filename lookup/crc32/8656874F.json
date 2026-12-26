@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8656874F"
+ },
+ "crc32": "8656874F",
+ "size": 131072,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "33fa230258b5df23",
+   "game": "Kinnikuman: The Dream Match",
+   "variant": "kinnikuman-dream-match-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "48C2CD38",
+   "target_crc32": "8656874F",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.2/kinnikuman-dream-match-en-1.0.2.bps",
+   "sha256": "33fa230258b5df23f9efc5a29d9d87f05734820efc446fcf1e3ada0c3867beaf",
+   "size": 7076,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2",
+   "notes": "Fixed in v1.0.2: when a special move was blocked, the English shout could be cut off and then reappear under the defender's portrait. Shouts now type faster, so they finish in time. Apply to the original Japanese ROM (CRC32 48C2CD38), not to an already patched ROM. Result: CRC32 8656874F. Not tested on real hardware. Not played through by hand."
+  }
+ ]
+}

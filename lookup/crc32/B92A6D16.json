@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B92A6D16"
+ },
+ "crc32": "B92A6D16",
+ "size": 2097152,
+ "names": [
+  "Beatmania GB - Gotcha Mix 2",
+  "Beatmania GB - Gotcha Mix 2 (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "e0849b079a45f9ab",
+   "game": "Beatmania GB - Gotcha Mix 2",
+   "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B92A6D16",
+   "target_crc32": "EE17E772",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps",
+   "sha256": "e0849b079a45f9ab13a75f332edb0723f424e1e819741f418d13a9896cb48787",
+   "size": 19115,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+   "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
+  },
+  {
+   "id": "2cd62e8917efd3c7",
+   "game": "Beatmania GB - Gotcha Mix 2",
+   "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B92A6D16",
+   "target_crc32": "6ED26F7A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "2cd62e8917efd3c72dc305c7d8f9b4f11f4d13f588b67199b0c82e8ae92848a7",
+   "size": 19605,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+   "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
+  }
+ ],
+ "produced_by": []
+}

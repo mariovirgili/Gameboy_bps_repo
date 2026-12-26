@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 154 |
+| Game Boy Color | 385 | 157 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (259)
+## Titles with translation patches (262)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -31,6 +31,9 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Barcode Taisen Bardigun | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
+| ✅ | Beatmania GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9) |
+| ✅ | Beatmania GB - Gotcha Mix 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9) |
+| ✅ | Beatmania GB 2 - Gotcha Mix | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9) |
 | ✅ | Beyblade - Fighting Tournament | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Boku no Camp-jou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9) |
@@ -127,7 +130,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Kikou Keisatsu Metal Jack | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/metal-jack-v1.0) |
 | ✅ | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 | ✅ | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
-| ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
+| ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
 | ✅ | Konchuu Fighters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
 | ✅ | Konchuu Hakase 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
@@ -493,7 +496,7 @@ Last change to the patch catalog: 2026-12-26.
 |  | Kingyo Chuuihou! - Wapiko no Wakuwaku Stamp Rally! | `E69A6F0A` | — |
 |  | Kingyo Chuuihou! 2 - Gyopi-chan o Sagase! | `F3CCADC3` | — |
 |  | Kinin Koumaroku Oni | `AAF6366C` `B7F48649` | — |
-| ✅ | **Kinnikuman - The Dream Match** | `48C2CD38` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1) |
+| ✅ | **Kinnikuman - The Dream Match** | `48C2CD38` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2) |
 | ✅ | **Kitchen Panic** | `909937CB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0) |
 |  | Kiteretsu Daihyakka - Bouken Ooedo Juraki | `D53548B0` | — |
 |  | Kizuchi da Quiz da Gen-san da! | `74A52399` | — |
@@ -780,9 +783,9 @@ Last change to the patch catalog: 2026-12-26.
 |  | Balloon Fight GB | `D2AF64CE` | — |
 | ✅ | **Barcode Taisen Bardigun** | `DDFCF4B7` `F6D291A9` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
 | ✅ | **Battle Fishers** | `C99CF3C5` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
-|  | Beatmania GB | `0D9CB195` | — |
-|  | Beatmania GB - Gotcha Mix 2 | `B92A6D16` | — |
-|  | Beatmania GB 2 - Gotcha Mix | `59BEB372` | — |
+| ✅ | **Beatmania GB** | `0D9CB195` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9) |
+| ✅ | **Beatmania GB - Gotcha Mix 2** | `B92A6D16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9) |
+| ✅ | **Beatmania GB 2 - Gotcha Mix** | `59BEB372` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9) |
 | ✅ | **Beyblade - Fighting Tournament** | `1EC9DB95` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
 |  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
 |  | Billiard Club | `210C4137` | — |

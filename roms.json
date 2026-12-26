@@ -1487,6 +1487,57 @@
     }
    ]
   },
+  "0D9CB195": {
+   "crc32": "0D9CB195",
+   "size": 1048576,
+   "names": [
+    "Beatmania GB",
+    "Beatmania GB (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "dc5d04a14e6cfb65",
+     "game": "Beatmania GB",
+     "variant": "Beatmania.GB.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D9CB195",
+     "target_crc32": "318EEBB9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGBC_0.9/Beatmania.GB.GBC.EN.v0.9.bps",
+     "sha256": "dc5d04a14e6cfb65cd9e860f0a27ec05b4c7118af183519de3efd6f7f91b98db",
+     "size": 6180,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
+     "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    },
+    {
+     "id": "47e794b7bd587320",
+     "game": "Beatmania GB",
+     "variant": "Beatmania.GB.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D9CB195",
+     "target_crc32": "21218C67",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGBC_0.9/Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "47e794b7bd58732006c05865d53010c9b58926eecc76659e58c0fd6da82956f5",
+     "size": 6190,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
+     "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ],
+   "produced_by": []
+  },
   "0DA82E6D": {
    "crc32": "0DA82E6D",
    "size": 4194304,
@@ -2273,6 +2324,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0",
      "notes": "First release. Apply to the original Gyouten Ningen Batseelor (Japan), CRC32 B17DC263. Patched CRC32: 40F784E6 (Debug Edition: 1404D220). See games/batseelor/README.md."
+    }
+   ]
+  },
+  "141A3084": {
+   "crc32": "141A3084",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d9dc373c9b9a45b1",
+     "game": "Beatmania GB 2 - Gotcha Mix",
+     "variant": "Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "59BEB372",
+     "target_crc32": "141A3084",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGB2GBC_0.9/Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps",
+     "sha256": "d9dc373c9b9a45b1a46f81fcf20887f3c071bd5a6dcea03112ec557d0fa7a911",
+     "size": 51797,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9",
+     "notes": "**beatmania GB2 Gotcha Mix** (Konami, 1999) is the second pocket version of the DJ rhythm game: 25 songs, from J-pop and rock bands to anime themes and Konami's own tracks. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB 2 - Gotcha Mix (Japan)*, 1 MB, CRC32 59BEB372) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps` | normal | 141A3084 |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 408CBAA7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ]
   },
@@ -3535,6 +3614,34 @@
     }
    ],
    "produced_by": []
+  },
+  "21218C67": {
+   "crc32": "21218C67",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "47e794b7bd587320",
+     "game": "Beatmania GB",
+     "variant": "Beatmania.GB.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D9CB195",
+     "target_crc32": "21218C67",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGBC_0.9/Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "47e794b7bd58732006c05865d53010c9b58926eecc76659e58c0fd6da82956f5",
+     "size": 6190,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
+     "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
   },
   "218265B3": {
    "crc32": "218265B3",
@@ -5518,6 +5625,34 @@
     }
    ]
   },
+  "318EEBB9": {
+   "crc32": "318EEBB9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dc5d04a14e6cfb65",
+     "game": "Beatmania GB",
+     "variant": "Beatmania.GB.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D9CB195",
+     "target_crc32": "318EEBB9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGBC_0.9/Beatmania.GB.GBC.EN.v0.9.bps",
+     "sha256": "dc5d04a14e6cfb65cd9e860f0a27ec05b4c7118af183519de3efd6f7f91b98db",
+     "size": 6180,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
+     "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
+  },
   "3237ACC5": {
    "crc32": "3237ACC5",
    "size": 1048576,
@@ -6793,6 +6928,34 @@
    ],
    "produced_by": []
   },
+  "408CBAA7": {
+   "crc32": "408CBAA7",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0adc16bf58e44f39",
+     "game": "Beatmania GB 2 - Gotcha Mix",
+     "variant": "Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "59BEB372",
+     "target_crc32": "408CBAA7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGB2GBC_0.9/Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0adc16bf58e44f39ae44a02a1d49788b5226ed2233c7050a355a15f3b7c1894c",
+     "size": 52923,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9",
+     "notes": "**beatmania GB2 Gotcha Mix** (Konami, 1999) is the second pocket version of the DJ rhythm game: 25 songs, from J-pop and rock bands to anime themes and Konami's own tracks. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB 2 - Gotcha Mix (Japan)*, 1 MB, CRC32 59BEB372) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps` | normal | 141A3084 |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 408CBAA7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    }
+   ]
+  },
   "40C83550": {
    "crc32": "40C83550",
    "size": 4194304,
@@ -7886,24 +8049,24 @@
    ],
    "patches": [
     {
-     "id": "b8be6e85ee76da9f",
+     "id": "33fa230258b5df23",
      "game": "Kinnikuman: The Dream Match",
-     "variant": "kinnikuman-dream-match-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "kinnikuman-dream-match-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "48C2CD38",
-     "target_crc32": "C7E20DA4",
+     "target_crc32": "8656874F",
      "target_size": 131072,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.1/kinnikuman-dream-match-en-1.0.1.bps",
-     "sha256": "b8be6e85ee76da9fce9ce042c7a169302ef74db3431c4fcfdecb4c5d7848f0d7",
-     "size": 7065,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.2/kinnikuman-dream-match-en-1.0.2.bps",
+     "sha256": "33fa230258b5df23f9efc5a29d9d87f05734820efc446fcf1e3ada0c3867beaf",
+     "size": 7076,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1",
-     "notes": "**Fixed in v1.0.1:** if the title screen was left idle, v1.0 turned white after the first demo fight and stayed white until Start was pressed. The demo now keeps cycling, as in the original. Nothing else changes.\n\nApply `kinnikuman-dream-match-en-1.0.1.bps` to the original Japanese ROM \"Kinnikuman - The Dream Match (Japan)\" (CRC32 48C2CD38), not to a ROM already patched with v1.0. Result: CRC32 C7E20DA4.\n\nFull notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/kinnikuman-dream-match/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2",
+     "notes": "Fixed in v1.0.2: when a special move was blocked, the English shout could be cut off and then reappear under the defender's portrait. Shouts now type faster, so they finish in time. Apply to the original Japanese ROM (CRC32 48C2CD38), not to an already patched ROM. Result: CRC32 8656874F. Not tested on real hardware. Not played through by hand."
     },
     {
      "id": "8ce4a19415bba774",
@@ -7924,6 +8087,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0",
      "notes": "# Kinnikuman - The Dream Match (English) v1.0\n\nThe first English translation of Yutaka's 1992 Game Boy fighter based on Yudetamago's Kinnikuman.\n\nThe game was already almost entirely in English. This patch translates the rest:\n\n- The six fighters' names everywhere they appear: Kinnikuman, Terryman, Brocken Jr., Ramenman, Robin Mask and\n  Warsman (the series' English names, as in Netflix's Kinnikuman: Perfect Origin Arc).\n- All seven special-move shouts, with the canon move names: Kinniku Driver, Texas Calf Branding,\n  Red Rain of Berlin, Kowloon Wall Drop, Robin Special and Palo Special.\n- The title subtitle, redrawn as THE DREAM MATCH in the original's style (the official キン肉マン logo is kept),\n  and the copyright credit (Yudetamago).\n- The original's typo CHALLANGE on the YOU WIN screen is corrected.\n\nNames on the select, profile and VS screens use narrow letters of the same height, because the name fields\nare only six or seven letters wide.\n\n## Secrets\nNo debug menu, sound test or cheat code exists. Unused leftovers in the ROM: a hex-digit debug display, a\nplaceholder TITLE screen and an earlier \"CONGRATURATION!! YOU ARE BEST FIGHTER\" win screen. All were already\nEnglish and are never shown.\n\n## Notes\n- 2P VS MODE needs two Game Boys and a link cable.\n- Apply the BPS patch to `Kinnikuman - The Dream Match (Japan).gb` (CRC32 48C2CD38)."
+    },
+    {
+     "id": "b8be6e85ee76da9f",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "C7E20DA4",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.1/kinnikuman-dream-match-en-1.0.1.bps",
+     "sha256": "b8be6e85ee76da9fce9ce042c7a169302ef74db3431c4fcfdecb4c5d7848f0d7",
+     "size": 7065,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.1",
+     "notes": "**Fixed in v1.0.1:** if the title screen was left idle, v1.0 turned white after the first demo fight and stayed white until Start was pressed. The demo now keeps cycling, as in the original. Nothing else changes.\n\nApply `kinnikuman-dream-match-en-1.0.1.bps` to the original Japanese ROM \"Kinnikuman - The Dream Match (Japan)\" (CRC32 48C2CD38), not to a ROM already patched with v1.0. Result: CRC32 C7E20DA4.\n\nFull notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/kinnikuman-dream-match/README.md"
     }
    ],
    "produced_by": []
@@ -10191,6 +10374,57 @@
      "notes": "**Detective Conan: The Cursed Voyage** (*Meitantei Conan: Norowareta Kouro*, Banpresto, 2001) is a detective adventure. Conan, Ran, Kogoro and Sonoko are guests on the Mystery Cruise of the old liner Mariel. A phantom thief called Hammer steals the necklace of the Rose Princess, and the passengers have to find it with a row of cards. It's only a game for the guests, until somebody dies. You walk over the decks, talk to people, collect clues, choose a partner and draw your own conclusions. Between the chapters there are mini games: a fire, falling barrels, poker, football and a bomb. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Norowareta Kouro (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 CABDD802) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Meitantei.Conan.Norowareta.Kouro.GBC.EN.v0.9.bps` | normal | 591CBD49 |\n| …"
     }
    ]
+  },
+  "59BEB372": {
+   "crc32": "59BEB372",
+   "size": 1048576,
+   "names": [
+    "Beatmania GB 2 - Gotcha Mix",
+    "Beatmania GB 2 - Gotcha Mix (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "d9dc373c9b9a45b1",
+     "game": "Beatmania GB 2 - Gotcha Mix",
+     "variant": "Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "59BEB372",
+     "target_crc32": "141A3084",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGB2GBC_0.9/Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps",
+     "sha256": "d9dc373c9b9a45b1a46f81fcf20887f3c071bd5a6dcea03112ec557d0fa7a911",
+     "size": 51797,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9",
+     "notes": "**beatmania GB2 Gotcha Mix** (Konami, 1999) is the second pocket version of the DJ rhythm game: 25 songs, from J-pop and rock bands to anime themes and Konami's own tracks. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB 2 - Gotcha Mix (Japan)*, 1 MB, CRC32 59BEB372) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps` | normal | 141A3084 |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 408CBAA7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    },
+    {
+     "id": "0adc16bf58e44f39",
+     "game": "Beatmania GB 2 - Gotcha Mix",
+     "variant": "Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "59BEB372",
+     "target_crc32": "408CBAA7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGB2GBC_0.9/Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0adc16bf58e44f39ae44a02a1d49788b5226ed2233c7050a355a15f3b7c1894c",
+     "size": 52923,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9",
+     "notes": "**beatmania GB2 Gotcha Mix** (Konami, 1999) is the second pocket version of the DJ rhythm game: 25 songs, from J-pop and rock bands to anime themes and Konami's own tracks. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB 2 - Gotcha Mix (Japan)*, 1 MB, CRC32 59BEB372) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps` | normal | 141A3084 |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 408CBAA7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    }
+   ],
+   "produced_by": []
   },
   "59D645B1": {
    "crc32": "59D645B1",
@@ -13029,6 +13263,34 @@
     }
    ]
   },
+  "6ED26F7A": {
+   "crc32": "6ED26F7A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2cd62e8917efd3c7",
+     "game": "Beatmania GB - Gotcha Mix 2",
+     "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B92A6D16",
+     "target_crc32": "6ED26F7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2cd62e8917efd3c72dc305c7d8f9b4f11f4d13f588b67199b0c82e8ae92848a7",
+     "size": 19605,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+     "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
+    }
+   ]
+  },
   "6F2CBD1D": {
    "crc32": "6F2CBD1D",
    "size": 2097152,
@@ -15565,6 +15827,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.0",
      "notes": "First release. Apply to the original Star Sweep (Japan), CRC32 D6FD967C. Patched CRC32: 8603A231. See games/star-sweep/README.md."
+    }
+   ]
+  },
+  "8656874F": {
+   "crc32": "8656874F",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "33fa230258b5df23",
+     "game": "Kinnikuman: The Dream Match",
+     "variant": "kinnikuman-dream-match-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C2CD38",
+     "target_crc32": "8656874F",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kinnikuman-dream-match-v1.0.2/kinnikuman-dream-match-en-1.0.2.bps",
+     "sha256": "33fa230258b5df23f9efc5a29d9d87f05734820efc446fcf1e3ada0c3867beaf",
+     "size": 7076,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2",
+     "notes": "Fixed in v1.0.2: when a special move was blocked, the English shout could be cut off and then reappear under the defender's portrait. Shouts now type faster, so they finish in time. Apply to the original Japanese ROM (CRC32 48C2CD38), not to an already patched ROM. Result: CRC32 8656874F. Not tested on real hardware. Not played through by hand."
     }
    ]
   },
@@ -21306,6 +21596,57 @@
    ],
    "produced_by": []
   },
+  "B92A6D16": {
+   "crc32": "B92A6D16",
+   "size": 2097152,
+   "names": [
+    "Beatmania GB - Gotcha Mix 2",
+    "Beatmania GB - Gotcha Mix 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e0849b079a45f9ab",
+     "game": "Beatmania GB - Gotcha Mix 2",
+     "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B92A6D16",
+     "target_crc32": "EE17E772",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps",
+     "sha256": "e0849b079a45f9ab13a75f332edb0723f424e1e819741f418d13a9896cb48787",
+     "size": 19115,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+     "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
+    },
+    {
+     "id": "2cd62e8917efd3c7",
+     "game": "Beatmania GB - Gotcha Mix 2",
+     "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B92A6D16",
+     "target_crc32": "6ED26F7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2cd62e8917efd3c72dc305c7d8f9b4f11f4d13f588b67199b0c82e8ae92848a7",
+     "size": 19605,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+     "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
+    }
+   ],
+   "produced_by": []
+  },
   "B9715AC9": {
    "crc32": "B9715AC9",
    "size": 1048576,
@@ -23632,7 +23973,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "48C2CD38",
@@ -28481,6 +28822,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0",
      "notes": "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan), J-Wing's 2001 Game Boy Color card battle RPG. Apply to the original Japanese ROM, CRC32 918A40E7. The patched ROM's CRC32 is ED6906B8.\n\n* All the story, the 132 cards, battle messages and menus, and the title screen are in English.\n* A crash in the original game's card prize screen is also fixed.\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/saiyuki/README.md"
+    }
+   ]
+  },
+  "EE17E772": {
+   "crc32": "EE17E772",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e0849b079a45f9ab",
+     "game": "Beatmania GB - Gotcha Mix 2",
+     "variant": "Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B92A6D16",
+     "target_crc32": "EE17E772",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGotchaMix2GBC_0.9/Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps",
+     "sha256": "e0849b079a45f9ab13a75f332edb0723f424e1e819741f418d13a9896cb48787",
+     "size": 19115,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9",
+     "notes": "**beatmania GB Gotcha Mix 2** (Konami, 2000) is the third pocket version of the DJ rhythm game, only for the Game Boy Color: 25 songs by Japanese pop groups and from anime series, and duets for two players on one console. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB - Gotcha Mix 2 (Japan)*, 2 MB, CRC32 B92A6D16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps` | normal | EE17E772 |\n| `Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6ED26F7A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB - Gotcha Mix 2 (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.Gotcha.Mix.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB - Gotcha Mix 2 (Japan).gbc\" \"Beatmania GB …"
     }
    ]
   },

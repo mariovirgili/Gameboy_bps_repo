@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "318EEBB9"
+ },
+ "crc32": "318EEBB9",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "dc5d04a14e6cfb65",
+   "game": "Beatmania GB",
+   "variant": "Beatmania.GB.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0D9CB195",
+   "target_crc32": "318EEBB9",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGBGBC_0.9/Beatmania.GB.GBC.EN.v0.9.bps",
+   "sha256": "dc5d04a14e6cfb65cd9e860f0a27ec05b4c7118af183519de3efd6f7f91b98db",
+   "size": 6180,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
+   "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ]
+}

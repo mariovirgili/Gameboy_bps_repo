@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "408CBAA7"
+ },
+ "crc32": "408CBAA7",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0adc16bf58e44f39",
+   "game": "Beatmania GB 2 - Gotcha Mix",
+   "variant": "Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "59BEB372",
+   "target_crc32": "408CBAA7",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BeatmaniaGB2GBC_0.9/Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0adc16bf58e44f39ae44a02a1d49788b5226ed2233c7050a355a15f3b7c1894c",
+   "size": 52923,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9",
+   "notes": "**beatmania GB2 Gotcha Mix** (Konami, 1999) is the second pocket version of the DJ rhythm game: 25 songs, from J-pop and rock bands to anime themes and Konami's own tracks. Notes fall down five lines, and you hit the keys and the turntable in time with the music.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB 2 - Gotcha Mix (Japan)*, 1 MB, CRC32 59BEB372) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps` | normal | 141A3084 |\n| `Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 408CBAA7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.2.Gotcha.Mix.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB 2 - Gotcha Mix (Japan).gbc\" \"Beatmania GB 2 - Gotcha Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+  }
+ ]
+}
