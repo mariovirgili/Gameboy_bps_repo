@@ -263,7 +263,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.2) |
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
-| ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0) |
+| ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1) |
 | ✅ | Tsuri Sensei | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TsuriSenseiGB_0.9) |
 | ✅ | Tsuri Sensei 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
 | ✅ | Tsuriiko!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
@@ -725,7 +725,7 @@ Last change to the patch catalog: 2026-12-26.
 |  | Tottemo! Lucky Man - Lucky Cookie Minna Daisuki!! | `8F9E28AD` | — |
 | ✅ | **Trump Boy** | `FD16AC45` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | **Trump Boy II** | `39157849` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
-| ✅ | **Trump Collection GB** | `8341BE0F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0) |
+| ✅ | **Trump Collection GB** | `8341BE0F` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1) |
 |  | Tsumego Series 1 - Fujisawa Hideyuki Meiyo Kisei | `CEEE6A61` | — |
 |  | Tsumeshougi - Hyakuban Shoubu | `43E2A5C0` | — |
 |  | Tsumeshougi - Kanki Godan | `D5434C94` | — |

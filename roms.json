@@ -15534,13 +15534,33 @@
    ],
    "patches": [
     {
+     "id": "d75db0f738e65995",
+     "game": "Trump Collection GB",
+     "variant": "trump-collection-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8341BE0F",
+     "target_crc32": "ECD16CED",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-collection-v1.0.1/trump-collection-en-v1.0.1.bps",
+     "sha256": "d75db0f738e65995feeab4d4b36d64bfd8a52b16120cab9f01c58a7a53e74004",
+     "size": 26415,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1",
+     "notes": "Trump Collection GB v1.0.1 restores the dimmed progress dots after each cleared Memory level and aligns “Level” with its number.\n\nApply `trump-collection-en-v1.0.1.bps` to the original Japanese Game Boy ROM (CRC32 `8341BE0F`), even if you already have v1.0. The patched ROM has CRC32 `ECD16CED`.\n\nScripted emulator checks covered all five games, all ten Memory levels and all four link games. Some rare pop-ups and results were checked by setting the game state in the emulator.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for patching instructions and screenshots."
+    },
+    {
      "id": "b736be873d1051ee",
      "game": "Trump Collection GB",
      "variant": "trump-collection-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "8341BE0F",
@@ -18617,7 +18637,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "8341BE0F",
@@ -29427,6 +29447,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
      "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  },
+  "ECD16CED": {
+   "crc32": "ECD16CED",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d75db0f738e65995",
+     "game": "Trump Collection GB",
+     "variant": "trump-collection-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8341BE0F",
+     "target_crc32": "ECD16CED",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-collection-v1.0.1/trump-collection-en-v1.0.1.bps",
+     "sha256": "d75db0f738e65995feeab4d4b36d64bfd8a52b16120cab9f01c58a7a53e74004",
+     "size": 26415,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1",
+     "notes": "Trump Collection GB v1.0.1 restores the dimmed progress dots after each cleared Memory level and aligns “Level” with its number.\n\nApply `trump-collection-en-v1.0.1.bps` to the original Japanese Game Boy ROM (CRC32 `8341BE0F`), even if you already have v1.0. The patched ROM has CRC32 `ECD16CED`.\n\nScripted emulator checks covered all five games, all ten Memory levels and all four link games. Some rare pop-ups and results were checked by setting the game state in the emulator.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for patching instructions and screenshots."
     }
    ]
   },

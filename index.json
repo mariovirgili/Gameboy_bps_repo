@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T09:32:09+00:00",
+  "generated_at": "2026-12-26T11:17:25+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 609,
+  "count": 610,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -31392,7 +31392,7 @@
       "version": "1.0",
       "language": "en",
       "platform": "gb",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -31437,6 +31437,59 @@
         "release_notes": "English translation of Trump Collection GB (Game Boy, Japan), CRC32 `8341BE0F`. Patched ROM CRC32 `9DCC02AD`. See the game page for how to patch."
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "d75db0f738e65995",
+      "game": "Trump Collection GB",
+      "variant": "trump-collection-en-v1.0.1",
+      "version": "1.0.1",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8341BE0F",
+      "target_crc32": "ECD16CED",
+      "source_rom": {
+        "crc32": "8341BE0F",
+        "size": 131072,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "ECD16CED",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "trump-collection-en-v1.0.1.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/trump-collection-v1.0.1/trump-collection-en-v1.0.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/trump-collection-v1.0.1/trump-collection-en-v1.0.1.bps",
+      "size": 26415,
+      "sha256": "d75db0f738e65995feeab4d4b36d64bfd8a52b16120cab9f01c58a7a53e74004",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "178D273F",
+      "patch_checksum_ok": true,
+      "bps_metadata": "trump-collection-en-v1.0.1 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "trump-collection-v1.0.1",
+        "release_name": "Trump Collection GB - English v1.0.1",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1",
+        "published_at": "2026-12-26T10:11:57Z",
+        "prerelease": false,
+        "asset_name": "trump-collection-en-v1.0.1.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/trump-collection-v1.0.1/trump-collection-en-v1.0.1.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:945754582:2026-12-26T10:11:56Z:26415",
+        "release_notes": "Trump Collection GB v1.0.1 restores the dimmed progress dots after each cleared Memory level and aligns “Level” with its number.\n\nApply `trump-collection-en-v1.0.1.bps` to the original Japanese Game Boy ROM (CRC32 `8341BE0F`), even if you already have v1.0. The patched ROM has CRC32 `ECD16CED`.\n\nScripted emulator checks covered all five games, all ten Memory levels and all four link games. Some rare pop-ups and results were checked by setting the game state in the emulator.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for patching instructions and screenshots."
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "148b90d38638b46f",
