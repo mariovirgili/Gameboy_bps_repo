@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T08:09:33+00:00",
+  "generated_at": "2026-12-26T09:01:06+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 605,
+  "count": 607,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -32252,6 +32252,114 @@
         "release_notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
       },
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "dd5b7309af6e0d8e",
+      "game": "Yummy Bakery (Oishii Panya-san)",
+      "variant": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "B9FA3CE4",
+      "target_crc32": "B0DE8203",
+      "source_rom": {
+        "crc32": "B9FA3CE4",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Nakayoshi Cooking Series 2 - Oishii Panya-san (Japan)"
+      },
+      "target_rom": {
+        "crc32": "B0DE8203",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 159494,
+      "sha256": "dd5b7309af6e0d8e88f57d6099858e118a4e196046c7bf59ab697760f7432255",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "419361BD",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "OishiiPanyasanGBC_0.9",
+        "release_name": "[GBC Release] Yummy Bakery (Oishii Panya-san) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9",
+        "published_at": "2026-12-26T08:58:50Z",
+        "prerelease": false,
+        "asset_name": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:945446243:2026-12-26T08:57:40Z:159494",
+        "release_notes": "**Nakayoshi Cooking Series 2 - Oishii Panya-san** (MTO, 2001) is a baking game for children. Uncle, the baker, has overslept, so little Komugi helps out. In every chapter somebody in the town of animals needs bread. Komugi gets the recipe, asks everybody for the ingredients and then bakes with Auntie: she cracks the eggs, measures the flour, mixes, kneads, shapes, watches the dough rise and sets the oven. There are 11 kinds of bread, from white bread to melon buns, and every recipe card is a complete recipe with weights, times and temperatures.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 2 - Oishii Panya-san (Japan)*, 1 MB, CRC32 B9FA3CE4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps` | normal | 87FD92AF |\n| `Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B0DE8203 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+      },
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "3f32b8afa7d419df",
+      "game": "Yummy Bakery (Oishii Panya-san)",
+      "variant": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "B9FA3CE4",
+      "target_crc32": "87FD92AF",
+      "source_rom": {
+        "crc32": "B9FA3CE4",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Nakayoshi Cooking Series 2 - Oishii Panya-san (Japan)"
+      },
+      "target_rom": {
+        "crc32": "87FD92AF",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps",
+      "size": 159026,
+      "sha256": "3f32b8afa7d419dfe46a625e48704f941ec42f079da2e909444226a1ff9baf30",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "16533DAB",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "OishiiPanyasanGBC_0.9",
+        "release_name": "[GBC Release] Yummy Bakery (Oishii Panya-san) (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9",
+        "published_at": "2026-12-26T08:58:50Z",
+        "prerelease": false,
+        "asset_name": "Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/OishiiPanyasanGBC_0.9/Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:945446344:2026-12-26T08:57:41Z:159026",
+        "release_notes": "**Nakayoshi Cooking Series 2 - Oishii Panya-san** (MTO, 2001) is a baking game for children. Uncle, the baker, has overslept, so little Komugi helps out. In every chapter somebody in the town of animals needs bread. Komugi gets the recipe, asks everybody for the ingredients and then bakes with Auntie: she cracks the eggs, measures the flour, mixes, kneads, shapes, watches the dough rise and sets the oven. There are 11 kinds of bread, from white bread to melon buns, and every recipe card is a complete recipe with weights, times and temperatures.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 2 - Oishii Panya-san (Japan)*, 1 MB, CRC32 B9FA3CE4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.bps` | normal | 87FD92AF |\n| `Yummy.Bakery.Oishii.Panya-san.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B0DE8203 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "cfcbdedf4a47e45d",
