@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0D120699"
+ },
+ "crc32": "0D120699",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7f146fbb1619a0f7",
+   "game": "Shigeru Mizuki's Shin Yokaiden",
+   "variant": "Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FC1F100F",
+   "target_crc32": "0D120699",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "7f146fbb1619a0f72887447f72d0e9dee5c74d9bec0ffde950eed1ea4f42901a",
+   "size": 186486,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShinYokaidenGBC_0.9",
+   "notes": "**Mizuki Shigeru no Shin Youkaiden** (Yanoman / Prime System, 2001) is a card-game RPG after the trading card game of the same name, with the yokai of the comic artist Shigeru Mizuki (*GeGeGe no Kitaro*). A boy gets his first starter deck, travels through Japan by train, duels against other card players and soon meets real yokai - and the Yoma, demons who want to break their seal under Mt. Fuji. There are 298 cards, each with a picture and a short text about the yokai of Japan and the whole world, a story mode, single matches, tournaments, and duels and card trades over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mizuki Shigeru no Shin Youkaiden (Japan)*, 4 MB, CRC32 FC1F100F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shin.Yokaiden.GBC.EN.v0.9.bps` | normal | 3F482291 |\n| `Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0D120699 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+  }
+ ]
+}

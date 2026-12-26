@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T02:25:41+00:00",
+  "generated_at": "2026-12-26T03:40:52+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 582,
+  "count": 584,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -26272,6 +26272,114 @@
         "release_notes": "**Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan)*, 4 MB, CRC32 5730393D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps` | normal | B3EB896B |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D8FD736C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan).gbc\" \"Shaman …"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "7f146fbb1619a0f7",
+      "game": "Shigeru Mizuki's Shin Yokaiden",
+      "variant": "Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "FC1F100F",
+      "target_crc32": "0D120699",
+      "source_rom": {
+        "crc32": "FC1F100F",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Mizuki Shigeru no Shin Youkaiden (Japan)"
+      },
+      "target_rom": {
+        "crc32": "0D120699",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 186486,
+      "sha256": "7f146fbb1619a0f72887447f72d0e9dee5c74d9bec0ffde950eed1ea4f42901a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "29C5AADE",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ShinYokaidenGBC_0.9",
+        "release_name": "[GBC Release] Shigeru Mizuki's Shin Yokaiden (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShinYokaidenGBC_0.9",
+        "published_at": "2026-12-26T03:38:24Z",
+        "prerelease": false,
+        "asset_name": "Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:944253768:2026-12-26T03:38:02Z:186486",
+        "release_notes": "**Mizuki Shigeru no Shin Youkaiden** (Yanoman / Prime System, 2001) is a card-game RPG after the trading card game of the same name, with the yokai of the comic artist Shigeru Mizuki (*GeGeGe no Kitaro*). A boy gets his first starter deck, travels through Japan by train, duels against other card players and soon meets real yokai - and the Yoma, demons who want to break their seal under Mt. Fuji. There are 298 cards, each with a picture and a short text about the yokai of Japan and the whole world, a story mode, single matches, tournaments, and duels and card trades over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mizuki Shigeru no Shin Youkaiden (Japan)*, 4 MB, CRC32 FC1F100F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shin.Yokaiden.GBC.EN.v0.9.bps` | normal | 3F482291 |\n| `Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0D120699 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+      },
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "b872bd4aaad261e2",
+      "game": "Shigeru Mizuki's Shin Yokaiden",
+      "variant": "Shin.Yokaiden.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "FC1F100F",
+      "target_crc32": "3F482291",
+      "source_rom": {
+        "crc32": "FC1F100F",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Mizuki Shigeru no Shin Youkaiden (Japan)"
+      },
+      "target_rom": {
+        "crc32": "3F482291",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Shin.Yokaiden.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.bps",
+      "size": 184708,
+      "sha256": "b872bd4aaad261e2c9b5445adece261e40eee4858fc9e3c09b8fedb8cd0384de",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "B92D8264",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ShinYokaidenGBC_0.9",
+        "release_name": "[GBC Release] Shigeru Mizuki's Shin Yokaiden (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShinYokaidenGBC_0.9",
+        "published_at": "2026-12-26T03:38:24Z",
+        "prerelease": false,
+        "asset_name": "Shin.Yokaiden.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ShinYokaidenGBC_0.9/Shin.Yokaiden.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:944253698:2026-12-26T03:38:01Z:184708",
+        "release_notes": "**Mizuki Shigeru no Shin Youkaiden** (Yanoman / Prime System, 2001) is a card-game RPG after the trading card game of the same name, with the yokai of the comic artist Shigeru Mizuki (*GeGeGe no Kitaro*). A boy gets his first starter deck, travels through Japan by train, duels against other card players and soon meets real yokai - and the Yoma, demons who want to break their seal under Mt. Fuji. There are 298 cards, each with a picture and a short text about the yokai of Japan and the whole world, a story mode, single matches, tournaments, and duels and card trades over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Mizuki Shigeru no Shin Youkaiden (Japan)*, 4 MB, CRC32 FC1F100F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shin.Yokaiden.GBC.EN.v0.9.bps` | normal | 3F482291 |\n| `Shin.Yokaiden.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0D120699 |\n\nWith Floating IPS on the command line:\n\n    flips …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "2ff34334cfc747f4",
