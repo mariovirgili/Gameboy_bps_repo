@@ -5,21 +5,22 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 162 |
+| Game Boy Color | 385 | 163 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (267)
+## Titles with translation patches (268)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
-| ✅ | 3-pun Yosou - Umaban Club | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1) |
+| ✅ | 3-pun Yosou - Umaban Club | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2) |
 | ✅ | Animal Breeder | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9) |
 | ✅ | Animal Breeder 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |
 | ✅ | Animastar GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0) |
 | ✅ | Aqualife | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.2) |
+| ✅ | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9) |
 | ✅ | B-Daman Bakugaiden - Victory e no Michi | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
 | ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | Bad Badtz-Maru Robo Battle | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
@@ -127,7 +128,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kawaii Pet Shop Monogatari 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
-| ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
+| ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2) |
 | ✅ | Kikou Keisatsu Metal Jack | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/metal-jack-v1.0) |
 | ✅ | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 | ✅ | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
@@ -179,7 +180,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | Monster Race | Game Boy | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.3) |
 | ✅ | Monster Race 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
-| ✅ | Monster Race Okawari | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1) |
+| ✅ | Monster Race Okawari | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Muteki Ou Tri-Zenon | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 2 - Oishii Panya-san | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9) |
@@ -286,7 +287,7 @@ Last change to the patch catalog: 2026-12-26.
 | | Title | CRC32 | Translation patches |
 | :---: | --- | --- | --- |
 |  | 3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!! | `B61CD120` | — |
-| ✅ | **3-pun Yosou - Umaban Club** | `CAFE0D2B` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.1) |
+| ✅ | **3-pun Yosou - Umaban Club** | `CAFE0D2B` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2) |
 |  | Aa Harimanada | `5BFFCC28` | — |
 |  | After Burst | `C0049D77` | — |
 |  | Akazukin Chacha | `898609B4` | — |
@@ -562,7 +563,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Monster Maker - Barcode Saga** | `56BA6A71` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9) |
 | ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
 | ✅ | **Monster Race** | `C191BD66` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-v1.3) |
-| ✅ | **Monster Race Okawari** | `BD3039E5` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1) |
+| ✅ | **Monster Race Okawari** | `BD3039E5` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2) |
 |  | Monster Truck | `ABF9B517` | — |
 |  | Mr. Go no Baken Tekichuu Jutsu | `EADAF1E7` | — |
 |  | Nada Asatarou & Kojima Takeo no Jissen Mahjong Kyoushitsu | `9D335162` | — |
@@ -778,7 +779,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Animastar GB** | `B14920F0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0) |
 | ✅ | **Aqualife** | `E243FEB4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
 |  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
-|  | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | `98F63BD4` | — |
+| ✅ | **Azarashi Sentai Inazuma - Dokidoki Daisakusen!** | `98F63BD4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9) |
 | ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | **Bad Badtz-Maru Robo Battle** | `4DD29B09` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
@@ -949,7 +950,7 @@ Last change to the patch catalog: 2026-12-26.
 |  | Keitai Denjuu Telefang - Power Version | `8B61CFCC` | — |
 |  | Keitai Denjuu Telefang - Speed Version | `FB528F66` | — |
 |  | Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen | `72895639` | — |
-| ✅ | **Kidou Senkan Nadesico - Ruri Ruri Mahjong** | `6427CD7A` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
+| ✅ | **Kidou Senkan Nadesico - Ruri Ruri Mahjong** | `6427CD7A` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2) |
 |  | Kikansha Thomas - Sodor-tou no Nakama-tachi | `223BB19C` | — |
 | ✅ | **Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou** | `DE52FFDC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 |  | Kinniku Banzuke GB - Chousensha wa Kimida! | `E2E4328B` | — |

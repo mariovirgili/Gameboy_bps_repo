@@ -755,7 +755,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BD3039E5",
@@ -4590,7 +4590,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -7564,6 +7564,34 @@
    ],
    "produced_by": []
   },
+  "43A0FCC6": {
+   "crc32": "43A0FCC6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "564a27fa325160d7",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "43A0FCC6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.2/nadesico-en-1.2.bps",
+     "sha256": "564a27fa325160d750ee2b5eabf1476652ff9d4f9dd5e8d295188f4a73fba7e1",
+     "size": 186969,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2",
+     "notes": "Game page, screenshots and patching instructions\n\nVersion 1.2 restores spaces after button prompts in 24 conversations, removes an extra button press in Harumi’s challenge and restores “The End” below the Game Over lettering. It also fixes two unused developer messages. In Debug Edition, the full title stays visible with a saved game and the event list shows all 60 values across three pages.\n\nApply one patch to the original Japanese ROM (CRC32 `6427CD7A`).\n\n- Standard edition `nadesico-en-1.2.bps` produces CRC32 `43A0FCC6`.\n- Debug Edition `nadesico-en-debug-1.2.bps` produces CRC32 `E5E5DADD` and enables the developer menus and match skipper.\n\nScripted emulator tests covered the tournament, free play, link matches and printer cards. Both endings were checked separately using developer shortcuts or direct entry.\n\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
+  },
   "448B11D2": {
    "crc32": "448B11D2",
    "size": 262144,
@@ -9243,6 +9271,34 @@
     }
    ],
    "produced_by": []
+  },
+  "4FE62D81": {
+   "crc32": "4FE62D81",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6968531f90824c8d",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "4FE62D81",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.2/monster-race-okawari-en-v1.0.2.bps",
+     "sha256": "6968531f90824c8dc8b99332aa9583a48f9325f1a3ad1a366d31f522300affe0",
+     "size": 201484,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2",
+     "notes": "Monster Race Okawari v1.0.2 fixes scrambled letters when you confirm a name, change case, page through Stats and Species, or return to the bag and Start menu. The cursor now skips empty rows. You can edit story monsters’ nicknames and restore the original name by pressing B in an empty field.\n\nSaves from the v1.0 and v1.0.1 English patches still work. Start a new game if you previously played in Japanese.\n\nApply the BPS to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 `BD3039E5`. The patched ROM has CRC32 `4FE62D81`.\n\nGame page, screenshots and hidden sound test\n\nScripted emulator tests covered the first 90 minutes in both languages. Separate tests covered later scenes and the ending.\n\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
   },
   "4FE9E966": {
    "crc32": "4FE9E966",
@@ -11644,7 +11700,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "CAFE0D2B",
@@ -12266,13 +12322,53 @@
    ],
    "patches": [
     {
+     "id": "564a27fa325160d7",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "43A0FCC6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.2/nadesico-en-1.2.bps",
+     "sha256": "564a27fa325160d750ee2b5eabf1476652ff9d4f9dd5e8d295188f4a73fba7e1",
+     "size": 186969,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2",
+     "notes": "Game page, screenshots and patching instructions\n\nVersion 1.2 restores spaces after button prompts in 24 conversations, removes an extra button press in Harumi’s challenge and restores “The End” below the Game Over lettering. It also fixes two unused developer messages. In Debug Edition, the full title stays visible with a saved game and the event list shows all 60 values across three pages.\n\nApply one patch to the original Japanese ROM (CRC32 `6427CD7A`).\n\n- Standard edition `nadesico-en-1.2.bps` produces CRC32 `43A0FCC6`.\n- Debug Edition `nadesico-en-debug-1.2.bps` produces CRC32 `E5E5DADD` and enables the developer menus and match skipper.\n\nScripted emulator tests covered the tournament, free play, link matches and printer cards. Both endings were checked separately using developer shortcuts or direct entry.\n\nNot tested on real hardware.\nNot played through by hand."
+    },
+    {
+     "id": "4014404db62aef44",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "E5E5DADD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.2/nadesico-en-debug-1.2.bps",
+     "sha256": "4014404db62aef4424362863b17299ea4a5def80745373c352500ef1426a4038",
+     "size": 187514,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2",
+     "notes": "Game page, screenshots and patching instructions\n\nVersion 1.2 restores spaces after button prompts in 24 conversations, removes an extra button press in Harumi’s challenge and restores “The End” below the Game Over lettering. It also fixes two unused developer messages. In Debug Edition, the full title stays visible with a saved game and the event list shows all 60 values across three pages.\n\nApply one patch to the original Japanese ROM (CRC32 `6427CD7A`).\n\n- Standard edition `nadesico-en-1.2.bps` produces CRC32 `43A0FCC6`.\n- Debug Edition `nadesico-en-debug-1.2.bps` produces CRC32 `E5E5DADD` and enables the developer menus and match skipper.\n\nScripted emulator tests covered the tournament, free play, link matches and printer cards. Both endings were checked separately using developer shortcuts or direct entry.\n\nNot tested on real hardware.\nNot played through by hand."
+    },
+    {
      "id": "63b84cfdda6be224",
      "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
      "variant": "nadesico-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -12292,7 +12388,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -18235,6 +18331,57 @@
     }
    ]
   },
+  "98F63BD4": {
+   "crc32": "98F63BD4",
+   "size": 1048576,
+   "names": [
+    "Azarashi Sentai Inazuma - Dokidoki Daisakusen!",
+    "Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "531d7f759a6f4b0c",
+     "game": "Azarashi Sentai Inazuma",
+     "variant": "Azarashi.Sentai.Inazuma.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98F63BD4",
+     "target_crc32": "F5CB9203",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AzarashiSentaiInazumaGBC_0.9/Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps",
+     "sha256": "531d7f759a6f4b0c577e0d31743f7f8312f4134d8ad0b6899fef285fbac72141",
+     "size": 87863,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9",
+     "notes": "**Azarashi Sentai Inazuma: Dokidoki Daisakusen!?** (Omega Project, \"Seal Squadron Inazuma: Heart-Pounding Mission!?\") is a silly party game about a squad of rock-star seals. The Polar Bear King and his henchman Octopus take over the ramen shop, so Red, Blue, Green and Pink train in the mini games of the town: dancing skeletons, bowling, a crane game, a drum-and-guitar sound game, a ramen speed game and a shooting game. The better the rank, the more cards and Transform Power they get for the fights against Octopus and the giant King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)*, 1 MB, CRC32 98F63BD4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps` | normal | F5CB9203 |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D94E7D14 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "8fce10df457ebaa8",
+     "game": "Azarashi Sentai Inazuma",
+     "variant": "Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98F63BD4",
+     "target_crc32": "D94E7D14",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AzarashiSentaiInazumaGBC_0.9/Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8fce10df457ebaa81ae485424c2b683c38d0aeb37f6c1d4b93d159011ea3ec76",
+     "size": 87968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9",
+     "notes": "**Azarashi Sentai Inazuma: Dokidoki Daisakusen!?** (Omega Project, \"Seal Squadron Inazuma: Heart-Pounding Mission!?\") is a silly party game about a squad of rock-star seals. The Polar Bear King and his henchman Octopus take over the ramen shop, so Red, Blue, Green and Pink train in the mini games of the town: dancing skeletons, bowling, a crane game, a drum-and-guitar sound game, a ramen speed game and a shooting game. The better the rank, the more cards and Transform Power they get for the fights against Octopus and the giant King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)*, 1 MB, CRC32 98F63BD4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps` | normal | F5CB9203 |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D94E7D14 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "991965DD": {
    "crc32": "991965DD",
    "size": 2097152,
@@ -20579,7 +20726,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6427CD7A",
@@ -22875,30 +23022,31 @@
    "crc32": "BD3039E5",
    "size": 524288,
    "names": [
+    "Apply the BPS to Monster Race Okawari (Japan) (SGB Enhanced)",
     "Apply to Monster Race Okawari (Japan) (SGB Enhanced)",
     "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan)",
     "Monster Race Okawari"
    ],
    "patches": [
     {
-     "id": "aa7be0e7c1c27147",
+     "id": "6968531f90824c8d",
      "game": "Monster Race Okawari",
-     "variant": "monster-race-okawari-en-v1.0.1",
-     "version": "1.0.1",
+     "variant": "monster-race-okawari-en-v1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "BD3039E5",
-     "target_crc32": "0769233C",
+     "target_crc32": "4FE62D81",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.1/monster-race-okawari-en-v1.0.1.bps",
-     "sha256": "aa7be0e7c1c27147f7f00894c9050956fc7a5da2e681424a46f50b425e978b35",
-     "size": 201054,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.2/monster-race-okawari-en-v1.0.2.bps",
+     "sha256": "6968531f90824c8dc8b99332aa9583a48f9325f1a3ad1a366d31f522300affe0",
+     "size": 201484,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
-     "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2",
+     "notes": "Monster Race Okawari v1.0.2 fixes scrambled letters when you confirm a name, change case, page through Stats and Species, or return to the bag and Start menu. The cursor now skips empty rows. You can edit story monsters’ nicknames and restore the original name by pressing B in an empty field.\n\nSaves from the v1.0 and v1.0.1 English patches still work. Start a new game if you previously played in Japanese.\n\nApply the BPS to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 `BD3039E5`. The patched ROM has CRC32 `4FE62D81`.\n\nGame page, screenshots and hidden sound test\n\nScripted emulator tests covered the first 90 minutes in both languages. Separate tests covered later scenes and the ending.\n\nNot tested on real hardware.\nNot played through by hand."
     },
     {
      "id": "bceb61bc07a2ed4c",
@@ -22919,6 +23067,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0",
      "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan), CRC32 BD3039E5; the patched ROM's CRC32 is 792033B0. Start a new game: a save from the Japanese game does not work. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race-okawari/README.md"
+    },
+    {
+     "id": "aa7be0e7c1c27147",
+     "game": "Monster Race Okawari",
+     "variant": "monster-race-okawari-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD3039E5",
+     "target_crc32": "0769233C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/monster-race-okawari-v1.0.1/monster-race-okawari-en-v1.0.1.bps",
+     "sha256": "aa7be0e7c1c27147f7f00894c9050956fc7a5da2e681424a46f50b425e978b35",
+     "size": 201054,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.1",
+     "notes": "Fixes over v1.0. A save from v1.0 carries on working.\n\n* Using a herb or drink now names the stat that went up.\n* The species page in the photo book is laid out less tightly.\n* Paging through the Album no longer turns the end of many monster descriptions into one repeated character.\n* Photo printouts now show the monster's name and the album title.\n* Three garbled messages, the Start menu, a map label and the habitat box are fixed.\n* The hidden sound test is now documented.\n\nApply to Monster Race Okawari (Japan) (SGB Enhanced), CRC32 BD3039E5. Patched ROM CRC32 0769233C.\nNot tested on real hardware. Not played through by hand."
     }
    ],
    "produced_by": []
@@ -25178,13 +25346,33 @@
    ],
    "patches": [
     {
+     "id": "4c6f6cd5ab9585a6",
+     "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
+     "variant": "3-pun-yosou-en-v1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CAFE0D2B",
+     "target_crc32": "FA9887D2",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/3-pun-yosou-v1.2/3-pun-yosou-en-v1.2.bps",
+     "sha256": "4c6f6cd5ab9585a69b8171d8d21cecc9d08459b583123a5697446f3a6b3c7aac",
+     "size": 5783,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2",
+     "notes": "This AI-assisted English translation patch fixes two display problems in 3-pun Yosou: Umaban Club. The hand cursor now leaves a two-pixel gap before the selected text. The Results / Finish menu clears the previous question, so stray letters no longer appear behind the menu.\n\nApply `3-pun-yosou-en-v1.2.bps` to your original Japanese Game Boy ROM (CRC32 `CAFE0D2B`). The patched ROM has CRC32 `FA9887D2`. Saves from v1.1 still work.\n\n**Warning** — Pressing A+B+Start+Select together erases all saved races in both the original and the English version.\n\nScripted emulator tests covered both input modes, all 11 tracks, all 12 saved races and their erase prompts. No debug menu, sound test or cheat code was found.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and patching instructions"
+    },
+    {
      "id": "a1c2340ca770f60b",
      "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
      "variant": "3-pun-yosou-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "CAFE0D2B",
@@ -27398,6 +27586,34 @@
     }
    ]
   },
+  "D94E7D14": {
+   "crc32": "D94E7D14",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8fce10df457ebaa8",
+     "game": "Azarashi Sentai Inazuma",
+     "variant": "Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98F63BD4",
+     "target_crc32": "D94E7D14",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AzarashiSentaiInazumaGBC_0.9/Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8fce10df457ebaa81ae485424c2b683c38d0aeb37f6c1d4b93d159011ea3ec76",
+     "size": 87968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9",
+     "notes": "**Azarashi Sentai Inazuma: Dokidoki Daisakusen!?** (Omega Project, \"Seal Squadron Inazuma: Heart-Pounding Mission!?\") is a silly party game about a squad of rock-star seals. The Polar Bear King and his henchman Octopus take over the ramen shop, so Red, Blue, Green and Pink train in the mini games of the town: dancing skeletons, bowling, a crane game, a drum-and-guitar sound game, a ramen speed game and a shooting game. The better the rank, the more cards and Transform Power they get for the fights against Octopus and the giant King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)*, 1 MB, CRC32 98F63BD4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps` | normal | F5CB9203 |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D94E7D14 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "D95C544C": {
    "crc32": "D95C544C",
    "size": 4194304,
@@ -28680,6 +28896,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E5E5DADD": {
+   "crc32": "E5E5DADD",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4014404db62aef44",
+     "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+     "variant": "nadesico-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6427CD7A",
+     "target_crc32": "E5E5DADD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.2/nadesico-en-debug-1.2.bps",
+     "sha256": "4014404db62aef4424362863b17299ea4a5def80745373c352500ef1426a4038",
+     "size": 187514,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2",
+     "notes": "Game page, screenshots and patching instructions\n\nVersion 1.2 restores spaces after button prompts in 24 conversations, removes an extra button press in Harumi’s challenge and restores “The End” below the Game Over lettering. It also fixes two unused developer messages. In Debug Edition, the full title stays visible with a saved game and the event list shows all 60 values across three pages.\n\nApply one patch to the original Japanese ROM (CRC32 `6427CD7A`).\n\n- Standard edition `nadesico-en-1.2.bps` produces CRC32 `43A0FCC6`.\n- Debug Edition `nadesico-en-debug-1.2.bps` produces CRC32 `E5E5DADD` and enables the developer menus and match skipper.\n\nScripted emulator tests covered the tournament, free play, link matches and printer cards. Both endings were checked separately using developer shortcuts or direct entry.\n\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
   },
   "E655632C": {
    "crc32": "E655632C",
@@ -30732,6 +30976,34 @@
     }
    ]
   },
+  "F5CB9203": {
+   "crc32": "F5CB9203",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "531d7f759a6f4b0c",
+     "game": "Azarashi Sentai Inazuma",
+     "variant": "Azarashi.Sentai.Inazuma.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98F63BD4",
+     "target_crc32": "F5CB9203",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AzarashiSentaiInazumaGBC_0.9/Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps",
+     "sha256": "531d7f759a6f4b0c577e0d31743f7f8312f4134d8ad0b6899fef285fbac72141",
+     "size": 87863,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9",
+     "notes": "**Azarashi Sentai Inazuma: Dokidoki Daisakusen!?** (Omega Project, \"Seal Squadron Inazuma: Heart-Pounding Mission!?\") is a silly party game about a squad of rock-star seals. The Polar Bear King and his henchman Octopus take over the ramen shop, so Red, Blue, Green and Pink train in the mini games of the town: dancing skeletons, bowling, a crane game, a drum-and-guitar sound game, a ramen speed game and a shooting game. The better the rank, the more cards and Transform Power they get for the fights against Octopus and the giant King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)*, 1 MB, CRC32 98F63BD4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps` | normal | F5CB9203 |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D94E7D14 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "F606D369": {
    "crc32": "F606D369",
    "size": 2097152,
@@ -31498,6 +31770,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9",
      "notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
+    }
+   ]
+  },
+  "FA9887D2": {
+   "crc32": "FA9887D2",
+   "size": 65536,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4c6f6cd5ab9585a6",
+     "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
+     "variant": "3-pun-yosou-en-v1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "CAFE0D2B",
+     "target_crc32": "FA9887D2",
+     "target_size": 65536,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/3-pun-yosou-v1.2/3-pun-yosou-en-v1.2.bps",
+     "sha256": "4c6f6cd5ab9585a69b8171d8d21cecc9d08459b583123a5697446f3a6b3c7aac",
+     "size": 5783,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2",
+     "notes": "This AI-assisted English translation patch fixes two display problems in 3-pun Yosou: Umaban Club. The hand cursor now leaves a two-pixel gap before the selected text. The Results / Finish menu clears the previous question, so stray letters no longer appear behind the menu.\n\nApply `3-pun-yosou-en-v1.2.bps` to your original Japanese Game Boy ROM (CRC32 `CAFE0D2B`). The patched ROM has CRC32 `FA9887D2`. Saves from v1.1 still work.\n\n**Warning** — Pressing A+B+Start+Select together erases all saved races in both the original and the English version.\n\nScripted emulator tests covered both input modes, all 11 tracks, all 12 saved races and their erase prompts. No debug menu, sound test or cheat code was found.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and patching instructions"
     }
    ]
   },

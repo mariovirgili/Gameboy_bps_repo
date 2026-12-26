@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "43A0FCC6"
+ },
+ "crc32": "43A0FCC6",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "564a27fa325160d7",
+   "game": "Kidou Senkan Nadesico: Ruri Ruri Mahjong",
+   "variant": "nadesico-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6427CD7A",
+   "target_crc32": "43A0FCC6",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nadesico-v1.2/nadesico-en-1.2.bps",
+   "sha256": "564a27fa325160d750ee2b5eabf1476652ff9d4f9dd5e8d295188f4a73fba7e1",
+   "size": 186969,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2",
+   "notes": "Game page, screenshots and patching instructions\n\nVersion 1.2 restores spaces after button prompts in 24 conversations, removes an extra button press in Harumi’s challenge and restores “The End” below the Game Over lettering. It also fixes two unused developer messages. In Debug Edition, the full title stays visible with a saved game and the event list shows all 60 values across three pages.\n\nApply one patch to the original Japanese ROM (CRC32 `6427CD7A`).\n\n- Standard edition `nadesico-en-1.2.bps` produces CRC32 `43A0FCC6`.\n- Debug Edition `nadesico-en-debug-1.2.bps` produces CRC32 `E5E5DADD` and enables the developer menus and match skipper.\n\nScripted emulator tests covered the tournament, free play, link matches and printer cards. Both endings were checked separately using developer shortcuts or direct entry.\n\nNot tested on real hardware.\nNot played through by hand."
+  }
+ ]
+}

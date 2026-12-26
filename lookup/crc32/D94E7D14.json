@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D94E7D14"
+ },
+ "crc32": "D94E7D14",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8fce10df457ebaa8",
+   "game": "Azarashi Sentai Inazuma",
+   "variant": "Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "98F63BD4",
+   "target_crc32": "D94E7D14",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AzarashiSentaiInazumaGBC_0.9/Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "8fce10df457ebaa81ae485424c2b683c38d0aeb37f6c1d4b93d159011ea3ec76",
+   "size": 87968,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9",
+   "notes": "**Azarashi Sentai Inazuma: Dokidoki Daisakusen!?** (Omega Project, \"Seal Squadron Inazuma: Heart-Pounding Mission!?\") is a silly party game about a squad of rock-star seals. The Polar Bear King and his henchman Octopus take over the ramen shop, so Red, Blue, Green and Pink train in the mini games of the town: dancing skeletons, bowling, a crane game, a drum-and-guitar sound game, a ramen speed game and a shooting game. The better the rank, the more cards and Transform Power they get for the fights against Octopus and the giant King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Azarashi Sentai Inazuma - Dokidoki Daisakusen! (Japan)*, 1 MB, CRC32 98F63BD4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.bps` | normal | F5CB9203 |\n| `Azarashi.Sentai.Inazuma.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D94E7D14 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}

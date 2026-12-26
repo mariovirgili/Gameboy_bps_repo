@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FA9887D2"
+ },
+ "crc32": "FA9887D2",
+ "size": 65536,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4c6f6cd5ab9585a6",
+   "game": "English translation patch v1.1 (made with AI). Apply to 3-pun Yosou - Umaban Club",
+   "variant": "3-pun-yosou-en-v1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CAFE0D2B",
+   "target_crc32": "FA9887D2",
+   "target_size": 65536,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/3-pun-yosou-v1.2/3-pun-yosou-en-v1.2.bps",
+   "sha256": "4c6f6cd5ab9585a69b8171d8d21cecc9d08459b583123a5697446f3a6b3c7aac",
+   "size": 5783,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2",
+   "notes": "This AI-assisted English translation patch fixes two display problems in 3-pun Yosou: Umaban Club. The hand cursor now leaves a two-pixel gap before the selected text. The Results / Finish menu clears the previous question, so stray letters no longer appear behind the menu.\n\nApply `3-pun-yosou-en-v1.2.bps` to your original Japanese Game Boy ROM (CRC32 `CAFE0D2B`). The patched ROM has CRC32 `FA9887D2`. Saves from v1.1 still work.\n\n**Warning** — Pressing A+B+Start+Select together erases all saved races in both the original and the English version.\n\nScripted emulator tests covered both input modes, all 11 tracks, all 12 saved races and their erase prompts. No debug menu, sound test or cheat code was found.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and patching instructions"
+  }
+ ]
+}
