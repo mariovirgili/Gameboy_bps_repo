@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 153 |
+| Game Boy Color | 385 | 154 |
 
 Last change to the patch catalog: 2026-12-26.
 
-## Titles with translation patches (258)
+## Titles with translation patches (259)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -121,6 +121,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | Kanzume Monsters Parfait | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
+| ✅ | Kawaii Pet Shop Monogatari 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.1) |
 | ✅ | Kikou Keisatsu Metal Jack | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/metal-jack-v1.0) |
@@ -935,7 +936,7 @@ Last change to the patch catalog: 2026-12-26.
 | ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 |  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
 |  | Kawaii Pet Shop Monogatari | `44767443` | — |
-|  | Kawaii Pet Shop Monogatari 2 | `3791DCA1` `6FCE1AD0` | — |
+| ✅ | **Kawaii Pet Shop Monogatari 2** | `3791DCA1` `6FCE1AD0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
 |  | Keibajou e Ikou! Wide | `710286EA` | — |
 |  | Keitai Denjuu Telefang - Power Version | `8B61CFCC` | — |
 |  | Keitai Denjuu Telefang - Speed Version | `FB528F66` | — |
