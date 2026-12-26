@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4BE9B159"
+ },
+ "crc32": "4BE9B159",
+ "size": 1048576,
+ "names": [
+  "Sweet Ange",
+  "Sweet Ange (Japan) (SGB Enhanced) (GB Compatible).gbc"
+ ],
+ "patches": [
+  {
+   "id": "bbf7bf6718d62d51",
+   "game": "Sweet Ange",
+   "variant": "Sweet.Ange.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4BE9B159",
+   "target_crc32": "418717F4",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SweetAngeGBC_0.9/Sweet.Ange.GBC.EN.v0.9.bps",
+   "sha256": "bbf7bf6718d62d51f9b16338c746bbae24fb037f5cf8e41e47024ee887681f07",
+   "size": 217434,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SweetAngeGBC_0.9",
+   "notes": "**Sweet Ange** (スウィートアンジェ) is a baking and friendship game for the Game Boy Color. Collect ingredients and recipes, make sweets, build friendships and compete in the Rose Contest.\n\n> **Please read:** This AI-assisted translation is a personal project, shared as-is. Please do not upload it to ROM hacking sites (including romhacking.net). It has not had exhaustive human playtesting.\n\n## How to patch\nApply `Sweet.Ange.GBC.EN.v0.9.bps` to your own clean `Sweet Ange (Japan) (SGB Enhanced) (GB Compatible).gbc` (1 MiB), with Floating IPS, beat or ROM Patcher JS.\n\n| Original CRC32 | Patched CRC32 |\n|---|---|\n| `4BE9B159` | `418717F4` |\n\nKeep the .gbc extension. No ROM is included.\n\n## What's translated\n- All 2,374 extracted script records, 573 static entries and 267 additional UI fields, revised against Japanese.\n- Title, main menus, recipes, ingredient cards, shop, name input, character and location labels, Extras and results.\n- Rebuilt pointers, preserved controls, fitted text; fixed fan-screen blank tile corruption and result percentage alignment.\n\n## How it was made\nChatGPT reviewed the Japanese and English, rebuilt script banks and graphics, and checked BPS round-trip using Python and PyBoy.\n\n## Testing / known issues\nTested opening, tutorial, baking/shopping, 15 preliminary outings, save/load and cold boot Continue, Extras, link cancellation/errors, contest and elimination/victory endings (Tulip). Qualification and victory paths used temporary emulator-RAM QA fixtures, not …"
+  }
+ ],
+ "produced_by": []
+}

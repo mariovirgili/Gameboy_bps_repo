@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-26T14:41:24+00:00",
+  "generated_at": "2026-12-26T18:34:10+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 616,
+  "count": 618,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1468,10 +1468,10 @@
       "first_seen": "2026-12-23"
     },
     {
-      "id": "01d7c766d925aa80",
+      "id": "dc989fb8ccbf603b",
       "game": "Bakusou Dekotora Densetsu GB Special",
-      "variant": "BakusouDekotora.GBC.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -1481,7 +1481,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "92C8B9B5",
-      "target_crc32": "50366DEC",
+      "target_crc32": "625E5111",
       "source_rom": {
         "crc32": "92C8B9B5",
         "size": 1048576,
@@ -1489,19 +1489,19 @@
         "name": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)"
       },
       "target_rom": {
-        "crc32": "50366DEC",
+        "crc32": "625E5111",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps",
-      "size": 259006,
-      "sha256": "01d7c766d925aa80794ee61d5fa06b5eef51ef3807fd9d39852d5d91ec702e34",
+      "file_name": "BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 259154,
+      "sha256": "dc989fb8ccbf603bb0c1ee71a0b2dcb8d28266ce9506f4a9108757c5484783bd",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "57240F22",
+      "patch_crc32_footer": "4AE2841D",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -1509,23 +1509,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BakusouDekotoraGBC_0.9",
-        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.c",
+        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.1.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
         "published_at": "2026-12-25T10:15:41Z",
         "prerelease": false,
-        "asset_name": "BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:939938360:2026-12-25T10:15:21Z:259006",
-        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.bps` | normal | D2586180 |\n| `BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50366DEC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.bps\" \"Bakusou Dekotora Densetsu GB …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:947986301:2026-12-26T18:32:03Z:259154",
+        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
       },
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
-      "id": "83c895b6a92cf572",
+      "id": "54c3a1525be8e6db",
       "game": "Bakusou Dekotora Densetsu GB Special",
-      "variant": "BakusouDekotora.GBC.EN.v0.9",
-      "version": "0.9",
+      "variant": "BakusouDekotora.GBC.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -1535,7 +1535,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "92C8B9B5",
-      "target_crc32": "D2586180",
+      "target_crc32": "58C17067",
       "source_rom": {
         "crc32": "92C8B9B5",
         "size": 1048576,
@@ -1543,19 +1543,19 @@
         "name": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)"
       },
       "target_rom": {
-        "crc32": "D2586180",
+        "crc32": "58C17067",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "BakusouDekotora.GBC.EN.v0.9.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.bps",
-      "size": 258206,
-      "sha256": "83c895b6a92cf5723857386158f84967609c53ff2af674c4a23879d530fac7ca",
+      "file_name": "BakusouDekotora.GBC.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.bps",
+      "size": 258354,
+      "sha256": "54c3a1525be8e6dbeef23197abbe6e2f2f88b3e78e7ece44922f676ca451be45",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "4C88669C",
+      "patch_crc32_footer": "FC4B265E",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -1563,17 +1563,17 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BakusouDekotoraGBC_0.9",
-        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.c",
+        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.1.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
         "published_at": "2026-12-25T10:15:41Z",
         "prerelease": false,
-        "asset_name": "BakusouDekotora.GBC.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.bps",
+        "asset_name": "BakusouDekotora.GBC.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:939938235:2026-12-25T10:15:20Z:258206",
-        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.bps` | normal | D2586180 |\n| `BakusouDekotora.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 50366DEC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.bps\" \"Bakusou Dekotora Densetsu GB …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:947986139:2026-12-26T18:32:03Z:258354",
+        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
       },
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "id": "9af37ced55a23860",
@@ -2874,7 +2874,7 @@
       "version": "1.0",
       "language": "en",
       "platform": "gb",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -2919,6 +2919,59 @@
         "release_notes": "First release of the English translation of Chibi Maruko-chan: Okozukai Daisakusen! (Game Boy). Apply to the Japanese ROM with CRC32 EAB175FF; the patched ROM is ADE5121A. See games/chibi-maruko-okozukai/README.md for details."
       },
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "6f5b2421237682fa",
+      "game": "Chibi Maruko-chan: Operation Allowance!",
+      "variant": "chibi-maruko-okozukai-en-v1.0.1",
+      "version": "1.0.1",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "EAB175FF",
+      "target_crc32": "81150A87",
+      "source_rom": {
+        "crc32": "EAB175FF",
+        "size": 65536,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "81150A87",
+        "size": 131072,
+        "crc32_from": "bps"
+      },
+      "file_name": "chibi-maruko-okozukai-en-v1.0.1.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/chibi-maruko-okozukai-v1.0.1/chibi-maruko-okozukai-en-v1.0.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/chibi-maruko-okozukai-v1.0.1/chibi-maruko-okozukai-en-v1.0.1.bps",
+      "size": 26216,
+      "sha256": "6f5b2421237682fac7f25a9a803c2304c83b0f8b87e68223dc1685c711507261",
+      "patch_crc32": "2144DF1C",
+      "source_size": 65536,
+      "target_size": 131072,
+      "patch_crc32_footer": "7431D826",
+      "patch_checksum_ok": true,
+      "bps_metadata": "chibi-maruko-okozukai-en-v1.0.1 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "chibi-maruko-okozukai-v1.0.1",
+        "release_name": "Chibi Maruko-chan: Operation Allowance! v1.0.1",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0.1",
+        "published_at": "2026-12-26T16:54:37Z",
+        "prerelease": false,
+        "asset_name": "chibi-maruko-okozukai-en-v1.0.1.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/chibi-maruko-okozukai-v1.0.1/chibi-maruko-okozukai-en-v1.0.1.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:947547365:2026-12-26T16:54:36Z:26216",
+        "release_notes": "# Chibi Maruko-chan – Operation Allowance! v1.0.1\n\nThe bank now shows the correct savings total even before you open Status.\nTown characters no longer cover messages, including notices from a second player.\nDepartment store prices now line up with the word “yen”.\n\nApply the BPS to the original Japanese Game Boy ROM with CRC32 `EAB175FF`.\nThe patched ROM has CRC32 `81150A87`.\n\nChecked by scripted play in PyBoy and linked consoles in SameBoy.\nNot tested on real hardware.\nNot played through by hand."
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "8ff4d50a399f5422",
@@ -30670,6 +30723,60 @@
         "release_notes": "**Sutte Hakkun** (Nintendo, 1996) is a puzzle platformer. Hakkun sucks up blocks and colours with his beak and spits them out elsewhere to build a way to the exit. The series is known from the Super Famicom. This is the unreleased Game Boy version, a prototype with 1-player stages, a 2-player battle, Super Game Boy colours and a complete ending.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Sutte Hakkun (Japan) (Proto)*, 256 KB, CRC32 BEE3A291) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sutte.Hakkun.GB.EN.v0.9.bps` | normal | A743F252 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sutte.Hakkun.GB.EN.v0.9.bps\" \"Sutte Hakkun (Japan) (Proto).gb\" \"Sutte Hakkun (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is …"
       },
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "bbf7bf6718d62d51",
+      "game": "Sweet Ange",
+      "variant": "Sweet.Ange.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "4BE9B159",
+      "target_crc32": "418717F4",
+      "source_rom": {
+        "crc32": "4BE9B159",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Sweet Ange (Japan) (SGB Enhanced) (GB Compatible).gbc"
+      },
+      "target_rom": {
+        "crc32": "418717F4",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Sweet.Ange.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/SweetAngeGBC_0.9/Sweet.Ange.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SweetAngeGBC_0.9/Sweet.Ange.GBC.EN.v0.9.bps",
+      "size": 217434,
+      "sha256": "bbf7bf6718d62d51f9b16338c746bbae24fb037f5cf8e41e47024ee887681f07",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "C33A15AF",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "SweetAngeGBC_0.9",
+        "release_name": "[GBC Release] Sweet Ange (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SweetAngeGBC_0.9",
+        "published_at": "2026-12-26T18:02:47Z",
+        "prerelease": false,
+        "asset_name": "Sweet.Ange.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/SweetAngeGBC_0.9/Sweet.Ange.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:947858766:2026-12-26T18:02:37Z:217434",
+        "release_notes": "**Sweet Ange** (スウィートアンジェ) is a baking and friendship game for the Game Boy Color. Collect ingredients and recipes, make sweets, build friendships and compete in the Rose Contest.\n\n> **Please read:** This AI-assisted translation is a personal project, shared as-is. Please do not upload it to ROM hacking sites (including romhacking.net). It has not had exhaustive human playtesting.\n\n## How to patch\nApply `Sweet.Ange.GBC.EN.v0.9.bps` to your own clean `Sweet Ange (Japan) (SGB Enhanced) (GB Compatible).gbc` (1 MiB), with Floating IPS, beat or ROM Patcher JS.\n\n| Original CRC32 | Patched CRC32 |\n|---|---|\n| `4BE9B159` | `418717F4` |\n\nKeep the .gbc extension. No ROM is included.\n\n## What's translated\n- All 2,374 extracted script records, 573 static entries and 267 additional UI fields, revised against Japanese.\n- Title, main menus, recipes, ingredient cards, shop, name input, character and location labels, Extras and results.\n- Rebuilt pointers, preserved controls, fitted text; fixed fan-screen blank tile corruption and result percentage alignment.\n\n## How it was made\nChatGPT reviewed the Japanese and English, rebuilt script banks and graphics, and checked BPS round-trip using Python and PyBoy.\n\n## Testing / known issues\nTested opening, tutorial, baking/shopping, 15 preliminary outings, save/load and cold boot Continue, Extras, link cancellation/errors, contest and elimination/victory endings (Tulip). Qualification and victory paths used temporary emulator-RAM QA fixtures, not …"
+      },
+      "first_seen": "2026-12-26"
     },
     {
       "id": "5dce2dc437f9ab83",
