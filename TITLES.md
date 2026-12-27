@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 174 |
+| Game Boy Color | 385 | 175 |
 
 Last change to the patch catalog: 2026-12-27.
 
-## Titles with translation patches (279)
+## Titles with translation patches (280)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -43,6 +43,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
 | ✅ | Burger Paradise International | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9) |
 | ✅ | Chachamaru Boukenki 3 - Abyss no Tou | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
+| ✅ | Chee-Chai Alien | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CheeChaiAlienGBC_0.9) |
 | ✅ | Chibi Maruko-chan - Okozukai Daisakusen! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chibi-maruko-okozukai-v1.0.1) |
 | ✅ | Chiki Chiki Tengoku | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChikiChikiHeavenGB_0.9) |
 | ✅ | Chou Mashin Eiyuu Den Wataru - Mazekko Monster | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-v1.0) |
@@ -816,7 +817,7 @@ Last change to the patch catalog: 2026-12-27.
 |  | Cardcaptor Sakura - Itsumo Sakura-chan to Issho | `43F28E22` `7243E258` `89BA58ED` | — |
 |  | Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai | `F78F7998` | — |
 |  | Checkmate | `1AAB415D` | — |
-|  | Chee-Chai Alien | `9E988FFE` | — |
+| ✅ | **Chee-Chai Alien** | `9E988FFE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CheeChaiAlienGBC_0.9) |
 |  | Chi to Ase to Namida no Koukou Yakyuu | `3C39BCAB` | — |
 |  | Chibi Maruko-chan - Go Chounai Minna de Game Da yo! | `20FAA0D1` | — |
 |  | Choro Q - Hyper Customable GB | `65610CA4` | — |
