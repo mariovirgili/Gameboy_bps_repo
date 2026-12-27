@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "21ED22AD"
+ },
+ "crc32": "21ED22AD",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "66c9f56d6499b87a",
+   "game": "Go Go Ackman",
+   "variant": "go-go-ackman-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "61D80946",
+   "target_crc32": "21ED22AD",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.1/go-go-ackman-en-1.1.bps",
+   "sha256": "66c9f56d6499b87ad3019bde0cc749b63ac1079e01fd872dd53e29b1b0ec7e34",
+   "size": 11728,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1",
+   "notes": "# Go Go Ackman English v1.1\n\nThe hidden stage selector now shows the stage you picked, even when you\nscroll quickly or wrap around. This update also translates a duplicate\nstage graphic in the archive.\n\nApply `go-go-ackman-en-1.1.bps` to the original Japanese ROM (CRC32\n`61D80946`). The patched ROM has CRC32 `21ED22AD`.\n\n- For stage select, hold B and Start through the title fade. Use Up or\n  Down to choose a stage, then press Start.\n- For all abilities, hold A, B and Select and press Start on the title.\n- Left and Right on the title change the difficulty. Four stars gives\n  the full ending.\n\nThe original English logo retains the small Japanese reading above it.\nScripted PyBoy tests covered all 20 stages, both initials, every score\nposition and all four difficulty outcomes. The tests used the built-in\nselector and set counters to trigger clears and qualifying scores.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, unused features, patching instructions and AI translation credits."
+  }
+ ]
+}

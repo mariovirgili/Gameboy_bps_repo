@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F74634D3"
+ },
+ "crc32": "F74634D3",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "cf5eba180d0b412f",
+   "game": "Evangelion: Mahjong Instrumentality Project",
+   "variant": "evangelion-mahjong-en-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5337FF55",
+   "target_crc32": "F74634D3",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.3/evangelion-mahjong-en-1.0.3.bps",
+   "sha256": "cf5eba180d0b412f39b8cb4661757a432e1c2775fe4e56bcbee7cf8ca3979d84",
+   "size": 309095,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3",
+   "notes": "## Evangelion Mahjong v1.0.3\n\nThe monochrome Game Boy warning now shows the English subtitle and complete striped border.\nThe boot screen names Studio Saizensen in English. The main menu shows the whole heading\neven when both Continue and the hidden Test Mode are available.\n\nThe final Gauntlet match now reads “Air / My Purest Heart for You”.\nThe debug luck tables keep equal-length numbers aligned across rows.\n\nThe Pocket Printer now prints English copyright lines on Rei, Asuka and Kaworu's cards.\nThe unused Stars command also shows its missing-module message in English.\nThe printouts and link play were checked in emulation.\n\nNot tested on real hardware.\nNot played through by hand.\n\nSome scenes and hidden menus required forced game states. Both Scenario and Suspend saves from v1.0.2 resumed in the emulator.\n\nApply `evangelion-mahjong-en-1.0.3.bps` to a fresh copy of the Japanese ROM (CRC32 `5337FF55`). The English ROM has CRC32 `F74634D3`.\n\nPatch instructions, screenshots, and secrets"
+  }
+ ]
+}

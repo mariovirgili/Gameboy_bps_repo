@@ -979,7 +979,7 @@
      "version": "1.2",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E3B0319E",
@@ -2129,10 +2129,31 @@
    "crc32": "12F74CD4",
    "size": 1048576,
    "names": [
+    "Apply the BPS to Hello Kitty no Beads Koubou (Japan)",
     "First release. Apply to the original Hello Kitty no Beads Koubou (Japan)",
     "Hello Kitty no Beads Factory"
    ],
    "patches": [
+    {
+     "id": "811139ff274367f0",
+     "game": "Hello Kitty's Bead Factory",
+     "variant": "hello-kitty-beads-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "12F74CD4",
+     "target_crc32": "C4C3210B",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hello-kitty-beads-v1.1/hello-kitty-beads-en-1.1.bps",
+     "sha256": "811139ff274367f0143dabd06bd513dc9d29ab9663626b585abfb40449095107",
+     "size": 195701,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1",
+     "notes": "This update fixes overwritten prize and wager names in Versus, corrects player names when linking to a Japanese copy, and aligns digits and the Round and Music labels.\n\nWhen playing against English v1.0, hold Select on the v1.1 console as you press A on 2P Versus. Release Select when the connection screen appears. A Japanese cartridge receives an approximate katakana reading of the English name.\n\nApply the BPS to Hello Kitty no Beads Koubou (Japan), CRC32 `12F74CD4`. The patched CRC32 is `C4C3210B`.\n\nScripted emulator tests included linked play. Some tests used memory edits to unlock collections, finish rounds and trigger rare messages. Physical printer output remains unchecked.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and patching instructions"
+    },
     {
      "id": "34a61c99855ffdb2",
      "game": "Hello Kitty's Bead Factory",
@@ -2140,7 +2161,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "12F74CD4",
@@ -3014,6 +3035,37 @@
     }
    ]
   },
+  "19A73F60": {
+   "crc32": "19A73F60",
+   "size": 2097152,
+   "sha256": "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a",
+   "names": [
+    "Doki x Doki Sasete!!"
+   ],
+   "patches": [
+    {
+     "id": "1ee64f8d8d93a063",
+     "game": "Doki x Doki Sasete!!",
+     "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19A73F60",
+     "target_crc32": "D448B320",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.bps",
+     "sha256": "1ee64f8d8d93a063cf7c80e6793cb89b2fe7c0d20b2c558dd541151d1e563fe3",
+     "size": 484372,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9\n\nAn AI-assisted English translation and ROM hacking project, based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Features\n\n- Semantic review of 9,077 extracted candidate records; 9,076 text records inserted, one non-text record preserved.\n- English story dialogue, choices, and many system messages; expanded text engine with native page pauses.\n- English title and start submenu, Latin name input, birthday/zodiac labels, confirmation and Unit Pops logos.\n- Native optional Japanese keyboard preserved. Some graphical screens (including member profiles and save-slot labels) remain Japanese. Other routes, minigames and endings have not been exhaustively tested. This is a v0.9 **partial localization**, not a claim of complete coverage.\n\n## How to patch\n\nApply the BPS to your own clean Japanese ROM using Floating IPS, beat or ROM Patcher JS. Do not apply it to a prepatched ROM. Keep the .gbc extension.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 19A73F60 | 2,097,152 bytes |\n| Patched | D448B320 | 4,194,304 bytes |\n\nOriginal SHA-256: `e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a`\n\nPatched SHA-256: …"
+    }
+   ],
+   "produced_by": []
+  },
   "19FF5B3E": {
    "crc32": "19FF5B3E",
    "size": 524288,
@@ -3721,6 +3773,34 @@
     }
    ]
   },
+  "21ED22AD": {
+   "crc32": "21ED22AD",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "66c9f56d6499b87a",
+     "game": "Go Go Ackman",
+     "variant": "go-go-ackman-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "61D80946",
+     "target_crc32": "21ED22AD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.1/go-go-ackman-en-1.1.bps",
+     "sha256": "66c9f56d6499b87ad3019bde0cc749b63ac1079e01fd872dd53e29b1b0ec7e34",
+     "size": 11728,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1",
+     "notes": "# Go Go Ackman English v1.1\n\nThe hidden stage selector now shows the stage you picked, even when you\nscroll quickly or wrap around. This update also translates a duplicate\nstage graphic in the archive.\n\nApply `go-go-ackman-en-1.1.bps` to the original Japanese ROM (CRC32\n`61D80946`). The patched ROM has CRC32 `21ED22AD`.\n\n- For stage select, hold B and Start through the title fade. Use Up or\n  Down to choose a stage, then press Start.\n- For all abilities, hold A, B and Select and press Start on the title.\n- Left and Right on the title change the difficulty. Four stars gives\n  the full ending.\n\nThe original English logo retains the small Japanese reading above it.\nScripted PyBoy tests covered all 20 stages, both initials, every score\nposition and all four difficulty outcomes. The tests used the built-in\nselector and set counters to trigger clears and qualifying scores.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, unused features, patching instructions and AI translation credits."
+    }
+   ]
+  },
   "22091ED2": {
    "crc32": "22091ED2",
    "size": 2097152,
@@ -4050,7 +4130,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "94563424",
@@ -5508,7 +5588,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "12F74CD4",
@@ -5627,6 +5707,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9",
      "notes": "**beatmania GB** (Konami, 1999) is the first pocket version of the famous DJ rhythm game: notes fall down five lines, and you hit the keys and the turntable in time with the music. Nearly everything in it was in English already; this patch does the rest.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Beatmania GB (Japan)*, 1 MB, CRC32 0D9CB195) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Beatmania.GB.GBC.EN.v0.9.bps` | normal | 318EEBB9 |\n| `Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 21218C67 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9).gbc\"\n    flips --apply \"Beatmania.GB.GBC.EN.v0.9.ALL.CAPS.bps\" \"Beatmania GB (Japan).gbc\" \"Beatmania GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
+  },
+  "322B6E4F": {
+   "crc32": "322B6E4F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ab4a35826f5be17c",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "322B6E4F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.3/game-boy-wars-2-en-1.3.bps",
+     "sha256": "ab4a35826f5be17c16865ff9a1b6b438170aade822a6209deca9186d86ea81fa",
+     "size": 35809,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.3",
+     "notes": "Game Boy Wars 2 v1.3 shows “Lost” when a unit is wiped out in animated combat. The map editor now marks the space key, and existing saved names still work. The unused battle report labels and ranks are also in English.\n\nApply `game-boy-wars-2-en-1.3.bps` to the original Japanese ROM (CRC32 `E3B0319E`). The patched ROM has CRC32 `322B6E4F`. See the game page for instructions, screenshots and AI translation credits.\n\nHold Select and Start at power-on to skip the opening. To erase all save data, hold A and B on the title menu and press Left, Right, Start. No debug menu was found.\n\nScripted emulator tests covered all 52 map positions, both link modes and the map editor. Test flags opened alternate maps and endings without playing every map to victory.\n\nNot tested on real hardware.\nNot played through by hand."
     }
    ]
   },
@@ -6748,7 +6856,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "95E8FCB1",
@@ -9587,24 +9695,24 @@
    ],
    "patches": [
     {
-     "id": "464b4aaa88d7e7af",
+     "id": "cf5eba180d0b412f",
      "game": "Evangelion: Mahjong Instrumentality Project",
-     "variant": "evangelion-mahjong-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "evangelion-mahjong-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5337FF55",
-     "target_crc32": "D50DA90D",
+     "target_crc32": "F74634D3",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
-     "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
-     "size": 307953,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.3/evangelion-mahjong-en-1.0.3.bps",
+     "sha256": "cf5eba180d0b412f39b8cb4661757a432e1c2775fe4e56bcbee7cf8ca3979d84",
+     "size": 309095,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
-     "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3",
+     "notes": "## Evangelion Mahjong v1.0.3\n\nThe monochrome Game Boy warning now shows the English subtitle and complete striped border.\nThe boot screen names Studio Saizensen in English. The main menu shows the whole heading\neven when both Continue and the hidden Test Mode are available.\n\nThe final Gauntlet match now reads “Air / My Purest Heart for You”.\nThe debug luck tables keep equal-length numbers aligned across rows.\n\nThe Pocket Printer now prints English copyright lines on Rei, Asuka and Kaworu's cards.\nThe unused Stars command also shows its missing-module message in English.\nThe printouts and link play were checked in emulation.\n\nNot tested on real hardware.\nNot played through by hand.\n\nSome scenes and hidden menus required forced game states. Both Scenario and Suspend saves from v1.0.2 resumed in the emulator.\n\nApply `evangelion-mahjong-en-1.0.3.bps` to a fresh copy of the Japanese ROM (CRC32 `5337FF55`). The English ROM has CRC32 `F74634D3`.\n\nPatch instructions, screenshots, and secrets"
     },
     {
      "id": "3855b23b00f03b7d",
@@ -9625,6 +9733,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0",
      "notes": "First release. Apply to Shinseiki Evangelion - Mahjong Hokan Keikaku (Japan), Game Boy Color, CRC32 5337FF55. The patched ROM's CRC32 is E5123F61. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
+    },
+    {
+     "id": "464b4aaa88d7e7af",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "D50DA90D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.2/evangelion-mahjong-en-1.0.2.bps",
+     "sha256": "464b4aaa88d7e7af1d22f4db343a018bdb4020db5035fe415041375614d2987d",
+     "size": 307953,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.2",
+     "notes": "Small polish: the capital Y in hand names no longer looks like a T, score ranks are one word, staff roll spacing is even, the title screen copyright lines keep the original lettering, and several lines read better. Apply to the original Japanese ROM (CRC32 5337FF55), not to an earlier patched build. The patched ROM's CRC32 is D50DA90D. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/evangelion-mahjong/README.md"
     },
     {
      "id": "521b59f1755ee1ef",
@@ -9798,13 +9926,33 @@
    ],
    "patches": [
     {
+     "id": "f4e537c66bc25104",
+     "game": "High Pressure Boy",
+     "variant": "koukiatsu-boy-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53FF8041",
+     "target_crc32": "DC1F7E45",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/koukiatsu-boy-v1.1/koukiatsu-boy-en-v1.1.bps",
+     "sha256": "f4e537c66bc2510431bdd19840a25f89210e50741220c3caa6f59adfb5f75184",
+     "size": 45687,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1",
+     "notes": "# High Pressure Boy v1.1\n\nFixes a lingering arrow in the battle tutorial after the explanation of what happens below 1000 hPa. The wording, button waits, graphics and save format are unchanged.\n\nApply the BPS to the original Japanese cartridge dump with CRC32 53FF8041. The resulting English ROM has CRC32 DC1F7E45.\n\nScripted emulator runs reached the ending and credits in Japanese and English. Separate checks displayed all dialogue records, all seven party pages and every monster and card description. The unused demo farewell is translated. The debug and secrets search found no usable link mode, debug menu or sound test.\n\nNot tested on real hardware.\nNot played through by hand."
+    },
+    {
      "id": "d1259bfce29f17fd",
      "game": "High Pressure Boy",
      "variant": "koukiatsu-boy-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "53FF8041",
@@ -12058,13 +12206,33 @@
    ],
    "patches": [
     {
+     "id": "66c9f56d6499b87a",
+     "game": "Go Go Ackman",
+     "variant": "go-go-ackman-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "61D80946",
+     "target_crc32": "21ED22AD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/go-go-ackman-v1.1/go-go-ackman-en-1.1.bps",
+     "sha256": "66c9f56d6499b87ad3019bde0cc749b63ac1079e01fd872dd53e29b1b0ec7e34",
+     "size": 11728,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1",
+     "notes": "# Go Go Ackman English v1.1\n\nThe hidden stage selector now shows the stage you picked, even when you\nscroll quickly or wrap around. This update also translates a duplicate\nstage graphic in the archive.\n\nApply `go-go-ackman-en-1.1.bps` to the original Japanese ROM (CRC32\n`61D80946`). The patched ROM has CRC32 `21ED22AD`.\n\n- For stage select, hold B and Start through the title fade. Use Up or\n  Down to choose a stage, then press Start.\n- For all abilities, hold A, B and Select and press Start on the title.\n- Left and Right on the title change the difficulty. Four stars gives\n  the full ending.\n\nThe original English logo retains the small Japanese reading above it.\nScripted PyBoy tests covered all 20 stages, both initials, every score\nposition and all four difficulty outcomes. The tests used the built-in\nselector and set counters to trigger clears and qualifying scores.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, unused features, patching instructions and AI translation credits."
+    },
+    {
      "id": "eb180cb652bbe677",
      "game": "Go Go Ackman",
      "variant": "go-go-ackman-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "61D80946",
@@ -13053,7 +13221,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "53FF8041",
@@ -15492,7 +15660,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "909937CB",
@@ -17253,6 +17421,34 @@
    ],
    "produced_by": []
   },
+  "8AA0EF16": {
+   "crc32": "8AA0EF16",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9458c346a8818077",
+     "game": "Kitchen Panic",
+     "variant": "kitchen-panic-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "909937CB",
+     "target_crc32": "8AA0EF16",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0.1/kitchen-panic-en-v1.0.1.bps",
+     "sha256": "9458c346a88180778625c6a35be4053500ebdded3f62b6110e78be13bd2fe11a",
+     "size": 9563,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1",
+     "notes": "**Kitchen Panic** (キッチンパニック) is a 1991 Game Boy action game by Coconuts, released only in Japan. A boy called Chii asks God to shrink him so he can clear the bugs out of his mom's kitchen.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Changes in v1.0.1**\n\nThe AJOX cans in stage 5 now have clean edges and level lettering. The opening, the ending and God's message have more space between letters on adjacent lines. The wording and title art are unchanged.\n\n**What's translated**\n\n* The title logo.\n* The intro, both ending scenes, the staff list and the last screen.\n* The reward choice and God's message before the last boss.\n* The bonus card game's name card and its \"miss\" card.\n* The labels drawn on the last stage's kitchen shelves.\n\n**How it was made: AI translation, independent checks, human decisions**\n\n* Claude translated the game and redrew the lettering. The title logo and the bonus game card were redrawn from the originals by a second AI model (Codex).\n* An independent reviewer checked the English against the Japanese and the screens against the originals.\n* Codex corrected the lettering in v1.0.1 and …"
+    }
+   ]
+  },
   "8AB86CBF": {
    "crc32": "8AB86CBF",
    "size": 4194304,
@@ -17709,10 +17905,32 @@
   "909937CB": {
    "crc32": "909937CB",
    "size": 131072,
+   "sha1": "0e1b2f25c29ebabb1bc67737f3e47b263579423b",
    "names": [
+    "1. Get your own copy of the original Japanese ROM: Kitchen Panic (Japan)",
     "Kitchen Panic"
    ],
    "patches": [
+    {
+     "id": "9458c346a8818077",
+     "game": "Kitchen Panic",
+     "variant": "kitchen-panic-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "909937CB",
+     "target_crc32": "8AA0EF16",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0.1/kitchen-panic-en-v1.0.1.bps",
+     "sha256": "9458c346a88180778625c6a35be4053500ebdded3f62b6110e78be13bd2fe11a",
+     "size": 9563,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1",
+     "notes": "**Kitchen Panic** (キッチンパニック) is a 1991 Game Boy action game by Coconuts, released only in Japan. A boy called Chii asks God to shrink him so he can clear the bugs out of his mom's kitchen.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Changes in v1.0.1**\n\nThe AJOX cans in stage 5 now have clean edges and level lettering. The opening, the ending and God's message have more space between letters on adjacent lines. The wording and title art are unchanged.\n\n**What's translated**\n\n* The title logo.\n* The intro, both ending scenes, the staff list and the last screen.\n* The reward choice and God's message before the last boss.\n* The bonus card game's name card and its \"miss\" card.\n* The labels drawn on the last stage's kitchen shelves.\n\n**How it was made: AI translation, independent checks, human decisions**\n\n* Claude translated the game and redrew the lettering. The title logo and the bonus game card were redrawn from the originals by a second AI model (Codex).\n* An independent reviewer checked the English against the Japanese and the screens against the originals.\n* Codex corrected the lettering in v1.0.1 and …"
+    },
     {
      "id": "f5839b3bc79c3844",
      "game": "Kitchen Panic",
@@ -17720,7 +17938,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "909937CB",
@@ -17996,13 +18214,33 @@
    ],
    "patches": [
     {
+     "id": "85cf1dd3d73a6cb4",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "F51A5DD5",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.2/game-boy-wars-turbo-en-1.2.bps",
+     "sha256": "85cf1dd3d73a6cb4a5fb8321b3031f460dce176c31ba04c29760dea44b8bbf56",
+     "size": 19906,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.2",
+     "notes": "Game Boy Wars Turbo v1.2 moves the markers below the selected unit so you can read its name, HP and fuel. It removes the gray square after BACK on the victory screen, centers the save prompts and evens out the borders around REFILL, SUPPLY and ATTACK.\n\nApply `game-boy-wars-turbo-en-1.2.bps` to the original Japanese ROM (CRC32 `94563424`). The patched ROM has CRC32 `F51A5DD5`. See the game page for patch instructions, screenshots and AI translation credits.\n\nThe title menu has a hidden shortcut that erases all save data without confirmation. Hold A and B and press Left, Right, Start only if you intend to erase your saves. No debug menu or sound test was found.\n\nScripted emulator checks covered all 102 campaign map entries, every unit and weapon, and both endings. The tests used memory overrides to reach late maps and rare scenes. Super Game Boy emulator checks included the unit list, saving and battle report.\n\nNot tested on real hardware.\nNot played through by hand."
+    },
+    {
      "id": "7255cc8d3233433d",
      "game": "Game Boy Wars Turbo",
      "variant": "game-boy-wars-turbo-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "94563424",
@@ -18159,13 +18397,33 @@
    ],
    "patches": [
     {
+     "id": "2c6963704117b3aa",
+     "game": "Genjin Cottu",
+     "variant": "genjin-cottsu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95E8FCB1",
+     "target_crc32": "F2C08684",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/genjin-cottsu-v1.0.1/genjin-cottsu-en-1.0.1.bps",
+     "sha256": "2c6963704117b3aa1643d74a725f90fd963a6129c88d2d14bcfbe6853da16067",
+     "size": 11778,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1",
+     "notes": "Genjin Cottu v1.0.1 adds a pixel of space between © and B-AI on both lines of the title screen. In boss contests, the musical note now sits a pixel above the counter. The translation, logos and gameplay are unchanged.\n\nApply `genjin-cottsu-en-1.0.1.bps` to your original Japanese Game Boy ROM (Genjin Cottsu, CRC32 `95E8FCB1`). The patched ROM has CRC32 `F2C08684` and SHA-1 `98a44820b0d0d5cb49dd795b873195640ebd1df9`.\n\n**Note shot.** With at least ten notes, roll from Down through Down-Right to Right and press A. Mirror the motion to shoot left. Each shot costs ten notes. Hold A+B+Select+Start to reset. On Super Game Boy, press Start at the title to choose one or two players. The ROM contains unused password and character selection text. No debug menu, sound test or cheat codes were found.\n\nScripted emulator runs cleared all 24 stages, six bosses and 12 Skill Contest levels. The review compared 310 pairs of Japanese and English screenshots. Additional checks used memory settings to reach rare outcomes and score thresholds. Digital audio matched v1.0 in three Super Game Boy runs.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and AI translation credits"
+    },
+    {
      "id": "bbcd2290c31edceb",
      "game": "Genjin Cottu",
      "variant": "genjin-cottsu-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "95E8FCB1",
@@ -20084,13 +20342,33 @@
    ],
    "patches": [
     {
+     "id": "262744dff632c962",
+     "game": "Gem Gem",
+     "variant": "gem-gem-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A64A8710",
+     "target_crc32": "D3C92774",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gem-gem-v1.0.1/gem-gem-en-v1.0.1.bps",
+     "sha256": "262744dff632c962fc04d64c3cac0b759b86e15461d79b0e4e38497234197837",
+     "size": 9017,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1",
+     "notes": "# Gem Gem English v1.0.1\n\nNumbers now line up with names and labels on the file screens, in Sound Mode and on the area displays. The level symbols and battle HP readouts use the same baseline. Battle messages, nameplates, pickup text, staff cards and The End are now centered to within half a pixel. The title art, game balance, name codes and save layout are unchanged.\n\nApply `gem-gem-en-v1.0.1.bps` to the Japanese Game Boy game with CRC32 `A64A8710`. The result has CRC32 `D3C92774`. Use an English save or start fresh. Japanese saves use a different alphabet and their names will display as unrelated characters.\n\nPress Start to accept a name up to eight characters long. An empty name gives Ender. Enter Tamayama for Sound Mode. A+B on the map opens Give up. A+B+Select+Start resets the game. The original has disabled name codes for the ending and area presets, plus an unused pickup with no name. No debug menu was found.\n\nTested with scripted PyBoy runs from a fresh game, including a 90-minute movement and battle route. Separate emulator tests selected item and monster IDs, area transitions and the ending to check the complete text and staff roll. The scripted walk did not solve every room in sequence. Sound Mode checks covered the selectors only. All three slots loaded test saves from v1.0.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, patching instructions and AI translation credits."
+    },
+    {
      "id": "897c8078e5d79363",
      "game": "Gem Gem",
      "variant": "gem-gem-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "A64A8710",
@@ -21162,7 +21440,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "61D80946",
@@ -24651,6 +24929,34 @@
     }
    ]
   },
+  "C4C3210B": {
+   "crc32": "C4C3210B",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "811139ff274367f0",
+     "game": "Hello Kitty's Bead Factory",
+     "variant": "hello-kitty-beads-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "12F74CD4",
+     "target_crc32": "C4C3210B",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hello-kitty-beads-v1.1/hello-kitty-beads-en-1.1.bps",
+     "sha256": "811139ff274367f0143dabd06bd513dc9d29ab9663626b585abfb40449095107",
+     "size": 195701,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1",
+     "notes": "This update fixes overwritten prize and wager names in Versus, corrects player names when linking to a Japanese copy, and aligns digits and the Round and Music labels.\n\nWhen playing against English v1.0, hold Select on the v1.1 console as you press A on 2P Versus. Release Select when the connection screen appears. A Japanese cartridge receives an approximate katakana reading of the English name.\n\nApply the BPS to Hello Kitty no Beads Koubou (Japan), CRC32 `12F74CD4`. The patched CRC32 is `C4C3210B`.\n\nScripted emulator tests included linked play. Some tests used memory edits to unlock collections, finish rounds and trigger rare messages. Physical printer output remains unchecked.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and patching instructions"
+    }
+   ]
+  },
   "C4D09768": {
    "crc32": "C4D09768",
    "size": 524288,
@@ -25011,7 +25317,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "A64A8710",
@@ -26958,6 +27264,62 @@
    ],
    "produced_by": []
   },
+  "D3C92774": {
+   "crc32": "D3C92774",
+   "size": 131072,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "262744dff632c962",
+     "game": "Gem Gem",
+     "variant": "gem-gem-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A64A8710",
+     "target_crc32": "D3C92774",
+     "target_size": 131072,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gem-gem-v1.0.1/gem-gem-en-v1.0.1.bps",
+     "sha256": "262744dff632c962fc04d64c3cac0b759b86e15461d79b0e4e38497234197837",
+     "size": 9017,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1",
+     "notes": "# Gem Gem English v1.0.1\n\nNumbers now line up with names and labels on the file screens, in Sound Mode and on the area displays. The level symbols and battle HP readouts use the same baseline. Battle messages, nameplates, pickup text, staff cards and The End are now centered to within half a pixel. The title art, game balance, name codes and save layout are unchanged.\n\nApply `gem-gem-en-v1.0.1.bps` to the Japanese Game Boy game with CRC32 `A64A8710`. The result has CRC32 `D3C92774`. Use an English save or start fresh. Japanese saves use a different alphabet and their names will display as unrelated characters.\n\nPress Start to accept a name up to eight characters long. An empty name gives Ender. Enter Tamayama for Sound Mode. A+B on the map opens Give up. A+B+Select+Start resets the game. The original has disabled name codes for the ending and area presets, plus an unused pickup with no name. No debug menu was found.\n\nTested with scripted PyBoy runs from a fresh game, including a 90-minute movement and battle route. Separate emulator tests selected item and monster IDs, area transitions and the ending to check the complete text and staff roll. The scripted walk did not solve every room in sequence. Sound Mode checks covered the selectors only. All three slots loaded test saves from v1.0.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, patching instructions and AI translation credits."
+    }
+   ]
+  },
+  "D448B320": {
+   "crc32": "D448B320",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1ee64f8d8d93a063",
+     "game": "Doki x Doki Sasete!!",
+     "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19A73F60",
+     "target_crc32": "D448B320",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.bps",
+     "sha256": "1ee64f8d8d93a063cf7c80e6793cb89b2fe7c0d20b2c558dd541151d1e563fe3",
+     "size": 484372,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9\n\nAn AI-assisted English translation and ROM hacking project, based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Features\n\n- Semantic review of 9,077 extracted candidate records; 9,076 text records inserted, one non-text record preserved.\n- English story dialogue, choices, and many system messages; expanded text engine with native page pauses.\n- English title and start submenu, Latin name input, birthday/zodiac labels, confirmation and Unit Pops logos.\n- Native optional Japanese keyboard preserved. Some graphical screens (including member profiles and save-slot labels) remain Japanese. Other routes, minigames and endings have not been exhaustively tested. This is a v0.9 **partial localization**, not a claim of complete coverage.\n\n## How to patch\n\nApply the BPS to your own clean Japanese ROM using Floating IPS, beat or ROM Patcher JS. Do not apply it to a prepatched ROM. Keep the .gbc extension.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 19A73F60 | 2,097,152 bytes |\n| Patched | D448B320 | 4,194,304 bytes |\n\nOriginal SHA-256: `e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a`\n\nPatched SHA-256: …"
+    }
+   ]
+  },
   "D46A35C8": {
    "crc32": "D46A35C8",
    "size": 2097152,
@@ -27227,7 +27589,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5337FF55",
@@ -28329,6 +28691,34 @@
    ],
    "produced_by": []
   },
+  "DC1F7E45": {
+   "crc32": "DC1F7E45",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f4e537c66bc25104",
+     "game": "High Pressure Boy",
+     "variant": "koukiatsu-boy-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53FF8041",
+     "target_crc32": "DC1F7E45",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/koukiatsu-boy-v1.1/koukiatsu-boy-en-v1.1.bps",
+     "sha256": "f4e537c66bc2510431bdd19840a25f89210e50741220c3caa6f59adfb5f75184",
+     "size": 45687,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1",
+     "notes": "# High Pressure Boy v1.1\n\nFixes a lingering arrow in the battle tutorial after the explanation of what happens below 1000 hPa. The wording, button waits, graphics and save format are unchanged.\n\nApply the BPS to the original Japanese cartridge dump with CRC32 53FF8041. The resulting English ROM has CRC32 DC1F7E45.\n\nScripted emulator runs reached the ending and credits in Japanese and English. Separate checks displayed all dialogue records, all seven party pages and every monster and card description. The unused demo farewell is translated. The debug and secrets search found no usable link mode, debug menu or sound test.\n\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
+  },
   "DC324100": {
    "crc32": "DC324100",
    "size": 524288,
@@ -29017,13 +29407,33 @@
    "names": [],
    "patches": [
     {
+     "id": "ab4a35826f5be17c",
+     "game": "Game Boy Wars 2",
+     "variant": "game-boy-wars-2-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E3B0319E",
+     "target_crc32": "322B6E4F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-2-v1.3/game-boy-wars-2-en-1.3.bps",
+     "sha256": "ab4a35826f5be17c16865ff9a1b6b438170aade822a6209deca9186d86ea81fa",
+     "size": 35809,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-2-v1.3",
+     "notes": "Game Boy Wars 2 v1.3 shows “Lost” when a unit is wiped out in animated combat. The map editor now marks the space key, and existing saved names still work. The unused battle report labels and ranks are also in English.\n\nApply `game-boy-wars-2-en-1.3.bps` to the original Japanese ROM (CRC32 `E3B0319E`). The patched ROM has CRC32 `322B6E4F`. See the game page for instructions, screenshots and AI translation credits.\n\nHold Select and Start at power-on to skip the opening. To erase all save data, hold A and B on the title menu and press Left, Right, Start. No debug menu was found.\n\nScripted emulator tests covered all 52 map positions, both link modes and the map editor. Test flags opened alternate maps and endings without playing every map to victory.\n\nNot tested on real hardware.\nNot played through by hand."
+    },
+    {
      "id": "9570d3a2ecc4af9f",
      "game": "Game Boy Wars 2",
      "variant": "game-boy-wars-2-en-1.2",
      "version": "1.2",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "E3B0319E",
@@ -31022,6 +31432,35 @@
     }
    ]
   },
+  "F2C08684": {
+   "crc32": "F2C08684",
+   "size": 262144,
+   "sha1": "98a44820b0d0d5cb49dd795b873195640ebd1df9",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2c6963704117b3aa",
+     "game": "Genjin Cottu",
+     "variant": "genjin-cottsu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95E8FCB1",
+     "target_crc32": "F2C08684",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/genjin-cottsu-v1.0.1/genjin-cottsu-en-1.0.1.bps",
+     "sha256": "2c6963704117b3aa1643d74a725f90fd963a6129c88d2d14bcfbe6853da16067",
+     "size": 11778,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1",
+     "notes": "Genjin Cottu v1.0.1 adds a pixel of space between © and B-AI on both lines of the title screen. In boss contests, the musical note now sits a pixel above the counter. The translation, logos and gameplay are unchanged.\n\nApply `genjin-cottsu-en-1.0.1.bps` to your original Japanese Game Boy ROM (Genjin Cottsu, CRC32 `95E8FCB1`). The patched ROM has CRC32 `F2C08684` and SHA-1 `98a44820b0d0d5cb49dd795b873195640ebd1df9`.\n\n**Note shot.** With at least ten notes, roll from Down through Down-Right to Right and press A. Mirror the motion to shoot left. Each shot costs ten notes. Hold A+B+Select+Start to reset. On Super Game Boy, press Start at the title to choose one or two players. The ROM contains unused password and character selection text. No debug menu, sound test or cheat codes were found.\n\nScripted emulator runs cleared all 24 stages, six bosses and 12 Skill Contest levels. The review compared 310 pairs of Japanese and English screenshots. Additional checks used memory settings to reach rare outcomes and score thresholds. Digital audio matched v1.0 in three Super Game Boy runs.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and AI translation credits"
+    }
+   ]
+  },
   "F2C309EE": {
    "crc32": "F2C309EE",
    "size": 1048576,
@@ -31525,6 +31964,34 @@
    ],
    "produced_by": []
   },
+  "F51A5DD5": {
+   "crc32": "F51A5DD5",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "85cf1dd3d73a6cb4",
+     "game": "Game Boy Wars Turbo",
+     "variant": "game-boy-wars-turbo-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "94563424",
+     "target_crc32": "F51A5DD5",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/game-boy-wars-turbo-v1.2/game-boy-wars-turbo-en-1.2.bps",
+     "sha256": "85cf1dd3d73a6cb4a5fb8321b3031f460dce176c31ba04c29760dea44b8bbf56",
+     "size": 19906,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.2",
+     "notes": "Game Boy Wars Turbo v1.2 moves the markers below the selected unit so you can read its name, HP and fuel. It removes the gray square after BACK on the victory screen, centers the save prompts and evens out the borders around REFILL, SUPPLY and ATTACK.\n\nApply `game-boy-wars-turbo-en-1.2.bps` to the original Japanese ROM (CRC32 `94563424`). The patched ROM has CRC32 `F51A5DD5`. See the game page for patch instructions, screenshots and AI translation credits.\n\nThe title menu has a hidden shortcut that erases all save data without confirmation. Hold A and B and press Left, Right, Start only if you intend to erase your saves. No debug menu or sound test was found.\n\nScripted emulator checks covered all 102 campaign map entries, every unit and weapon, and both endings. The tests used memory overrides to reach late maps and rare scenes. Super Game Boy emulator checks included the unit list, saving and battle report.\n\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
+  },
   "F51D0CB0": {
    "crc32": "F51D0CB0",
    "size": 4194304,
@@ -31956,6 +32423,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
      "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+    }
+   ]
+  },
+  "F74634D3": {
+   "crc32": "F74634D3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cf5eba180d0b412f",
+     "game": "Evangelion: Mahjong Instrumentality Project",
+     "variant": "evangelion-mahjong-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5337FF55",
+     "target_crc32": "F74634D3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/evangelion-mahjong-v1.0.3/evangelion-mahjong-en-1.0.3.bps",
+     "sha256": "cf5eba180d0b412f39b8cb4661757a432e1c2775fe4e56bcbee7cf8ca3979d84",
+     "size": 309095,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3",
+     "notes": "## Evangelion Mahjong v1.0.3\n\nThe monochrome Game Boy warning now shows the English subtitle and complete striped border.\nThe boot screen names Studio Saizensen in English. The main menu shows the whole heading\neven when both Continue and the hidden Test Mode are available.\n\nThe final Gauntlet match now reads “Air / My Purest Heart for You”.\nThe debug luck tables keep equal-length numbers aligned across rows.\n\nThe Pocket Printer now prints English copyright lines on Rei, Asuka and Kaworu's cards.\nThe unused Stars command also shows its missing-module message in English.\nThe printouts and link play were checked in emulation.\n\nNot tested on real hardware.\nNot played through by hand.\n\nSome scenes and hidden menus required forced game states. Both Scenario and Suspend saves from v1.0.2 resumed in the emulator.\n\nApply `evangelion-mahjong-en-1.0.3.bps` to a fresh copy of the Japanese ROM (CRC32 `5337FF55`). The English ROM has CRC32 `F74634D3`.\n\nPatch instructions, screenshots, and secrets"
     }
    ]
   },
@@ -32766,6 +33261,7 @@
   "02844270bc05c469abf2d4872af356fd057d973a": "451476D2",
   "081a6f607c4a07fc0bab2f86cf0d1adff1173239": "B526A116",
   "0b29e2e86ca71dcf735d5c010b5006c51686edda": "2B949068",
+  "0e1b2f25c29ebabb1bc67737f3e47b263579423b": "909937CB",
   "0f64c4afe74b6cfd693b6c65f0168dcb26224443": "4BE4A8ED",
   "20045d624e6c41c8514ae6086fb565497734ec4b": "C2C6ABE6",
   "2e7be45099251239f06c0b4097f27721ecfd88f8": "73250DD4",
@@ -32781,6 +33277,7 @@
   "8421e0d0fc356b25df62cde1967e7775a91983c2": "458B579D",
   "849589a025d808201e5644ee706dac12ba3d9f91": "59D645B1",
   "8842aaa3c66ea75685762e50273a8eaca644713a": "41624952",
+  "98a44820b0d0d5cb49dd795b873195640ebd1df9": "F2C08684",
   "9a0958f71c1660f49f984e576d1428791b7ef13c": "4950FAE8",
   "9b6ebc6d5c861411708ec258341db5d0f51fb736": "7C4B929D",
   "9b6f5e723a8a9399c2f3160feb1160299c2b2d87": "797CFF2B",
@@ -32801,5 +33298,7 @@
   "f60dbe0a9de2d34ddda2ed77d6c76a2fac19c002": "92D25973",
   "ff805d51ecee77912ebe5c665e67c75585b219aa": "BAF30CDC"
  },
- "by_sha256": {}
+ "by_sha256": {
+  "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a": "19A73F60"
+ }
 }

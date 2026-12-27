@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8AA0EF16"
+ },
+ "crc32": "8AA0EF16",
+ "size": 131072,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9458c346a8818077",
+   "game": "Kitchen Panic",
+   "variant": "kitchen-panic-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "909937CB",
+   "target_crc32": "8AA0EF16",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kitchen-panic-v1.0.1/kitchen-panic-en-v1.0.1.bps",
+   "sha256": "9458c346a88180778625c6a35be4053500ebdded3f62b6110e78be13bd2fe11a",
+   "size": 9563,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1",
+   "notes": "**Kitchen Panic** (キッチンパニック) is a 1991 Game Boy action game by Coconuts, released only in Japan. A boy called Chii asks God to shrink him so he can clear the bugs out of his mom's kitchen.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Changes in v1.0.1**\n\nThe AJOX cans in stage 5 now have clean edges and level lettering. The opening, the ending and God's message have more space between letters on adjacent lines. The wording and title art are unchanged.\n\n**What's translated**\n\n* The title logo.\n* The intro, both ending scenes, the staff list and the last screen.\n* The reward choice and God's message before the last boss.\n* The bonus card game's name card and its \"miss\" card.\n* The labels drawn on the last stage's kitchen shelves.\n\n**How it was made: AI translation, independent checks, human decisions**\n\n* Claude translated the game and redrew the lettering. The title logo and the bonus game card were redrawn from the originals by a second AI model (Codex).\n* An independent reviewer checked the English against the Japanese and the screens against the originals.\n* Codex corrected the lettering in v1.0.1 and …"
+  }
+ ]
+}

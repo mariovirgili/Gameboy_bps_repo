@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "query": {
+  "sha256": "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a"
+ },
+ "crc32": "19A73F60",
+ "size": 2097152,
+ "sha256": "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a",
+ "names": [
+  "Doki x Doki Sasete!!"
+ ],
+ "patches": [
+  {
+   "id": "1ee64f8d8d93a063",
+   "game": "Doki x Doki Sasete!!",
+   "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "19A73F60",
+   "target_crc32": "D448B320",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.bps",
+   "sha256": "1ee64f8d8d93a063cf7c80e6793cb89b2fe7c0d20b2c558dd541151d1e563fe3",
+   "size": 484372,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+   "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9\n\nAn AI-assisted English translation and ROM hacking project, based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Features\n\n- Semantic review of 9,077 extracted candidate records; 9,076 text records inserted, one non-text record preserved.\n- English story dialogue, choices, and many system messages; expanded text engine with native page pauses.\n- English title and start submenu, Latin name input, birthday/zodiac labels, confirmation and Unit Pops logos.\n- Native optional Japanese keyboard preserved. Some graphical screens (including member profiles and save-slot labels) remain Japanese. Other routes, minigames and endings have not been exhaustively tested. This is a v0.9 **partial localization**, not a claim of complete coverage.\n\n## How to patch\n\nApply the BPS to your own clean Japanese ROM using Floating IPS, beat or ROM Patcher JS. Do not apply it to a prepatched ROM. Keep the .gbc extension.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 19A73F60 | 2,097,152 bytes |\n| Patched | D448B320 | 4,194,304 bytes |\n\nOriginal SHA-256: `e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a`\n\nPatched SHA-256: …"
+  }
+ ],
+ "produced_by": []
+}

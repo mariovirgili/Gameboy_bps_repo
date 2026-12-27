@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D3C92774"
+ },
+ "crc32": "D3C92774",
+ "size": 131072,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "262744dff632c962",
+   "game": "Gem Gem",
+   "variant": "gem-gem-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A64A8710",
+   "target_crc32": "D3C92774",
+   "target_size": 131072,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gem-gem-v1.0.1/gem-gem-en-v1.0.1.bps",
+   "sha256": "262744dff632c962fc04d64c3cac0b759b86e15461d79b0e4e38497234197837",
+   "size": 9017,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1",
+   "notes": "# Gem Gem English v1.0.1\n\nNumbers now line up with names and labels on the file screens, in Sound Mode and on the area displays. The level symbols and battle HP readouts use the same baseline. Battle messages, nameplates, pickup text, staff cards and The End are now centered to within half a pixel. The title art, game balance, name codes and save layout are unchanged.\n\nApply `gem-gem-en-v1.0.1.bps` to the Japanese Game Boy game with CRC32 `A64A8710`. The result has CRC32 `D3C92774`. Use an English save or start fresh. Japanese saves use a different alphabet and their names will display as unrelated characters.\n\nPress Start to accept a name up to eight characters long. An empty name gives Ender. Enter Tamayama for Sound Mode. A+B on the map opens Give up. A+B+Select+Start resets the game. The original has disabled name codes for the ending and area presets, plus an unused pickup with no name. No debug menu was found.\n\nTested with scripted PyBoy runs from a fresh game, including a 90-minute movement and battle route. Separate emulator tests selected item and monster IDs, area transitions and the ending to check the complete text and staff roll. The scripted walk did not solve every room in sequence. Sound Mode checks covered the selectors only. All three slots loaded test saves from v1.0.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, patching instructions and AI translation credits."
+  }
+ ]
+}
