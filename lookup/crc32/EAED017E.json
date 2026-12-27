@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EAED017E"
+ },
+ "crc32": "EAED017E",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "831006b80e388043",
+   "game": "Nakayoshi Cooking Series 1 - Oishii Cake-ya-san",
+   "variant": "OishiiCakeYasan.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E5C9569A",
+   "target_crc32": "EAED017E",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OishiiCakeYasanGBC_0.9/OishiiCakeYasan.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "831006b80e388043cf9750321538c2196bc6d208a8c773bb129c37cb998b874c",
+   "size": 210001,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9",
+   "notes": "**Nakayoshi Cooking Series 1 - Oishii Cake-ya-san** (MTO, 2000), \"Cooking Pals Series 1: The Yummy Cake Shop\", is a cozy game for all ages. The girl Komugi wants to be a cake baker. In ten days she runs errands in the little town, collects ingredients and tools, and bakes with her aunt: pancakes, cookies, cheesecake, cream puffs and at last a big Christmas cake. Each step is a small kitchen game: crack the eggs, weigh the flour, whisk, bake, decorate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 1 - Oishii Cake-ya-san (Japan)*, 1 MB, CRC32 E5C9569A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OishiiCakeYasan.GBC.EN.v0.9.bps` | normal | 006A2B5D |\n| `OishiiCakeYasan.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EAED017E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OishiiCakeYasan.GBC.EN.v0.9.bps\" \"Nakayoshi Cooking Series 1 - Oishii Cake-ya-san (Japan).gbc\" \"Nakayoshi Cooking …"
+  }
+ ]
+}

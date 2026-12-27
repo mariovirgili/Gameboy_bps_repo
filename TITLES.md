@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 173 |
+| Game Boy Color | 385 | 174 |
 
 Last change to the patch catalog: 2026-12-27.
 
-## Titles with translation patches (278)
+## Titles with translation patches (279)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -191,6 +191,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Monster Race Okawari | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0.2) |
 | ✅ | Monster Traveler | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | Muteki Ou Tri-Zenon | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9) |
+| ✅ | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 2 - Oishii Panya-san | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9) |
 | ✅ | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0) |
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
@@ -1019,7 +1020,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | **Monster Race 2** | `B985F0D8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) |
 | ✅ | **Monster Traveler** | `F60A376E` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterTravelerGBC_0.9) |
 | ✅ | **Muteki Ou Tri-Zenon** | `0BAB7A61` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9) |
-|  | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | `E5C9569A` | — |
+| ✅ | **Nakayoshi Cooking Series 1 - Oishii Cake-ya-san** | `E5C9569A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9) |
 | ✅ | **Nakayoshi Cooking Series 2 - Oishii Panya-san** | `B9FA3CE4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9) |
 |  | Nakayoshi Cooking Series 3 - Tanoshii Obentou | `DD7666CE` | — |
 |  | Nakayoshi Cooking Series 4 - Tanoshii Dessert | `7E5C8542` | — |
