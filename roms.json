@@ -2513,44 +2513,44 @@
    ],
    "patches": [
     {
-     "id": "0aa33785f8cce8c8",
+     "id": "f5261a42ca5ad8b0",
      "game": "Hamster Paradise 3",
-     "variant": "HamsterParadise3.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "HamsterParadise3.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "14CAC67C",
-     "target_crc32": "3C75B9AA",
+     "target_crc32": "E978D95C",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.bps",
-     "sha256": "0aa33785f8cce8c89f18391a929f43a4a13de6de573bdedd3dd982434ceb97ab",
-     "size": 266997,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.1.bps",
+     "sha256": "f5261a42ca5ad8b03fb37e265230b0d017068544da854975a0f35c340180819a",
+     "size": 267022,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
-     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.bps` | normal | 3C75B9AA |\n| `HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 82ED6856 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
     },
     {
-     "id": "5ef7d9ffeef0a89b",
+     "id": "ee210bfea100b091",
      "game": "Hamster Paradise 3",
-     "variant": "HamsterParadise3.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "14CAC67C",
-     "target_crc32": "82ED6856",
+     "target_crc32": "4D2D5932",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5ef7d9ffeef0a89bd08404447632a40d4440d41ce6e41325f88aea65d8a4e8dd",
-     "size": 266555,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "ee210bfea100b091462fa58b0cda23a2d1f34c67e46b7cff7abc0edc68c334cb",
+     "size": 266576,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
-     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.bps` | normal | 3C75B9AA |\n| `HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 82ED6856 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
     }
    ],
    "produced_by": []
@@ -6802,34 +6802,6 @@
     }
    ]
   },
-  "3C75B9AA": {
-   "crc32": "3C75B9AA",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "0aa33785f8cce8c8",
-     "game": "Hamster Paradise 3",
-     "variant": "HamsterParadise3.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "14CAC67C",
-     "target_crc32": "3C75B9AA",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.bps",
-     "sha256": "0aa33785f8cce8c89f18391a929f43a4a13de6de573bdedd3dd982434ceb97ab",
-     "size": 266997,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
-     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.bps` | normal | 3C75B9AA |\n| `HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 82ED6856 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
-    }
-   ]
-  },
   "3D6A6E6D": {
    "crc32": "3D6A6E6D",
    "size": 4194304,
@@ -9205,6 +9177,34 @@
     }
    ],
    "produced_by": []
+  },
+  "4D2D5932": {
+   "crc32": "4D2D5932",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ee210bfea100b091",
+     "game": "Hamster Paradise 3",
+     "variant": "HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14CAC67C",
+     "target_crc32": "4D2D5932",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "ee210bfea100b091462fa58b0cda23a2d1f34c67e46b7cff7abc0edc68c334cb",
+     "size": 266576,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
+     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
+    }
+   ]
   },
   "4DD00678": {
    "crc32": "4DD00678",
@@ -14549,6 +14549,34 @@
    ],
    "produced_by": []
   },
+  "734451C5": {
+   "crc32": "734451C5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c7936834d6941efc",
+     "game": "Hamster Paradise 4",
+     "variant": "HamsterParadise4.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C460DC88",
+     "target_crc32": "734451C5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.bps",
+     "sha256": "c7936834d6941efc8dc2e60fee540a465dff2c2772d50c6a70b9e707cf8e9653",
+     "size": 232865,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+     "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
+    }
+   ]
+  },
   "735079ED": {
    "crc32": "735079ED",
    "size": 1048576,
@@ -16220,34 +16248,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
      "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Two editions**\n\n* **Medabots edition** (`Medabots.2...`): the names of the English Medabots games and cartoon. The title says MEDABOTS, and you get Medabots, the Medawatch, Erika, Henry, Koji, Karin, Samantha, the Phantom Renegade, the Rubberrobo Gang and the English names of the robots.\n* **Medarot edition** (`Medarot.2...`): the Japanese names. The title says MEDAROT, with Medarots, the Medarotch, Arika, Hikaru, Phantom Retort, the RoboRobo Gang and Robottles.\n\nThe story and the rest of the text are the same. Each edition comes in mixed case and in ALL CAPS, with or without the developers' debug menu.\n\n**How to patch**\n\nApply **one** of the eight .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, …"
-    }
-   ]
-  },
-  "82ED6856": {
-   "crc32": "82ED6856",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "5ef7d9ffeef0a89b",
-     "game": "Hamster Paradise 3",
-     "variant": "HamsterParadise3.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "14CAC67C",
-     "target_crc32": "82ED6856",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "5ef7d9ffeef0a89bd08404447632a40d4440d41ce6e41325f88aea65d8a4e8dd",
-     "size": 266555,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
-     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.bps` | normal | 3C75B9AA |\n| `HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 82ED6856 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ]
   },
@@ -20019,6 +20019,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
      "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    }
+   ]
+  },
+  "A17AA40F": {
+   "crc32": "A17AA40F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "562dccc0cdd03a6b",
+     "game": "Hamster Paradise 4",
+     "variant": "HamsterParadise4.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C460DC88",
+     "target_crc32": "A17AA40F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "562dccc0cdd03a6bb1a9f056f01b315bdf00a520f0630ba99ec8755f8ee05dce",
+     "size": 232724,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+     "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
     }
    ]
   },
@@ -25319,6 +25347,57 @@
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
     }
    ]
+  },
+  "C460DC88": {
+   "crc32": "C460DC88",
+   "size": 4194304,
+   "names": [
+    "Hamster Paradise 4",
+    "Hamster Paradise 4 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "c7936834d6941efc",
+     "game": "Hamster Paradise 4",
+     "variant": "HamsterParadise4.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C460DC88",
+     "target_crc32": "734451C5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.bps",
+     "sha256": "c7936834d6941efc8dc2e60fee540a465dff2c2772d50c6a70b9e707cf8e9653",
+     "size": 232865,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+     "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
+    },
+    {
+     "id": "562dccc0cdd03a6b",
+     "game": "Hamster Paradise 4",
+     "variant": "HamsterParadise4.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C460DC88",
+     "target_crc32": "A17AA40F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "562dccc0cdd03a6bb1a9f056f01b315bdf00a520f0630ba99ec8755f8ee05dce",
+     "size": 232724,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+     "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
+    }
+   ],
+   "produced_by": []
   },
   "C495A9E6": {
    "crc32": "C495A9E6",
@@ -30936,6 +31015,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1",
      "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 C192A368); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
+    }
+   ]
+  },
+  "E978D95C": {
+   "crc32": "E978D95C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f5261a42ca5ad8b0",
+     "game": "Hamster Paradise 3",
+     "variant": "HamsterParadise3.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "14CAC67C",
+     "target_crc32": "E978D95C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise3GBC_0.9/HamsterParadise3.GBC.EN.v0.9.1.bps",
+     "sha256": "f5261a42ca5ad8b03fb37e265230b0d017068544da854975a0f35c340180819a",
+     "size": 267022,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
+     "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
     }
    ]
   },

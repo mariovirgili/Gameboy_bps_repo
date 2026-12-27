@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C460DC88"
+ },
+ "crc32": "C460DC88",
+ "size": 4194304,
+ "names": [
+  "Hamster Paradise 4",
+  "Hamster Paradise 4 (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "c7936834d6941efc",
+   "game": "Hamster Paradise 4",
+   "variant": "HamsterParadise4.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C460DC88",
+   "target_crc32": "734451C5",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.bps",
+   "sha256": "c7936834d6941efc8dc2e60fee540a465dff2c2772d50c6a70b9e707cf8e9653",
+   "size": 232865,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+   "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
+  },
+  {
+   "id": "562dccc0cdd03a6b",
+   "game": "Hamster Paradise 4",
+   "variant": "HamsterParadise4.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C460DC88",
+   "target_crc32": "A17AA40F",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise4GBC_0.9/HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "562dccc0cdd03a6bb1a9f056f01b315bdf00a520f0630ba99ec8755f8ee05dce",
+   "size": 232724,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9",
+   "notes": "**Hamster Paradise 4** (Atlus, 2001) is a cozy pet game for all ages. Raise up to two hamsters, build their cage, feed them and make them friends. Walk through Ham Town and visit the shop, the Ham Center, the dolphin park and the church, send mails, play 16 mini games and find all the special hamsters of the Maison de Hamster. One day your hamster can get married, and you go on with its babies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 4 (Japan)*, 4 MB, CRC32 C460DC88) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise4.GBC.EN.v0.9.bps` | normal | 734451C5 |\n| `HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A17AA40F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.bps\" \"Hamster Paradise 4 (Japan).gbc\" \"Hamster Paradise 4 (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise4.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise 4 (Japan).gbc\" …"
+  }
+ ],
+ "produced_by": []
+}
