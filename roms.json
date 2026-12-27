@@ -5893,6 +5893,34 @@
    ],
    "produced_by": []
   },
+  "32D30499": {
+   "crc32": "32D30499",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0edda383d81b1caa",
+     "game": "Hamster Paradise",
+     "variant": "HamsterParadise.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F520CB19",
+     "target_crc32": "32D30499",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.bps",
+     "sha256": "0edda383d81b1caab36b06c2d090e11e90f8ddb35396683fb6c816672855f432",
+     "size": 138396,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+     "notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
+    }
+   ]
+  },
   "335DE81D": {
    "crc32": "335DE81D",
    "size": 4194304,
@@ -18921,6 +18949,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
      "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    }
+   ]
+  },
+  "9814C5CF": {
+   "crc32": "9814C5CF",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b1c486489a306c87",
+     "game": "Hamster Paradise",
+     "variant": "HamsterParadise.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F520CB19",
+     "target_crc32": "9814C5CF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b1c486489a306c87255c9103f64cfcb538b26497859f0aff50c2f2f17a0449ef",
+     "size": 138480,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+     "notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
     }
    ]
   },
@@ -32601,6 +32657,57 @@
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Setup on the title screen. Original ROM CRC32 C192A368.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
     }
    ]
+  },
+  "F520CB19": {
+   "crc32": "F520CB19",
+   "size": 1048576,
+   "names": [
+    "Hamster Paradise",
+    "Hamster Paradise (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "0edda383d81b1caa",
+     "game": "Hamster Paradise",
+     "variant": "HamsterParadise.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F520CB19",
+     "target_crc32": "32D30499",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.bps",
+     "sha256": "0edda383d81b1caab36b06c2d090e11e90f8ddb35396683fb6c816672855f432",
+     "size": 138396,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+     "notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
+    },
+    {
+     "id": "b1c486489a306c87",
+     "game": "Hamster Paradise",
+     "variant": "HamsterParadise.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F520CB19",
+     "target_crc32": "9814C5CF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b1c486489a306c87255c9103f64cfcb538b26497859f0aff50c2f2f17a0449ef",
+     "size": 138480,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+     "notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
   },
   "F5CB9203": {
    "crc32": "F5CB9203",

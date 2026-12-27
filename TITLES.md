@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 172 |
+| Game Boy Color | 385 | 173 |
 
 Last change to the patch catalog: 2026-12-27.
 
-## Titles with translation patches (277)
+## Titles with translation patches (278)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -105,6 +105,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 | ✅ | Hamster Monogatari GB + Magi Ham no Mahou Shoujo | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9) |
+| ✅ | Hamster Paradise | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9) |
 | ✅ | Hamster Paradise 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9) |
 | ✅ | Hamster Paradise 3 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | Hamster Paradise 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |
@@ -903,7 +904,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | **Hamster Club - Oshiema Chuu** | `79CEEF4E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 |  | Hamster Club 2 | `2FB398F9` | — |
 | ✅ | **Hamster Monogatari GB + Magi Ham no Mahou Shoujo** | `ABD59939` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9) |
-|  | Hamster Paradise | `F520CB19` | — |
+| ✅ | **Hamster Paradise** | `F520CB19` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9) |
 | ✅ | **Hamster Paradise 2** | `542C78B6` `B9E1F3B0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9) |
 | ✅ | **Hamster Paradise 3** | `14CAC67C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | **Hamster Paradise 4** | `C460DC88` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |

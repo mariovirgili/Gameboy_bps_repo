@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-27T12:59:55+00:00",
+  "generated_at": "2026-12-27T15:54:03+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 650,
+  "count": 652,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -10190,6 +10190,114 @@
         "release_notes": "**Hamster Club: Squeak & Match** (*Hamster Club - Awasete Chuu*) is a falling-block puzzle by Jorudan and Nekogumi for the Game Boy Color, released only in Japan. Drop the number blocks, make them vanish and build chains with one of the three hamsters of Medetai's comic *Hamster Club*. There are three levels of difficulty, a high score table and a 2-player game with the Link Cable. It is the companion of *Hamster Club: Squeak & Learn*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club - Awasete Chuu (Japan)*, 1 MB, CRC32 D56D68FF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps` | normal | 9DDE2FAD |\n| `Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 19A65A3F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak and Match (EN v0.9).gbc\"\n    flips --apply \"Hamster.Club.Squeak.and.Match.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club - Awasete Chuu (Japan).gbc\" \"Hamster Club - Squeak …"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "b1c486489a306c87",
+      "game": "Hamster Paradise",
+      "variant": "HamsterParadise.GBC.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F520CB19",
+      "target_crc32": "9814C5CF",
+      "source_rom": {
+        "crc32": "F520CB19",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Hamster Paradise (Japan)"
+      },
+      "target_rom": {
+        "crc32": "9814C5CF",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+      "size": 138480,
+      "sha256": "b1c486489a306c87255c9103f64cfcb538b26497859f0aff50c2f2f17a0449ef",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "5FC69BAD",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HamsterParadiseGBC_0.9",
+        "release_name": "[GBC Release] Hamster Paradise (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+        "published_at": "2026-12-27T15:52:25Z",
+        "prerelease": false,
+        "asset_name": "HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:953059292:2026-12-27T15:52:10Z:138480",
+        "release_notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "0edda383d81b1caa",
+      "game": "Hamster Paradise",
+      "variant": "HamsterParadise.GBC.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F520CB19",
+      "target_crc32": "32D30499",
+      "source_rom": {
+        "crc32": "F520CB19",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Hamster Paradise (Japan)"
+      },
+      "target_rom": {
+        "crc32": "32D30499",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "HamsterParadise.GBC.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.bps",
+      "size": 138396,
+      "sha256": "0edda383d81b1caab36b06c2d090e11e90f8ddb35396683fb6c816672855f432",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "352B9DD5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HamsterParadiseGBC_0.9",
+        "release_name": "[GBC Release] Hamster Paradise (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadiseGBC_0.9",
+        "published_at": "2026-12-27T15:52:25Z",
+        "prerelease": false,
+        "asset_name": "HamsterParadise.GBC.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HamsterParadiseGBC_0.9/HamsterParadise.GBC.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:953059178:2026-12-27T15:52:09Z:138396",
+        "release_notes": "**Hamster Paradise** (Atlus, 1999) is a cozy pet game for all ages, the first of its series. Choose a baby hamster at the Ham Center, feed it, play with it, take it for walks and look after it when it is sick or hurt. When it is an adult it can get married, and you go on with one of its babies. With a lot of care, one day the legendary Miracle Hamster may be born.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise (Japan)*, 1 MB, CRC32 F520CB19) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise.GBC.EN.v0.9.bps` | normal | 32D30499 |\n| `HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9814C5CF |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9).gbc\"\n    flips --apply \"HamsterParadise.GBC.EN.v0.9.ALL.CAPS.bps\" \"Hamster Paradise (Japan).gbc\" \"Hamster Paradise (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-27"
     },
     {
       "id": "636dd1f051df3823",
