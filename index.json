@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-27T21:13:07+00:00",
+  "generated_at": "2026-12-27T22:18:24+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 656,
+  "count": 658,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -20117,6 +20117,114 @@
         "release_notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: BB5839D9 (medarot-pc-2-en-1.1.bps), CEA8C2F9 (medarot-pc-2-en-medarot-names-1.1.bps). See games/medarot-pc-2/README.md."
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "46de38b8708e068c",
+      "game": "Meitantei Conan - Chika Yuuenchi Satsujin Jiken",
+      "variant": "ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3945BC0D",
+      "target_crc32": "1781835C",
+      "source_rom": {
+        "crc32": "3945BC0D",
+        "size": 262144,
+        "crc32_from": "bps",
+        "name": "Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Japan)"
+      },
+      "target_rom": {
+        "crc32": "1781835C",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 117319,
+      "sha256": "46de38b8708e068c02d7f60b091eb81a09600d69cc9c00084f819d5292c73f77",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 524288,
+      "patch_crc32_footer": "3CD2907E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ConanUndergroundParkGB_0.9",
+        "release_name": "[GB Release] Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9",
+        "published_at": "2026-12-27T22:16:30Z",
+        "prerelease": false,
+        "asset_name": "ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:954735113:2026-12-27T22:16:13Z:117319",
+        "release_notes": "**Meitantei Conan - Chika Yuuenchi Satsujin Jiken** (Bandai, 1996), in English *Detective Conan: The Underground Amusement Park Murder Case*, is the first Detective Conan game (the series is also known as Case Closed). The rich owner of a new underground amusement park gets threats and invites the great detective Kogoro Mouri, Ran, Conan and the Detective Boys before the opening day. Then the door closes and the lights go out... Walk around, talk, think and accuse in three separate cases: the Horror House, the Giant Maze and the Roller Coaster. Each case has many wrong endings, and there are five mini games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Japan)*, 256 KB, CRC32 3945BC0D) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ConanUndergroundPark.GB.EN.v0.9.bps` | normal | 9D2D8E47 |\n| `ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1781835C …"
+      },
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "16183a62c8f14273",
+      "game": "Meitantei Conan - Chika Yuuenchi Satsujin Jiken",
+      "variant": "ConanUndergroundPark.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3945BC0D",
+      "target_crc32": "9D2D8E47",
+      "source_rom": {
+        "crc32": "3945BC0D",
+        "size": 262144,
+        "crc32_from": "bps",
+        "name": "Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Japan)"
+      },
+      "target_rom": {
+        "crc32": "9D2D8E47",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "ConanUndergroundPark.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.bps",
+      "size": 116987,
+      "sha256": "16183a62c8f142738b8e60abc083e3c989d57cfd746c0b4666ee12c0c5381427",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 524288,
+      "patch_crc32_footer": "1B5F6F63",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ConanUndergroundParkGB_0.9",
+        "release_name": "[GB Release] Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9",
+        "published_at": "2026-12-27T22:16:30Z",
+        "prerelease": false,
+        "asset_name": "ConanUndergroundPark.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/ConanUndergroundParkGB_0.9/ConanUndergroundPark.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:954735007:2026-12-27T22:16:12Z:116987",
+        "release_notes": "**Meitantei Conan - Chika Yuuenchi Satsujin Jiken** (Bandai, 1996), in English *Detective Conan: The Underground Amusement Park Murder Case*, is the first Detective Conan game (the series is also known as Case Closed). The rich owner of a new underground amusement park gets threats and invites the great detective Kogoro Mouri, Ran, Conan and the Detective Boys before the opening day. Then the door closes and the lights go out... Walk around, talk, think and accuse in three separate cases: the Horror House, the Giant Maze and the Roller Coaster. Each case has many wrong endings, and there are five mini games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Meitantei Conan - Chika Yuuenchi Satsujin Jiken (Japan)*, 256 KB, CRC32 3945BC0D) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ConanUndergroundPark.GB.EN.v0.9.bps` | normal | 9D2D8E47 |\n| `ConanUndergroundPark.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1781835C …"
+      },
+      "first_seen": "2026-12-27"
     },
     {
       "id": "b3c5d53d5fced89b",

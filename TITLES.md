@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 105 |
+| Game Boy | 483 | 106 |
 | Game Boy Color | 385 | 175 |
 
 Last change to the patch catalog: 2026-12-27.
 
-## Titles with translation patches (280)
+## Titles with translation patches (281)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -172,6 +172,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kabuto | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2) |
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
+| ✅ | Meitantei Conan - Chika Yuuenchi Satsujin Jiken | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9) |
 | ✅ | Meitantei Conan - Norowareta Kouro | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanCursedVoyageGBC_0.9) |
 | ✅ | Metamode | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MetaModeGBC_0.9) |
 | ✅ | Mini 4 Boy II | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Mini4Boy2GB_0.9) |
@@ -550,7 +551,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | **Medarot - Parts Collection** | `F4CAB596` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2) |
 | ✅ | **Medarot - Parts Collection 2** | `89F94482` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.1) |
 |  | Megami Tensei Gaiden - Last Bible II | `F8E519D9` | — |
-|  | Meitantei Conan - Chika Yuuenchi Satsujin Jiken | `3945BC0D` | — |
+| ✅ | **Meitantei Conan - Chika Yuuenchi Satsujin Jiken** | `3945BC0D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ConanUndergroundParkGB_0.9) |
 |  | Meitantei Conan - Giwaku no Gouka Ressha | `1DC5C31A` | — |
 |  | Midori no Makibaou | `1DD93D95` | — |
 |  | Mikeneko Holmes no Kishidou | `73B80B16` | — |
