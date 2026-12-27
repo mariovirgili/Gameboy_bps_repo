@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B5D35BD6"
+ },
+ "crc32": "B5D35BD6",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3e3f4af07b807dc1",
+   "game": "Hamster Paradise 2",
+   "variant": "HamsterParadise2.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B9E1F3B0",
+   "target_crc32": "B5D35BD6",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterParadise2GBC_0.9/HamsterParadise2.GBC.EN.v0.9.3e3f4af0.bps",
+   "sha256": "3e3f4af07b807dc10733a1f324bd1dff26660bd1d8d85e11f27669434b2bf9e1",
+   "size": 143148,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9",
+   "notes": "**Hamster Paradise 2** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, keep its cage clean, take it to town and to the park, play mini games to earn money and buy toys and new parts for the cage. When it is happy and grown up it can get married, and you go on with one of its babies. There is also an album with many kinds of hamsters, a family card, and a rumor about a hamster that can talk.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 2 (Japan)*, 2 MB, CRC32 542C78B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise2.GBC.EN.v0.9.bps` | normal | 7C6F380B |\n| `HamsterParadise2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F4892A6F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise2.GBC.EN.v0.9.bps\" \"Hamster Paradise 2 (Japan).gbc\" \"Hamster Paradise 2 (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}
