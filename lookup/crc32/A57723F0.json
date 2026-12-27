@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A57723F0"
+ },
+ "crc32": "A57723F0",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b78149dd0cc5bce8",
+   "game": "Hamster Story GB + Magiham's Magical Girl",
+   "variant": "HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ABD59939",
+   "target_crc32": "A57723F0",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterMonogatariMagiHamGBC_0.9/HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b78149dd0cc5bce8ca04b4c31d3fb73644c48b764646f31abe3a5186982e20c0",
+   "size": 236204,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9",
+   "notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
+  }
+ ]
+}

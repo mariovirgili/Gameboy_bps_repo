@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 105 |
-| Game Boy Color | 385 | 168 |
+| Game Boy Color | 385 | 169 |
 
 Last change to the patch catalog: 2026-12-27.
 
-## Titles with translation patches (273)
+## Titles with translation patches (274)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -67,7 +67,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Dino Breeder 3 - Gaia Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | Dino Breeder 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
-| ✅ | Doki x Doki Sasete!! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9) |
+| ✅ | Doki x Doki Sasete!! | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9) |
 | ✅ | Doraemon - Aruke Aruke Labyrinth | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
 | ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
 | ✅ | Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/daiundoukai-v1.0) |
@@ -104,6 +104,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | Hajimari no Mori | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | Hamster Club - Oshiema Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
+| ✅ | Hamster Monogatari GB + Magi Ham no Mahou Shoujo | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 | ✅ | Hero Hero-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
@@ -840,7 +841,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | **Dino Breeder 3 - Gaia Fukkatsu** | `D9F071BB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder3GBC_0.9) |
 | ✅ | **Dino Breeder 4** | `B0106777` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9) |
 | ✅ | **Dokapon! - Millennium Quest** | `4FE9E966` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
-| ✅ | **Doki x Doki Sasete!!** | `19A73F60` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9) |
+| ✅ | **Doki x Doki Sasete!!** | `19A73F60` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9) |
 |  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
 |  | Donkey Kong GB - Dinky Kong & Dixie Kong | `28D7E8D3` | — |
 | ✅ | **Doraemon - Aruke Aruke Labyrinth** | `F6D79A79` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
@@ -898,7 +899,7 @@ Last change to the patch catalog: 2026-12-27.
 | ✅ | **Hamster Club - Awasete Chuu** | `D56D68FF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
 | ✅ | **Hamster Club - Oshiema Chuu** | `79CEEF4E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndLearnGBC_0.9) |
 |  | Hamster Club 2 | `2FB398F9` | — |
-|  | Hamster Monogatari GB + Magi Ham no Mahou Shoujo | `ABD59939` | — |
+| ✅ | **Hamster Monogatari GB + Magi Ham no Mahou Shoujo** | `ABD59939` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9) |
 |  | Hamster Paradise | `F520CB19` | — |
 |  | Hamster Paradise 2 | `542C78B6` `B9E1F3B0` | — |
 |  | Hamster Paradise 3 | `14CAC67C` | — |

@@ -3044,13 +3044,33 @@
    ],
    "patches": [
     {
+     "id": "d788f81e19d4ab0b",
+     "game": "Doki x Doki Sasete!!",
+     "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19A73F60",
+     "target_crc32": "670596BA",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.1.bps",
+     "sha256": "d788f81e19d4ab0be19461355863aac0aedd16a905ec3c3b7eacd61b66d1fb59",
+     "size": 502294,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9.1\n\nAn AI-assisted English translation and ROM hacking project based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Changes in v0.9.1\n\n- Redesigned graphical English labels for the member overview, all five profile cards and the member selection list, preserving native artwork, palettes and highlighting.\n- Translated the friendship/love rankings, including character-name graphics, fixed date labels and navigation. Compact name labels avoid overflow in the narrow ranking display.\n- Translated the Extra menu, fortune-telling selector, empty and occupied save slots, and common file-selection prompts.\n- Translated the rhythm game's shared PLAYER, START, HIT and MISS graphics. Tested a full dance minigame with both hits and misses, and return to Extra.\n- Fixed fortune-telling overflow/crashes by semantically condensing all 125 fortune results to three lines of at most 18 characters. Tested a result from each of the five characters and return to Extra.\n- Preserved the v0.9 story translation, native optional Japanese keyboard, button actions, artwork and save format.\n\n**Status:** partial localization / prerelease. The checked …"
+    },
+    {
      "id": "1ee64f8d8d93a063",
      "game": "Doki x Doki Sasete!!",
      "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9",
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "19A73F60",
@@ -3061,7 +3081,7 @@
      "size": 484372,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
-     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9\n\nAn AI-assisted English translation and ROM hacking project, based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Features\n\n- Semantic review of 9,077 extracted candidate records; 9,076 text records inserted, one non-text record preserved.\n- English story dialogue, choices, and many system messages; expanded text engine with native page pauses.\n- English title and start submenu, Latin name input, birthday/zodiac labels, confirmation and Unit Pops logos.\n- Native optional Japanese keyboard preserved. Some graphical screens (including member profiles and save-slot labels) remain Japanese. Other routes, minigames and endings have not been exhaustively tested. This is a v0.9 **partial localization**, not a claim of complete coverage.\n\n## How to patch\n\nApply the BPS to your own clean Japanese ROM using Floating IPS, beat or ROM Patcher JS. Do not apply it to a prepatched ROM. Keep the .gbc extension.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 19A73F60 | 2,097,152 bytes |\n| Patched | D448B320 | 4,194,304 bytes |\n\nOriginal SHA-256: `e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a`\n\nPatched SHA-256: …"
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9.1\n\nAn AI-assisted English translation and ROM hacking project based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Changes in v0.9.1\n\n- Redesigned graphical English labels for the member overview, all five profile cards and the member selection list, preserving native artwork, palettes and highlighting.\n- Translated the friendship/love rankings, including character-name graphics, fixed date labels and navigation. Compact name labels avoid overflow in the narrow ranking display.\n- Translated the Extra menu, fortune-telling selector, empty and occupied save slots, and common file-selection prompts.\n- Translated the rhythm game's shared PLAYER, START, HIT and MISS graphics. Tested a full dance minigame with both hits and misses, and return to Extra.\n- Fixed fortune-telling overflow/crashes by semantically condensing all 125 fortune results to three lines of at most 18 characters. Tested a result from each of the five characters and return to Extra.\n- Preserved the v0.9 story translation, native optional Japanese keyboard, button actions, artwork and save format.\n\n**Status:** partial localization / prerelease. The checked …"
     }
    ],
    "produced_by": []
@@ -13129,6 +13149,34 @@
    ],
    "produced_by": []
   },
+  "670596BA": {
+   "crc32": "670596BA",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d788f81e19d4ab0b",
+     "game": "Doki x Doki Sasete!!",
+     "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "19A73F60",
+     "target_crc32": "670596BA",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.1.bps",
+     "sha256": "d788f81e19d4ab0be19461355863aac0aedd16a905ec3c3b7eacd61b66d1fb59",
+     "size": 502294,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9.1\n\nAn AI-assisted English translation and ROM hacking project based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Changes in v0.9.1\n\n- Redesigned graphical English labels for the member overview, all five profile cards and the member selection list, preserving native artwork, palettes and highlighting.\n- Translated the friendship/love rankings, including character-name graphics, fixed date labels and navigation. Compact name labels avoid overflow in the narrow ranking display.\n- Translated the Extra menu, fortune-telling selector, empty and occupied save slots, and common file-selection prompts.\n- Translated the rhythm game's shared PLAYER, START, HIT and MISS graphics. Tested a full dance minigame with both hits and misses, and return to Extra.\n- Fixed fortune-telling overflow/crashes by semantically condensing all 125 fortune results to three lines of at most 18 characters. Tested a result from each of the five characters and return to Extra.\n- Preserved the v0.9 story translation, native optional Japanese keyboard, button actions, artwork and save format.\n\n**Status:** partial localization / prerelease. The checked …"
+    }
+   ]
+  },
   "67350BC9": {
    "crc32": "67350BC9",
    "size": 1048576,
@@ -15038,6 +15086,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7AB53482": {
+   "crc32": "7AB53482",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0760f94fdc01ef5d",
+     "game": "Hamster Story GB + Magiham's Magical Girl",
+     "variant": "HamsterMonogatariMagiHam.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABD59939",
+     "target_crc32": "7AB53482",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterMonogatariMagiHamGBC_0.9/HamsterMonogatariMagiHam.GBC.EN.v0.9.bps",
+     "sha256": "0760f94fdc01ef5d041aabc6728bf3bff7e430b317ddf5ade8670d6cc296618f",
+     "size": 235872,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9",
+     "notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
+    }
+   ]
   },
   "7ADA148B": {
    "crc32": "7ADA148B",
@@ -20277,6 +20353,34 @@
     }
    ]
   },
+  "A57723F0": {
+   "crc32": "A57723F0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b78149dd0cc5bce8",
+     "game": "Hamster Story GB + Magiham's Magical Girl",
+     "variant": "HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABD59939",
+     "target_crc32": "A57723F0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterMonogatariMagiHamGBC_0.9/HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b78149dd0cc5bce8ca04b4c31d3fb73644c48b764646f31abe3a5186982e20c0",
+     "size": 236204,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9",
+     "notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
+    }
+   ]
+  },
   "A58A6450": {
    "crc32": "A58A6450",
    "size": 1048576,
@@ -21238,6 +21342,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
      "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
+  },
+  "ABD59939": {
+   "crc32": "ABD59939",
+   "size": 4194304,
+   "names": [
+    "Hamster Monogatari GB + Magi Ham no Mahou Shoujo",
+    "Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "0760f94fdc01ef5d",
+     "game": "Hamster Story GB + Magiham's Magical Girl",
+     "variant": "HamsterMonogatariMagiHam.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABD59939",
+     "target_crc32": "7AB53482",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterMonogatariMagiHamGBC_0.9/HamsterMonogatariMagiHam.GBC.EN.v0.9.bps",
+     "sha256": "0760f94fdc01ef5d041aabc6728bf3bff7e430b317ddf5ade8670d6cc296618f",
+     "size": 235872,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9",
+     "notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
+    },
+    {
+     "id": "b78149dd0cc5bce8",
+     "game": "Hamster Story GB + Magiham's Magical Girl",
+     "variant": "HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABD59939",
+     "target_crc32": "A57723F0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterMonogatariMagiHamGBC_0.9/HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b78149dd0cc5bce8ca04b4c31d3fb73644c48b764646f31abe3a5186982e20c0",
+     "size": 236204,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterMonogatariMagiHamGBC_0.9",
+     "notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
     }
    ],
    "produced_by": []
@@ -27305,7 +27460,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "19A73F60",
@@ -27316,7 +27471,7 @@
      "size": 484372,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
-     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9\n\nAn AI-assisted English translation and ROM hacking project, based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Features\n\n- Semantic review of 9,077 extracted candidate records; 9,076 text records inserted, one non-text record preserved.\n- English story dialogue, choices, and many system messages; expanded text engine with native page pauses.\n- English title and start submenu, Latin name input, birthday/zodiac labels, confirmation and Unit Pops logos.\n- Native optional Japanese keyboard preserved. Some graphical screens (including member profiles and save-slot labels) remain Japanese. Other routes, minigames and endings have not been exhaustively tested. This is a v0.9 **partial localization**, not a claim of complete coverage.\n\n## How to patch\n\nApply the BPS to your own clean Japanese ROM using Floating IPS, beat or ROM Patcher JS. Do not apply it to a prepatched ROM. Keep the .gbc extension.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 19A73F60 | 2,097,152 bytes |\n| Patched | D448B320 | 4,194,304 bytes |\n\nOriginal SHA-256: `e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a`\n\nPatched SHA-256: …"
+     "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9.1\n\nAn AI-assisted English translation and ROM hacking project based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Changes in v0.9.1\n\n- Redesigned graphical English labels for the member overview, all five profile cards and the member selection list, preserving native artwork, palettes and highlighting.\n- Translated the friendship/love rankings, including character-name graphics, fixed date labels and navigation. Compact name labels avoid overflow in the narrow ranking display.\n- Translated the Extra menu, fortune-telling selector, empty and occupied save slots, and common file-selection prompts.\n- Translated the rhythm game's shared PLAYER, START, HIT and MISS graphics. Tested a full dance minigame with both hits and misses, and return to Extra.\n- Fixed fortune-telling overflow/crashes by semantically condensing all 125 fortune results to three lines of at most 18 characters. Tested a result from each of the five characters and return to Extra.\n- Preserved the v0.9 story translation, native optional Japanese keyboard, button actions, artwork and save format.\n\n**Status:** partial localization / prerelease. The checked …"
     }
    ]
   },

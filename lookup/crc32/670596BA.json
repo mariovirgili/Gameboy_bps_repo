@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "670596BA"
+ },
+ "crc32": "670596BA",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d788f81e19d4ab0b",
+   "game": "Doki x Doki Sasete!!",
+   "variant": "Doki.x.Doki.Sasete.GBC.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "19A73F60",
+   "target_crc32": "670596BA",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DokiDokiSaseteGBC_0.9/Doki.x.Doki.Sasete.GBC.EN.v0.9.1.bps",
+   "sha256": "d788f81e19d4ab0be19461355863aac0aedd16a905ec3c3b7eacd61b66d1fb59",
+   "size": 502294,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9",
+   "notes": "# Doki x Doki Sasete!! (Game Boy Color) — English v0.9.1\n\nAn AI-assisted English translation and ROM hacking project based on the original Japanese GBC release. Follow the new member of an idol group, meet the other performers and build relationships while preparing for a concert.\n\n**Please read:** This is a personal project, made with AI, shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## Changes in v0.9.1\n\n- Redesigned graphical English labels for the member overview, all five profile cards and the member selection list, preserving native artwork, palettes and highlighting.\n- Translated the friendship/love rankings, including character-name graphics, fixed date labels and navigation. Compact name labels avoid overflow in the narrow ranking display.\n- Translated the Extra menu, fortune-telling selector, empty and occupied save slots, and common file-selection prompts.\n- Translated the rhythm game's shared PLAYER, START, HIT and MISS graphics. Tested a full dance minigame with both hits and misses, and return to Extra.\n- Fixed fortune-telling overflow/crashes by semantically condensing all 125 fortune results to three lines of at most 18 characters. Tested a result from each of the five characters and return to Extra.\n- Preserved the v0.9 story translation, native optional Japanese keyboard, button actions, artwork and save format.\n\n**Status:** partial localization / prerelease. The checked …"
+  }
+ ]
+}
