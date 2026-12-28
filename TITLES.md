@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 183 |
+| Game Boy Color | 385 | 185 |
 
 Last change to the patch catalog: 2026-12-28.
 
-## Titles with translation patches (289)
+## Titles with translation patches (291)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -63,7 +63,9 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Daiku no Gen-san - Robot Teikoku no Yabou | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |
+| ✅ | Dance Dance Revolution GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9) |
 | ✅ | Dance Dance Revolution GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
+| ✅ | Dance Dance Revolution GB 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9) |
 | ✅ | Dancing Furby | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
@@ -842,10 +844,10 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | `5E312730` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 |  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |
-|  | Dance Dance Revolution GB | `C64FF2B6` | — |
+| ✅ | **Dance Dance Revolution GB** | `C64FF2B6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9) |
 |  | Dance Dance Revolution GB - Disney Mix | `B31A59BF` | — |
 | ✅ | **Dance Dance Revolution GB 2** | `565FEC36` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
-|  | Dance Dance Revolution GB 3 | `58F26F36` | — |
+| ✅ | **Dance Dance Revolution GB 3** | `58F26F36` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9) |
 | ✅ | **Dancing Furby** | `3263F692` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
 |  | Data-Navi Pro Yakyuu | `C958AD75` | — |
 |  | Data-Navi Pro Yakyuu 2 | `96071AD0` | — |

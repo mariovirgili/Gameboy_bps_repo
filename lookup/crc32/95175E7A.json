@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "95175E7A"
+ },
+ "crc32": "95175E7A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "215b31bc9ecb529b",
+   "game": "Dance Dance Revolution GB 3",
+   "variant": "DDRGB3.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "58F26F36",
+   "target_crc32": "95175E7A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB3_0.9/DDRGB3.EN.v0.9.bps",
+   "sha256": "215b31bc9ecb529b5d7dcddc99afa324e3d968e0ca1b25d07803abc834066d7d",
+   "size": 6881,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9",
+   "notes": "**Dance Dance Revolution GB 3** (Konami, 2001) is the third Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 3 (Japan)*, 2 MB, CRC32 58F26F36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB3.EN.v0.9.bps` | normal | 95175E7A |\n| `DDRGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 44ABA8B9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB3.EN.v0.9.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9).gbc\"\n    flips --apply \"DDRGB3.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ]
+}

@@ -6332,6 +6332,34 @@
     }
    ]
   },
+  "3546EE3B": {
+   "crc32": "3546EE3B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0bbbb7b80f435870",
+     "game": "Dance Dance Revolution GB",
+     "variant": "DDRGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C64FF2B6",
+     "target_crc32": "3546EE3B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB_0.9/DDRGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0bbbb7b80f435870a2d22f552547037c457b5709bad9a01704baef9af230b452",
+     "size": 11166,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9",
+     "notes": "**Dance Dance Revolution GB** (Konami, 2000) is the first Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 C64FF2B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB.EN.v0.9.bps` | normal | 8A19DB83 |\n| `DDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3546EE3B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB.EN.v0.9.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"DDRGB.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
+  },
   "3550EB24": {
    "crc32": "3550EB24",
    "size": 262144,
@@ -8280,6 +8308,34 @@
     }
    ],
    "produced_by": []
+  },
+  "44ABA8B9": {
+   "crc32": "44ABA8B9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a75cc18a20ac2c7",
+     "game": "Dance Dance Revolution GB 3",
+     "variant": "DDRGB3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58F26F36",
+     "target_crc32": "44ABA8B9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB3_0.9/DDRGB3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5a75cc18a20ac2c7309177d1afcb95feb170c8742967a2c53e29ef2c4a617f1f",
+     "size": 7011,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9",
+     "notes": "**Dance Dance Revolution GB 3** (Konami, 2001) is the third Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 3 (Japan)*, 2 MB, CRC32 58F26F36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB3.EN.v0.9.bps` | normal | 95175E7A |\n| `DDRGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 44ABA8B9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB3.EN.v0.9.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9).gbc\"\n    flips --apply \"DDRGB3.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
   },
   "451476D2": {
    "crc32": "451476D2",
@@ -11536,6 +11592,57 @@
      "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
     }
    ]
+  },
+  "58F26F36": {
+   "crc32": "58F26F36",
+   "size": 2097152,
+   "names": [
+    "Dance Dance Revolution GB 3",
+    "Dance Dance Revolution GB 3 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "215b31bc9ecb529b",
+     "game": "Dance Dance Revolution GB 3",
+     "variant": "DDRGB3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58F26F36",
+     "target_crc32": "95175E7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB3_0.9/DDRGB3.EN.v0.9.bps",
+     "sha256": "215b31bc9ecb529b5d7dcddc99afa324e3d968e0ca1b25d07803abc834066d7d",
+     "size": 6881,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9",
+     "notes": "**Dance Dance Revolution GB 3** (Konami, 2001) is the third Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 3 (Japan)*, 2 MB, CRC32 58F26F36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB3.EN.v0.9.bps` | normal | 95175E7A |\n| `DDRGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 44ABA8B9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB3.EN.v0.9.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9).gbc\"\n    flips --apply \"DDRGB3.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    },
+    {
+     "id": "5a75cc18a20ac2c7",
+     "game": "Dance Dance Revolution GB 3",
+     "variant": "DDRGB3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58F26F36",
+     "target_crc32": "44ABA8B9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB3_0.9/DDRGB3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5a75cc18a20ac2c7309177d1afcb95feb170c8742967a2c53e29ef2c4a617f1f",
+     "size": 7011,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9",
+     "notes": "**Dance Dance Revolution GB 3** (Konami, 2001) is the third Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 3 (Japan)*, 2 MB, CRC32 58F26F36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB3.EN.v0.9.bps` | normal | 95175E7A |\n| `DDRGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 44ABA8B9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB3.EN.v0.9.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9).gbc\"\n    flips --apply \"DDRGB3.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ],
+   "produced_by": []
   },
   "590F4AFC": {
    "crc32": "590F4AFC",
@@ -18313,6 +18420,34 @@
    ],
    "produced_by": []
   },
+  "8A19DB83": {
+   "crc32": "8A19DB83",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1cc69db07f1ad34b",
+     "game": "Dance Dance Revolution GB",
+     "variant": "DDRGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C64FF2B6",
+     "target_crc32": "8A19DB83",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB_0.9/DDRGB.EN.v0.9.bps",
+     "sha256": "1cc69db07f1ad34b9ec7c67eea761ddc7af8ae35994cc7e1f59e57db46278949",
+     "size": 11026,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9",
+     "notes": "**Dance Dance Revolution GB** (Konami, 2000) is the first Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 C64FF2B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB.EN.v0.9.bps` | normal | 8A19DB83 |\n| `DDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3546EE3B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB.EN.v0.9.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"DDRGB.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
+  },
   "8A2423ED": {
    "crc32": "8A2423ED",
    "size": 2097152,
@@ -19324,6 +19459,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0.2",
      "notes": "English translation patch for Robot Ponkots - Sun Version - Comic Bom Bom Special Version (Japan), the Game Boy edition, CRC32 857B4019. Patched ROM CRC32 94615099. v1.0.2 fixes the badge and gift messages, townsfolk speaker names, the software list and several battle lines. This patch does not work on the Game Boy Color Comic Bom Bom Special Version (CRC32 4AA209CD), which is a different game. See the game page for the full list, how to patch and known issues."
+    }
+   ]
+  },
+  "95175E7A": {
+   "crc32": "95175E7A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "215b31bc9ecb529b",
+     "game": "Dance Dance Revolution GB 3",
+     "variant": "DDRGB3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58F26F36",
+     "target_crc32": "95175E7A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB3_0.9/DDRGB3.EN.v0.9.bps",
+     "sha256": "215b31bc9ecb529b5d7dcddc99afa324e3d968e0ca1b25d07803abc834066d7d",
+     "size": 6881,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9",
+     "notes": "**Dance Dance Revolution GB 3** (Konami, 2001) is the third Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 3 (Japan)*, 2 MB, CRC32 58F26F36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB3.EN.v0.9.bps` | normal | 95175E7A |\n| `DDRGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 44ABA8B9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB3.EN.v0.9.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9).gbc\"\n    flips --apply \"DDRGB3.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 3 (Japan).gbc\" \"Dance Dance Revolution GB 3 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
     }
    ]
   },
@@ -26718,6 +26881,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9",
      "notes": "**Animal Breeder 3** is a 1999 pet raising game by Rock's and J-Wing for the Game Boy and the Game Boy Color, released only in Japan. The fortune teller Aya finds a pet for you in her crystal ball: feed it, play and study with it, train it, take it to the pet shop and the zoo, listen to the rumors of the town, and win the monthly contests, from drawing and karaoke to swimming and tree climbing. There are more than 300 species to discover and collect in the encyclopedia, some of them long extinct, and pets can marry.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Animal Breeder 3 (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 4 MB, CRC32 C62A4C30) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.3.GBC.EN.v0.9.bps` | mixed case | FCF95CDE |\n| `Animal.Breeder.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 96DB7A06 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.3.GBC.EN.v0.9.bps\" \"Animal Breeder 3 (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Animal Breeder 3 (EN v0.9).gbc\"\n    flips …"
+    }
+   ],
+   "produced_by": []
+  },
+  "C64FF2B6": {
+   "crc32": "C64FF2B6",
+   "size": 2097152,
+   "names": [
+    "Dance Dance Revolution GB",
+    "Dance Dance Revolution GB (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "1cc69db07f1ad34b",
+     "game": "Dance Dance Revolution GB",
+     "variant": "DDRGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C64FF2B6",
+     "target_crc32": "8A19DB83",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB_0.9/DDRGB.EN.v0.9.bps",
+     "sha256": "1cc69db07f1ad34b9ec7c67eea761ddc7af8ae35994cc7e1f59e57db46278949",
+     "size": 11026,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9",
+     "notes": "**Dance Dance Revolution GB** (Konami, 2000) is the first Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 C64FF2B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB.EN.v0.9.bps` | normal | 8A19DB83 |\n| `DDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3546EE3B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB.EN.v0.9.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"DDRGB.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    },
+    {
+     "id": "0bbbb7b80f435870",
+     "game": "Dance Dance Revolution GB",
+     "variant": "DDRGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C64FF2B6",
+     "target_crc32": "3546EE3B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB_0.9/DDRGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0bbbb7b80f435870a2d22f552547037c457b5709bad9a01704baef9af230b452",
+     "size": 11166,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB_0.9",
+     "notes": "**Dance Dance Revolution GB** (Konami, 2000) is the first Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 C64FF2B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB.EN.v0.9.bps` | normal | 8A19DB83 |\n| `DDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3546EE3B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB.EN.v0.9.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"DDRGB.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB (Japan).gbc\" \"Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
     }
    ],
    "produced_by": []
