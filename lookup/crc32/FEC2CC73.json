@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FEC2CC73"
+ },
+ "crc32": "FEC2CC73",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "61139e3392cbf733",
+   "game": "Billiard Club",
+   "variant": "BilliardClub.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "210C4137",
+   "target_crc32": "FEC2CC73",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BilliardClubGBC_0.9/BilliardClub.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "61139e3392cbf733340ac1253ca76a7470a7ab94dd5fa15e6ee812f3aed2f98b",
+   "size": 44658,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BilliardClubGBC_0.9",
+   "notes": "**Billiard Club** (Altron, 2000) is an unreleased billiards game for the Game Boy Color, known from a prototype. It has Nine-ball, the carom games 4-Ball and 3-Ball and a trick shot mode called Artistic, with six opponents who comment on every match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Billiard Club (Japan) (Proto)*, 1 MB, CRC32 210C4137) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BilliardClub.EN.v0.9.bps` | normal | 38116147 |\n| `BilliardClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FEC2CC73 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BilliardClub.EN.v0.9.bps\" \"Billiard Club (Japan) (Proto).gbc\" \"Billiard Club (EN v0.9).gbc\"\n    flips --apply \"BilliardClub.EN.v0.9.ALL.CAPS.bps\" \"Billiard Club (Japan) (Proto).gbc\" \"Billiard Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ]
+}

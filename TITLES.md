@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 179 |
+| Game Boy Color | 385 | 182 |
 
 Last change to the patch catalog: 2026-12-28.
 
-## Titles with translation patches (285)
+## Titles with translation patches (288)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -36,6 +36,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Beatmania GB - Gotcha Mix 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9) |
 | ✅ | Beatmania GB 2 - Gotcha Mix | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9) |
 | ✅ | Beyblade - Fighting Tournament | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
+| ✅ | Billiard Club | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BilliardClubGBC_0.9) |
 | ✅ | Black Onyx, The | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | Boku no Camp-jou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9) |
 | ✅ | Bomberman Max - Ain Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
@@ -62,6 +63,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 | ✅ | Daiku no Gen-san - Robot Teikoku no Yabou | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |
+| ✅ | Dance Dance Revolution GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
@@ -211,6 +213,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
+| ✅ | Pocket Color Billiards | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
 | ✅ | Pocket Densha | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9) |
 | ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
@@ -811,7 +814,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Beatmania GB 2 - Gotcha Mix** | `59BEB372` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGB2GBC_0.9) |
 | ✅ | **Beyblade - Fighting Tournament** | `1EC9DB95` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeFightingTournamentGBC_0.9) |
 |  | Bikkuriman 2000 - Charging Card GB | `5BE2517C` | — |
-|  | Billiard Club | `210C4137` | — |
+| ✅ | **Billiard Club** | `210C4137` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BilliardClubGBC_0.9) |
 | ✅ | **Black Onyx, The** | `582FE338` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9) |
 | ✅ | **Boku no Camp-jou** | `C87120B5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MyCampsiteGBC_0.9) |
 | ✅ | **Bomberman Max - Ain Version** | `545E0DA2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
@@ -840,7 +843,7 @@ Last change to the patch catalog: 2026-12-28.
 |  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |
 |  | Dance Dance Revolution GB | `C64FF2B6` | — |
 |  | Dance Dance Revolution GB - Disney Mix | `B31A59BF` | — |
-|  | Dance Dance Revolution GB 2 | `565FEC36` | — |
+| ✅ | **Dance Dance Revolution GB 2** | `565FEC36` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
 |  | Dance Dance Revolution GB 3 | `58F26F36` | — |
 |  | Dancing Furby | `3263F692` | — |
 |  | Data-Navi Pro Yakyuu | `C958AD75` | — |
@@ -1059,7 +1062,7 @@ Last change to the patch catalog: 2026-12-28.
 |  | Phantom Zona | `3E43F25F` | — |
 | ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
 |  | Pocket Billiards - Funk the 9 Ball | `3B46E7C9` | — |
-|  | Pocket Color Billiards | `911007E1` | — |
+| ✅ | **Pocket Color Billiards** | `911007E1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
 |  | Pocket Color Mahjong | `08DC0AF4` | — |
 | ✅ | **Pocket Color Trump** | `C73EB10E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
 |  | Pocket Cooking | `F5AB554D` | — |

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D7279079"
+ },
+ "crc32": "D7279079",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1c299a5cd2090e5d",
+   "game": "Dance Dance Revolution GB 2",
+   "variant": "DDRGB2.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "565FEC36",
+   "target_crc32": "D7279079",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGB2_0.9/DDRGB2.EN.v0.9.bps",
+   "sha256": "1c299a5cd2090e5d09a9ed05349eb26c33a9ee39a9ee4fd5d2fb497665669a21",
+   "size": 6663,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9",
+   "notes": "**Dance Dance Revolution GB 2** (Konami, 2000) is the second Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 2 (Japan)*, 2 MB, CRC32 565FEC36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB2.EN.v0.9.bps` | normal | D7279079 |\n| `DDRGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 73F27D3D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB2.EN.v0.9.bps\" \"Dance Dance Revolution GB 2 (Japan).gbc\" \"Dance Dance Revolution GB 2 (EN v0.9).gbc\"\n    flips --apply \"DDRGB2.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 2 (Japan).gbc\" \"Dance Dance Revolution GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ]
+}
