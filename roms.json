@@ -2923,6 +2923,34 @@
     }
    ]
   },
+  "16B767A1": {
+   "crc32": "16B767A1",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "05178c16c32662ca",
+     "game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi",
+     "variant": "Karamucho.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD948071",
+     "target_crc32": "16B767A1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoGBC_0.9/Karamucho.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "05178c16c32662ca0bb046dd0154100d9bec3ffff8e6a4cf17a62c8be64d724c",
+     "size": 153649,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** (Starfish, 1998), in English *Karamucho Town Goes Wild! - The Polinkies and Their Funny Snack Friends*, is a cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The Snack Museum cannot open, because its Legendary Snacks are missing. Guide the three triangle brothers Jean, Paul and Belmondo through 100 small rooms in five worlds: collect the keys, use the right snack in the right place and find the door. There are also six minigames and 40 stickers to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)*, 1 MB, CRC32 DD948071) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karamucho.EN.v0.9.bps` | normal | F393670C |\n| `Karamucho.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 16B767A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "16EA955B": {
    "crc32": "16EA955B",
    "size": 8388608,
@@ -4435,6 +4463,35 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.1",
      "notes": "Using a MachoVite healing drug no longer freezes the game, and after a story fight the rest of the scene now plays. The character in the first room is no longer a black shape, and two long messages fit their boxes. Saves from v1.0 carry over. Apply to Aretha III (Japan), CRC32 430D3D6B; the patched ROM's CRC32 is 24D360CA. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-3/README.md"
+    }
+   ]
+  },
+  "24DD7BEC": {
+   "crc32": "24DD7BEC",
+   "size": 8388608,
+   "sha256": "4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0e006c8e18f364d2",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "24DD7BEC",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.bps",
+     "sha256": "0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe",
+     "size": 891660,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | 24DD7BEC | 8 MiB |\n\n- Original SHA-256: `8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863`\n- Patched SHA-256: `4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589`\n- BPS SHA-256: `0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe`\n\nThe expanded ROM requires an emulator/flash cartridge supporting 8 MiB MBC5. Start a new game.\n\n## Testing and known limitations\nAll 914 compressed scripts passed lossless round-trip checks. The BPS was reapplied and verified byte-for-byte. PyBoy 2.9.1 …"
     }
    ]
   },
@@ -10506,6 +10563,37 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9",
      "notes": "**J.League Excite Stage Tactics** (Epoch / Natsume, 2001) is a football manager game. You coach one of the clubs of the 2001 J.League: training plans, scouting, signings and transfers, formation and tactics, a week by week season with two stages, the J1 Cup, the championship and international cups. You make a coach and a player of your own, answer the questions of a reporter and watch the matches, where you can only give orders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage Tactics (Japan)*, 2 MB, CRC32 558F4631) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps` | normal | 0DA82E6D |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C5574882 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps\" \"J.League Excite Stage Tactics (Japan).gbc\" \"J.League Excite Stage Tactics (EN …"
+    }
+   ],
+   "produced_by": []
+  },
+  "55DD0BA6": {
+   "crc32": "55DD0BA6",
+   "size": 4194304,
+   "sha256": "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863",
+   "names": [
+    "Love Hina Pocket"
+   ],
+   "patches": [
+    {
+     "id": "0e006c8e18f364d2",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "24DD7BEC",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.bps",
+     "sha256": "0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe",
+     "size": 891660,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | 24DD7BEC | 8 MiB |\n\n- Original SHA-256: `8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863`\n- Patched SHA-256: `4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589`\n- BPS SHA-256: `0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe`\n\nThe expanded ROM requires an emulator/flash cartridge supporting 8 MiB MBC5. Start a new game.\n\n## Testing and known limitations\nAll 914 compressed scripts passed lossless round-trip checks. The BPS was reapplied and verified byte-for-byte. PyBoy 2.9.1 …"
     }
    ],
    "produced_by": []
@@ -29805,6 +29893,57 @@
     }
    ]
   },
+  "DD948071": {
+   "crc32": "DD948071",
+   "size": 1048576,
+   "names": [
+    "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi",
+    "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "d8edd38b368ecd3c",
+     "game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi",
+     "variant": "Karamucho.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD948071",
+     "target_crc32": "F393670C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoGBC_0.9/Karamucho.EN.v0.9.bps",
+     "sha256": "d8edd38b368ecd3c5af26a71b4d16deb16749d706b4220983936ab102646d1ad",
+     "size": 131469,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** (Starfish, 1998), in English *Karamucho Town Goes Wild! - The Polinkies and Their Funny Snack Friends*, is a cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The Snack Museum cannot open, because its Legendary Snacks are missing. Guide the three triangle brothers Jean, Paul and Belmondo through 100 small rooms in five worlds: collect the keys, use the right snack in the right place and find the door. There are also six minigames and 40 stickers to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)*, 1 MB, CRC32 DD948071) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karamucho.EN.v0.9.bps` | normal | F393670C |\n| `Karamucho.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 16B767A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "05178c16c32662ca",
+     "game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi",
+     "variant": "Karamucho.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD948071",
+     "target_crc32": "16B767A1",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoGBC_0.9/Karamucho.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "05178c16c32662ca0bb046dd0154100d9bec3ffff8e6a4cf17a62c8be64d724c",
+     "size": 153649,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** (Starfish, 1998), in English *Karamucho Town Goes Wild! - The Polinkies and Their Funny Snack Friends*, is a cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The Snack Museum cannot open, because its Legendary Snacks are missing. Guide the three triangle brothers Jean, Paul and Belmondo through 100 small rooms in five worlds: collect the keys, use the right snack in the right place and find the door. There are also six minigames and 40 stickers to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)*, 1 MB, CRC32 DD948071) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karamucho.EN.v0.9.bps` | normal | F393670C |\n| `Karamucho.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 16B767A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "DDB50060": {
    "crc32": "DDB50060",
    "size": 4194304,
@@ -32690,6 +32829,34 @@
     }
    ]
   },
+  "F393670C": {
+   "crc32": "F393670C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d8edd38b368ecd3c",
+     "game": "Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi",
+     "variant": "Karamucho.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD948071",
+     "target_crc32": "F393670C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoGBC_0.9/Karamucho.EN.v0.9.bps",
+     "sha256": "d8edd38b368ecd3c5af26a71b4d16deb16749d706b4220983936ab102646d1ad",
+     "size": 131469,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** (Starfish, 1998), in English *Karamucho Town Goes Wild! - The Polinkies and Their Funny Snack Friends*, is a cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The Snack Museum cannot open, because its Legendary Snacks are missing. Guide the three triangle brothers Jean, Paul and Belmondo through 100 small rooms in five worlds: collect the keys, use the right snack in the right place and find the door. There are also six minigames and 40 stickers to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)*, 1 MB, CRC32 DD948071) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karamucho.EN.v0.9.bps` | normal | F393670C |\n| `Karamucho.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 16B767A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "F3CC5E62": {
    "crc32": "F3CC5E62",
    "size": 131072,
@@ -34464,6 +34631,8 @@
   "ff805d51ecee77912ebe5c665e67c75585b219aa": "BAF30CDC"
  },
  "by_sha256": {
+  "4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589": "24DD7BEC",
+  "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863": "55DD0BA6",
   "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a": "19A73F60"
  }
 }

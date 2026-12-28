@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "24DD7BEC"
+ },
+ "crc32": "24DD7BEC",
+ "size": 8388608,
+ "sha256": "4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0e006c8e18f364d2",
+   "game": "Love Hina Pocket",
+   "variant": "Love.Hina.Pocket.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "55DD0BA6",
+   "target_crc32": "24DD7BEC",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.bps",
+   "sha256": "0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe",
+   "size": 891660,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+   "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | 24DD7BEC | 8 MiB |\n\n- Original SHA-256: `8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863`\n- Patched SHA-256: `4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589`\n- BPS SHA-256: `0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe`\n\nThe expanded ROM requires an emulator/flash cartridge supporting 8 MiB MBC5. Start a new game.\n\n## Testing and known limitations\nAll 914 compressed scripts passed lossless round-trip checks. The BPS was reapplied and verified byte-for-byte. PyBoy 2.9.1 …"
+  }
+ ]
+}
