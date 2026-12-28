@@ -9280,6 +9280,57 @@
    ],
    "produced_by": []
   },
+  "48C3C6EF": {
+   "crc32": "48C3C6EF",
+   "size": 1048576,
+   "names": [
+    "Pop'n Music GB - Disney Tunes",
+    "Pop'n Music GB - Disney Tunes (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e70144c27ffc96bd",
+     "game": "Pop'n Music GB - Disney Tunes",
+     "variant": "PopnMusicGB.DisneyTunes.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C3C6EF",
+     "target_crc32": "E9913B9A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicDisneyGBC_0.9/PopnMusicGB.DisneyTunes.EN.v0.9.bps",
+     "sha256": "e70144c27ffc96bd8cd3fa8b9bef5a94989c88db6b89ffb754b3ae6ce3939845",
+     "size": 63731,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9",
+     "notes": "**Pop'n Music GB - Disney Tunes** (Konami, 2000) is the Disney edition of the colourful rhythm game: 14 tunes, from the Electrical Parade to Zip-A-Dee-Doo-Dah, played with five lanes and eleven Disney characters, with an arcade mode, a survival mode, a free mode and a tutorial.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pop'n Music GB - Disney Tunes (Japan)*, 1 MB, CRC32 48C3C6EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.bps` | normal | E9913B9A |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49E704F7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9).gbc\"\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    },
+    {
+     "id": "cc5d519a135b938c",
+     "game": "Pop'n Music GB - Disney Tunes",
+     "variant": "PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C3C6EF",
+     "target_crc32": "49E704F7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicDisneyGBC_0.9/PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cc5d519a135b938ccfd4d3f026503f74b315a4396439e837fd0015bec9faea5a",
+     "size": 66180,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9",
+     "notes": "**Pop'n Music GB - Disney Tunes** (Konami, 2000) is the Disney edition of the colourful rhythm game: 14 tunes, from the Electrical Parade to Zip-A-Dee-Doo-Dah, played with five lanes and eleven Disney characters, with an arcade mode, a survival mode, a free mode and a tutorial.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pop'n Music GB - Disney Tunes (Japan)*, 1 MB, CRC32 48C3C6EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.bps` | normal | E9913B9A |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49E704F7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9).gbc\"\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
+    }
+   ],
+   "produced_by": []
+  },
   "48E1BA7D": {
    "crc32": "48E1BA7D",
    "size": 4194304,
@@ -9547,6 +9598,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9",
      "notes": "**Pocket Densha** (\"Pocket Train\", Coconuts Japan, 1998) puts you in the cab of a commuter train. Drive the Yamanote Line in Tokyo or the Osaka Loop Line from station to station, arrive on time and stop exactly at the stop line. Good drivers find a hidden third line.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha (Japan) (SGB Enhanced)*, 512 KB, CRC32 845BB677) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.GB.EN.v0.9.bps` | normal | 2B401787 |\n| `Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49C1E1CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9).gb\"\n    flips --apply \"Pocket.Densha.GB.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha (Japan) (SGB Enhanced).gb\" \"Pocket Densha (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    }
+   ]
+  },
+  "49E704F7": {
+   "crc32": "49E704F7",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cc5d519a135b938c",
+     "game": "Pop'n Music GB - Disney Tunes",
+     "variant": "PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C3C6EF",
+     "target_crc32": "49E704F7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicDisneyGBC_0.9/PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cc5d519a135b938ccfd4d3f026503f74b315a4396439e837fd0015bec9faea5a",
+     "size": 66180,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9",
+     "notes": "**Pop'n Music GB - Disney Tunes** (Konami, 2000) is the Disney edition of the colourful rhythm game: 14 tunes, from the Electrical Parade to Zip-A-Dee-Doo-Dah, played with five lanes and eleven Disney characters, with an arcade mode, a survival mode, a free mode and a tutorial.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pop'n Music GB - Disney Tunes (Japan)*, 1 MB, CRC32 48C3C6EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.bps` | normal | E9913B9A |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49E704F7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9).gbc\"\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ]
   },
@@ -33966,6 +34045,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
      "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
+    }
+   ]
+  },
+  "E9913B9A": {
+   "crc32": "E9913B9A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e70144c27ffc96bd",
+     "game": "Pop'n Music GB - Disney Tunes",
+     "variant": "PopnMusicGB.DisneyTunes.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "48C3C6EF",
+     "target_crc32": "E9913B9A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicDisneyGBC_0.9/PopnMusicGB.DisneyTunes.EN.v0.9.bps",
+     "sha256": "e70144c27ffc96bd8cd3fa8b9bef5a94989c88db6b89ffb754b3ae6ce3939845",
+     "size": 63731,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9",
+     "notes": "**Pop'n Music GB - Disney Tunes** (Konami, 2000) is the Disney edition of the colourful rhythm game: 14 tunes, from the Electrical Parade to Zip-A-Dee-Doo-Dah, played with five lanes and eleven Disney characters, with an arcade mode, a survival mode, a free mode and a tutorial.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pop'n Music GB - Disney Tunes (Japan)*, 1 MB, CRC32 48C3C6EF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.bps` | normal | E9913B9A |\n| `PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49E704F7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9).gbc\"\n    flips --apply \"PopnMusicGB.DisneyTunes.EN.v0.9.ALL.CAPS.bps\" \"Pop'n Music GB - Disney Tunes (Japan).gbc\" \"Pop'n Music GB - Disney Tunes (EN v0.9 ALL CAPS).gbc\"\n\nYou must …"
     }
    ]
   },
