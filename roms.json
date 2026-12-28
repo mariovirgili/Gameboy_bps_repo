@@ -770,6 +770,34 @@
     }
    ]
   },
+  "06963E40": {
+   "crc32": "06963E40",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "06c6a3c2832f4b19",
+     "game": "Front Row",
+     "variant": "FrontRow.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6EEA9243",
+     "target_crc32": "06963E40",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/FrontRowGBC_0.9/FrontRow.EN.v0.9.bps",
+     "sha256": "06c6a3c2832f4b193608c1a87bf7063ae6dd066f6ba2595ea655be58d39af024",
+     "size": 1086,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9",
+     "notes": "**Front Row** (KID, 1999) is a Formula One racing game for the Game Boy Color, with single races, a world tour and a two-player mode. The whole game was in English from the start. This tiny patch translates the only Japanese text left: the notice that an old Game Boy shows.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Front Row (Japan)*, 1 MB, CRC32 6EEA9243) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `FrontRow.EN.v0.9.bps` | normal | 06963E40 |\n| `FrontRow.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F58D387C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"FrontRow.EN.v0.9.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9).gbc\"\n    flips --apply \"FrontRow.EN.v0.9.ALL.CAPS.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load …"
+    }
+   ]
+  },
   "06DEA489": {
    "crc32": "06DEA489",
    "size": 2097152,
@@ -2178,6 +2206,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.1",
      "notes": "Fixes found in play testing: text scraps from other panels flashing over shop and menu lists, wrong tiles and colours in the room after leaving a shop, corrupted text on the name-entry screen, the Equip screen showing new text in the old panels, and the Jibaku Arts list filling with junk. Name entry also responds faster.\nApply jibakukun-en-1.0.1.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is 123CE734. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    }
+   ]
+  },
+  "12B67259": {
+   "crc32": "12B67259",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0e2841dcb6164fd4",
+     "game": "Jissen ni Yakudatsu Tsumego",
+     "variant": "JissenTsumego.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55EFA05E",
+     "target_crc32": "12B67259",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JissenTsumegoGBC_0.9/JissenTsumego.EN.v0.9.bps",
+     "sha256": "0e2841dcb6164fd431cc0c5812675e14ceb2266ceaab7e04e122b21449b9485a",
+     "size": 6976,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9",
+     "notes": "**Jissen ni Yakudatsu Tsumego** (Pony Canyon, 2000), \"Tsumego for Real Games\", is a book of go problems for the Game Boy Color: 15 examples with their solutions and 100 problems to solve against the computer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)*, 256 KB, CRC32 55EFA05E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JissenTsumego.EN.v0.9.bps` | normal | 12B67259 |\n| `JissenTsumego.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 27F4B6D0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JissenTsumego.EN.v0.9.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9).gbc\"\n    flips --apply \"JissenTsumego.EN.v0.9.ALL.CAPS.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried …"
     }
    ]
   },
@@ -4792,6 +4848,34 @@
     }
    ]
   },
+  "27F4B6D0": {
+   "crc32": "27F4B6D0",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "178496109b495761",
+     "game": "Jissen ni Yakudatsu Tsumego",
+     "variant": "JissenTsumego.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55EFA05E",
+     "target_crc32": "27F4B6D0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JissenTsumegoGBC_0.9/JissenTsumego.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "178496109b49576130c229c6100a493e9c50a8ac3ca4e669339013d815a60de7",
+     "size": 6968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9",
+     "notes": "**Jissen ni Yakudatsu Tsumego** (Pony Canyon, 2000), \"Tsumego for Real Games\", is a book of go problems for the Game Boy Color: 15 examples with their solutions and 100 problems to solve against the computer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)*, 256 KB, CRC32 55EFA05E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JissenTsumego.EN.v0.9.bps` | normal | 12B67259 |\n| `JissenTsumego.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 27F4B6D0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JissenTsumego.EN.v0.9.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9).gbc\"\n    flips --apply \"JissenTsumego.EN.v0.9.ALL.CAPS.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried …"
+    }
+   ]
+  },
   "28687BB6": {
    "crc32": "28687BB6",
    "size": 4194304,
@@ -6686,6 +6770,34 @@
     }
    ],
    "produced_by": []
+  },
+  "3737FD6E": {
+   "crc32": "3737FD6E",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8b0797f5ff9b00cf",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "3737FD6E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8b0797f5ff9b00cf3f828911d9de03a825ac4d9c3dd87b3166d2d68a3f261a5f",
+     "size": 2736,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    }
+   ]
   },
   "3791DCA1": {
    "crc32": "3791DCA1",
@@ -10935,6 +11047,57 @@
    ],
    "produced_by": []
   },
+  "55EFA05E": {
+   "crc32": "55EFA05E",
+   "size": 262144,
+   "names": [
+    "Jissen ni Yakudatsu Tsumego",
+    "Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)"
+   ],
+   "patches": [
+    {
+     "id": "0e2841dcb6164fd4",
+     "game": "Jissen ni Yakudatsu Tsumego",
+     "variant": "JissenTsumego.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55EFA05E",
+     "target_crc32": "12B67259",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JissenTsumegoGBC_0.9/JissenTsumego.EN.v0.9.bps",
+     "sha256": "0e2841dcb6164fd431cc0c5812675e14ceb2266ceaab7e04e122b21449b9485a",
+     "size": 6976,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9",
+     "notes": "**Jissen ni Yakudatsu Tsumego** (Pony Canyon, 2000), \"Tsumego for Real Games\", is a book of go problems for the Game Boy Color: 15 examples with their solutions and 100 problems to solve against the computer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)*, 256 KB, CRC32 55EFA05E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JissenTsumego.EN.v0.9.bps` | normal | 12B67259 |\n| `JissenTsumego.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 27F4B6D0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JissenTsumego.EN.v0.9.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9).gbc\"\n    flips --apply \"JissenTsumego.EN.v0.9.ALL.CAPS.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried …"
+    },
+    {
+     "id": "178496109b495761",
+     "game": "Jissen ni Yakudatsu Tsumego",
+     "variant": "JissenTsumego.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55EFA05E",
+     "target_crc32": "27F4B6D0",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JissenTsumegoGBC_0.9/JissenTsumego.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "178496109b49576130c229c6100a493e9c50a8ac3ca4e669339013d815a60de7",
+     "size": 6968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9",
+     "notes": "**Jissen ni Yakudatsu Tsumego** (Pony Canyon, 2000), \"Tsumego for Real Games\", is a book of go problems for the Game Boy Color: 15 examples with their solutions and 100 problems to solve against the computer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)*, 256 KB, CRC32 55EFA05E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JissenTsumego.EN.v0.9.bps` | normal | 12B67259 |\n| `JissenTsumego.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 27F4B6D0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JissenTsumego.EN.v0.9.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9).gbc\"\n    flips --apply \"JissenTsumego.EN.v0.9.ALL.CAPS.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried …"
+    }
+   ],
+   "produced_by": []
+  },
   "561A3805": {
    "crc32": "561A3805",
    "size": 524288,
@@ -13727,6 +13890,77 @@
     }
    ]
   },
+  "64B479FA": {
+   "crc32": "64B479FA",
+   "size": 262144,
+   "names": [
+    "Shougi 3",
+    "Shougi 3 (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "29cfd6bacea5fcb2",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "C8DB95A9",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.bps",
+     "sha256": "29cfd6bacea5fcb23613a9349618ded2de12779d7af052dabc219167396e67b3",
+     "size": 2538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    },
+    {
+     "id": "8b0797f5ff9b00cf",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "3737FD6E",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "8b0797f5ff9b00cf3f828911d9de03a825ac4d9c3dd87b3166d2d68a3f261a5f",
+     "size": 2736,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    },
+    {
+     "id": "2a7621707a7b79bd",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "74E7F1D1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "2a7621707a7b79bd49c87c67cf0dc5feb1954916e41cffffbd975d7ab1e0f6e3",
+     "size": 5621,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    }
+   ],
+   "produced_by": []
+  },
   "64D13A6D": {
    "crc32": "64D13A6D",
    "size": 65536,
@@ -14947,6 +15181,57 @@
     }
    ]
   },
+  "6EEA9243": {
+   "crc32": "6EEA9243",
+   "size": 1048576,
+   "names": [
+    "Front Row",
+    "Front Row (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "06c6a3c2832f4b19",
+     "game": "Front Row",
+     "variant": "FrontRow.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6EEA9243",
+     "target_crc32": "06963E40",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/FrontRowGBC_0.9/FrontRow.EN.v0.9.bps",
+     "sha256": "06c6a3c2832f4b193608c1a87bf7063ae6dd066f6ba2595ea655be58d39af024",
+     "size": 1086,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9",
+     "notes": "**Front Row** (KID, 1999) is a Formula One racing game for the Game Boy Color, with single races, a world tour and a two-player mode. The whole game was in English from the start. This tiny patch translates the only Japanese text left: the notice that an old Game Boy shows.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Front Row (Japan)*, 1 MB, CRC32 6EEA9243) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `FrontRow.EN.v0.9.bps` | normal | 06963E40 |\n| `FrontRow.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F58D387C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"FrontRow.EN.v0.9.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9).gbc\"\n    flips --apply \"FrontRow.EN.v0.9.ALL.CAPS.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load …"
+    },
+    {
+     "id": "85b8ea4c84c7f9fc",
+     "game": "Front Row",
+     "variant": "FrontRow.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6EEA9243",
+     "target_crc32": "F58D387C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/FrontRowGBC_0.9/FrontRow.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "85b8ea4c84c7f9fc40f68bee6d0b7816b43255fe4c1d2d5a11fc8dde86e45ee7",
+     "size": 1183,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9",
+     "notes": "**Front Row** (KID, 1999) is a Formula One racing game for the Game Boy Color, with single races, a world tour and a two-player mode. The whole game was in English from the start. This tiny patch translates the only Japanese text left: the notice that an old Game Boy shows.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Front Row (Japan)*, 1 MB, CRC32 6EEA9243) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `FrontRow.EN.v0.9.bps` | normal | 06963E40 |\n| `FrontRow.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F58D387C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"FrontRow.EN.v0.9.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9).gbc\"\n    flips --apply \"FrontRow.EN.v0.9.ALL.CAPS.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load …"
+    }
+   ],
+   "produced_by": []
+  },
   "6F2CBD1D": {
    "crc32": "6F2CBD1D",
    "size": 2097152,
@@ -15618,6 +15903,34 @@
     }
    ]
   },
+  "74E7F1D1": {
+   "crc32": "74E7F1D1",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2a7621707a7b79bd",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "74E7F1D1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "2a7621707a7b79bd49c87c67cf0dc5feb1954916e41cffffbd975d7ab1e0f6e3",
+     "size": 5621,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    }
+   ]
+  },
   "74EAE99A": {
    "crc32": "74EAE99A",
    "size": 2097152,
@@ -15979,6 +16292,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/monster-race-okawari-v1.0",
      "notes": "English translation patch v1.0 (made with AI). First release. Apply to the original Monster Race Okawari (Japan), CRC32 BD3039E5; the patched ROM's CRC32 is 792033B0. Start a new game: a save from the Japanese game does not work. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race-okawari/README.md"
+    }
+   ]
+  },
+  "795283C2": {
+   "crc32": "795283C2",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "566f0e57e98fc760",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "795283C2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "566f0e57e98fc7604f752b0cdfb2709b7b81e4566d1974750eda62577921233e",
+     "size": 11488,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
     }
    ]
   },
@@ -19546,6 +19887,34 @@
     }
    ]
   },
+  "9491E6A9": {
+   "crc32": "9491E6A9",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5189aef42226f9d5",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "9491E6A9",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5189aef42226f9d5f021f9327fd924bd2a0d54fa3a1b18bf672dd11c26eaa0e6",
+     "size": 5538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    }
+   ]
+  },
   "95175E7A": {
    "crc32": "95175E7A",
    "size": 2097152,
@@ -22234,6 +22603,77 @@
      "notes": "The letters l, n, v and x can now be typed on the deck name keyboard. Card descriptions, Meg-Meg's profile and the Versus Rules window no longer write over their frames. Dante, Sun Goku and Belial now show \"None\" for their favorite weapon, and Dante's and Sun Goku's name plates are no longer swapped. Extra blank pages in some endings, a few line breaks, the mission 41 title and some small wordings are fixed. Existing save data still works. Not tested on real hardware and not played through by hand. Apply to the original Gaiamaster Duel - Card Attackers (Japan), CRC32 78206460, not to a ROM already patched with an earlier version. The patched ROM's CRC32 is A77404B4."
     }
    ]
+  },
+  "A7748D2B": {
+   "crc32": "A7748D2B",
+   "size": 262144,
+   "names": [
+    "Shougi 2",
+    "Shougi 2 (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "05258340c7099e52",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "C9AC904A",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.bps",
+     "sha256": "05258340c7099e528781ede50fd6617e4af76867402cb7718298161327ee820c",
+     "size": 5322,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    },
+    {
+     "id": "5189aef42226f9d5",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "9491E6A9",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "5189aef42226f9d5f021f9327fd924bd2a0d54fa3a1b18bf672dd11c26eaa0e6",
+     "size": 5538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    },
+    {
+     "id": "566f0e57e98fc760",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "795283C2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "566f0e57e98fc7604f752b0cdfb2709b7b81e4566d1974750eda62577921233e",
+     "size": 11488,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    }
+   ],
+   "produced_by": []
   },
   "A7AD65EF": {
    "crc32": "A7AD65EF",
@@ -27696,6 +28136,34 @@
    ],
    "produced_by": []
   },
+  "C8DB95A9": {
+   "crc32": "C8DB95A9",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "29cfd6bacea5fcb2",
+     "game": "Shougi 3",
+     "variant": "Shougi3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "64B479FA",
+     "target_crc32": "C8DB95A9",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi3GBC_0.9/Shougi3.EN.v0.9.bps",
+     "sha256": "29cfd6bacea5fcb23613a9349618ded2de12779d7af052dabc219167396e67b3",
+     "size": 2538,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
+     "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.bps` | normal | C8DB95A9 |\n| `Shougi3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3737FD6E |\n| `Shougi3.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 74E7F1D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9 WESTERN PIECES).gbc\"\n\nYou must …"
+    }
+   ]
+  },
   "C8E70385": {
    "crc32": "C8E70385",
    "size": 8388608,
@@ -27877,6 +28345,34 @@
     }
    ],
    "produced_by": []
+  },
+  "C9AC904A": {
+   "crc32": "C9AC904A",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "05258340c7099e52",
+     "game": "Shougi 2",
+     "variant": "Shougi2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A7748D2B",
+     "target_crc32": "C9AC904A",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.bps",
+     "sha256": "05258340c7099e528781ede50fd6617e4af76867402cb7718298161327ee820c",
+     "size": 5322,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+     "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    }
+   ]
   },
   "C9B49CEF": {
    "crc32": "C9B49CEF",
@@ -34326,6 +34822,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F58D387C": {
+   "crc32": "F58D387C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "85b8ea4c84c7f9fc",
+     "game": "Front Row",
+     "variant": "FrontRow.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6EEA9243",
+     "target_crc32": "F58D387C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/FrontRowGBC_0.9/FrontRow.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "85b8ea4c84c7f9fc40f68bee6d0b7816b43255fe4c1d2d5a11fc8dde86e45ee7",
+     "size": 1183,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9",
+     "notes": "**Front Row** (KID, 1999) is a Formula One racing game for the Game Boy Color, with single races, a world tour and a two-player mode. The whole game was in English from the start. This tiny patch translates the only Japanese text left: the notice that an old Game Boy shows.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Front Row (Japan)*, 1 MB, CRC32 6EEA9243) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `FrontRow.EN.v0.9.bps` | normal | 06963E40 |\n| `FrontRow.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F58D387C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"FrontRow.EN.v0.9.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9).gbc\"\n    flips --apply \"FrontRow.EN.v0.9.ALL.CAPS.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load …"
+    }
+   ]
   },
   "F5CB9203": {
    "crc32": "F5CB9203",

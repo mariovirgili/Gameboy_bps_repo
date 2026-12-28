@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 187 |
+| Game Boy Color | 385 | 191 |
 
 Last change to the patch catalog: 2026-12-28.
 
-## Titles with translation patches (293)
+## Titles with translation patches (297)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -86,6 +86,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Family Jockey | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.1) |
 | ✅ | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | Game Boy Color | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
 | ✅ | From TV Animation Slam Dunk - Gakeppuchi no Kesshou League | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SlamDunkFinalsGB_0.9) |
+| ✅ | Front Row | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9) |
 | ✅ | Gaiamaster Duel - Card Attackers | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2) |
 | ✅ | Gakkyuu Ou Yamazaki | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0) |
 | ✅ | Game Boy Wars 3 | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2) |
@@ -131,6 +132,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Jinsei Game - Tomodachi Takusan Tsukurou yo! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) |
 | ✅ | Jisedai Begoma Battle Beyblade | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
+| ✅ | Jissen ni Yakudatsu Tsumego | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9) |
 | ✅ | Jungle no Ouja Tar-chan | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tar-chan-v1.0) |
 | ✅ | Juukou Senki Bullet Battlers | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 | ✅ | Kaitei Densetsu!! Treasure World | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9) |
@@ -261,6 +263,8 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
 | ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3) |
+| ✅ | Shougi 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9) |
+| ✅ | Shougi 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9) |
 | ✅ | Shounen Ashibe - Yuuenchi Panic | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shounen-ashibe-v1.0) |
 | ✅ | Shutokou Racing, The | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0) |
 | ✅ | Shuyaku Sentai Irem Fighter | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/irem-fighter-v1.0) |
@@ -882,7 +886,7 @@ Last change to the patch catalog: 2026-12-28.
 |  | Ferret Monogatari | `8B742FB5` | — |
 |  | From TV Animation One Piece - Maboroshi no Grand Line Boukenki! | `A7317BB8` | — |
 | ✅ | **From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou!** | `A4DDE805` `C693AA37` | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
-|  | Front Row | `6EEA9243` | — |
+| ✅ | **Front Row** | `6EEA9243` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/FrontRowGBC_0.9) |
 |  | Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou | `2C97E90F` `F3C20FBE` | — |
 | ✅ | **Gaiamaster Duel - Card Attackers** | `78206460` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gaiamaster-duel-v1.2) |
 | ✅ | **Gakkyuu Ou Yamazaki** | `EF2CFD99` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gakkyuu-yamazaki-v1.0) |
@@ -951,7 +955,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2) |
 | ✅ | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | `C8D46E99` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
 | ✅ | **Jisedai Begoma Battle Beyblade** | `9C56977E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
-|  | Jissen ni Yakudatsu Tsumego | `55EFA05E` | — |
+| ✅ | **Jissen ni Yakudatsu Tsumego** | `55EFA05E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9) |
 |  | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | `9FA5CDB5` | — |
 | ✅ | **Juukou Senki Bullet Battlers** | `4039C187` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
 |  | K.O. - The Pro Boxing | `69F08C89` | — |
@@ -1124,8 +1128,8 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
 | ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | `5337FF55` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3) |
-|  | Shougi 2 | `A7748D2B` | — |
-|  | Shougi 3 | `64B479FA` | — |
+| ✅ | **Shougi 2** | `A7748D2B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9) |
+| ✅ | **Shougi 3** | `64B479FA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9) |
 | ✅ | **Shutokou Racing, The** | `36E781CD` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/shutokou-racing-v1.0) |
 |  | Snobow Champion | `846FEA2B` | — |
 | ✅ | **Soreike! Anpanman - 5-tsu no Tou no Ousama** | `C9A25B0C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9) |
