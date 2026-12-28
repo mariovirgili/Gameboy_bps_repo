@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C9A25B0C"
+ },
+ "crc32": "C9A25B0C",
+ "size": 1048576,
+ "names": [
+  "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+  "Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "e8eb8fbcbbc4dae9",
+   "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+   "variant": "AnpanmanFiveTowers.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C9A25B0C",
+   "target_crc32": "BAD76355",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.bps",
+   "sha256": "e8eb8fbcbbc4dae98b9a66c543d1247d60bdc635a85d581a9a773583ffcf5a46",
+   "size": 52878,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+   "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
+  },
+  {
+   "id": "708ed83f497926dc",
+   "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+   "variant": "AnpanmanFiveTowers.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C9A25B0C",
+   "target_crc32": "9ECF0D0A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "708ed83f497926dccafd3d3785a5d7d3db77eceb5ca7a3591a93d384a37ed278",
+   "size": 54569,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+   "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
+  }
+ ],
+ "produced_by": []
+}

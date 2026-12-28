@@ -7197,13 +7197,33 @@
    ],
    "patches": [
     {
+     "id": "1b11cf46855c5a95",
+     "game": "Soul Getter: After-School Adventure RPG",
+     "variant": "soul-getter-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3FFCD45B",
+     "target_crc32": "56BD480B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soul-getter-v1.1/soul-getter-en-v1.1.bps",
+     "sha256": "1b11cf46855c5a9508ed21b48de5b5c9a0143e8bc2576f9a083b027c08571dd6",
+     "size": 190788,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.1",
+     "notes": "Fixes the crash after setting both Water Souls in the Water Dragon pendant. The fix also applies to other spells that use the same completion screen.\n\n**Your v1.0 Adventure Log still works.** Back up your battery save. Apply `soul-getter-en-v1.1.bps` to a clean Japanese ROM and give the new ROM the same filename as the old English ROM. Start the game normally and choose **Continue**. Avoid loading a save state taken during the crash.\n\n* Japanese ROM CRC32 `3FFCD45B`\n* Patched ROM CRC32 `56BD480B`\n\nWe reproduced the crash on v1.0 and completed the tutorial on v1.1 using a v1.0 save in PyBoy and mGBA. All 62 spell IDs passed a separate display test in PyBoy. Testing did not include a full playthrough or physical hardware.\n\nTranslation details, screenshots and patching instructions"
+    },
+    {
      "id": "2a3405a1b1a57ea7",
      "game": "Soul Getter: After-School Adventure RPG",
      "variant": "soul-getter-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "3FFCD45B",
@@ -10692,6 +10712,34 @@
     }
    ],
    "produced_by": []
+  },
+  "56BD480B": {
+   "crc32": "56BD480B",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1b11cf46855c5a95",
+     "game": "Soul Getter: After-School Adventure RPG",
+     "variant": "soul-getter-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3FFCD45B",
+     "target_crc32": "56BD480B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/soul-getter-v1.1/soul-getter-en-v1.1.bps",
+     "sha256": "1b11cf46855c5a9508ed21b48de5b5c9a0143e8bc2576f9a083b027c08571dd6",
+     "size": 190788,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/soul-getter-v1.1",
+     "notes": "Fixes the crash after setting both Water Souls in the Water Dragon pendant. The fix also applies to other spells that use the same completion screen.\n\n**Your v1.0 Adventure Log still works.** Back up your battery save. Apply `soul-getter-en-v1.1.bps` to a clean Japanese ROM and give the new ROM the same filename as the old English ROM. Start the game normally and choose **Continue**. Avoid loading a save state taken during the crash.\n\n* Japanese ROM CRC32 `3FFCD45B`\n* Patched ROM CRC32 `56BD480B`\n\nWe reproduced the crash on v1.0 and completed the tutorial on v1.1 using a v1.0 save in PyBoy and mGBA. All 62 spell IDs passed a separate display test in PyBoy. Testing did not include a full playthrough or physical hardware.\n\nTranslation details, screenshots and patching instructions"
+    }
+   ]
   },
   "56D76BA2": {
    "crc32": "56D76BA2",
@@ -20056,6 +20104,34 @@
     }
    ]
   },
+  "9ECF0D0A": {
+   "crc32": "9ECF0D0A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "708ed83f497926dc",
+     "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+     "variant": "AnpanmanFiveTowers.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9A25B0C",
+     "target_crc32": "9ECF0D0A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "708ed83f497926dccafd3d3785a5d7d3db77eceb5ca7a3591a93d384a37ed278",
+     "size": 54569,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+     "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
+    }
+   ]
+  },
   "9F8440B5": {
    "crc32": "9F8440B5",
    "size": 1048576,
@@ -20736,7 +20812,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "3FFCD45B",
@@ -23996,6 +24072,34 @@
     }
    ]
   },
+  "BAD76355": {
+   "crc32": "BAD76355",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e8eb8fbcbbc4dae9",
+     "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+     "variant": "AnpanmanFiveTowers.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9A25B0C",
+     "target_crc32": "BAD76355",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.bps",
+     "sha256": "e8eb8fbcbbc4dae98b9a66c543d1247d60bdc635a85d581a9a773583ffcf5a46",
+     "size": 52878,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+     "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
+    }
+   ]
+  },
   "BAF30CDC": {
    "crc32": "BAF30CDC",
    "size": 1048576,
@@ -26735,6 +26839,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
      "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ],
+   "produced_by": []
+  },
+  "C9A25B0C": {
+   "crc32": "C9A25B0C",
+   "size": 1048576,
+   "names": [
+    "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+    "Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e8eb8fbcbbc4dae9",
+     "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+     "variant": "AnpanmanFiveTowers.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9A25B0C",
+     "target_crc32": "BAD76355",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.bps",
+     "sha256": "e8eb8fbcbbc4dae98b9a66c543d1247d60bdc635a85d581a9a773583ffcf5a46",
+     "size": 52878,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+     "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
+    },
+    {
+     "id": "708ed83f497926dc",
+     "game": "Soreike! Anpanman - 5-tsu no Tou no Ousama",
+     "variant": "AnpanmanFiveTowers.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C9A25B0C",
+     "target_crc32": "9ECF0D0A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnpanmanFiveTowersGBC_0.9/AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "708ed83f497926dccafd3d3785a5d7d3db77eceb5ca7a3591a93d384a37ed278",
+     "size": 54569,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnpanmanFiveTowersGBC_0.9",
+     "notes": "**Soreike! Anpanman - 5-tsu no Tou no Ousama** (Tam, 2000), in English *Go! Anpanman: The Kings of the Five Towers*, is an easy action game for young children with the hero whose head is a bean jam bun. Five towers have landed on a hill. They are the spaceship of five kings who had a quarrel, and Baikinman is after their jewels. Climb each tower with the fairy Lilka: find the key, find the door, use the Anpunch and fly over the traps. Friends like Shokupanman, Currypanman and Melonpanna wait on the way.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Soreike! Anpanman - 5-tsu no Tou no Ousama (Japan)*, 1 MB, CRC32 C9A25B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `AnpanmanFiveTowers.EN.v0.9.bps` | normal | BAD76355 |\n| `AnpanmanFiveTowers.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9ECF0D0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"AnpanmanFiveTowers.EN.v0.9.bps\" \"Soreike! Anpanman - 5-tsu no Tou …"
     }
    ],
    "produced_by": []
