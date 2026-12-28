@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FE2B947D"
+ },
+ "crc32": "FE2B947D",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "25006118f462e58b",
+   "game": "Ohasuta Dance Dance Revolution GB",
+   "variant": "OhasutaDDRGB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E338C118",
+   "target_crc32": "FE2B947D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaDDRGB_0.9/OhasutaDDRGB.EN.v0.9.bps",
+   "sha256": "25006118f462e58b6deb495c71792f93e9a5942a0121cf5cf0fff69bd39f10a3",
+   "size": 82218,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9",
+   "notes": "**Ohasuta Dance Dance Revolution GB** (Konami, 2001) is the Game Boy Color dance game of the Japanese children's TV show *Oha Sta*, with songs from the show. It also has three minigames: a bomb that goes from hand to hand, a landing game and a set of trading cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 E338C118) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaDDRGB.EN.v0.9.bps` | normal | FE2B947D |\n| `OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 04A5FE33 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaDDRGB.EN.v0.9.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+  }
+ ]
+}

@@ -630,6 +630,34 @@
     }
    ]
   },
+  "04A5FE33": {
+   "crc32": "04A5FE33",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6e3764a62cf4edc6",
+     "game": "Ohasuta Dance Dance Revolution GB",
+     "variant": "OhasutaDDRGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E338C118",
+     "target_crc32": "04A5FE33",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaDDRGB_0.9/OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6e3764a62cf4edc696d405510dd8dc95611b27eaa8cbe9c84017e9ebc448106e",
+     "size": 85007,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9",
+     "notes": "**Ohasuta Dance Dance Revolution GB** (Konami, 2001) is the Game Boy Color dance game of the Japanese children's TV show *Oha Sta*, with songs from the show. It also has three minigames: a bomb that goes from hand to hand, a landing game and a set of trading cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 E338C118) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaDDRGB.EN.v0.9.bps` | normal | FE2B947D |\n| `OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 04A5FE33 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaDDRGB.EN.v0.9.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+    }
+   ]
+  },
   "04FD7B01": {
    "crc32": "04FD7B01",
    "size": 524288,
@@ -4570,6 +4598,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
      "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+    }
+   ]
+  },
+  "2513E398": {
+   "crc32": "2513E398",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6c767a0514c33ace",
+     "game": "Dance Dance Revolution GB - Disney Mix",
+     "variant": "DDRGBDisneyMix.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B31A59BF",
+     "target_crc32": "2513E398",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGBDisneyMix_0.9/DDRGBDisneyMix.EN.v0.9.bps",
+     "sha256": "6c767a0514c33ace7257e039ca9742ab5a8d54cac4a15e49434f8cfec3d51482",
+     "size": 81930,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGBDisneyMix_0.9",
+     "notes": "**Dance Dance Revolution GB - Disney Mix** (Konami, 2001) is a Game Boy Color dance game with Mickey, Minnie, Donald and Goofy. Good dancers win accessories in a draw and dress Minnie up in her room.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB - Disney Mix (Japan)*, 2 MB, CRC32 B31A59BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGBDisneyMix.EN.v0.9.bps` | normal | 2513E398 |\n| `DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 61EC6A22 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9).gbc\"\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
     }
    ]
   },
@@ -13079,6 +13135,34 @@
     }
    ],
    "produced_by": []
+  },
+  "61EC6A22": {
+   "crc32": "61EC6A22",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3c4a0e362496ae61",
+     "game": "Dance Dance Revolution GB - Disney Mix",
+     "variant": "DDRGBDisneyMix.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B31A59BF",
+     "target_crc32": "61EC6A22",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGBDisneyMix_0.9/DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "3c4a0e362496ae612fb4ac5bb198881400e4b8d4a2a7888e03581f3dd9a972df",
+     "size": 85824,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGBDisneyMix_0.9",
+     "notes": "**Dance Dance Revolution GB - Disney Mix** (Konami, 2001) is a Game Boy Color dance game with Mickey, Minnie, Donald and Goofy. Good dancers win accessories in a draw and dress Minnie up in her room.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB - Disney Mix (Japan)*, 2 MB, CRC32 B31A59BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGBDisneyMix.EN.v0.9.bps` | normal | 2513E398 |\n| `DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 61EC6A22 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9).gbc\"\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    }
+   ]
   },
   "623C1516": {
    "crc32": "623C1516",
@@ -23844,6 +23928,57 @@
    ],
    "produced_by": []
   },
+  "B31A59BF": {
+   "crc32": "B31A59BF",
+   "size": 2097152,
+   "names": [
+    "Dance Dance Revolution GB - Disney Mix",
+    "Dance Dance Revolution GB - Disney Mix (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "6c767a0514c33ace",
+     "game": "Dance Dance Revolution GB - Disney Mix",
+     "variant": "DDRGBDisneyMix.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B31A59BF",
+     "target_crc32": "2513E398",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGBDisneyMix_0.9/DDRGBDisneyMix.EN.v0.9.bps",
+     "sha256": "6c767a0514c33ace7257e039ca9742ab5a8d54cac4a15e49434f8cfec3d51482",
+     "size": 81930,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGBDisneyMix_0.9",
+     "notes": "**Dance Dance Revolution GB - Disney Mix** (Konami, 2001) is a Game Boy Color dance game with Mickey, Minnie, Donald and Goofy. Good dancers win accessories in a draw and dress Minnie up in her room.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB - Disney Mix (Japan)*, 2 MB, CRC32 B31A59BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGBDisneyMix.EN.v0.9.bps` | normal | 2513E398 |\n| `DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 61EC6A22 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9).gbc\"\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    },
+    {
+     "id": "3c4a0e362496ae61",
+     "game": "Dance Dance Revolution GB - Disney Mix",
+     "variant": "DDRGBDisneyMix.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B31A59BF",
+     "target_crc32": "61EC6A22",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DDRGBDisneyMix_0.9/DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "3c4a0e362496ae612fb4ac5bb198881400e4b8d4a2a7888e03581f3dd9a972df",
+     "size": 85824,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGBDisneyMix_0.9",
+     "notes": "**Dance Dance Revolution GB - Disney Mix** (Konami, 2001) is a Game Boy Color dance game with Mickey, Minnie, Donald and Goofy. Good dancers win accessories in a draw and dress Minnie up in her room.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB - Disney Mix (Japan)*, 2 MB, CRC32 B31A59BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGBDisneyMix.EN.v0.9.bps` | normal | 2513E398 |\n| `DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 61EC6A22 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9).gbc\"\n    flips --apply \"DDRGBDisneyMix.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB - Disney Mix (Japan).gbc\" \"Dance Dance Revolution GB - Disney Mix (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    }
+   ],
+   "produced_by": []
+  },
   "B3C4D382": {
    "crc32": "B3C4D382",
    "size": 4194304,
@@ -31252,6 +31387,57 @@
    ],
    "produced_by": []
   },
+  "E338C118": {
+   "crc32": "E338C118",
+   "size": 2097152,
+   "names": [
+    "Ohasuta Dance Dance Revolution GB",
+    "Ohasuta Dance Dance Revolution GB (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "25006118f462e58b",
+     "game": "Ohasuta Dance Dance Revolution GB",
+     "variant": "OhasutaDDRGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E338C118",
+     "target_crc32": "FE2B947D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaDDRGB_0.9/OhasutaDDRGB.EN.v0.9.bps",
+     "sha256": "25006118f462e58b6deb495c71792f93e9a5942a0121cf5cf0fff69bd39f10a3",
+     "size": 82218,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9",
+     "notes": "**Ohasuta Dance Dance Revolution GB** (Konami, 2001) is the Game Boy Color dance game of the Japanese children's TV show *Oha Sta*, with songs from the show. It also has three minigames: a bomb that goes from hand to hand, a landing game and a set of trading cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 E338C118) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaDDRGB.EN.v0.9.bps` | normal | FE2B947D |\n| `OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 04A5FE33 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaDDRGB.EN.v0.9.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+    },
+    {
+     "id": "6e3764a62cf4edc6",
+     "game": "Ohasuta Dance Dance Revolution GB",
+     "variant": "OhasutaDDRGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E338C118",
+     "target_crc32": "04A5FE33",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaDDRGB_0.9/OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6e3764a62cf4edc696d405510dd8dc95611b27eaa8cbe9c84017e9ebc448106e",
+     "size": 85007,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9",
+     "notes": "**Ohasuta Dance Dance Revolution GB** (Konami, 2001) is the Game Boy Color dance game of the Japanese children's TV show *Oha Sta*, with songs from the show. It also has three minigames: a bomb that goes from hand to hand, a landing game and a set of trading cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 E338C118) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaDDRGB.EN.v0.9.bps` | normal | FE2B947D |\n| `OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 04A5FE33 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaDDRGB.EN.v0.9.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+    }
+   ],
+   "produced_by": []
+  },
   "E3A5DDB8": {
    "crc32": "E3A5DDB8",
    "size": 1048576,
@@ -35293,6 +35479,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9",
      "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan)*, 4 MB, CRC32 EF10272E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps` | normal | 98AACD1A |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FE1EFF7B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan).gbc\" \"Shaman King Card …"
+    }
+   ]
+  },
+  "FE2B947D": {
+   "crc32": "FE2B947D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "25006118f462e58b",
+     "game": "Ohasuta Dance Dance Revolution GB",
+     "variant": "OhasutaDDRGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E338C118",
+     "target_crc32": "FE2B947D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaDDRGB_0.9/OhasutaDDRGB.EN.v0.9.bps",
+     "sha256": "25006118f462e58b6deb495c71792f93e9a5942a0121cf5cf0fff69bd39f10a3",
+     "size": 82218,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9",
+     "notes": "**Ohasuta Dance Dance Revolution GB** (Konami, 2001) is the Game Boy Color dance game of the Japanese children's TV show *Oha Sta*, with songs from the show. It also has three minigames: a bomb that goes from hand to hand, a landing game and a set of trading cards.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Dance Dance Revolution GB (Japan)*, 2 MB, CRC32 E338C118) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaDDRGB.EN.v0.9.bps` | normal | FE2B947D |\n| `OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 04A5FE33 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaDDRGB.EN.v0.9.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9).gbc\"\n    flips --apply \"OhasutaDDRGB.EN.v0.9.ALL.CAPS.bps\" \"Ohasuta Dance Dance Revolution GB (Japan).gbc\" \"Ohasuta Dance Dance Revolution GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
     }
    ]
   },
