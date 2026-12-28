@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-28T14:04:11+00:00",
+  "generated_at": "2026-12-28T14:41:27+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 674,
+  "count": 676,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -4912,6 +4912,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:958819764:2026-12-28T14:02:09Z:6663",
         "release_notes": "**Dance Dance Revolution GB 2** (Konami, 2000) is the second Game Boy Color version of the dance game. Nearly everything in it was in English from the start. This small patch translates the few Japanese lines that were left.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dance Dance Revolution GB 2 (Japan)*, 2 MB, CRC32 565FEC36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DDRGB2.EN.v0.9.bps` | normal | D7279079 |\n| `DDRGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 73F27D3D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DDRGB2.EN.v0.9.bps\" \"Dance Dance Revolution GB 2 (Japan).gbc\" \"Dance Dance Revolution GB 2 (EN v0.9).gbc\"\n    flips --apply \"DDRGB2.EN.v0.9.ALL.CAPS.bps\" \"Dance Dance Revolution GB 2 (Japan).gbc\" \"Dance Dance Revolution GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "90d821f0b92412d5",
+      "game": "Dancing Furby",
+      "variant": "DancingFurby.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3263F692",
+      "target_crc32": "5053506E",
+      "source_rom": {
+        "crc32": "3263F692",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Dancing Furby (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "5053506E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "DancingFurby.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.ALL.CAPS.bps",
+      "size": 87425,
+      "sha256": "90d821f0b92412d580065d544719ac73dea9ed344c31e072ad92124ebf648741",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "1979A4B4",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DancingFurbyGBC_0.9",
+        "release_name": "[GBC Release] Dancing Furby (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9",
+        "published_at": "2026-12-28T14:40:11Z",
+        "prerelease": false,
+        "asset_name": "DancingFurby.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:959015897:2026-12-28T14:39:39Z:87425",
+        "release_notes": "**Dancing Furby** (Tomy, 1999) is a rhythm game with the Furby toy: press the right button when a mark reaches the target, and the Furby dances better and better. There is also a composer with a small piano, four minigames, a dictionary of the Furbish language and a link mode. It runs on the Game Boy Color and on the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dancing Furby (Japan) (GB Compatible)*, 1 MB, CRC32 3263F692) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DancingFurby.EN.v0.9.bps` | normal | 7B2A1017 |\n| `DancingFurby.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5053506E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DancingFurby.EN.v0.9.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9).gbc\"\n    flips --apply \"DancingFurby.EN.v0.9.ALL.CAPS.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "8bbd0ff1555ae505",
+      "game": "Dancing Furby",
+      "variant": "DancingFurby.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "3263F692",
+      "target_crc32": "7B2A1017",
+      "source_rom": {
+        "crc32": "3263F692",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Dancing Furby (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "7B2A1017",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "DancingFurby.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.bps",
+      "size": 89882,
+      "sha256": "8bbd0ff1555ae50550ff94219125a43c8faa702017043749a7b0dbde9dff31e4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "59B41576",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DancingFurbyGBC_0.9",
+        "release_name": "[GBC Release] Dancing Furby (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9",
+        "published_at": "2026-12-28T14:40:11Z",
+        "prerelease": false,
+        "asset_name": "DancingFurby.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DancingFurbyGBC_0.9/DancingFurby.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:959015830:2026-12-28T14:39:39Z:89882",
+        "release_notes": "**Dancing Furby** (Tomy, 1999) is a rhythm game with the Furby toy: press the right button when a mark reaches the target, and the Furby dances better and better. There is also a composer with a small piano, four minigames, a dictionary of the Furbish language and a link mode. It runs on the Game Boy Color and on the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dancing Furby (Japan) (GB Compatible)*, 1 MB, CRC32 3263F692) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DancingFurby.EN.v0.9.bps` | normal | 7B2A1017 |\n| `DancingFurby.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5053506E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DancingFurby.EN.v0.9.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9).gbc\"\n    flips --apply \"DancingFurby.EN.v0.9.ALL.CAPS.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
       },
       "first_seen": "2026-12-28"
     },
