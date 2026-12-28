@@ -122,7 +122,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
 | ✅ | Hissatsu Pachinko Boy - CR Monster House | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9) |
 | ✅ | Hitori de Dekirumon! - Cooking Densetsu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dekirumon-v1.0) |
-| ✅ | Honkaku Shougi - Shougi Ou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9) |
+| ✅ | Honkaku Shougi - Shougi Ou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9) |
 | ✅ | Honkaku Taisen Shougi Ayumu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9) |
 | ✅ | Hunter x Hunter - Hunter no Keifu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
@@ -944,7 +944,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Hiryuu no Ken - Retsuden GB** | `BDAE91E8` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
 | ✅ | **Hissatsu Pachinko Boy - CR Monster House** | `70F10315` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9) |
 |  | Honkaku Hanafuda GB | `05DCBD55` | — |
-| ✅ | **Honkaku Shougi - Shougi Ou** | `3A96E868` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9) |
+| ✅ | **Honkaku Shougi - Shougi Ou** | `3A96E868` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9) |
 | ✅ | **Honkaku Taisen Shougi Ayumu** | `89140949` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9) |
 |  | Honkaku Yonin Uchi Mahjong - Mahjong Ou | `8ED4BBBA` | — |
 | ✅ | **Hunter x Hunter - Hunter no Keifu** | `A1361642` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
