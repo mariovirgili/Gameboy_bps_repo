@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-28T20:22:39+00:00",
+  "generated_at": "2026-12-28T21:23:45+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 713,
+  "count": 715,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -13695,6 +13695,114 @@
         "release_notes": "First release. Apply to the original Jungle no Ouja Tar-chan (Japan), CRC32 96555E9A. Patched CRC32: 6867C053. See games/tar-chan/README.md."
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "1d96b0d6c9a1d76b",
+      "game": "K.O. - The Pro Boxing",
+      "variant": "KOTheProBoxing.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "69F08C89",
+      "target_crc32": "80A38E35",
+      "source_rom": {
+        "crc32": "69F08C89",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "K.O. - The Pro Boxing (Japan)"
+      },
+      "target_rom": {
+        "crc32": "80A38E35",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+      "size": 65576,
+      "sha256": "1d96b0d6c9a1d76b8cd1e12a65b15a1761f30ebb62cc28d8d64811dad662de0e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "B2F17AA9",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KOTheProBoxingGBC_0.9",
+        "release_name": "[GBC Release] K.O. - The Pro Boxing (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KOTheProBoxingGBC_0.9",
+        "published_at": "2026-12-28T21:21:51Z",
+        "prerelease": false,
+        "asset_name": "KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:960953599:2026-12-28T21:21:28Z:65576",
+        "release_notes": "**K.O. - The Pro Boxing** (Altron, 2000) is a boxing career game made under the supervision of the Japan Boxing Commission. You create a young boxer, join the Chiba Gym, plan his training day by day, pass the Pro Test and fight your way up through three leagues until the world title. There is also an exhibition mode with eight fighters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *K.O. - The Pro Boxing (Japan)*, 1 MB, CRC32 69F08C89) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KOTheProBoxing.EN.v0.9.bps` | normal | 65B379C9 |\n| `KOTheProBoxing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 80A38E35 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KOTheProBoxing.EN.v0.9.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9).gbc\"\n    flips --apply \"KOTheProBoxing.EN.v0.9.ALL.CAPS.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "31f1e23e7653df94",
+      "game": "K.O. - The Pro Boxing",
+      "variant": "KOTheProBoxing.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "69F08C89",
+      "target_crc32": "65B379C9",
+      "source_rom": {
+        "crc32": "69F08C89",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "K.O. - The Pro Boxing (Japan)"
+      },
+      "target_rom": {
+        "crc32": "65B379C9",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "KOTheProBoxing.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.bps",
+      "size": 65159,
+      "sha256": "31f1e23e7653df94a731d507d31bbd419a655b59ac4fb05b4f1dd1a4c3b8b0dc",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "6F82CE09",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KOTheProBoxingGBC_0.9",
+        "release_name": "[GBC Release] K.O. - The Pro Boxing (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KOTheProBoxingGBC_0.9",
+        "published_at": "2026-12-28T21:21:51Z",
+        "prerelease": false,
+        "asset_name": "KOTheProBoxing.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:960953502:2026-12-28T21:21:28Z:65159",
+        "release_notes": "**K.O. - The Pro Boxing** (Altron, 2000) is a boxing career game made under the supervision of the Japan Boxing Commission. You create a young boxer, join the Chiba Gym, plan his training day by day, pass the Pro Test and fight your way up through three leagues until the world title. There is also an exhibition mode with eight fighters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *K.O. - The Pro Boxing (Japan)*, 1 MB, CRC32 69F08C89) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KOTheProBoxing.EN.v0.9.bps` | normal | 65B379C9 |\n| `KOTheProBoxing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 80A38E35 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KOTheProBoxing.EN.v0.9.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9).gbc\"\n    flips --apply \"KOTheProBoxing.EN.v0.9.ALL.CAPS.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your …"
+      },
+      "first_seen": "2026-12-28"
     },
     {
       "id": "ecb6cb2730ca2d23",

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "80A38E35"
+ },
+ "crc32": "80A38E35",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1d96b0d6c9a1d76b",
+   "game": "K.O. - The Pro Boxing",
+   "variant": "KOTheProBoxing.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "69F08C89",
+   "target_crc32": "80A38E35",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KOTheProBoxingGBC_0.9/KOTheProBoxing.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "1d96b0d6c9a1d76b8cd1e12a65b15a1761f30ebb62cc28d8d64811dad662de0e",
+   "size": 65576,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KOTheProBoxingGBC_0.9",
+   "notes": "**K.O. - The Pro Boxing** (Altron, 2000) is a boxing career game made under the supervision of the Japan Boxing Commission. You create a young boxer, join the Chiba Gym, plan his training day by day, pass the Pro Test and fight your way up through three leagues until the world title. There is also an exhibition mode with eight fighters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *K.O. - The Pro Boxing (Japan)*, 1 MB, CRC32 69F08C89) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KOTheProBoxing.EN.v0.9.bps` | normal | 65B379C9 |\n| `KOTheProBoxing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 80A38E35 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KOTheProBoxing.EN.v0.9.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9).gbc\"\n    flips --apply \"KOTheProBoxing.EN.v0.9.ALL.CAPS.bps\" \"K.O. - The Pro Boxing (Japan).gbc\" \"K.O. - The Pro Boxing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your …"
+  }
+ ]
+}
