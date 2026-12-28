@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 178 |
+| Game Boy Color | 385 | 179 |
 
 Last change to the patch catalog: 2026-12-28.
 
-## Titles with translation patches (284)
+## Titles with translation patches (285)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -132,6 +132,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kanzume Monsters Parfait | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
+| ✅ | Karamuchou wa Oosawagi! - Okawari! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
 | ✅ | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
@@ -152,7 +153,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
 | ✅ | Love Hina Party | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
-| ✅ | Love Hina Pocket | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9) |
+| ✅ | Love Hina Pocket | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 | ✅ | Magical Taruruuto-kun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
@@ -956,7 +957,7 @@ Last change to the patch catalog: 2026-12-28.
 |  | Kanji de Puzzle | `25EFA1D7` | — |
 |  | Kanji Shishuu | `29A1932F` | — |
 | ✅ | **Kanzume Monsters Parfait** | `6D5B59C0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
-|  | Karamuchou wa Oosawagi! - Okawari! | `6C568E06` | — |
+| ✅ | **Karamuchou wa Oosawagi! - Okawari!** | `6C568E06` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
 | ✅ | **Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** | `DD948071` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |
 | ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 |  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
@@ -990,7 +991,7 @@ Last change to the patch catalog: 2026-12-28.
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-3-gou | `3EF25533` `62D3F1E5` | — |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou | `094FFD1E` `88CE5C13` | — |
 | ✅ | **Love Hina Party** | `034D2686` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
-| ✅ | **Love Hina Pocket** | `1C877ABD` `55DD0BA6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9) |
+| ✅ | **Love Hina Pocket** | `1C877ABD` `55DD0BA6` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9) |
 | ✅ | **Luca no Puzzle de Daibouken!** | `3AEBFAD8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 |  | Macross 7 - Ginga no Heart o Furuwasero!! | `2B7ABBA4` | — |
 |  | Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e | `15E5D499` | — |

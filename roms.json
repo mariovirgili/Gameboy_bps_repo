@@ -4466,10 +4466,37 @@
     }
    ]
   },
+  "24DA48D9": {
+   "crc32": "24DA48D9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ed14065fb93d9866",
+     "game": "Karamuchou wa Oosawagi! - Okawari!",
+     "variant": "KaramuchoOkawari.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6C568E06",
+     "target_crc32": "24DA48D9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoOkawariGBC_0.9/KaramuchoOkawari.EN.v0.9.bps",
+     "sha256": "ed14065fb93d986629205f4993ad0175e2e5e44282da8a2002410195916a6b86",
+     "size": 130571,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    }
+   ]
+  },
   "24DD7BEC": {
    "crc32": "24DD7BEC",
    "size": 8388608,
-   "sha256": "4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589",
    "names": [],
    "patches": [],
    "produced_by": [
@@ -4480,7 +4507,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "55DD0BA6",
@@ -4491,7 +4518,7 @@
      "size": 891660,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | 24DD7BEC | 8 MiB |\n\n- Original SHA-256: `8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863`\n- Patched SHA-256: `4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589`\n- BPS SHA-256: `0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe`\n\nThe expanded ROM requires an emulator/flash cartridge supporting 8 MiB MBC5. Start a new game.\n\n## Testing and known limitations\nAll 914 compressed scripts passed lossless round-trip checks. The BPS was reapplied and verified byte-for-byte. PyBoy 2.9.1 …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
     }
    ]
   },
@@ -10576,13 +10603,33 @@
    ],
    "patches": [
     {
+     "id": "52d71d31e0e95100",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "C2EC5DFF",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
+     "sha256": "52d71d31e0e95100dda211ed9b3e686defb7c7c591bfdd041b8da982d9a89bc8",
+     "size": 891994,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
+    },
+    {
      "id": "0e006c8e18f364d2",
      "game": "Love Hina Pocket",
      "variant": "Love.Hina.Pocket.GBC.EN.v0.9",
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "55DD0BA6",
@@ -10593,7 +10640,7 @@
      "size": 891660,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | 24DD7BEC | 8 MiB |\n\n- Original SHA-256: `8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863`\n- Patched SHA-256: `4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589`\n- BPS SHA-256: `0e006c8e18f364d2bcd088f2d60ce2b618cb02fa4582dfc96a244dd3e9183cfe`\n\nThe expanded ROM requires an emulator/flash cartridge supporting 8 MiB MBC5. Start a new game.\n\n## Testing and known limitations\nAll 914 compressed scripts passed lossless round-trip checks. The BPS was reapplied and verified byte-for-byte. PyBoy 2.9.1 …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
     }
    ],
    "produced_by": []
@@ -14189,6 +14236,57 @@
      "notes": "English translation of Mogu Mogu Gombo (Japan), CRC32 85C984F2. Patched ROM CRC32 6BC1B015. See games/mogu-mogu-gombo/README.md for how to patch and what is translated."
     }
    ]
+  },
+  "6C568E06": {
+   "crc32": "6C568E06",
+   "size": 1048576,
+   "names": [
+    "Karamuchou wa Oosawagi! - Okawari!",
+    "Karamuchou wa Oosawagi! - Okawari! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "ed14065fb93d9866",
+     "game": "Karamuchou wa Oosawagi! - Okawari!",
+     "variant": "KaramuchoOkawari.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6C568E06",
+     "target_crc32": "24DA48D9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoOkawariGBC_0.9/KaramuchoOkawari.EN.v0.9.bps",
+     "sha256": "ed14065fb93d986629205f4993ad0175e2e5e44282da8a2002410195916a6b86",
+     "size": 130571,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    },
+    {
+     "id": "4fa046e96c0ddf7b",
+     "game": "Karamuchou wa Oosawagi! - Okawari!",
+     "variant": "KaramuchoOkawari.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6C568E06",
+     "target_crc32": "A0969EF3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoOkawariGBC_0.9/KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4fa046e96c0ddf7b8b035a90b295c0027a42589fe3703dc4bea334d4dad1df26",
+     "size": 152708,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    }
+   ],
+   "produced_by": []
   },
   "6CBBCA10": {
    "crc32": "6CBBCA10",
@@ -20398,6 +20496,34 @@
     }
    ]
   },
+  "A0969EF3": {
+   "crc32": "A0969EF3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4fa046e96c0ddf7b",
+     "game": "Karamuchou wa Oosawagi! - Okawari!",
+     "variant": "KaramuchoOkawari.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6C568E06",
+     "target_crc32": "A0969EF3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoOkawariGBC_0.9/KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4fa046e96c0ddf7b8b035a90b295c0027a42589fe3703dc4bea334d4dad1df26",
+     "size": 152708,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
+     "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    }
+   ]
+  },
   "A1361642": {
    "crc32": "A1361642",
    "size": 4194304,
@@ -25700,6 +25826,35 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
      "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+    }
+   ]
+  },
+  "C2EC5DFF": {
+   "crc32": "C2EC5DFF",
+   "size": 8388608,
+   "sha256": "3abb93e4384b76de259775c03a3b5f9a73479838caa28c8c4690b79fcc02a4f4",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "52d71d31e0e95100",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "C2EC5DFF",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
+     "sha256": "52d71d31e0e95100dda211ed9b3e686defb7c7c591bfdd041b8da982d9a89bc8",
+     "size": 891994,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
     }
    ]
   },
@@ -34631,7 +34786,7 @@
   "ff805d51ecee77912ebe5c665e67c75585b219aa": "BAF30CDC"
  },
  "by_sha256": {
-  "4b3d983677597cf1ae9722ed70dc85db5d1109a9a4b9fc5dafa6f63903d02589": "24DD7BEC",
+  "3abb93e4384b76de259775c03a3b5f9a73479838caa28c8c4690b79fcc02a4f4": "C2EC5DFF",
   "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863": "55DD0BA6",
   "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a": "19A73F60"
  }

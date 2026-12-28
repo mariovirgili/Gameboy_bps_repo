@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "24DA48D9"
+ },
+ "crc32": "24DA48D9",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ed14065fb93d9866",
+   "game": "Karamuchou wa Oosawagi! - Okawari!",
+   "variant": "KaramuchoOkawari.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6C568E06",
+   "target_crc32": "24DA48D9",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KaramuchoOkawariGBC_0.9/KaramuchoOkawari.EN.v0.9.bps",
+   "sha256": "ed14065fb93d986629205f4993ad0175e2e5e44282da8a2002410195916a6b86",
+   "size": 130571,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
+   "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+  }
+ ]
+}
