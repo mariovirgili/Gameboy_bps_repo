@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "04AEF81D"
+ },
+ "crc32": "04AEF81D",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c2a51d23783a8f91",
+   "game": "Sakata Gorou Kudan no Renju Kyoushitsu",
+   "variant": "SakataGorouRenju.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B5412C6F",
+   "target_crc32": "04AEF81D",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SakataGorouRenjuGBC_0.9/SakataGorouRenju.EN.v0.9.bps",
+   "sha256": "c2a51d23783a8f91eb6fe661a5db7627c673118c1f74858e138942681388987b",
+   "size": 9052,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9",
+   "notes": "**Sakata Gorou Kudan no Renju Kyoushitsu** (Culture Brain, 1999), \"Goro Sakata 9-dan's Renju Classroom\", is a game of renju (five in a row with professional rules) for the Game Boy Color and the old Game Boy: games against the computer or a friend, renju problems and a third mode with hearts and diamonds.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B5412C6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SakataGorouRenju.EN.v0.9.bps` | normal | 04AEF81D |\n| `SakataGorouRenju.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 85016EE8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SakataGorouRenju.EN.v0.9.bps\" \"Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Sakata Gorou Kudan no Renju Kyoushitsu (EN v0.9).gbc\"\n    flips --apply \"SakataGorouRenju.EN.v0.9.ALL.CAPS.bps\" \"Sakata Gorou Kudan …"
+  }
+ ]
+}

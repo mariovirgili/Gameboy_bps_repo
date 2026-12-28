@@ -686,6 +686,34 @@
     }
    ]
   },
+  "04AEF81D": {
+   "crc32": "04AEF81D",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c2a51d23783a8f91",
+     "game": "Sakata Gorou Kudan no Renju Kyoushitsu",
+     "variant": "SakataGorouRenju.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5412C6F",
+     "target_crc32": "04AEF81D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SakataGorouRenjuGBC_0.9/SakataGorouRenju.EN.v0.9.bps",
+     "sha256": "c2a51d23783a8f91eb6fe661a5db7627c673118c1f74858e138942681388987b",
+     "size": 9052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9",
+     "notes": "**Sakata Gorou Kudan no Renju Kyoushitsu** (Culture Brain, 1999), \"Goro Sakata 9-dan's Renju Classroom\", is a game of renju (five in a row with professional rules) for the Game Boy Color and the old Game Boy: games against the computer or a friend, renju problems and a third mode with hearts and diamonds.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B5412C6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SakataGorouRenju.EN.v0.9.bps` | normal | 04AEF81D |\n| `SakataGorouRenju.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 85016EE8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SakataGorouRenju.EN.v0.9.bps\" \"Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Sakata Gorou Kudan no Renju Kyoushitsu (EN v0.9).gbc\"\n    flips --apply \"SakataGorouRenju.EN.v0.9.ALL.CAPS.bps\" \"Sakata Gorou Kudan …"
+    }
+   ]
+  },
   "04FD7B01": {
    "crc32": "04FD7B01",
    "size": 524288,
@@ -7289,6 +7317,77 @@
     }
    ]
   },
+  "3A96E868": {
+   "crc32": "3A96E868",
+   "size": 1048576,
+   "names": [
+    "Honkaku Shougi - Shougi Ou",
+    "Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "e8e928d2671d64e9",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "A6061D4E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.bps",
+     "sha256": "e8e928d2671d64e97beac50552de207d238b2cebe4877205f8c82b93a55caa51",
+     "size": 5985,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "6a4ae4af3524a559",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "83944F1F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6a4ae4af3524a559625bfbe6cf7bb76e5b898bf139ac58309de3f4ed33e3a76a",
+     "size": 5938,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "bbe21b154e146fed",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "4D6C30AC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "bbe21b154e146fedcaa9b4ca077d75aa358f6ca3143b0f2b185e53516b0f3892",
+     "size": 9813,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "3AEBFAD8": {
    "crc32": "3AEBFAD8",
    "size": 524288,
@@ -9903,6 +10002,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9",
      "notes": "**Hamster Paradise 3** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, clean its cage, take it for walks in Ham Town and see how it grows. There are a dozen mini games, a sticker book, an album with many kinds of hamsters, friends to visit, festivals in every season and, one day, a hamster wedding.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 3 (Japan)*, 4 MB, CRC32 14CAC67C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise3.GBC.EN.v0.9.1.bps` | normal | E978D95C |\n| `HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 4D2D5932 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1).gbc\"\n    flips --apply \"HamsterParadise3.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Hamster Paradise 3 (Japan).gbc\" \"Hamster Paradise 3 (EN v0.9.1 ALL …"
+    }
+   ]
+  },
+  "4D6C30AC": {
+   "crc32": "4D6C30AC",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bbe21b154e146fed",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "4D6C30AC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "bbe21b154e146fedcaa9b4ca077d75aa358f6ca3143b0f2b185e53516b0f3892",
+     "size": 9813,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
     }
    ]
   },
@@ -16943,6 +17070,34 @@
    ],
    "produced_by": []
   },
+  "7CBFCE8F": {
+   "crc32": "7CBFCE8F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2c845f2587f4c23d",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "7CBFCE8F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.bps",
+     "sha256": "2c845f2587f4c23d108bfe806610cccd82a4562aecfdc596c11341805772fa16",
+     "size": 6827,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    }
+   ]
+  },
   "7D1D8FDC": {
    "crc32": "7D1D8FDC",
    "size": 1048576,
@@ -17729,6 +17884,34 @@
    ],
    "produced_by": []
   },
+  "83944F1F": {
+   "crc32": "83944F1F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6a4ae4af3524a559",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "83944F1F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6a4ae4af3524a559625bfbe6cf7bb76e5b898bf139ac58309de3f4ed33e3a76a",
+     "size": 5938,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "83ABFE70": {
    "crc32": "83ABFE70",
    "size": 4194304,
@@ -17861,6 +18044,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DinoBreeder4GBC_0.9",
      "notes": "**Dino Breeder 4** is a cheerful role-playing and raising game by Digital Kids, released by J-Wing for the Game Boy Color only in Japan in April 2000. The year is 2092 and everybody can keep a dinosaur, thanks to the DNA research of Dr. Matsunaga, who vanished two years ago. His grandson takes the time machine from the lab and travels to the past and the future to look for him. On the way he raises dinos, feeds and washes them, collects DNA from wild ones and splices it to make new breeds, and fights in quick duels of attack and defense.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dino Breeder 4 (Japan) (SGB Enhanced) (GB Compatible)*, 2 MB, CRC32 B0106777) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Dino.Breeder.4.GBC.EN.v0.9.bps` | normal | BC05528A |\n| `Dino.Breeder.4.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 84777ACC |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "85016EE8": {
+   "crc32": "85016EE8",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f79c070ff076c035",
+     "game": "Sakata Gorou Kudan no Renju Kyoushitsu",
+     "variant": "SakataGorouRenju.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5412C6F",
+     "target_crc32": "85016EE8",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SakataGorouRenjuGBC_0.9/SakataGorouRenju.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "f79c070ff076c0354ea3a63d57e986f5d5dd2012b88a508f79fab0ec3f3e90e5",
+     "size": 9095,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9",
+     "notes": "**Sakata Gorou Kudan no Renju Kyoushitsu** (Culture Brain, 1999), \"Goro Sakata 9-dan's Renju Classroom\", is a game of renju (five in a row with professional rules) for the Game Boy Color and the old Game Boy: games against the computer or a friend, renju problems and a third mode with hearts and diamonds.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B5412C6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SakataGorouRenju.EN.v0.9.bps` | normal | 04AEF81D |\n| `SakataGorouRenju.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 85016EE8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SakataGorouRenju.EN.v0.9.bps\" \"Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Sakata Gorou Kudan no Renju Kyoushitsu (EN v0.9).gbc\"\n    flips --apply \"SakataGorouRenju.EN.v0.9.ALL.CAPS.bps\" \"Sakata Gorou Kudan …"
     }
    ]
   },
@@ -18664,6 +18875,77 @@
      "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
     }
    ]
+  },
+  "89140949": {
+   "crc32": "89140949",
+   "size": 1048576,
+   "names": [
+    "Honkaku Taisen Shougi Ayumu",
+    "Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "2c845f2587f4c23d",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "7CBFCE8F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.bps",
+     "sha256": "2c845f2587f4c23d108bfe806610cccd82a4562aecfdc596c11341805772fa16",
+     "size": 6827,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    },
+    {
+     "id": "6e8d65bdbbbc8fec",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "F9A77B54",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6e8d65bdbbbc8fec5329fbd429366dfc2127bdaec891bf4f4acecc00fe6796e6",
+     "size": 6862,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    },
+    {
+     "id": "29b6dc60796abca5",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "EB5ED0FB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "29b6dc60796abca5de529540053332d732c2aeb5e91ff44fe020b321ff73fddc",
+     "size": 11088,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    }
+   ],
+   "produced_by": []
   },
   "892797EA": {
    "crc32": "892797EA",
@@ -22506,6 +22788,34 @@
     }
    ]
   },
+  "A6061D4E": {
+   "crc32": "A6061D4E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e8e928d2671d64e9",
+     "game": "Honkaku Shougi - Shougi Ou",
+     "variant": "HonkakuShougiShougiOu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3A96E868",
+     "target_crc32": "A6061D4E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.bps",
+     "sha256": "e8e928d2671d64e97beac50552de207d238b2cebe4877205f8c82b93a55caa51",
+     "size": 5985,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+     "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "A64A8710": {
    "crc32": "A64A8710",
    "size": 65536,
@@ -24969,6 +25279,57 @@
      "notes": "First release. Apply to Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is B53CE8E3.\n\n**Secret name codes** (both are in the Japanese game). Type one as your name on a new game, capital first letter:\n\n* `Horo` starts you with the Horo Plume in your bag.\n* `Dead` starts you with 65535 money, and enemies do no damage.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
     }
    ]
+  },
+  "B5412C6F": {
+   "crc32": "B5412C6F",
+   "size": 1048576,
+   "names": [
+    "Sakata Gorou Kudan no Renju Kyoushitsu",
+    "Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "c2a51d23783a8f91",
+     "game": "Sakata Gorou Kudan no Renju Kyoushitsu",
+     "variant": "SakataGorouRenju.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5412C6F",
+     "target_crc32": "04AEF81D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SakataGorouRenjuGBC_0.9/SakataGorouRenju.EN.v0.9.bps",
+     "sha256": "c2a51d23783a8f91eb6fe661a5db7627c673118c1f74858e138942681388987b",
+     "size": 9052,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9",
+     "notes": "**Sakata Gorou Kudan no Renju Kyoushitsu** (Culture Brain, 1999), \"Goro Sakata 9-dan's Renju Classroom\", is a game of renju (five in a row with professional rules) for the Game Boy Color and the old Game Boy: games against the computer or a friend, renju problems and a third mode with hearts and diamonds.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B5412C6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SakataGorouRenju.EN.v0.9.bps` | normal | 04AEF81D |\n| `SakataGorouRenju.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 85016EE8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SakataGorouRenju.EN.v0.9.bps\" \"Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Sakata Gorou Kudan no Renju Kyoushitsu (EN v0.9).gbc\"\n    flips --apply \"SakataGorouRenju.EN.v0.9.ALL.CAPS.bps\" \"Sakata Gorou Kudan …"
+    },
+    {
+     "id": "f79c070ff076c035",
+     "game": "Sakata Gorou Kudan no Renju Kyoushitsu",
+     "variant": "SakataGorouRenju.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5412C6F",
+     "target_crc32": "85016EE8",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SakataGorouRenjuGBC_0.9/SakataGorouRenju.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "f79c070ff076c0354ea3a63d57e986f5d5dd2012b88a508f79fab0ec3f3e90e5",
+     "size": 9095,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SakataGorouRenjuGBC_0.9",
+     "notes": "**Sakata Gorou Kudan no Renju Kyoushitsu** (Culture Brain, 1999), \"Goro Sakata 9-dan's Renju Classroom\", is a game of renju (five in a row with professional rules) for the Game Boy Color and the old Game Boy: games against the computer or a friend, renju problems and a third mode with hearts and diamonds.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 B5412C6F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SakataGorouRenju.EN.v0.9.bps` | normal | 04AEF81D |\n| `SakataGorouRenju.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 85016EE8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SakataGorouRenju.EN.v0.9.bps\" \"Sakata Gorou Kudan no Renju Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Sakata Gorou Kudan no Renju Kyoushitsu (EN v0.9).gbc\"\n    flips --apply \"SakataGorouRenju.EN.v0.9.ALL.CAPS.bps\" \"Sakata Gorou Kudan …"
+    }
+   ],
+   "produced_by": []
   },
   "B5D35BD6": {
    "crc32": "B5D35BD6",
@@ -33668,6 +34029,34 @@
    ],
    "produced_by": []
   },
+  "EB5ED0FB": {
+   "crc32": "EB5ED0FB",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "29b6dc60796abca5",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "EB5ED0FB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "29b6dc60796abca5de529540053332d732c2aeb5e91ff44fe020b321ff73fddc",
+     "size": 11088,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    }
+   ]
+  },
   "EC1AB27C": {
    "crc32": "EC1AB27C",
    "size": 2097152,
@@ -36016,6 +36405,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F9A77B54": {
+   "crc32": "F9A77B54",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6e8d65bdbbbc8fec",
+     "game": "Honkaku Taisen Shougi Ayumu",
+     "variant": "HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "89140949",
+     "target_crc32": "F9A77B54",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "6e8d65bdbbbc8fec5329fbd429366dfc2127bdaec891bf4f4acecc00fe6796e6",
+     "size": 6862,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+     "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+    }
+   ]
   },
   "FA420FCA": {
    "crc32": "FA420FCA",

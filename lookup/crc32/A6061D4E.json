@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A6061D4E"
+ },
+ "crc32": "A6061D4E",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e8e928d2671d64e9",
+   "game": "Honkaku Shougi - Shougi Ou",
+   "variant": "HonkakuShougiShougiOu.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3A96E868",
+   "target_crc32": "A6061D4E",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuShougiShougiOuGBC_0.9/HonkakuShougiShougiOu.EN.v0.9.bps",
+   "sha256": "e8e928d2671d64e97beac50552de207d238b2cebe4877205f8c82b93a55caa51",
+   "size": 5985,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuShougiShougiOuGBC_0.9",
+   "notes": "**Honkaku Shougi - Shougi Ou** (Warashi, 1998), here \"Shogi King\", is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, 50 mate problems and saved games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3A96E868) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuShougiShougiOu.EN.v0.9.bps` | normal | A6061D4E |\n| `HonkakuShougiShougiOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 83944F1F |\n| `HonkakuShougiShougiOu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 4D6C30AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuShougiShougiOu.EN.v0.9.bps\" \"Honkaku Shougi - Shougi Ou (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Honkaku Shougi - Shougi Ou (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}
