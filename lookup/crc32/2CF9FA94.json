@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2CF9FA94"
+ },
+ "crc32": "2CF9FA94",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a936c90c643bbb82",
+   "game": "Pop'n Music GB",
+   "variant": "PopnMusicGB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "07E6CA95",
+   "target_crc32": "2CF9FA94",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicGBC_0.9/PopnMusicGB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "a936c90c643bbb8259efb6981a066c7cd217890c67f0c0ec4ebc403829525422",
+   "size": 55606,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicGBC_0.9",
+   "notes": "**Pop'n Music GB** (Konami, 2000) is the Game Boy Color version of the colourful rhythm game: five lanes, 25 songs, each one in its own musical style, and a crowd of funny characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pop'n Music GB (Japan)*, 1 MB, CRC32 07E6CA95) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PopnMusicGB.EN.v0.9.bps` | normal | BB7F3675 |\n| `PopnMusicGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2CF9FA94 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PopnMusicGB.EN.v0.9.bps\" \"Pop'n Music GB (Japan).gbc\" \"Pop'n Music GB (EN v0.9).gbc\"\n    flips --apply \"PopnMusicGB.EN.v0.9.ALL.CAPS.bps\" \"Pop'n Music GB (Japan).gbc\" \"Pop'n Music GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is …"
+  }
+ ]
+}
