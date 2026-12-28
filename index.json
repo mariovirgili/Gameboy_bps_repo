@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-28T12:51:08+00:00",
+  "generated_at": "2026-12-28T13:42:45+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -15167,7 +15167,7 @@
         "crc32": "24DD7BEC",
         "size": 8388608,
         "crc32_from": "bps",
-        "notes_crc32_mismatch": "C2EC5DFF"
+        "notes_crc32_mismatch": "9ED9A670"
       },
       "file_name": "Love.Hina.Pocket.GBC.EN.v0.9.bps",
       "path": "patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.bps",
@@ -15193,7 +15193,7 @@
         "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.bps",
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:958355593:2026-12-28T12:28:42Z:891660",
-        "release_notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
+        "release_notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
       },
       "first_seen": "2026-12-28"
     },
@@ -15205,61 +15205,6 @@
       "language": "en",
       "platform": "gbc",
       "latest": false,
-      "superseded": false,
-      "duplicate_of": "52d71d31e0e95100",
-      "requires_patched_rom": false,
-      "requires_patch_ids": null,
-      "format": "bps",
-      "source_crc32": "55DD0BA6",
-      "target_crc32": "C2EC5DFF",
-      "source_rom": {
-        "crc32": "55DD0BA6",
-        "size": 4194304,
-        "crc32_from": "bps",
-        "sha256": "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863"
-      },
-      "target_rom": {
-        "crc32": "C2EC5DFF",
-        "size": 8388608,
-        "crc32_from": "bps",
-        "sha256": "3abb93e4384b76de259775c03a3b5f9a73479838caa28c8c4690b79fcc02a4f4"
-      },
-      "file_name": "Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9.1/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9.1/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
-      "size": 891994,
-      "sha256": "52d71d31e0e95100dda211ed9b3e686defb7c7c591bfdd041b8da982d9a89bc8",
-      "patch_crc32": "2144DF1C",
-      "source_size": 4194304,
-      "target_size": 8388608,
-      "patch_crc32_footer": "B07CA5E2",
-      "patch_checksum_ok": true,
-      "bps_metadata": null,
-      "origin": {
-        "source": "mariovirgili/Gameboy-AI_Translation",
-        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
-        "kind": "release_asset",
-        "release_tag": "LoveHinaPocketGBC_0.9.1",
-        "release_name": "[GBC Release] Love Hina Pocket (Game Boy Color) - English v0.9.1",
-        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9.1",
-        "published_at": "2026-12-28T12:48:08Z",
-        "prerelease": true,
-        "asset_name": "Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/LoveHinaPocketGBC_0.9.1/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
-        "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:958448660:2026-12-28T12:47:57Z:891994",
-        "release_notes": "## Love Hina Pocket (GBC) - English v0.9.1\n\nThis update fixes the title menu graphics of the v0.9 English fan translation. All 20,393 reviewed script entries remain unchanged.\n\n### v0.9.1 corrections\n- Redrawn compact title menu font with proper glyph spacing.\n- Corrected the selected sprite tile ranges for the six options.\n- Precisely aligned the red highlights with the blue background labels, eliminating ghost lettering.\n- All six selected states verified pixel-for-pixel in PyBoy. The 914 compressed script streams and 24 sampled opening gameplay frames are identical to v0.9.\n\n### Applying the patch\nApply the BPS to your own **Love Hina Pocket (Japan) (Rev 1)** clean ROM (not the old patched ROM).\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: 8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863\n- Patched SHA-256: 3abb93e4384b76de259775c03a3b5f9a73479838caa28c8c4690b79fcc02a4f4\n- BPS SHA-256: 52d71d31e0e95100dda211ed9b3e686defb7c7c591bfdd041b8da982d9a89bc8\n\nThe game requires an emulator/flash cartridge supporting 8 MiB MBC5 ROMs. BPS reconstruction was verified byte-for-byte. Existing SRAM format remains unchanged.\n\n### Known limitations\nThis is an AI-assisted fan translation and remains a pre-release. Later routes, endings, graphical variants and physical hardware have not been exhaustively tested; some Japanese graphics may remain. Please do not upload it to ROM hacking sites. Bug reports …"
-      },
-      "first_seen": "2026-12-28"
-    },
-    {
-      "id": "52d71d31e0e95100",
-      "game": "Love Hina Pocket",
-      "variant": "Love.Hina.Pocket.GBC.EN.v0.9.1",
-      "version": "0.9.1",
-      "language": "en",
-      "platform": "gbc",
-      "latest": true,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -15277,7 +15222,7 @@
         "crc32": "C2EC5DFF",
         "size": 8388608,
         "crc32_from": "bps",
-        "sha256": "3abb93e4384b76de259775c03a3b5f9a73479838caa28c8c4690b79fcc02a4f4"
+        "notes_crc32_mismatch": "9ED9A670"
       },
       "file_name": "Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
       "path": "patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
@@ -15303,7 +15248,62 @@
         "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.1.bps",
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:958456333:2026-12-28T12:49:41Z:891994",
-        "release_notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.1\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.1 BPS** to a clean original ROM. The v0.9 assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to patch\nApply the BPS to your own clean **Love Hina Pocket (Japan) (Rev 1)** ROM with Floating IPS, beat, or ROM Patcher JS.\n\n| | CRC32 | Size |\n|---|---|---|\n| Original | 55DD0BA6 | 4 MiB |\n| Patched | C2EC5DFF | 8 MiB |\n\n- Original SHA-256: …"
+        "release_notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "35dd147c963b3c45",
+      "game": "Love Hina Pocket",
+      "variant": "Love.Hina.Pocket.GBC.EN.v0.9.2",
+      "version": "0.9.2",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "55DD0BA6",
+      "target_crc32": "9ED9A670",
+      "source_rom": {
+        "crc32": "55DD0BA6",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "sha256": "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863"
+      },
+      "target_rom": {
+        "crc32": "9ED9A670",
+        "size": 8388608,
+        "crc32_from": "bps",
+        "sha256": "13df24240f74f4ea34591fa2986c1358be059ffeda1f372a52e8bd4a15b0397d"
+      },
+      "file_name": "Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+      "size": 891786,
+      "sha256": "35dd147c963b3c4509eb61ab464e5e9b58ccbcf3c1bcdf6c060b88bbf5351f96",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "A0C80ECD",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "LoveHinaPocketGBC_0.9",
+        "release_name": "[GBC Release] Love Hina Pocket (Game Boy Color) - English v0.9.2",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+        "published_at": "2026-12-28T12:28:51Z",
+        "prerelease": true,
+        "asset_name": "Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:958492393:2026-12-28T12:57:01Z:891786",
+        "release_notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
       },
       "first_seen": "2026-12-28"
     },
