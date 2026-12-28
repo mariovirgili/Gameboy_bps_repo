@@ -467,6 +467,34 @@
     }
    ]
   },
+  "031C2F97": {
+   "crc32": "031C2F97",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "70ed7aecace2bbf9",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "031C2F97",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.bps",
+     "sha256": "70ed7aecace2bbf944dcb979ae99fbe214d88caad8d252fd60ce09ea42d1baa9",
+     "size": 12695,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "034D2686": {
    "crc32": "034D2686",
    "size": 2097152,
@@ -1264,6 +1292,57 @@
      "notes": "**Uno - Small World** is a 1993 card game by Tomy for the Game Boy, released only in Japan. It is the real UNO, played against eight very different characters who comment on everything. Besides the normal game there are the Conquest mode, where every match wins you a piece of land, and Small UNO, with fewer cards and four animals as players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one patch to the original Japanese ROM (No-Intro, 256 KB) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM.\n\n| Patch | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Uno.Small.World.GB.EN.v0.9.bps` | normal | A37C022D | F3F3FC25 |\n| `Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A37C022D | 08977A30 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9).gb\"\n    flips --apply \"Uno.Small.World.GB.EN.v0.9.ALL.CAPS.bps\" \"Uno - Small World (Japan).gb\" \"Uno - Small World (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the size and the mapper (MBC1) of the …"
     }
    ]
+  },
+  "08DC0AF4": {
+   "crc32": "08DC0AF4",
+   "size": 1048576,
+   "names": [
+    "Pocket Color Mahjong",
+    "Pocket Color Mahjong (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "b260cc292fc73721",
+     "game": "Pocket Color Mahjong",
+     "variant": "PocketColorMahjong.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "08DC0AF4",
+     "target_crc32": "C0D71FC7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketColorMahjongGBC_0.9/PocketColorMahjong.EN.v0.9.bps",
+     "sha256": "b260cc292fc737211138d2c08a1e86728fe9da9b706f2dc560df97543f269bf1",
+     "size": 31583,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9",
+     "notes": "**Pocket Color Mahjong** (Bottom Up) is a game of Japanese riichi mahjong against three of twelve funny opponents, for the Game Boy Color and the old Game Boy, alone or with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Mahjong (Japan) (GB Compatible)*, 1 MB, CRC32 08DC0AF4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorMahjong.EN.v0.9.bps` | normal | C0D71FC7 |\n| `PocketColorMahjong.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 66EF2C90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorMahjong.EN.v0.9.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9).gbc\"\n    flips --apply \"PocketColorMahjong.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    },
+    {
+     "id": "adbd084a475ad9e8",
+     "game": "Pocket Color Mahjong",
+     "variant": "PocketColorMahjong.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "08DC0AF4",
+     "target_crc32": "66EF2C90",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketColorMahjongGBC_0.9/PocketColorMahjong.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "adbd084a475ad9e8e95700e8e8fed6e21f44ce00549f0936486be9ad5a4c79cd",
+     "size": 32741,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9",
+     "notes": "**Pocket Color Mahjong** (Bottom Up) is a game of Japanese riichi mahjong against three of twelve funny opponents, for the Game Boy Color and the old Game Boy, alone or with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Mahjong (Japan) (GB Compatible)*, 1 MB, CRC32 08DC0AF4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorMahjong.EN.v0.9.bps` | normal | C0D71FC7 |\n| `PocketColorMahjong.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 66EF2C90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorMahjong.EN.v0.9.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9).gbc\"\n    flips --apply \"PocketColorMahjong.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ],
+   "produced_by": []
   },
   "0924D996": {
    "crc32": "0924D996",
@@ -14279,6 +14358,34 @@
    ],
    "produced_by": []
   },
+  "66EF2C90": {
+   "crc32": "66EF2C90",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "adbd084a475ad9e8",
+     "game": "Pocket Color Mahjong",
+     "variant": "PocketColorMahjong.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "08DC0AF4",
+     "target_crc32": "66EF2C90",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketColorMahjongGBC_0.9/PocketColorMahjong.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "adbd084a475ad9e8e95700e8e8fed6e21f44ce00549f0936486be9ad5a4c79cd",
+     "size": 32741,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9",
+     "notes": "**Pocket Color Mahjong** (Bottom Up) is a game of Japanese riichi mahjong against three of twelve funny opponents, for the Game Boy Color and the old Game Boy, alone or with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Mahjong (Japan) (GB Compatible)*, 1 MB, CRC32 08DC0AF4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorMahjong.EN.v0.9.bps` | normal | C0D71FC7 |\n| `PocketColorMahjong.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 66EF2C90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorMahjong.EN.v0.9.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9).gbc\"\n    flips --apply \"PocketColorMahjong.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ]
+  },
   "670596BA": {
    "crc32": "670596BA",
    "size": 4194304,
@@ -14658,6 +14765,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1",
      "notes": "English translation patch for Guruguru Garakutas (Game Boy Color), made with AI. Update: v1.0 could damage the saved data of collected allies; this version stops that and fixes garbled screens. An ally that v1.0 already damaged stays damaged. Apply to the original Japanese ROM with CRC32 7EAEEEAC, not to a v1.0 ROM; the patched ROM's CRC32 is 6972B2F0. A v1.0 save works with it. See games/guruguru-garakutas/README.md for details."
+    }
+   ]
+  },
+  "69742C41": {
+   "crc32": "69742C41",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1f232499ad85e76d",
+     "game": "Hissatsu Pachinko Boy - CR Monster House",
+     "variant": "HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "70F10315",
+     "target_crc32": "69742C41",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HissatsuPachinkoBoyGBC_0.9/HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f232499ad85e76dc4f0aea2e5ef63afad88761d70abdceb9d625e3172d07882",
+     "size": 35477,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9",
+     "notes": "**Hissatsu Pachinko Boy - CR Monster House** (Sunsoft, 2000), here \"Killer Pachinko Boy\", is a faithful copy of a real pachinko machine by Takeya for the Game Boy Color: with money, statistics, settings of the machine and a catalog of all its animations.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hissatsu Pachinko Boy - CR Monster House (Japan)*, 1 MB, CRC32 70F10315) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HissatsuPachinkoBoy.EN.v0.9.bps` | normal | E5DC2529 |\n| `HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69742C41 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9).gbc\"\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9 ALL …"
     }
    ]
   },
@@ -15330,6 +15465,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9",
      "notes": "**Daiku no Gen-san - Robot Teikoku no Yabou** (\"Carpenter Gen: Robot Empire's Ambition\", Irem, 1994) is the third Game Boy action game with the hot-headed carpenter and his giant mallet, whose series is known in English as *Hammerin' Harry*. This time Gen and Kanna end up in space, in the ship of an army of robots that wants to conquer the Earth.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Daiku no Gen-san - Robot Teikoku no Yabou (Japan)*, 256 KB, CRC32 70819E03) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.bps` | normal | BF8E4B4E |\n| `Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B9ABE5D2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Daiku.no.Gensan.Robot.Teikoku.no.Yabou.GB.EN.v0.9.bps\" \"Daiku no Gen-san - Robot Teikoku no Yabou (Japan).gb\" \"Daiku no Gen-san - Robot Teikoku no Yabou (EN v0.9).gb\"\n    flips …"
+    }
+   ],
+   "produced_by": []
+  },
+  "70F10315": {
+   "crc32": "70F10315",
+   "size": 1048576,
+   "names": [
+    "Hissatsu Pachinko Boy - CR Monster House",
+    "Hissatsu Pachinko Boy - CR Monster House (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e78507e99b40cbca",
+     "game": "Hissatsu Pachinko Boy - CR Monster House",
+     "variant": "HissatsuPachinkoBoy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "70F10315",
+     "target_crc32": "E5DC2529",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HissatsuPachinkoBoyGBC_0.9/HissatsuPachinkoBoy.EN.v0.9.bps",
+     "sha256": "e78507e99b40cbcaed00fe062a2601375290b5d638ae4463da6e776f70c2a794",
+     "size": 34090,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9",
+     "notes": "**Hissatsu Pachinko Boy - CR Monster House** (Sunsoft, 2000), here \"Killer Pachinko Boy\", is a faithful copy of a real pachinko machine by Takeya for the Game Boy Color: with money, statistics, settings of the machine and a catalog of all its animations.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hissatsu Pachinko Boy - CR Monster House (Japan)*, 1 MB, CRC32 70F10315) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HissatsuPachinkoBoy.EN.v0.9.bps` | normal | E5DC2529 |\n| `HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69742C41 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9).gbc\"\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9 ALL …"
+    },
+    {
+     "id": "1f232499ad85e76d",
+     "game": "Hissatsu Pachinko Boy - CR Monster House",
+     "variant": "HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "70F10315",
+     "target_crc32": "69742C41",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HissatsuPachinkoBoyGBC_0.9/HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1f232499ad85e76dc4f0aea2e5ef63afad88761d70abdceb9d625e3172d07882",
+     "size": 35477,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9",
+     "notes": "**Hissatsu Pachinko Boy - CR Monster House** (Sunsoft, 2000), here \"Killer Pachinko Boy\", is a faithful copy of a real pachinko machine by Takeya for the Game Boy Color: with money, statistics, settings of the machine and a catalog of all its animations.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hissatsu Pachinko Boy - CR Monster House (Japan)*, 1 MB, CRC32 70F10315) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HissatsuPachinkoBoy.EN.v0.9.bps` | normal | E5DC2529 |\n| `HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69742C41 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9).gbc\"\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9 ALL …"
     }
    ],
    "produced_by": []
@@ -19943,6 +20129,77 @@
     }
    ]
   },
+  "95310C8B": {
+   "crc32": "95310C8B",
+   "size": 1048576,
+   "names": [
+    "Taisen Tsume Shougi",
+    "Taisen Tsume Shougi (Japan) (NP) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "70ed7aecace2bbf9",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "031C2F97",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.bps",
+     "sha256": "70ed7aecace2bbf944dcb979ae99fbe214d88caad8d252fd60ce09ea42d1baa9",
+     "size": 12695,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "4589266a87cd76ff",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "C8A044AD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4589266a87cd76ff9a5a67c6babeac7f81323d794ca0865dfcce542654bde865",
+     "size": 12865,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "b4cbb895b480835d",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "98A022AC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "b4cbb895b480835dcfd4d82c6e502969107bbed987c183cbff625aac4d724313",
+     "size": 17365,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "9575FB8B": {
    "crc32": "9575FB8B",
    "size": 2097152,
@@ -20425,6 +20682,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9",
      "notes": "**Battle Fishers** is a 2000 game by Konami (KCE Nagoya) for the Game Boy Color, released only in Japan. A boy is washed up on a secret island in Lake Hiwa, at the Chojin Academy, a school where everything is decided by fishing. For one school year you spin a roulette, move over the calendar, meet very odd schoolmates and teachers, and settle every quarrel with a Fish Battle. There are 26 lures, monthly exams, a school festival and many endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Battle Fishers (Japan)*, 2 MB, CRC32 C99CF3C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Battle.Fishers.GBC.EN.v0.9.1.bps` | normal | 10510B26 |\n| `Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 989B6175 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1).gbc\"\n    flips --apply \"Battle.Fishers.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Battle Fishers (Japan).gbc\" \"Battle Fishers (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ]
+  },
+  "98A022AC": {
+   "crc32": "98A022AC",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b4cbb895b480835d",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "98A022AC",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "b4cbb895b480835dcfd4d82c6e502969107bbed987c183cbff625aac4d724313",
+     "size": 17365,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
     }
    ]
   },
@@ -26520,6 +26805,34 @@
     }
    ]
   },
+  "C0D71FC7": {
+   "crc32": "C0D71FC7",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b260cc292fc73721",
+     "game": "Pocket Color Mahjong",
+     "variant": "PocketColorMahjong.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "08DC0AF4",
+     "target_crc32": "C0D71FC7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketColorMahjongGBC_0.9/PocketColorMahjong.EN.v0.9.bps",
+     "sha256": "b260cc292fc737211138d2c08a1e86728fe9da9b706f2dc560df97543f269bf1",
+     "size": 31583,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9",
+     "notes": "**Pocket Color Mahjong** (Bottom Up) is a game of Japanese riichi mahjong against three of twelve funny opponents, for the Game Boy Color and the old Game Boy, alone or with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Mahjong (Japan) (GB Compatible)*, 1 MB, CRC32 08DC0AF4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorMahjong.EN.v0.9.bps` | normal | C0D71FC7 |\n| `PocketColorMahjong.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 66EF2C90 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorMahjong.EN.v0.9.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9).gbc\"\n    flips --apply \"PocketColorMahjong.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ]
+  },
   "C13653C5": {
    "crc32": "C13653C5",
    "size": 1048576,
@@ -28084,6 +28397,34 @@
     }
    ],
    "produced_by": []
+  },
+  "C8A044AD": {
+   "crc32": "C8A044AD",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4589266a87cd76ff",
+     "game": "Taisen Tsume Shougi",
+     "variant": "TaisenTsumeShougi.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95310C8B",
+     "target_crc32": "C8A044AD",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4589266a87cd76ff9a5a67c6babeac7f81323d794ca0865dfcce542654bde865",
+     "size": 12865,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+     "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.bps` | normal | 031C2F97 |\n| `TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8A044AD |\n| `TaisenTsumeShougi.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 98A022AC |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9 ALL CAPS).gbc\"\n    flips --apply …"
+    }
+   ]
   },
   "C8D46E99": {
    "crc32": "C8D46E99",
@@ -32453,6 +32794,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E5DC2529": {
+   "crc32": "E5DC2529",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e78507e99b40cbca",
+     "game": "Hissatsu Pachinko Boy - CR Monster House",
+     "variant": "HissatsuPachinkoBoy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "70F10315",
+     "target_crc32": "E5DC2529",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HissatsuPachinkoBoyGBC_0.9/HissatsuPachinkoBoy.EN.v0.9.bps",
+     "sha256": "e78507e99b40cbcaed00fe062a2601375290b5d638ae4463da6e776f70c2a794",
+     "size": 34090,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9",
+     "notes": "**Hissatsu Pachinko Boy - CR Monster House** (Sunsoft, 2000), here \"Killer Pachinko Boy\", is a faithful copy of a real pachinko machine by Takeya for the Game Boy Color: with money, statistics, settings of the machine and a catalog of all its animations.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hissatsu Pachinko Boy - CR Monster House (Japan)*, 1 MB, CRC32 70F10315) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HissatsuPachinkoBoy.EN.v0.9.bps` | normal | E5DC2529 |\n| `HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 69742C41 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9).gbc\"\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.ALL.CAPS.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9 ALL …"
+    }
+   ]
   },
   "E5E5DADD": {
    "crc32": "E5E5DADD",
