@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-28T23:02:07+00:00",
+  "generated_at": "2026-12-28T23:21:35+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 709,
+  "count": 711,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -12292,6 +12292,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:960302742:2026-12-28T18:58:40Z:11088",
         "release_notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.bps` | normal | 7CBFCE8F |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F9A77B54 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | EB5ED0FB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "220270de1a947776",
+      "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+      "variant": "MahjongOu.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8ED4BBBA",
+      "target_crc32": "C36A198E",
+      "source_rom": {
+        "crc32": "8ED4BBBA",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)"
+      },
+      "target_rom": {
+        "crc32": "C36A198E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "MahjongOu.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+      "size": 61751,
+      "sha256": "220270de1a947776f01f33e250f54240ce0dbff0dcbab9827c1af99e30c2a91a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "4D15BE59",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MahjongOuGBC_0.9",
+        "release_name": "[GBC Release] Honkaku Yonin Uchi Mahjong - Mahjong Ou (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+        "published_at": "2026-12-28T23:20:47Z",
+        "prerelease": false,
+        "asset_name": "MahjongOu.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:961469037:2026-12-28T23:20:30Z:61751",
+        "release_notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+      },
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "1cd204389375f7f2",
+      "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+      "variant": "MahjongOu.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8ED4BBBA",
+      "target_crc32": "E6D83024",
+      "source_rom": {
+        "crc32": "8ED4BBBA",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)"
+      },
+      "target_rom": {
+        "crc32": "E6D83024",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "MahjongOu.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
+      "size": 61199,
+      "sha256": "1cd204389375f7f2f385ad261e3af753ee4de08db4d1281369f183f52565fb5e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "D7E08313",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MahjongOuGBC_0.9",
+        "release_name": "[GBC Release] Honkaku Yonin Uchi Mahjong - Mahjong Ou (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+        "published_at": "2026-12-28T23:20:47Z",
+        "prerelease": false,
+        "asset_name": "MahjongOu.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:961468930:2026-12-28T23:20:29Z:61199",
+        "release_notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
       },
       "first_seen": "2026-12-28"
     },

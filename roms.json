@@ -19785,6 +19785,57 @@
     }
    ]
   },
+  "8ED4BBBA": {
+   "crc32": "8ED4BBBA",
+   "size": 1048576,
+   "names": [
+    "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+    "Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "1cd204389375f7f2",
+     "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+     "variant": "MahjongOu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8ED4BBBA",
+     "target_crc32": "E6D83024",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
+     "sha256": "1cd204389375f7f2f385ad261e3af753ee4de08db4d1281369f183f52565fb5e",
+     "size": 61199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+     "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+    },
+    {
+     "id": "220270de1a947776",
+     "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+     "variant": "MahjongOu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8ED4BBBA",
+     "target_crc32": "C36A198E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "220270de1a947776f01f33e250f54240ce0dbff0dcbab9827c1af99e30c2a91a",
+     "size": 61751,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+     "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+    }
+   ],
+   "produced_by": []
+  },
   "8F0EF6F8": {
    "crc32": "8F0EF6F8",
    "size": 2097152,
@@ -27978,6 +28029,34 @@
    ],
    "produced_by": []
   },
+  "C36A198E": {
+   "crc32": "C36A198E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "220270de1a947776",
+     "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+     "variant": "MahjongOu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8ED4BBBA",
+     "target_crc32": "C36A198E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "220270de1a947776f01f33e250f54240ce0dbff0dcbab9827c1af99e30c2a91a",
+     "size": 61751,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+     "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+    }
+   ]
+  },
   "C3FB4B25": {
    "crc32": "C3FB4B25",
    "size": 4194304,
@@ -33606,6 +33685,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E6D83024": {
+   "crc32": "E6D83024",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1cd204389375f7f2",
+     "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
+     "variant": "MahjongOu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8ED4BBBA",
+     "target_crc32": "E6D83024",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
+     "sha256": "1cd204389375f7f2f385ad261e3af753ee4de08db4d1281369f183f52565fb5e",
+     "size": 61199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
+     "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+    }
+   ]
   },
   "E70E4066": {
    "crc32": "E70E4066",
