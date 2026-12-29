@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A11C7F0D"
+ },
+ "crc32": "A11C7F0D",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c9b5dfff709e34cf",
+   "game": "Grand Casino",
+   "variant": "GrandCasino.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8BA3988B",
+   "target_crc32": "A11C7F0D",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GrandCasinoGBC_0.9/GrandCasino.EN.v0.9.bps",
+   "sha256": "c9b5dfff709e34cfbae3e076687cc4b2f5a2b9745a00f266f0df24ba16ddfc23",
+   "size": 95913,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9",
+   "notes": "**Grand Casino** (Altron, 2000) was never released, it is known from a prototype. A cowboy with a lot of debt wants to become the Casino King: he plays poker, blackjack, slots, roulette and baccarat in Macau, Monaco and Las Vegas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Grand Casino (Japan) (Proto)*, 1 MB, CRC32 8BA3988B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GrandCasino.EN.v0.9.bps` | normal | A11C7F0D |\n| `GrandCasino.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 89AF2EAE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GrandCasino.EN.v0.9.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9).gbc\"\n    flips --apply \"GrandCasino.EN.v0.9.ALL.CAPS.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ …"
+  }
+ ]
+}

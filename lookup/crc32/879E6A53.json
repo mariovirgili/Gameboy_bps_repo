@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "879E6A53"
+ },
+ "crc32": "879E6A53",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "bd4b85040c5c701d",
+   "game": "DX Monopoly GB",
+   "variant": "DXMonopolyGB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3F1E076C",
+   "target_crc32": "879E6A53",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXMonopolyGBC_0.9/DXMonopolyGB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "bd4b85040c5c701dddaefeb67fed7e6bcba313169bf0f403d242e3fb8eae5687",
+   "size": 120973,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9",
+   "notes": "**DX Monopoly GB** (Takara, 2000) is Monopoly for the Game Boy Color. Up to four players, or a group of computer characters who comment on every trade in their own way, play free matches and tournaments with auctions, mortgages and trades.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3F1E076C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DXMonopolyGB.EN.v0.9.bps` | normal | 11280118 |\n| `DXMonopolyGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 879E6A53 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DXMonopolyGB.EN.v0.9.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9).gbc\"\n    flips --apply \"DXMonopolyGB.EN.v0.9.ALL.CAPS.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "00865161"
+ },
+ "crc32": "00865161",
+ "size": 1048576,
+ "names": [
+  "Super Real Fishing",
+  "Super Real Fishing (Japan) (Rumble Version)"
+ ],
+ "patches": [
+  {
+   "id": "bb0751540037edf4",
+   "game": "Super Real Fishing",
+   "variant": "SuperRealFishing.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "00865161",
+   "target_crc32": "D0614317",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.bps",
+   "sha256": "bb0751540037edf43c0e50d82048d4655ac5c03a18f988fb6598327654c254fd",
+   "size": 219962,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+   "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+  },
+  {
+   "id": "963bc43753185827",
+   "game": "Super Real Fishing",
+   "variant": "SuperRealFishing.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "00865161",
+   "target_crc32": "F61342BD",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "963bc43753185827d7d8d277476e856dd18f2053f530de729aaf3cc52c753b7b",
+   "size": 242735,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+   "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+  }
+ ],
+ "produced_by": []
+}

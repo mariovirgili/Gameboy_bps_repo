@@ -30,6 +30,57 @@
     }
    ]
   },
+  "00865161": {
+   "crc32": "00865161",
+   "size": 1048576,
+   "names": [
+    "Super Real Fishing",
+    "Super Real Fishing (Japan) (Rumble Version)"
+   ],
+   "patches": [
+    {
+     "id": "bb0751540037edf4",
+     "game": "Super Real Fishing",
+     "variant": "SuperRealFishing.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "00865161",
+     "target_crc32": "D0614317",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.bps",
+     "sha256": "bb0751540037edf43c0e50d82048d4655ac5c03a18f988fb6598327654c254fd",
+     "size": 219962,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+     "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+    },
+    {
+     "id": "963bc43753185827",
+     "game": "Super Real Fishing",
+     "variant": "SuperRealFishing.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "00865161",
+     "target_crc32": "F61342BD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "963bc43753185827d7d8d277476e856dd18f2053f530de729aaf3cc52c753b7b",
+     "size": 242735,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+     "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+    }
+   ],
+   "produced_by": []
+  },
   "0093A06E": {
    "crc32": "0093A06E",
    "size": 524288,
@@ -657,6 +708,57 @@
      "notes": "Family Jockey v1.1 fixes a missing row of pixels at the top of the winning horse’s name in PyBoy. The translation, artwork and gameplay are unchanged.\n\nApply the BPS patch to the Japanese Game Boy ROM with CRC32 `D6EF1450`. The patched ROM has CRC32 `03F02655`. See the game page for instructions, screenshots and link cable notes.\n\nTo unlock SYLPHIRO, hold A, B, Select and Start at power-on until the title appears. On the betting screen, Select changes the portrait. The search found no debug menu, sound test or level select.\n\nThis is an AI-assisted fan translation. Please don’t repost it on ROM hacking sites.\n\nScripted emulator tests covered both modes and linked play. Tests used memory edits for the winner screen and trophy combinations.\n\n* Not tested on real hardware.\n* Not played through by hand."
     }
    ]
+  },
+  "03FBFC9E": {
+   "crc32": "03FBFC9E",
+   "size": 1048576,
+   "names": [
+    "Guruguru Town Hanamaru-kun",
+    "Guruguru Town Hanamaru-kun (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "1292b7a65cf6c655",
+     "game": "Guruguru Town Hanamaru-kun",
+     "variant": "GuruguruTownHanamaruKun.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "03FBFC9E",
+     "target_crc32": "6E020D6F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.bps",
+     "sha256": "1292b7a65cf6c6552a200da03509cf2b881bca1e6eebe38b83b84b8232497da0",
+     "size": 96702,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+     "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    },
+    {
+     "id": "279ce45584ced18b",
+     "game": "Guruguru Town Hanamaru-kun",
+     "variant": "GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "03FBFC9E",
+     "target_crc32": "1A6A6A48",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "279ce45584ced18b8c8cc3cd404b88c21f6cb01ae516e68962498a2b44c70336",
+     "size": 112077,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+     "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ],
+   "produced_by": []
   },
   "04A5FE33": {
    "crc32": "04A5FE33",
@@ -2283,6 +2385,34 @@
     }
    ]
   },
+  "11280118": {
+   "crc32": "11280118",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9226c13f0c1251c1",
+     "game": "DX Monopoly GB",
+     "variant": "DXMonopolyGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3F1E076C",
+     "target_crc32": "11280118",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXMonopolyGBC_0.9/DXMonopolyGB.EN.v0.9.bps",
+     "sha256": "9226c13f0c1251c17c64ba9f943229dad3bdd6c1d85cfb7129bbd64df4f61785",
+     "size": 120043,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9",
+     "notes": "**DX Monopoly GB** (Takara, 2000) is Monopoly for the Game Boy Color. Up to four players, or a group of computer characters who comment on every trade in their own way, play free matches and tournaments with auctions, mortgages and trades.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3F1E076C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DXMonopolyGB.EN.v0.9.bps` | normal | 11280118 |\n| `DXMonopolyGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 879E6A53 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DXMonopolyGB.EN.v0.9.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9).gbc\"\n    flips --apply \"DXMonopolyGB.EN.v0.9.ALL.CAPS.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ]
+  },
   "1165A4CB": {
    "crc32": "1165A4CB",
    "size": 2097152,
@@ -3823,6 +3953,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0",
      "notes": "English translation of Battle Crusher (Game Boy, Japan). Apply the BPS to CRC32 `EA4EB1A1`; the result is CRC32 `1A3456A0`. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/battle-crusher/README.md"
+    }
+   ]
+  },
+  "1A6A6A48": {
+   "crc32": "1A6A6A48",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "279ce45584ced18b",
+     "game": "Guruguru Town Hanamaru-kun",
+     "variant": "GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "03FBFC9E",
+     "target_crc32": "1A6A6A48",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "279ce45584ced18b8c8cc3cd404b88c21f6cb01ae516e68962498a2b44c70336",
+     "size": 112077,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+     "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
     }
    ]
   },
@@ -8064,6 +8222,57 @@
      "notes": "First release. Apply to Power Pro Kun Pocket 2 (Japan), CRC32 `C2A4A3EB`. Patched ROM CRC32 `3E510337`. See games/power-pro-kun-pocket-2/README.md for instructions."
     }
    ]
+  },
+  "3F1E076C": {
+   "crc32": "3F1E076C",
+   "size": 1048576,
+   "names": [
+    "DX Monopoly GB",
+    "DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "9226c13f0c1251c1",
+     "game": "DX Monopoly GB",
+     "variant": "DXMonopolyGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3F1E076C",
+     "target_crc32": "11280118",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXMonopolyGBC_0.9/DXMonopolyGB.EN.v0.9.bps",
+     "sha256": "9226c13f0c1251c17c64ba9f943229dad3bdd6c1d85cfb7129bbd64df4f61785",
+     "size": 120043,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9",
+     "notes": "**DX Monopoly GB** (Takara, 2000) is Monopoly for the Game Boy Color. Up to four players, or a group of computer characters who comment on every trade in their own way, play free matches and tournaments with auctions, mortgages and trades.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3F1E076C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DXMonopolyGB.EN.v0.9.bps` | normal | 11280118 |\n| `DXMonopolyGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 879E6A53 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DXMonopolyGB.EN.v0.9.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9).gbc\"\n    flips --apply \"DXMonopolyGB.EN.v0.9.ALL.CAPS.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    },
+    {
+     "id": "bd4b85040c5c701d",
+     "game": "DX Monopoly GB",
+     "variant": "DXMonopolyGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3F1E076C",
+     "target_crc32": "879E6A53",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXMonopolyGBC_0.9/DXMonopolyGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "bd4b85040c5c701dddaefeb67fed7e6bcba313169bf0f403d242e3fb8eae5687",
+     "size": 120973,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9",
+     "notes": "**DX Monopoly GB** (Takara, 2000) is Monopoly for the Game Boy Color. Up to four players, or a group of computer characters who comment on every trade in their own way, play free matches and tournaments with auctions, mortgages and trades.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3F1E076C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DXMonopolyGB.EN.v0.9.bps` | normal | 11280118 |\n| `DXMonopolyGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 879E6A53 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DXMonopolyGB.EN.v0.9.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9).gbc\"\n    flips --apply \"DXMonopolyGB.EN.v0.9.ALL.CAPS.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ],
+   "produced_by": []
   },
   "3F482291": {
    "crc32": "3F482291",
@@ -16148,6 +16357,34 @@
     }
    ]
   },
+  "6E020D6F": {
+   "crc32": "6E020D6F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1292b7a65cf6c655",
+     "game": "Guruguru Town Hanamaru-kun",
+     "variant": "GuruguruTownHanamaruKun.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "03FBFC9E",
+     "target_crc32": "6E020D6F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.bps",
+     "sha256": "1292b7a65cf6c6552a200da03509cf2b881bca1e6eebe38b83b84b8232497da0",
+     "size": 96702,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+     "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ]
+  },
   "6E988C07": {
    "crc32": "6E988C07",
    "size": 1048576,
@@ -19552,6 +19789,34 @@
     }
    ]
   },
+  "879E6A53": {
+   "crc32": "879E6A53",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bd4b85040c5c701d",
+     "game": "DX Monopoly GB",
+     "variant": "DXMonopolyGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3F1E076C",
+     "target_crc32": "879E6A53",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DXMonopolyGBC_0.9/DXMonopolyGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "bd4b85040c5c701dddaefeb67fed7e6bcba313169bf0f403d242e3fb8eae5687",
+     "size": 120973,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9",
+     "notes": "**DX Monopoly GB** (Takara, 2000) is Monopoly for the Game Boy Color. Up to four players, or a group of computer characters who comment on every trade in their own way, play free matches and tournaments with auctions, mortgages and trades.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 3F1E076C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DXMonopolyGB.EN.v0.9.bps` | normal | 11280118 |\n| `DXMonopolyGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 879E6A53 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DXMonopolyGB.EN.v0.9.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9).gbc\"\n    flips --apply \"DXMonopolyGB.EN.v0.9.ALL.CAPS.bps\" \"DX Monopoly GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"DX Monopoly GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ]
+  },
   "87A29030": {
    "crc32": "87A29030",
    "size": 1048576,
@@ -20032,6 +20297,34 @@
     }
    ]
   },
+  "89AF2EAE": {
+   "crc32": "89AF2EAE",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bce59866c6a47720",
+     "game": "Grand Casino",
+     "variant": "GrandCasino.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8BA3988B",
+     "target_crc32": "89AF2EAE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GrandCasinoGBC_0.9/GrandCasino.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "bce59866c6a47720a20cc1522b61150a7f405ac323b52e69cab10de6435fc843",
+     "size": 114407,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9",
+     "notes": "**Grand Casino** (Altron, 2000) was never released, it is known from a prototype. A cowboy with a lot of debt wants to become the Casino King: he plays poker, blackjack, slots, roulette and baccarat in Macau, Monaco and Las Vegas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Grand Casino (Japan) (Proto)*, 1 MB, CRC32 8BA3988B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GrandCasino.EN.v0.9.bps` | normal | A11C7F0D |\n| `GrandCasino.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 89AF2EAE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GrandCasino.EN.v0.9.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9).gbc\"\n    flips --apply \"GrandCasino.EN.v0.9.ALL.CAPS.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ …"
+    }
+   ]
+  },
   "89F94482": {
    "crc32": "89F94482",
    "size": 524288,
@@ -20328,6 +20621,57 @@
      "notes": "Fixes: in the Gamers shop, buying another girl's goods or cards no longer shows a stray \"Could you be\". The item count in Item Mode reads properly. The hand cursor no longer covers \"Back to Menu\". Three shouts are now in English.\n\nApply to Dejiko no Mahjong Party (Japan), Game Boy Color, CRC32 C5501FCE (the original ROM, not a v1.0-patched one). The patched ROM's CRC32 is 8AB86CBF. Screenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dejiko-mahjong/README.md"
     }
    ]
+  },
+  "8BA3988B": {
+   "crc32": "8BA3988B",
+   "size": 1048576,
+   "names": [
+    "Grand Casino",
+    "Grand Casino (Japan) (Proto)"
+   ],
+   "patches": [
+    {
+     "id": "c9b5dfff709e34cf",
+     "game": "Grand Casino",
+     "variant": "GrandCasino.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8BA3988B",
+     "target_crc32": "A11C7F0D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GrandCasinoGBC_0.9/GrandCasino.EN.v0.9.bps",
+     "sha256": "c9b5dfff709e34cfbae3e076687cc4b2f5a2b9745a00f266f0df24ba16ddfc23",
+     "size": 95913,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9",
+     "notes": "**Grand Casino** (Altron, 2000) was never released, it is known from a prototype. A cowboy with a lot of debt wants to become the Casino King: he plays poker, blackjack, slots, roulette and baccarat in Macau, Monaco and Las Vegas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Grand Casino (Japan) (Proto)*, 1 MB, CRC32 8BA3988B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GrandCasino.EN.v0.9.bps` | normal | A11C7F0D |\n| `GrandCasino.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 89AF2EAE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GrandCasino.EN.v0.9.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9).gbc\"\n    flips --apply \"GrandCasino.EN.v0.9.ALL.CAPS.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ …"
+    },
+    {
+     "id": "bce59866c6a47720",
+     "game": "Grand Casino",
+     "variant": "GrandCasino.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8BA3988B",
+     "target_crc32": "89AF2EAE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GrandCasinoGBC_0.9/GrandCasino.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "bce59866c6a47720a20cc1522b61150a7f405ac323b52e69cab10de6435fc843",
+     "size": 114407,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9",
+     "notes": "**Grand Casino** (Altron, 2000) was never released, it is known from a prototype. A cowboy with a lot of debt wants to become the Casino King: he plays poker, blackjack, slots, roulette and baccarat in Macau, Monaco and Las Vegas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Grand Casino (Japan) (Proto)*, 1 MB, CRC32 8BA3988B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GrandCasino.EN.v0.9.bps` | normal | A11C7F0D |\n| `GrandCasino.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 89AF2EAE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GrandCasino.EN.v0.9.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9).gbc\"\n    flips --apply \"GrandCasino.EN.v0.9.ALL.CAPS.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ …"
+    }
+   ],
+   "produced_by": []
   },
   "8CABDCA4": {
    "crc32": "8CABDCA4",
@@ -23163,6 +23507,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
      "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    }
+   ]
+  },
+  "A11C7F0D": {
+   "crc32": "A11C7F0D",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c9b5dfff709e34cf",
+     "game": "Grand Casino",
+     "variant": "GrandCasino.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8BA3988B",
+     "target_crc32": "A11C7F0D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GrandCasinoGBC_0.9/GrandCasino.EN.v0.9.bps",
+     "sha256": "c9b5dfff709e34cfbae3e076687cc4b2f5a2b9745a00f266f0df24ba16ddfc23",
+     "size": 95913,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9",
+     "notes": "**Grand Casino** (Altron, 2000) was never released, it is known from a prototype. A cowboy with a lot of debt wants to become the Casino King: he plays poker, blackjack, slots, roulette and baccarat in Macau, Monaco and Las Vegas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Grand Casino (Japan) (Proto)*, 1 MB, CRC32 8BA3988B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GrandCasino.EN.v0.9.bps` | normal | A11C7F0D |\n| `GrandCasino.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 89AF2EAE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GrandCasino.EN.v0.9.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9).gbc\"\n    flips --apply \"GrandCasino.EN.v0.9.ALL.CAPS.bps\" \"Grand Casino (Japan) (Proto).gbc\" \"Grand Casino (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ …"
     }
    ]
   },
@@ -31420,6 +31792,34 @@
     }
    ]
   },
+  "D0614317": {
+   "crc32": "D0614317",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bb0751540037edf4",
+     "game": "Super Real Fishing",
+     "variant": "SuperRealFishing.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "00865161",
+     "target_crc32": "D0614317",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.bps",
+     "sha256": "bb0751540037edf43c0e50d82048d4655ac5c03a18f988fb6598327654c254fd",
+     "size": 219962,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+     "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+    }
+   ]
+  },
   "D0E5D03F": {
    "crc32": "D0E5D03F",
    "size": 1048576,
@@ -37768,6 +38168,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F61342BD": {
+   "crc32": "F61342BD",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "963bc43753185827",
+     "game": "Super Real Fishing",
+     "variant": "SuperRealFishing.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "00865161",
+     "target_crc32": "F61342BD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SuperRealFishingGBC_0.9/SuperRealFishing.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "963bc43753185827d7d8d277476e856dd18f2053f530de729aaf3cc52c753b7b",
+     "size": 242735,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9",
+     "notes": "**Super Real Fishing** (Bottom Up, 1999) is a lure fishing game with a rumble cartridge. In Clear Mode every stage has a target fish, Time Attack is about the clock, and in Normal Mode you choose the difficulty, the place, the weather, the tackle and the lure yourself.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Super Real Fishing (Japan) (Rumble Version)*, 1 MB, CRC32 00865161) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SuperRealFishing.EN.v0.9.bps` | normal | D0614317 |\n| `SuperRealFishing.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F61342BD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SuperRealFishing.EN.v0.9.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9).gbc\"\n    flips --apply \"SuperRealFishing.EN.v0.9.ALL.CAPS.bps\" \"Super Real Fishing (Japan) (Rumble Version).gbc\" \"Super Real Fishing (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+    }
+   ]
   },
   "F635C6BB": {
    "crc32": "F635C6BB",

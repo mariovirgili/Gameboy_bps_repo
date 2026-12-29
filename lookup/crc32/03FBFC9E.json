@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "03FBFC9E"
+ },
+ "crc32": "03FBFC9E",
+ "size": 1048576,
+ "names": [
+  "Guruguru Town Hanamaru-kun",
+  "Guruguru Town Hanamaru-kun (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "1292b7a65cf6c655",
+   "game": "Guruguru Town Hanamaru-kun",
+   "variant": "GuruguruTownHanamaruKun.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "03FBFC9E",
+   "target_crc32": "6E020D6F",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.bps",
+   "sha256": "1292b7a65cf6c6552a200da03509cf2b881bca1e6eebe38b83b84b8232497da0",
+   "size": 96702,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+   "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+  },
+  {
+   "id": "279ce45584ced18b",
+   "game": "Guruguru Town Hanamaru-kun",
+   "variant": "GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "03FBFC9E",
+   "target_crc32": "1A6A6A48",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GuruguruTownHanamaruGBC_0.9/GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "279ce45584ced18b8c8cc3cd404b88c21f6cb01ae516e68962498a2b44c70336",
+   "size": 112077,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9",
+   "notes": "**Guruguru Town Hanamaru-kun** (J-Wing, 2001) is a game for small children, based on the TV series about the dog Hanamaru and his friends. It has stories to watch, a town with minigames, a quiz, a word chain game and a first English lesson.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Guruguru Town Hanamaru-kun (Japan)*, 1 MB, CRC32 03FBFC9E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GuruguruTownHanamaruKun.EN.v0.9.bps` | normal | 6E020D6F |\n| `GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1A6A6A48 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9).gbc\"\n    flips --apply \"GuruguruTownHanamaruKun.EN.v0.9.ALL.CAPS.bps\" \"Guruguru Town Hanamaru-kun (Japan).gbc\" \"Guruguru Town Hanamaru-kun (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+  }
+ ],
+ "produced_by": []
+}

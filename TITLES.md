@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 213 |
+| Game Boy Color | 385 | 217 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (319)
+## Titles with translation patches (323)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -84,6 +84,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Dungeon Land | Game Boy | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DungeonLandGB_0.9) |
 | ✅ | Dungeon Savior | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1) |
 | ✅ | DX Jinsei Game | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9) |
+| ✅ | DX Monopoly GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9) |
 | ✅ | Family Jockey | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/family-jockey-v1.1) |
 | ✅ | From TV Animation One Piece - Yume no Luffy Kaizokudan Tanjou! | Game Boy Color | **English**: [mariovirgili v11](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OnePieceGBC_v11_fix1) |
 | ✅ | From TV Animation Slam Dunk - Gakeppuchi no Kesshou League | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SlamDunkFinalsGB_0.9) |
@@ -106,9 +107,11 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1) |
 | ✅ | Golf Ou - The King of Golf | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
+| ✅ | Grand Casino | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9) |
 | ✅ | Granduel - Shinki Dungeon no Hihou | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0.1) |
 | ✅ | Great Battle Pocket, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | Guruguru Garakutas | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
+| ✅ | Guruguru Town Hanamaru-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9) |
 | ✅ | Gyouten Ningen Batseelor - Doctor Guy no Yabou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
 | ✅ | Hajimari no Mori | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
@@ -303,6 +306,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Super Gals! Kotobuki Ran 2 - Miracle Getting | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
 | ✅ | Super Me-Mail GB - Me-Mail Bear no Happy Mail Town | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9) |
 | ✅ | Super Momotarou Dentetsu II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0) |
+| ✅ | Super Real Fishing | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9) |
 | ✅ | Sutte Hakkun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SutteHakkunGB_0.9) |
 | ✅ | Sweet Ange | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SweetAngeGBC_0.9) |
 | ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
@@ -902,7 +906,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **DT - Lords of Genomes** | `42CEB854` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.2) |
 | ✅ | **Dungeon Savior** | `2BCB5F78` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dungeon-savior-v1.0.1) |
 | ✅ | **DX Jinsei Game** | `7E15B3DD` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9) |
-|  | DX Monopoly GB | `3F1E076C` | — |
+| ✅ | **DX Monopoly GB** | `3F1E076C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXMonopolyGBC_0.9) |
 |  | Elie no Atelier GB | `7967320E` | — |
 |  | Fairy Kitty no Kaiun Jiten - Yousei no Kuni no Uranai Shugyou | `B59A51C4` `C4D3628F` | — |
 |  | Ferret Monogatari | `8B742FB5` | — |
@@ -932,12 +936,12 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Golf Ou - The King of Golf** | `634B2D43` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 |  | Gonta no Okiraku Daibouken | `E45E99D2` | — |
 |  | Goraku Ou Tango! | `81FB43E1` | — |
-|  | Grand Casino | `8BA3988B` | — |
+| ✅ | **Grand Casino** | `8BA3988B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9) |
 |  | Grandia - Parallel Trippers | `23223670` | — |
 | ✅ | **Granduel - Shinki Dungeon no Hihou** | `D589C501` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/granduel-v1.0.1) |
 | ✅ | **Great Battle Pocket, The** | `B471C095` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | **Guruguru Garakutas** | `7EAEEEAC` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
-|  | Guruguru Town Hanamaru-kun | `03FBFC9E` | — |
+| ✅ | **Guruguru Town Hanamaru-kun** | `03FBFC9E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9) |
 | ✅ | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | `B17DC263` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
 | ✅ | **Hajimari no Mori** | `FECC8EE8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 |  | Hamster Club | `8A4D86A0` | — |
@@ -1169,7 +1173,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Super Gals! Kotobuki Ran** | `90379C16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
 | ✅ | **Super Gals! Kotobuki Ran 2 - Miracle Getting** | `E77FA0F2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals2GBC_0.9) |
 | ✅ | **Super Me-Mail GB - Me-Mail Bear no Happy Mail Town** | `315CAA18` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperMeMailGBC_0.9) |
-|  | Super Real Fishing | `00865161` | — |
+| ✅ | **Super Real Fishing** | `00865161` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperRealFishingGBC_0.9) |
 |  | Super Robot Pinball | `6E330FCD` | — |
 |  | Super Robot Taisen - Link Battler | `D24E592D` | — |
 |  | Survival Kids 2 - Dasshutsu!! Futago-jima! | `AB8B25D8` | — |
