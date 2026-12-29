@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C72E1D4D"
+ },
+ "crc32": "C72E1D4D",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "308ca7afef83037c",
+   "game": "Raku x Raku - Mishin",
+   "variant": "RakuRakuMishin.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0BA0711B",
+   "target_crc32": "C72E1D4D",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMishinGBC_0.9/RakuRakuMishin.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "308ca7afef83037c771ccc9118ba5727442a6a7df3b4200d7c87c0483c917691",
+   "size": 109123,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9",
+   "notes": "**Raku x Raku - Mishin** (\"Easy x Easy: Sewing Machine\", Jaguar / Natsume, 2000) is not a game: it is the control software of a Jaguar sewing machine. The Game Boy is the control panel of the machine: here you choose the stitch, its length and width, combine stitches, sew buttonholes and letters or draw a stitch of your own, and send it over the cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Mishin (Japan) (GB Compatible)*, 1 MB, CRC32 0BA0711B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMishin.EN.v0.9.bps` | normal | F715DC0C |\n| `RakuRakuMishin.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C72E1D4D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMishin.EN.v0.9.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku - Mishin (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMishin.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku …"
+  }
+ ]
+}

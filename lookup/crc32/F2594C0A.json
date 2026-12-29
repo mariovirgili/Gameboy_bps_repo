@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F2594C0A"
+ },
+ "crc32": "F2594C0A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "67179d462db32e53",
+   "game": "Kirby Family",
+   "variant": "KirbyFamily.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BD65B109",
+   "target_crc32": "F2594C0A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KirbyFamilyGBC_0.9/KirbyFamily.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "67179d462db32e5328c11557b0f15094cf5ed836d4a2b0e232004c0eae850db3",
+   "size": 36392,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9",
+   "notes": "**Kirby Family** (Jaguar / Natsume, 2001, never released) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines, the successor of *Mario Family*. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures from the world of *Kirby 64*, place it on the fabric, and the machine embroiders it. Only this prototype is known.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)*, 2 MB, CRC32 BD65B109) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KirbyFamily.EN.v0.9.bps` | normal | DB6B8CDC |\n| `KirbyFamily.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F2594C0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KirbyFamily.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto).gbc\" \"Kirby Family (EN v0.9).gbc\"\n    flips --apply \"KirbyFamily.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4A45C505"
+ },
+ "crc32": "4A45C505",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0777a869a7202af6",
+   "game": "Raku x Raku - Cut Shuu",
+   "variant": "RakuRakuCutShuu.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "430CFCF3",
+   "target_crc32": "4A45C505",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuCutShuuGBC_0.9/RakuRakuCutShuu.EN.v0.9.bps",
+   "sha256": "0777a869a7202af6bee61c43af15b09153b289210f4d75546114cb13e90d407a",
+   "size": 24643,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9",
+   "notes": "**Raku x Raku - Cut Shuu** (\"Easy x Easy: Motif Collection\", Jaguar / Natsume, 2000) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose a picture (flowers, animals, toys...), place it on the fabric, and the machine embroiders it. It is the sister of *Mario Family*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Cut Shuu (Japan)*, 2 MB, CRC32 430CFCF3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuCutShuu.EN.v0.9.bps` | normal | 4A45C505 |\n| `RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D4C5466 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN v0.9).gbc\"\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN …"
+  }
+ ]
+}

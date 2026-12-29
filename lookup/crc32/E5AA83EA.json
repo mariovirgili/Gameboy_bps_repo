@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E5AA83EA"
+ },
+ "crc32": "E5AA83EA",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "75c11a8be0893654",
+   "game": "Tokoro-san no Setagaya C.C.",
+   "variant": "TokorosanSetagayaCC.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9139E307",
+   "target_crc32": "E5AA83EA",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TokorosanSetagayaCCGBC_0.9/TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "75c11a8be0893654c710a66df10d9b35bdd2c933b8908eff3eb3e57ff0c2aac4",
+   "size": 5113,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9",
+   "notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
+  }
+ ]
+}

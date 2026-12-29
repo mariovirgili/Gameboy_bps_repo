@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "ABE58A8B"
+ },
+ "crc32": "ABE58A8B",
+ "size": 2097152,
+ "names": [
+  "Raku x Raku - Moji",
+  "Raku x Raku - Moji (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "ae84bcfe300cd4ca",
+   "game": "Raku x Raku - Moji",
+   "variant": "RakuRakuMoji.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ABE58A8B",
+   "target_crc32": "DD284D9E",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.bps",
+   "sha256": "ae84bcfe300cd4caefe73b28f6ccf9ef12c6731ddb2502a1ac4f3117a676c1b8",
+   "size": 29299,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+   "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+  },
+  {
+   "id": "4057bdb92e1618cf",
+   "game": "Raku x Raku - Moji",
+   "variant": "RakuRakuMoji.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ABE58A8B",
+   "target_crc32": "2C6B91B8",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "4057bdb92e1618cf5ad367d4e4d8ddfc7e68de546b8cf96aa1e93b0fe77d3d44",
+   "size": 29818,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+   "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+  }
+ ],
+ "produced_by": []
+}

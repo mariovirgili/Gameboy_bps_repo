@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EC168A61"
+ },
+ "crc32": "EC168A61",
+ "size": 2097152,
+ "names": [
+  "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui"
+ ],
+ "patches": [
+  {
+   "id": "91f3f9dce918c8f5",
+   "game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui",
+   "variant": "DrRin.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EC168A61",
+   "target_crc32": "1759A42A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DrRinGBC_0.9/DrRin.GBC.EN.v0.9.bps",
+   "sha256": "91f3f9dce918c8f5977f8d1677dbfb0f75ba6225ec0acca150f32ed02b8beaed",
+   "size": 374437,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9",
+   "notes": "# Ask Dr. Rin! – Love Feng Shui (GBC) – English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project of Dr. Rin ni Kiitemite! - Koi no Rin Fuusui (Japan).\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- All 6,099 independent extracted dialogue records, covering 10,205 original pointer entries; 2,373 identified auxiliary native records and 10 friend records.\n- English title, name entry, menus, profile prompts, mail, notebook, fortune readings, controls, compass, address book, dates, elemental badges and minigame graphics.\n- Semantic review against the Japanese source, with dynamic controls and window limits preserved.\n- English name entry and compact display font; tested full romanized contact names.\n\n## How to patch\nApply the BPS to your own clean original Japanese ROM using Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n|---|---|---|\n| Original | EC168A61 | 2 MiB |\n| Patched | 1759A42A | 4 MiB |\n\nThe expanded ROM uses MBC5. Start a new game for romanized contacts.\n\n## How it was made\nChatGPT reverse-engineered both original compressed dialogue tables, expanded script storage, translated and reviewed the Japanese text, relocated native UI tables, redrew 2bpp graphic tiles and tested representative gameplay in PyBoy. The tools include a technical walkthrough and BPS writer, …"
+  }
+ ],
+ "produced_by": []
+}

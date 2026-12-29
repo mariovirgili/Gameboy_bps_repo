@@ -58,6 +58,34 @@
     }
    ]
   },
+  "0126902C": {
+   "crc32": "0126902C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "80226c73a4d34645",
+     "game": "Mario Family",
+     "variant": "Mario.Family.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AB3F3CEF",
+     "target_crc32": "0126902C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "80226c73a4d34645910b5b2f7619501594841bf229c805169819180fd97e3d7f",
+     "size": 33478,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
+     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.1.bps` | normal | E47D24F6 |\n| `Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0126902C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9.1).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN …"
+    }
+   ]
+  },
   "014083A8": {
    "crc32": "014083A8",
    "size": 4194304,
@@ -1479,34 +1507,6 @@
     }
    ]
   },
-  "0A0F7891": {
-   "crc32": "0A0F7891",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "3a33d924b93a0481",
-     "game": "Mario Family",
-     "variant": "Mario.Family.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AB3F3CEF",
-     "target_crc32": "0A0F7891",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "3a33d924b93a04815fa0603a78f90c99a3bb525f469db65dbf2ad85c555c8a56",
-     "size": 33521,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
-     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
-    }
-   ]
-  },
   "0AA1E7F4": {
    "crc32": "0AA1E7F4",
    "size": 131072,
@@ -1592,6 +1592,57 @@
      "notes": "**Ranma 1/2** (Banpresto, 1990) is an action puzzle game with the characters of Rumiko Takahashi's manga. Push the blocks, hit your opponents, get kettles and water to change between boy and girl, and clear the 10 rounds of the five stages. Two players can fight with the link cable. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply the patch to the original Japanese ROM (No-Intro *Ranma 1-2 (Japan)*, 64 KB, CRC32 4E05537E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Ranma.Half.GB.EN.v0.9.bps` | normal | 0B6EA3D7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ranma.Half.GB.EN.v0.9.bps\" \"Ranma 1-2 (Japan).gb\" \"Ranma Half (EN v0.9).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load your own ROM and choose the patch).\n\n**What is translated**\n\n* Everything that was still Japanese (menus and …"
     }
    ]
+  },
+  "0BA0711B": {
+   "crc32": "0BA0711B",
+   "size": 1048576,
+   "names": [
+    "Raku x Raku - Mishin",
+    "Raku x Raku - Mishin (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "d211294e99367343",
+     "game": "Raku x Raku - Mishin",
+     "variant": "RakuRakuMishin.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BA0711B",
+     "target_crc32": "F715DC0C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMishinGBC_0.9/RakuRakuMishin.EN.v0.9.bps",
+     "sha256": "d211294e9936734379987432a16f5959b418bebb430bf3386e26a020787c13de",
+     "size": 107809,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9",
+     "notes": "**Raku x Raku - Mishin** (\"Easy x Easy: Sewing Machine\", Jaguar / Natsume, 2000) is not a game: it is the control software of a Jaguar sewing machine. The Game Boy is the control panel of the machine: here you choose the stitch, its length and width, combine stitches, sew buttonholes and letters or draw a stitch of your own, and send it over the cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Mishin (Japan) (GB Compatible)*, 1 MB, CRC32 0BA0711B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMishin.EN.v0.9.bps` | normal | F715DC0C |\n| `RakuRakuMishin.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C72E1D4D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMishin.EN.v0.9.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku - Mishin (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMishin.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku …"
+    },
+    {
+     "id": "308ca7afef83037c",
+     "game": "Raku x Raku - Mishin",
+     "variant": "RakuRakuMishin.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BA0711B",
+     "target_crc32": "C72E1D4D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMishinGBC_0.9/RakuRakuMishin.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "308ca7afef83037c771ccc9118ba5727442a6a7df3b4200d7c87c0483c917691",
+     "size": 109123,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9",
+     "notes": "**Raku x Raku - Mishin** (\"Easy x Easy: Sewing Machine\", Jaguar / Natsume, 2000) is not a game: it is the control software of a Jaguar sewing machine. The Game Boy is the control panel of the machine: here you choose the stitch, its length and width, combine stitches, sew buttonholes and letters or draw a stitch of your own, and send it over the cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Mishin (Japan) (GB Compatible)*, 1 MB, CRC32 0BA0711B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMishin.EN.v0.9.bps` | normal | F715DC0C |\n| `RakuRakuMishin.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C72E1D4D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMishin.EN.v0.9.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku - Mishin (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMishin.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku …"
+    }
+   ],
+   "produced_by": []
   },
   "0BAB7A61": {
    "crc32": "0BAB7A61",
@@ -2802,34 +2853,6 @@
     }
    ]
   },
-  "14C44A6B": {
-   "crc32": "14C44A6B",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "c94ccca27ac3f9fd",
-     "game": "Mario Family",
-     "variant": "Mario.Family.GBC.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AB3F3CEF",
-     "target_crc32": "14C44A6B",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.bps",
-     "sha256": "c94ccca27ac3f9fd01eedc1bce5cc90a1e86a5a5dbd9ccbb9121f296d6b1ca2b",
-     "size": 32315,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
-     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
-    }
-   ]
-  },
   "14CAC67C": {
    "crc32": "14CAC67C",
    "size": 4194304,
@@ -3246,6 +3269,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2",
      "notes": "English translation patch v1.2 (made with AI). Apply to your original Densha de Go! 2 (Japan), CRC32 B72603FC; the patched ROM's CRC32 is 16EA955B. New: the title screen logo is now in English, also on the warning a non-Color Game Boy shows. The logo comes from Gio-74's add-on (https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DenshaDeGoLogosGBC_1.0), made with AI. Saves from earlier versions carry over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/densha-de-go-2/README.md"
+    }
+   ]
+  },
+  "1759A42A": {
+   "crc32": "1759A42A",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "91f3f9dce918c8f5",
+     "game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui",
+     "variant": "DrRin.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EC168A61",
+     "target_crc32": "1759A42A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DrRinGBC_0.9/DrRin.GBC.EN.v0.9.bps",
+     "sha256": "91f3f9dce918c8f5977f8d1677dbfb0f75ba6225ec0acca150f32ed02b8beaed",
+     "size": 374437,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9",
+     "notes": "# Ask Dr. Rin! – Love Feng Shui (GBC) – English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project of Dr. Rin ni Kiitemite! - Koi no Rin Fuusui (Japan).\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- All 6,099 independent extracted dialogue records, covering 10,205 original pointer entries; 2,373 identified auxiliary native records and 10 friend records.\n- English title, name entry, menus, profile prompts, mail, notebook, fortune readings, controls, compass, address book, dates, elemental badges and minigame graphics.\n- Semantic review against the Japanese source, with dynamic controls and window limits preserved.\n- English name entry and compact display font; tested full romanized contact names.\n\n## How to patch\nApply the BPS to your own clean original Japanese ROM using Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n|---|---|---|\n| Original | EC168A61 | 2 MiB |\n| Patched | 1759A42A | 4 MiB |\n\nThe expanded ROM uses MBC5. Start a new game for romanized contacts.\n\n## How it was made\nChatGPT reverse-engineered both original compressed dialogue tables, expanded script storage, translated and reviewed the Japanese text, relocated native UI tables, redrew 2bpp graphic tiles and tested representative gameplay in PyBoy. The tools include a technical walkthrough and BPS writer, …"
     }
    ]
   },
@@ -3807,6 +3858,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9",
      "notes": "**Bullet Battlers: Gunsteel Chronicle** (*Juukou Senki Bullet Battlers*) is a 1999 role-playing game by Konami (KCE Kobe) for the Game Boy and the Game Boy Color, released only in Japan. In the world of Alha Raus, people fight with Battlers: giant machines modeled on people, insects, beasts, sea creatures and monsters, which are fired as \"Data Bullets\" from an Active Gun. The young hunter Lute has just got his first one when Princess Liara vanishes, and he is the one who gets the blame. Win battles to copy the data of the enemy Battlers, load your team in the gun, fuse and evolve them, equip jewels and parts to unlock their Weapons, and look for the legendary Gigants.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Juukou Senki Bullet Battlers (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 2 MB, CRC32 4039C187) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Bullet.Battlers.GBC.EN.v0.9.bps` | mixed case | 291638AB |\n| `Bullet.Battlers.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1C4B126C |\n\nWith Floating IPS on the command …"
+    }
+   ]
+  },
+  "1D4C5466": {
+   "crc32": "1D4C5466",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "93cec8110f53f7b5",
+     "game": "Raku x Raku - Cut Shuu",
+     "variant": "RakuRakuCutShuu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430CFCF3",
+     "target_crc32": "1D4C5466",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuCutShuuGBC_0.9/RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "93cec8110f53f7b5b6c60f721ef5cb06993ec238057812bb8d10af11c93b72eb",
+     "size": 25162,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9",
+     "notes": "**Raku x Raku - Cut Shuu** (\"Easy x Easy: Motif Collection\", Jaguar / Natsume, 2000) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose a picture (flowers, animals, toys...), place it on the fabric, and the machine embroiders it. It is the sister of *Mario Family*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Cut Shuu (Japan)*, 2 MB, CRC32 430CFCF3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuCutShuu.EN.v0.9.bps` | normal | 4A45C505 |\n| `RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D4C5466 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN v0.9).gbc\"\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN …"
     }
    ]
   },
@@ -5448,6 +5527,34 @@
     }
    ]
   },
+  "2AF17B0F": {
+   "crc32": "2AF17B0F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d2ce4a085a6dea5f",
+     "game": "Tokoro-san no Setagaya C.C.",
+     "variant": "TokorosanSetagayaCC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9139E307",
+     "target_crc32": "2AF17B0F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TokorosanSetagayaCCGBC_0.9/TokorosanSetagayaCC.EN.v0.9.bps",
+     "sha256": "d2ce4a085a6dea5fef82739a62f4842ae99275f0f7f0a9d56c4c96910d725bd9",
+     "size": 5056,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9",
+     "notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
+    }
+   ]
+  },
   "2B044490": {
    "crc32": "2B044490",
    "size": 2097152,
@@ -5748,6 +5855,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot2PartsCollectionGBC_0.9",
      "notes": "**Medarot 2 Parts Collection** is Imagineer and Natsume's 1999 Game Boy Color companion to Medarot 2 (the series known as Medabots outside Japan), released only in Japan. Aliens crash into Ikki's school, spacetime is warped, and the places and people of Medarot 2 end up inside a tower: climb it floor by floor, fight Special Robattles and collect every part, medal and shard of the Fuyuun Stone to put things right. It can also be linked with Medarot 2.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Two editions**\n\n* **Medabots edition** (`Medabots.2...`): the names of the English Medabots games and cartoon. The title says MEDABOTS, and you get Medabots, the Medawatch, Erika, Henry, Koji, Karin, Samantha, the Phantom Renegade, the Rubberrobo Gang and the English names of the robots.\n* **Medarot edition** (`Medarot.2...`): the Japanese names. The title says MEDAROT, with Medarots, the Medarotch, Arika, Hikaru, Phantom Retort, the RoboRobo Gang and Robottles.\n\nThe story and the rest of the text are the same. Each edition comes in mixed case and in ALL CAPS, with or without the developers' debug menu.\n\n**How to patch**\n\nApply **one** of the eight .bps patches to *Medarot 2 - Parts Collection (Japan).gbc* (No-Intro, 2 MB, …"
+    }
+   ]
+  },
+  "2C6B91B8": {
+   "crc32": "2C6B91B8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4057bdb92e1618cf",
+     "game": "Raku x Raku - Moji",
+     "variant": "RakuRakuMoji.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABE58A8B",
+     "target_crc32": "2C6B91B8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4057bdb92e1618cf5ad367d4e4d8ddfc7e68de546b8cf96aa1e93b0fe77d3d44",
+     "size": 29818,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+     "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     }
    ]
   },
@@ -8607,6 +8742,57 @@
    ],
    "produced_by": []
   },
+  "430CFCF3": {
+   "crc32": "430CFCF3",
+   "size": 2097152,
+   "names": [
+    "Raku x Raku - Cut Shuu",
+    "Raku x Raku - Cut Shuu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "0777a869a7202af6",
+     "game": "Raku x Raku - Cut Shuu",
+     "variant": "RakuRakuCutShuu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430CFCF3",
+     "target_crc32": "4A45C505",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuCutShuuGBC_0.9/RakuRakuCutShuu.EN.v0.9.bps",
+     "sha256": "0777a869a7202af6bee61c43af15b09153b289210f4d75546114cb13e90d407a",
+     "size": 24643,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9",
+     "notes": "**Raku x Raku - Cut Shuu** (\"Easy x Easy: Motif Collection\", Jaguar / Natsume, 2000) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose a picture (flowers, animals, toys...), place it on the fabric, and the machine embroiders it. It is the sister of *Mario Family*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Cut Shuu (Japan)*, 2 MB, CRC32 430CFCF3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuCutShuu.EN.v0.9.bps` | normal | 4A45C505 |\n| `RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D4C5466 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN v0.9).gbc\"\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN …"
+    },
+    {
+     "id": "93cec8110f53f7b5",
+     "game": "Raku x Raku - Cut Shuu",
+     "variant": "RakuRakuCutShuu.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430CFCF3",
+     "target_crc32": "1D4C5466",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuCutShuuGBC_0.9/RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "93cec8110f53f7b5b6c60f721ef5cb06993ec238057812bb8d10af11c93b72eb",
+     "size": 25162,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9",
+     "notes": "**Raku x Raku - Cut Shuu** (\"Easy x Easy: Motif Collection\", Jaguar / Natsume, 2000) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose a picture (flowers, animals, toys...), place it on the fabric, and the machine embroiders it. It is the sister of *Mario Family*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Cut Shuu (Japan)*, 2 MB, CRC32 430CFCF3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuCutShuu.EN.v0.9.bps` | normal | 4A45C505 |\n| `RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D4C5466 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN v0.9).gbc\"\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN …"
+    }
+   ],
+   "produced_by": []
+  },
   "430D3D6B": {
    "crc32": "430D3D6B",
    "size": 262144,
@@ -9822,6 +10008,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9",
      "notes": "**Kanzume Monsters Parfait** (\"Canned Monsters Parfait\", Star-Fish, 1999) is a virtual pet game: your monster comes out of a can. Feed it, play with it, praise or scold it, take it to the hospital, and listen to the lectures of Master Samohan. Once it has grown up it can go to Olive Town: fight in four arenas with a deck of 20 gems, race at the Minimum Circuit, help Cool Joe at the circus, and win gems at the GemPon machine. Two small puzzle games are on the cartridge, too.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanzume Monsters Parfait (Japan)*, 1 MB, CRC32 6D5B59C0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps` | normal | 4949825C |\n| `Kanzume.Monsters.Parfait.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 49FEF650 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kanzume.Monsters.Parfait.GBC.EN.v0.9.bps\" \"Kanzume Monsters Parfait (Japan).gbc\" \"Kanzume …"
+    }
+   ]
+  },
+  "4A45C505": {
+   "crc32": "4A45C505",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0777a869a7202af6",
+     "game": "Raku x Raku - Cut Shuu",
+     "variant": "RakuRakuCutShuu.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "430CFCF3",
+     "target_crc32": "4A45C505",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuCutShuuGBC_0.9/RakuRakuCutShuu.EN.v0.9.bps",
+     "sha256": "0777a869a7202af6bee61c43af15b09153b289210f4d75546114cb13e90d407a",
+     "size": 24643,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9",
+     "notes": "**Raku x Raku - Cut Shuu** (\"Easy x Easy: Motif Collection\", Jaguar / Natsume, 2000) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose a picture (flowers, animals, toys...), place it on the fabric, and the machine embroiders it. It is the sister of *Mario Family*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Cut Shuu (Japan)*, 2 MB, CRC32 430CFCF3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuCutShuu.EN.v0.9.bps` | normal | 4A45C505 |\n| `RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1D4C5466 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN v0.9).gbc\"\n    flips --apply \"RakuRakuCutShuu.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Cut Shuu (Japan).gbc\" \"Raku x Raku - Cut Shuu (EN …"
     }
    ]
   },
@@ -20424,6 +20638,57 @@
    ],
    "produced_by": []
   },
+  "9139E307": {
+   "crc32": "9139E307",
+   "size": 1048576,
+   "names": [
+    "Tokoro-san no Setagaya C.C.",
+    "Tokoro-san no Setagaya C.C. (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "d2ce4a085a6dea5f",
+     "game": "Tokoro-san no Setagaya C.C.",
+     "variant": "TokorosanSetagayaCC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9139E307",
+     "target_crc32": "2AF17B0F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TokorosanSetagayaCCGBC_0.9/TokorosanSetagayaCC.EN.v0.9.bps",
+     "sha256": "d2ce4a085a6dea5fef82739a62f4842ae99275f0f7f0a9d56c4c96910d725bd9",
+     "size": 5056,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9",
+     "notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
+    },
+    {
+     "id": "75c11a8be0893654",
+     "game": "Tokoro-san no Setagaya C.C.",
+     "variant": "TokorosanSetagayaCC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9139E307",
+     "target_crc32": "E5AA83EA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TokorosanSetagayaCCGBC_0.9/TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "75c11a8be0893654c710a66df10d9b35bdd2c933b8908eff3eb3e57ff0c2aac4",
+     "size": 5113,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9",
+     "notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
+    }
+   ],
+   "produced_by": []
+  },
   "915CDB2E": {
    "crc32": "915CDB2E",
    "size": 4194304,
@@ -24284,44 +24549,44 @@
    ],
    "patches": [
     {
-     "id": "c94ccca27ac3f9fd",
+     "id": "8fc965c6850ee1d3",
      "game": "Mario Family",
-     "variant": "Mario.Family.GBC.EN.v0.9",
-     "version": "0.9",
+     "variant": "Mario.Family.GBC.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AB3F3CEF",
-     "target_crc32": "14C44A6B",
+     "target_crc32": "E47D24F6",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.bps",
-     "sha256": "c94ccca27ac3f9fd01eedc1bce5cc90a1e86a5a5dbd9ccbb9121f296d6b1ca2b",
-     "size": 32315,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.1.bps",
+     "sha256": "8fc965c6850ee1d348cd2a9596f12522323e2c5dd40adf72465d491c4dc4ffdd",
+     "size": 32271,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
-     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.1.bps` | normal | E47D24F6 |\n| `Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0126902C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9.1).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN …"
     },
     {
-     "id": "3a33d924b93a0481",
+     "id": "80226c73a4d34645",
      "game": "Mario Family",
-     "variant": "Mario.Family.GBC.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Mario.Family.GBC.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AB3F3CEF",
-     "target_crc32": "0A0F7891",
+     "target_crc32": "0126902C",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "3a33d924b93a04815fa0603a78f90c99a3bb525f469db65dbf2ad85c555c8a56",
-     "size": 33521,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "80226c73a4d34645910b5b2f7619501594841bf229c805169819180fd97e3d7f",
+     "size": 33478,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
-     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.bps` | normal | 14C44A6B |\n| `Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0A0F7891 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9 ALL …"
+     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.1.bps` | normal | E47D24F6 |\n| `Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0126902C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9.1).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN …"
     }
    ],
    "produced_by": []
@@ -24424,6 +24689,57 @@
      "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kuwagata (Japan), CRC32 014083A8. medarot-5-kuwagata-en-1.0.bps uses the Medabots names (patched CRC32 28687BB6); medarot-5-kuwagata-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 ABDD4282). The two -for-A6A7D206 files are for a copy whose header title bytes differ (CRC32 A6A7D206); they give the same patched ROMs. See games/medarot-5-kuwagata/README.md for instructions."
     }
    ]
+  },
+  "ABE58A8B": {
+   "crc32": "ABE58A8B",
+   "size": 2097152,
+   "names": [
+    "Raku x Raku - Moji",
+    "Raku x Raku - Moji (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "ae84bcfe300cd4ca",
+     "game": "Raku x Raku - Moji",
+     "variant": "RakuRakuMoji.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABE58A8B",
+     "target_crc32": "DD284D9E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.bps",
+     "sha256": "ae84bcfe300cd4caefe73b28f6ccf9ef12c6731ddb2502a1ac4f3117a676c1b8",
+     "size": 29299,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+     "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    },
+    {
+     "id": "4057bdb92e1618cf",
+     "game": "Raku x Raku - Moji",
+     "variant": "RakuRakuMoji.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABE58A8B",
+     "target_crc32": "2C6B91B8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4057bdb92e1618cf5ad367d4e4d8ddfc7e68de546b8cf96aa1e93b0fe77d3d44",
+     "size": 29818,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+     "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
+    }
+   ],
+   "produced_by": []
   },
   "ABF32B8B": {
    "crc32": "ABF32B8B",
@@ -27204,6 +27520,57 @@
    ],
    "produced_by": []
   },
+  "BD65B109": {
+   "crc32": "BD65B109",
+   "size": 2097152,
+   "names": [
+    "Jaguar Mishin Sashi Senyou Soft - Kirby Family",
+    "Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)"
+   ],
+   "patches": [
+    {
+     "id": "00f995c1e9fb00de",
+     "game": "Kirby Family",
+     "variant": "KirbyFamily.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD65B109",
+     "target_crc32": "DB6B8CDC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KirbyFamilyGBC_0.9/KirbyFamily.EN.v0.9.bps",
+     "sha256": "00f995c1e9fb00de3825b10ea6cb76180bf7e56a0fc8beab17488011d6b4a662",
+     "size": 35729,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9",
+     "notes": "**Kirby Family** (Jaguar / Natsume, 2001, never released) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines, the successor of *Mario Family*. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures from the world of *Kirby 64*, place it on the fabric, and the machine embroiders it. Only this prototype is known.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)*, 2 MB, CRC32 BD65B109) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KirbyFamily.EN.v0.9.bps` | normal | DB6B8CDC |\n| `KirbyFamily.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F2594C0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KirbyFamily.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto).gbc\" \"Kirby Family (EN v0.9).gbc\"\n    flips --apply \"KirbyFamily.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin …"
+    },
+    {
+     "id": "67179d462db32e53",
+     "game": "Kirby Family",
+     "variant": "KirbyFamily.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD65B109",
+     "target_crc32": "F2594C0A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KirbyFamilyGBC_0.9/KirbyFamily.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "67179d462db32e5328c11557b0f15094cf5ed836d4a2b0e232004c0eae850db3",
+     "size": 36392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9",
+     "notes": "**Kirby Family** (Jaguar / Natsume, 2001, never released) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines, the successor of *Mario Family*. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures from the world of *Kirby 64*, place it on the fabric, and the machine embroiders it. Only this prototype is known.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)*, 2 MB, CRC32 BD65B109) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KirbyFamily.EN.v0.9.bps` | normal | DB6B8CDC |\n| `KirbyFamily.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F2594C0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KirbyFamily.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto).gbc\" \"Kirby Family (EN v0.9).gbc\"\n    flips --apply \"KirbyFamily.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin …"
+    }
+   ],
+   "produced_by": []
+  },
   "BDAE91E8": {
    "crc32": "BDAE91E8",
    "size": 1048576,
@@ -28982,6 +29349,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0",
      "notes": "AI English translation patch for Gem Gem (Game Boy, Japan, CRC32 A64A8710). Patched ROM CRC32 C6DAC42C. Details and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/gem-gem/README.md"
+    }
+   ]
+  },
+  "C72E1D4D": {
+   "crc32": "C72E1D4D",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "308ca7afef83037c",
+     "game": "Raku x Raku - Mishin",
+     "variant": "RakuRakuMishin.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BA0711B",
+     "target_crc32": "C72E1D4D",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMishinGBC_0.9/RakuRakuMishin.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "308ca7afef83037c771ccc9118ba5727442a6a7df3b4200d7c87c0483c917691",
+     "size": 109123,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9",
+     "notes": "**Raku x Raku - Mishin** (\"Easy x Easy: Sewing Machine\", Jaguar / Natsume, 2000) is not a game: it is the control software of a Jaguar sewing machine. The Game Boy is the control panel of the machine: here you choose the stitch, its length and width, combine stitches, sew buttonholes and letters or draw a stitch of your own, and send it over the cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Mishin (Japan) (GB Compatible)*, 1 MB, CRC32 0BA0711B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMishin.EN.v0.9.bps` | normal | F715DC0C |\n| `RakuRakuMishin.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C72E1D4D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMishin.EN.v0.9.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku - Mishin (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMishin.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku …"
     }
    ]
   },
@@ -32535,6 +32930,34 @@
    ],
    "produced_by": []
   },
+  "DB6B8CDC": {
+   "crc32": "DB6B8CDC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "00f995c1e9fb00de",
+     "game": "Kirby Family",
+     "variant": "KirbyFamily.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD65B109",
+     "target_crc32": "DB6B8CDC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KirbyFamilyGBC_0.9/KirbyFamily.EN.v0.9.bps",
+     "sha256": "00f995c1e9fb00de3825b10ea6cb76180bf7e56a0fc8beab17488011d6b4a662",
+     "size": 35729,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9",
+     "notes": "**Kirby Family** (Jaguar / Natsume, 2001, never released) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines, the successor of *Mario Family*. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures from the world of *Kirby 64*, place it on the fabric, and the machine embroiders it. Only this prototype is known.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)*, 2 MB, CRC32 BD65B109) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KirbyFamily.EN.v0.9.bps` | normal | DB6B8CDC |\n| `KirbyFamily.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F2594C0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KirbyFamily.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto).gbc\" \"Kirby Family (EN v0.9).gbc\"\n    flips --apply \"KirbyFamily.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin …"
+    }
+   ]
+  },
   "DC1F7E45": {
    "crc32": "DC1F7E45",
    "size": 1048576,
@@ -32723,6 +33146,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0",
      "notes": "AI English translation patch for **Yakouchuu GB** (夜光虫GB, Athena, 1999, Game Boy Color): the whole script (10,186 lines, every route and ending), name entry, menus, credits, staff roll and a redrawn title logo.\n\n- `yakouchuu-en-1.0.bps`: the standard patch.\n- `yakouchuu-en-debug-1.0.bps`: optional Debug Edition that opens the developers' hidden debug menu (New game, enter a name, pick \"Debug menu\").\n\nOriginal ROM: Yakouchuu GB (Japan), CRC32 `AA05DAF1`. Patched ROM CRC32: `DD135CF5` (Debug Edition `1D83E3EF`). Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ]
+  },
+  "DD284D9E": {
+   "crc32": "DD284D9E",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ae84bcfe300cd4ca",
+     "game": "Raku x Raku - Moji",
+     "variant": "RakuRakuMoji.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ABE58A8B",
+     "target_crc32": "DD284D9E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMojiGBC_0.9/RakuRakuMoji.EN.v0.9.bps",
+     "sha256": "ae84bcfe300cd4caefe73b28f6ccf9ef12c6731ddb2502a1ac4f3117a676c1b8",
+     "size": 29299,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9",
+     "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     }
    ]
   },
@@ -33679,6 +34130,34 @@
     }
    ]
   },
+  "E47D24F6": {
+   "crc32": "E47D24F6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8fc965c6850ee1d3",
+     "game": "Mario Family",
+     "variant": "Mario.Family.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AB3F3CEF",
+     "target_crc32": "E47D24F6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MarioFamilyGBC_0.9/Mario.Family.GBC.EN.v0.9.1.bps",
+     "sha256": "8fc965c6850ee1d348cd2a9596f12522323e2c5dd40adf72465d491c4dc4ffdd",
+     "size": 32271,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9",
+     "notes": "**Mario Family** (Jaguar / Natsume, 2001) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures (Mario, Luigi, Yoshi, Wario, Boo...), place it on the fabric, and the machine sews it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan)*, 2 MB, CRC32 AB3F3CEF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Mario.Family.GBC.EN.v0.9.1.bps` | normal | E47D24F6 |\n| `Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 0126902C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN v0.9.1).gbc\"\n    flips --apply \"Mario.Family.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Mario Family (Japan).gbc\" \"Mario Family (EN …"
+    }
+   ]
+  },
   "E48ADF8D": {
    "crc32": "E48ADF8D",
    "size": 2097152,
@@ -33891,6 +34370,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E5AA83EA": {
+   "crc32": "E5AA83EA",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "75c11a8be0893654",
+     "game": "Tokoro-san no Setagaya C.C.",
+     "variant": "TokorosanSetagayaCC.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9139E307",
+     "target_crc32": "E5AA83EA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TokorosanSetagayaCCGBC_0.9/TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "75c11a8be0893654c710a66df10d9b35bdd2c933b8908eff3eb3e57ff0c2aac4",
+     "size": 5113,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9",
+     "notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
+    }
+   ]
   },
   "E5C9569A": {
    "crc32": "E5C9569A",
@@ -34956,6 +35463,36 @@
     }
    ]
   },
+  "EC168A61": {
+   "crc32": "EC168A61",
+   "size": 2097152,
+   "names": [
+    "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui"
+   ],
+   "patches": [
+    {
+     "id": "91f3f9dce918c8f5",
+     "game": "Dr. Rin ni Kiitemite! - Koi no Rin Fuusui",
+     "variant": "DrRin.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EC168A61",
+     "target_crc32": "1759A42A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DrRinGBC_0.9/DrRin.GBC.EN.v0.9.bps",
+     "sha256": "91f3f9dce918c8f5977f8d1677dbfb0f75ba6225ec0acca150f32ed02b8beaed",
+     "size": 374437,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9",
+     "notes": "# Ask Dr. Rin! – Love Feng Shui (GBC) – English v0.9\n\nAn AI-assisted English fan translation and ROM hacking project of Dr. Rin ni Kiitemite! - Koi no Rin Fuusui (Japan).\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## What's translated\n- All 6,099 independent extracted dialogue records, covering 10,205 original pointer entries; 2,373 identified auxiliary native records and 10 friend records.\n- English title, name entry, menus, profile prompts, mail, notebook, fortune readings, controls, compass, address book, dates, elemental badges and minigame graphics.\n- Semantic review against the Japanese source, with dynamic controls and window limits preserved.\n- English name entry and compact display font; tested full romanized contact names.\n\n## How to patch\nApply the BPS to your own clean original Japanese ROM using Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n|---|---|---|\n| Original | EC168A61 | 2 MiB |\n| Patched | 1759A42A | 4 MiB |\n\nThe expanded ROM uses MBC5. Start a new game for romanized contacts.\n\n## How it was made\nChatGPT reverse-engineered both original compressed dialogue tables, expanded script storage, translated and reviewed the Japanese text, relocated native UI tables, redrew 2bpp graphic tiles and tested representative gameplay in PyBoy. The tools include a technical walkthrough and BPS writer, …"
+    }
+   ],
+   "produced_by": []
+  },
   "EC1AB27C": {
    "crc32": "EC1AB27C",
    "size": 2097152,
@@ -35782,6 +36319,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9",
      "notes": "**Dokapon?! Millennium Quest** is a 2000 Game Boy Color role-playing game by Asmik Ace, released only in Japan. King Dokapon of Dokapon Castle has put up a \"Help Wanted\" notice all over the world: he is looking for brave heroes. You answer it, and the King sends you into the dungeons and ruins of the world, which change every time you enter. Battles are a game of rock, paper and scissors: your gear has Skills of three types, and you try to guess which one your foe will use. Gear levels up when you use it and learns new Skills, and the Blacksmith can fuse two pieces of gear into a new one. There are towns, a tavern, an arena for link battles, and a lot of very talkative animals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the three .bps patches to *Dokapon!? Millennium Quest (Japan).gbc* (No-Intro, 2 MB, CRC32 4FE9E966) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text and title | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Dokapon.Millennium.Quest.GBC.EN.v0.9.2.bps` | mixed case, English title logo | 824EFC6A |\n| …"
+    }
+   ]
+  },
+  "F2594C0A": {
+   "crc32": "F2594C0A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "67179d462db32e53",
+     "game": "Kirby Family",
+     "variant": "KirbyFamily.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BD65B109",
+     "target_crc32": "F2594C0A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KirbyFamilyGBC_0.9/KirbyFamily.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "67179d462db32e5328c11557b0f15094cf5ed836d4a2b0e232004c0eae850db3",
+     "size": 36392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9",
+     "notes": "**Kirby Family** (Jaguar / Natsume, 2001, never released) is not a game: it is the control software of an embroidery unit for Jaguar's sewing machines, the successor of *Mario Family*. You plug the Game Boy Color into the machine with a cable, choose one of 32 pictures from the world of *Kirby 64*, place it on the fabric, and the machine embroiders it. Only this prototype is known.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)*, 2 MB, CRC32 BD65B109) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KirbyFamily.EN.v0.9.bps` | normal | DB6B8CDC |\n| `KirbyFamily.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F2594C0A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KirbyFamily.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto).gbc\" \"Kirby Family (EN v0.9).gbc\"\n    flips --apply \"KirbyFamily.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin …"
     }
    ]
   },
@@ -36883,6 +37448,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaiteiDensetsuGBC_0.9",
      "notes": "**Kaitei Densetsu!! Treasure World** (\"Undersea Legend!! Treasure World\") is a treasure hunting simulation by DaZZ, released only in Japan in 2000. Your father was looking for the legendary World Treasure of a lost civilization and did not come back from the sea. Now you are the captain of his team. Choose a point on the world map, give your four teams their search areas, scan the seabed with the sonar, check the target with the submarine and raise it with balloons or the crane. Other treasure hunters want the same treasures and fight you in three small games. In the evening you can read the news and many pages about the Titanic, U-boats, the Yamato and more on a small internet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)*, 1 MB, CRC32 4C7258D9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kaitei.Densetsu.Treasure.World.GBC.EN.v0.9.bps` | normal | …"
+    }
+   ]
+  },
+  "F715DC0C": {
+   "crc32": "F715DC0C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d211294e99367343",
+     "game": "Raku x Raku - Mishin",
+     "variant": "RakuRakuMishin.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0BA0711B",
+     "target_crc32": "F715DC0C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RakuRakuMishinGBC_0.9/RakuRakuMishin.EN.v0.9.bps",
+     "sha256": "d211294e9936734379987432a16f5959b418bebb430bf3386e26a020787c13de",
+     "size": 107809,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9",
+     "notes": "**Raku x Raku - Mishin** (\"Easy x Easy: Sewing Machine\", Jaguar / Natsume, 2000) is not a game: it is the control software of a Jaguar sewing machine. The Game Boy is the control panel of the machine: here you choose the stitch, its length and width, combine stitches, sew buttonholes and letters or draw a stitch of your own, and send it over the cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Mishin (Japan) (GB Compatible)*, 1 MB, CRC32 0BA0711B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMishin.EN.v0.9.bps` | normal | F715DC0C |\n| `RakuRakuMishin.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C72E1D4D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMishin.EN.v0.9.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku - Mishin (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMishin.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Mishin (Japan) (GB Compatible).gbc\" \"Raku x Raku …"
     }
    ]
   },
