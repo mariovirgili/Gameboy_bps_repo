@@ -2797,6 +2797,57 @@
    ],
    "produced_by": []
   },
+  "1461D8D8": {
+   "crc32": "1461D8D8",
+   "size": 1048576,
+   "names": [
+    "Pro Mahjong Tsuwamono GB",
+    "Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "b0bac7fae7280d38",
+     "game": "Pro Mahjong Tsuwamono GB",
+     "variant": "ProMahjongTsuwamonoGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1461D8D8",
+     "target_crc32": "568D6E22",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.bps",
+     "sha256": "b0bac7fae7280d387faf7951d32869d9f01fdf90826b13736c55c2f553a6ad5b",
+     "size": 139911,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+    },
+    {
+     "id": "1a501bedc2a7c826",
+     "game": "Pro Mahjong Tsuwamono GB",
+     "variant": "ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1461D8D8",
+     "target_crc32": "43E5A5A2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1a501bedc2a7c82674ec7fa0ca41f4f866b29eaa195c4e59e4f61c7f93bc7509",
+     "size": 150029,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+    }
+   ],
+   "produced_by": []
+  },
   "146E88A7": {
    "crc32": "146E88A7",
    "size": 131072,
@@ -3243,6 +3294,57 @@
      "notes": "**Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** (Starfish, 1998), in English *Karamucho Town Goes Wild! - The Polinkies and Their Funny Snack Friends*, is a cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The Snack Museum cannot open, because its Legendary Snacks are missing. Guide the three triangle brothers Jean, Paul and Belmondo through 100 small rooms in five worlds: collect the keys, use the right snack in the right place and find the door. There are also six minigames and 40 stickers to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi (Japan)*, 1 MB, CRC32 DD948071) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karamucho.EN.v0.9.bps` | normal | F393670C |\n| `Karamucho.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 16B767A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
+  },
+  "16B81C36": {
+   "crc32": "16B81C36",
+   "size": 524288,
+   "names": [
+    "Real Pro Yakyuu! - Pacific League Hen",
+    "Real Pro Yakyuu! - Pacific League Hen (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "b9935ef21b224020",
+     "game": "Real Pro Yakyuu! - Pacific League Hen",
+     "variant": "RealProYakyuuPacificLeague.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16B81C36",
+     "target_crc32": "FECF7484",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuPacificGBC_0.9/RealProYakyuuPacificLeague.EN.v0.9.bps",
+     "sha256": "b9935ef21b2240200c2cc4ec3420c6f14a3e92fcbac1a8bfd25c9151db9eb3d0",
+     "size": 30373,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Pacific League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Pacific League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Pacific League Hen (Japan)*, 512 KB, CRC32 16B81C36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuPacificLeague.EN.v0.9.bps` | normal | FECF7484 |\n| `RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F47A9993 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9 ALL …"
+    },
+    {
+     "id": "af0dbbc31f3ebe13",
+     "game": "Real Pro Yakyuu! - Pacific League Hen",
+     "variant": "RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16B81C36",
+     "target_crc32": "F47A9993",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuPacificGBC_0.9/RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "af0dbbc31f3ebe13e8879c94f1506b443f71512b220ecaafae39bf0ca4b56574",
+     "size": 30379,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Pacific League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Pacific League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Pacific League Hen (Japan)*, 512 KB, CRC32 16B81C36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuPacificLeague.EN.v0.9.bps` | normal | FECF7484 |\n| `RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F47A9993 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
   },
   "16EA955B": {
    "crc32": "16EA955B",
@@ -8980,6 +9082,34 @@
     }
    ]
   },
+  "43E5A5A2": {
+   "crc32": "43E5A5A2",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1a501bedc2a7c826",
+     "game": "Pro Mahjong Tsuwamono GB",
+     "variant": "ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1461D8D8",
+     "target_crc32": "43E5A5A2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1a501bedc2a7c82674ec7fa0ca41f4f866b29eaa195c4e59e4f61c7f93bc7509",
+     "size": 150029,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+    }
+   ]
+  },
   "4413A86E": {
    "crc32": "4413A86E",
    "size": 1048576,
@@ -12035,6 +12165,34 @@
     }
    ]
   },
+  "568D6E22": {
+   "crc32": "568D6E22",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b0bac7fae7280d38",
+     "game": "Pro Mahjong Tsuwamono GB",
+     "variant": "ProMahjongTsuwamonoGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1461D8D8",
+     "target_crc32": "568D6E22",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.bps",
+     "sha256": "b0bac7fae7280d387faf7951d32869d9f01fdf90826b13736c55c2f553a6ad5b",
+     "size": 139911,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+    }
+   ]
+  },
   "56ADCD41": {
    "crc32": "56ADCD41",
    "size": 2097152,
@@ -13327,6 +13485,34 @@
     }
    ]
   },
+  "5D471A6E": {
+   "crc32": "5D471A6E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0101a857b6a12dd3",
+     "game": "Real Pro Yakyuu! - Central League Hen",
+     "variant": "RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFFF6BB9",
+     "target_crc32": "5D471A6E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuCentralGBC_0.9/RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0101a857b6a12dd39f869776f0ff8284aae5341a54c370fd8f25940c5d5974ae",
+     "size": 30351,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Central League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Central League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Central League Hen (Japan)*, 512 KB, CRC32 AFFF6BB9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuCentralLeague.EN.v0.9.bps` | normal | 5EACC18D |\n| `RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5D471A6E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9 ALL …"
+    }
+   ]
+  },
   "5D59C6ED": {
    "crc32": "5D59C6ED",
    "size": 1048576,
@@ -13581,6 +13767,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9",
      "notes": "**Kenyuu Densetsu Yaiba** is a 1994 action game by Banpresto for the Game Boy, released only in Japan and based on the manga *Yaiba* by Gosho Aoyama. A mysterious pyramid rises out of nowhere, Yaiba's friends are taken away, and the young samurai fights his way through nine chapters with magic swords and orbs.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kenyuu Densetsu Yaiba (Japan)*, 256 KB, CRC32 CC19768E) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps` | normal | 41A6FE7B |\n| `Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5E909318 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9).gb\"\n    flips --apply \"Kenyuu.Densetsu.Yaiba.GB.EN.v0.9.ALL.CAPS.bps\" \"Kenyuu Densetsu Yaiba (Japan).gb\" \"Kenyuu Densetsu Yaiba (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is 512 KB instead of 256 KB. The mapper stays the same (MBC1).\n\n**What is …"
+    }
+   ]
+  },
+  "5EACC18D": {
+   "crc32": "5EACC18D",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "682f875d5e60840d",
+     "game": "Real Pro Yakyuu! - Central League Hen",
+     "variant": "RealProYakyuuCentralLeague.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFFF6BB9",
+     "target_crc32": "5EACC18D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuCentralGBC_0.9/RealProYakyuuCentralLeague.EN.v0.9.bps",
+     "sha256": "682f875d5e60840d0035c5a4ae7c1734c67e48abc20e785c8bede892ab5dcd6b",
+     "size": 30345,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Central League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Central League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Central League Hen (Japan)*, 512 KB, CRC32 AFFF6BB9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuCentralLeague.EN.v0.9.bps` | normal | 5EACC18D |\n| `RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5D471A6E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9 ALL …"
     }
    ]
   },
@@ -13856,6 +14070,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/wataru-mazekko-2-v1.0",
      "notes": "English patch for Chou Mashin Eiyuu Den Wataru - Mazekko Monster 2 (Japan) (SGB Enhanced), CRC32 E5520693. Patched ROM CRC32 60B2190D (1 MB, MBC5, keep .gb). See the game page for details."
+    }
+   ]
+  },
+  "60C46A49": {
+   "crc32": "60C46A49",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "04c499625c991959",
+     "game": "J.League Excite Stage GB",
+     "variant": "JLeagueExciteStageGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3F38F16",
+     "target_crc32": "60C46A49",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "04c499625c991959815d0db88b84bff8fe9a6a7a73108370b62c9c583261758b",
+     "size": 54774,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+     "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
     }
    ]
   },
@@ -17203,6 +17445,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
      "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.bps` | normal | C9AC904A |\n| `Shougi2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9491E6A9 |\n| `Shougi2.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | 795283C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9 WESTERN …"
+    }
+   ]
+  },
+  "797293B3": {
+   "crc32": "797293B3",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "27d9b30ac343d06f",
+     "game": "Pro Mahjong Tsuwamono GB 2",
+     "variant": "ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F03016F5",
+     "target_crc32": "797293B3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamono2GBC_0.9/ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "27d9b30ac343d06ffc9862a3aa6a620c1d19c72ddc9feb9b327ae3522b204b9c",
+     "size": 136140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB 2** (Culture Brain, 2000) is the second riichi mahjong game with 16 real professional players as opponents. New are the title matches: six titles with their own rules and opponents, and a last match against the best.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB 2 (Japan)*, 1 MB, CRC32 F03016F5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.bps` | normal | 9AC22B08 |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 797293B3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
     }
    ]
   },
@@ -21977,6 +22247,34 @@
     }
    ]
   },
+  "9AC22B08": {
+   "crc32": "9AC22B08",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7b1b45bb8a252ea3",
+     "game": "Pro Mahjong Tsuwamono GB 2",
+     "variant": "ProMahjongTsuwamonoGB2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F03016F5",
+     "target_crc32": "9AC22B08",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamono2GBC_0.9/ProMahjongTsuwamonoGB2.EN.v0.9.bps",
+     "sha256": "7b1b45bb8a252ea352dfc7b874805b68cae509e718efb9068b55dff0a3eb3c90",
+     "size": 126054,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB 2** (Culture Brain, 2000) is the second riichi mahjong game with 16 real professional players as opponents. New are the title matches: six titles with their own rules and opponents, and a last match against the best.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB 2 (Japan)*, 1 MB, CRC32 F03016F5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.bps` | normal | 9AC22B08 |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 797293B3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ]
+  },
   "9B4BC1C0": {
    "crc32": "9B4BC1C0",
    "size": 1048576,
@@ -25420,6 +25718,57 @@
     }
    ]
   },
+  "AFFF6BB9": {
+   "crc32": "AFFF6BB9",
+   "size": 524288,
+   "names": [
+    "Real Pro Yakyuu! - Central League Hen",
+    "Real Pro Yakyuu! - Central League Hen (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "682f875d5e60840d",
+     "game": "Real Pro Yakyuu! - Central League Hen",
+     "variant": "RealProYakyuuCentralLeague.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFFF6BB9",
+     "target_crc32": "5EACC18D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuCentralGBC_0.9/RealProYakyuuCentralLeague.EN.v0.9.bps",
+     "sha256": "682f875d5e60840d0035c5a4ae7c1734c67e48abc20e785c8bede892ab5dcd6b",
+     "size": 30345,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Central League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Central League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Central League Hen (Japan)*, 512 KB, CRC32 AFFF6BB9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuCentralLeague.EN.v0.9.bps` | normal | 5EACC18D |\n| `RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5D471A6E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9 ALL …"
+    },
+    {
+     "id": "0101a857b6a12dd3",
+     "game": "Real Pro Yakyuu! - Central League Hen",
+     "variant": "RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFFF6BB9",
+     "target_crc32": "5D471A6E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuCentralGBC_0.9/RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0101a857b6a12dd39f869776f0ff8284aae5341a54c370fd8f25940c5d5974ae",
+     "size": 30351,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Central League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Central League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Central League Hen (Japan)*, 512 KB, CRC32 AFFF6BB9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuCentralLeague.EN.v0.9.bps` | normal | 5EACC18D |\n| `RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5D471A6E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuCentralLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Central League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Central League Hen (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
+  },
   "B01052AD": {
    "crc32": "B01052AD",
    "size": 2097152,
@@ -25975,6 +26324,57 @@
      "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan)*, 4 MB, CRC32 5730393D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps` | normal | B3EB896B |\n| `Shaman.King.Meramera.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D8FD736C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Meramera.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen (Japan).gbc\" \"Shaman …"
     }
    ]
+  },
+  "B3F38F16": {
+   "crc32": "B3F38F16",
+   "size": 1048576,
+   "names": [
+    "J.League Excite Stage GB",
+    "J.League Excite Stage GB (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "5a8ac4584d2c02bc",
+     "game": "J.League Excite Stage GB",
+     "variant": "JLeagueExciteStageGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3F38F16",
+     "target_crc32": "D37202F2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.bps",
+     "sha256": "5a8ac4584d2c02bcdd803d5cd45d51327e610abce02a3be2ba650fd53bbf19f7",
+     "size": 54393,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+     "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    },
+    {
+     "id": "04c499625c991959",
+     "game": "J.League Excite Stage GB",
+     "variant": "JLeagueExciteStageGB.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3F38F16",
+     "target_crc32": "60C46A49",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "04c499625c991959815d0db88b84bff8fe9a6a7a73108370b62c9c583261758b",
+     "size": 54774,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+     "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ],
+   "produced_by": []
   },
   "B471C095": {
    "crc32": "B471C095",
@@ -31389,6 +31789,34 @@
     }
    ]
   },
+  "D37202F2": {
+   "crc32": "D37202F2",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a8ac4584d2c02bc",
+     "game": "J.League Excite Stage GB",
+     "variant": "JLeagueExciteStageGB.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B3F38F16",
+     "target_crc32": "D37202F2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.bps",
+     "sha256": "5a8ac4584d2c02bcdd803d5cd45d51327e610abce02a3be2ba650fd53bbf19f7",
+     "size": 54393,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+     "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+    }
+   ]
+  },
   "D387E666": {
    "crc32": "D387E666",
    "size": 2097152,
@@ -36159,6 +36587,57 @@
     }
    ]
   },
+  "F03016F5": {
+   "crc32": "F03016F5",
+   "size": 1048576,
+   "names": [
+    "Pro Mahjong Tsuwamono GB 2",
+    "Pro Mahjong Tsuwamono GB 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "7b1b45bb8a252ea3",
+     "game": "Pro Mahjong Tsuwamono GB 2",
+     "variant": "ProMahjongTsuwamonoGB2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F03016F5",
+     "target_crc32": "9AC22B08",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamono2GBC_0.9/ProMahjongTsuwamonoGB2.EN.v0.9.bps",
+     "sha256": "7b1b45bb8a252ea352dfc7b874805b68cae509e718efb9068b55dff0a3eb3c90",
+     "size": 126054,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB 2** (Culture Brain, 2000) is the second riichi mahjong game with 16 real professional players as opponents. New are the title matches: six titles with their own rules and opponents, and a last match against the best.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB 2 (Japan)*, 1 MB, CRC32 F03016F5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.bps` | normal | 9AC22B08 |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 797293B3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    },
+    {
+     "id": "27d9b30ac343d06f",
+     "game": "Pro Mahjong Tsuwamono GB 2",
+     "variant": "ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F03016F5",
+     "target_crc32": "797293B3",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamono2GBC_0.9/ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "27d9b30ac343d06ffc9862a3aa6a620c1d19c72ddc9feb9b327ae3522b204b9c",
+     "size": 136140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9",
+     "notes": "**Pro Mahjong Tsuwamono GB 2** (Culture Brain, 2000) is the second riichi mahjong game with 16 real professional players as opponents. New are the title matches: six titles with their own rules and opponents, and a last match against the best.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB 2 (Japan)*, 1 MB, CRC32 F03016F5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.bps` | normal | 9AC22B08 |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 797293B3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ],
+   "produced_by": []
+  },
   "F062089E": {
    "crc32": "F062089E",
    "size": 1048576,
@@ -36684,6 +37163,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
      "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "F47A9993": {
+   "crc32": "F47A9993",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "af0dbbc31f3ebe13",
+     "game": "Real Pro Yakyuu! - Pacific League Hen",
+     "variant": "RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16B81C36",
+     "target_crc32": "F47A9993",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuPacificGBC_0.9/RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "af0dbbc31f3ebe13e8879c94f1506b443f71512b220ecaafae39bf0ca4b56574",
+     "size": 30379,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Pacific League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Pacific League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Pacific League Hen (Japan)*, 512 KB, CRC32 16B81C36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuPacificLeague.EN.v0.9.bps` | normal | FECF7484 |\n| `RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F47A9993 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9 ALL …"
     }
    ]
   },
@@ -38410,6 +38917,34 @@
     }
    ],
    "produced_by": []
+  },
+  "FECF7484": {
+   "crc32": "FECF7484",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b9935ef21b224020",
+     "game": "Real Pro Yakyuu! - Pacific League Hen",
+     "variant": "RealProYakyuuPacificLeague.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16B81C36",
+     "target_crc32": "FECF7484",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuPacificGBC_0.9/RealProYakyuuPacificLeague.EN.v0.9.bps",
+     "sha256": "b9935ef21b2240200c2cc4ec3420c6f14a3e92fcbac1a8bfd25c9151db9eb3d0",
+     "size": 30373,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9",
+     "notes": "**Real Pro Yakyuu! - Pacific League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Pacific League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Pacific League Hen (Japan)*, 512 KB, CRC32 16B81C36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuPacificLeague.EN.v0.9.bps` | normal | FECF7484 |\n| `RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F47A9993 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9 ALL …"
+    }
+   ]
   },
   "FEF872CD": {
    "crc32": "FEF872CD",

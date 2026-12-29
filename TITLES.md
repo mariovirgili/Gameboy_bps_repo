@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 208 |
+| Game Boy Color | 385 | 213 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (314)
+## Titles with translation patches (319)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -129,6 +129,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Honkaku Yonin Uchi Mahjong - Mahjong Ou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9) |
 | ✅ | Hunter x Hunter - Hunter no Keifu | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) |
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
+| ✅ | J.League Excite Stage GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9) |
 | ✅ | J.League Excite Stage Tactics | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Kirby Family | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Mario Family | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
@@ -246,6 +247,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
 | ✅ | Power Pro Kun Pocket 2 | Game Boy Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4) |
+| ✅ | Pro Mahjong Tsuwamono GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9) |
+| ✅ | Pro Mahjong Tsuwamono GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | Puyo Puyo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0) |
 | ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
@@ -254,6 +257,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Raku x Raku - Moji | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9) |
 | ✅ | Ranma 1-2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RanmaHalfGB_0.9) |
 | ✅ | Ranma 1-2 - Kakugeki Mondou!! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ranma-1-2-kakugeki-mondou-v1.0.1) |
+| ✅ | Real Pro Yakyuu! - Central League Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9) |
+| ✅ | Real Pro Yakyuu! - Pacific League Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9) |
 | ✅ | Renju Club - Gomoku Narabe | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0) |
 | ✅ | Robot Poncots - Comic Bom Bom Special Version | Game Boy Color | **English**: [mariovirgili v1.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4) |
 | ✅ | Robot Poncots - Moon Version | Game Boy Color | **English**: [mariovirgili v1.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2) |
@@ -962,7 +967,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Hunter x Hunter - Kindan no Hihou** | `D23C6A75` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 |  | Ide Yousuke no Mahjong Kyoushitsu GB | `61DF88CA` | — |
 |  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |
-|  | J.League Excite Stage GB | `B3F38F16` | — |
+| ✅ | **J.League Excite Stage GB** | `B3F38F16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9) |
 | ✅ | **J.League Excite Stage Tactics** | `558F4631` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
 |  | Jagainu-kun | `AEB634C5` | — |
 | ✅ | **Jaguar Mishin Sashi Senyou Soft - Kirby Family** | `BD65B109` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9) |
@@ -1111,8 +1116,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
 | ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4) |
 |  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
-|  | Pro Mahjong Tsuwamono GB | `1461D8D8` | — |
-|  | Pro Mahjong Tsuwamono GB 2 | `F03016F5` | — |
+| ✅ | **Pro Mahjong Tsuwamono GB** | `1461D8D8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9) |
+| ✅ | **Pro Mahjong Tsuwamono GB 2** | `F03016F5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | **Puyo Puyo Gaiden - Puyo Wars** | `67350BC9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
 |  | Puzzle de Shoubuyo! - Wootama-chan | `73ED3042` | — |
 | ✅ | **Qui Qui** | `56D76BA2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
@@ -1120,8 +1125,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Raku x Raku - Cut Shuu** | `430CFCF3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9) |
 | ✅ | **Raku x Raku - Mishin** | `0BA0711B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9) |
 | ✅ | **Raku x Raku - Moji** | `ABE58A8B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMojiGBC_0.9) |
-|  | Real Pro Yakyuu! - Central League Hen | `AFFF6BB9` | — |
-|  | Real Pro Yakyuu! - Pacific League Hen | `16B81C36` | — |
+| ✅ | **Real Pro Yakyuu! - Central League Hen** | `AFFF6BB9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuCentralGBC_0.9) |
+| ✅ | **Real Pro Yakyuu! - Pacific League Hen** | `16B81C36` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9) |
 | ✅ | **Robot Poncots - Comic Bom Bom Special Version** | `4AA209CD` | **English**: [mariovirgili v1.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.4) |
 | ✅ | **Robot Poncots - Moon Version** | `87A29030` | **English**: [mariovirgili v1.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-moon-v1.0.2) |
 | ✅ | **Robot Poncots - Star Version** | `B28F32AC` | **English**: [mariovirgili v1.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0) · [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-star-v1.0.4) |

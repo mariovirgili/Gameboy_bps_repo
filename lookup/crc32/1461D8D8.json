@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1461D8D8"
+ },
+ "crc32": "1461D8D8",
+ "size": 1048576,
+ "names": [
+  "Pro Mahjong Tsuwamono GB",
+  "Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "b0bac7fae7280d38",
+   "game": "Pro Mahjong Tsuwamono GB",
+   "variant": "ProMahjongTsuwamonoGB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1461D8D8",
+   "target_crc32": "568D6E22",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.bps",
+   "sha256": "b0bac7fae7280d387faf7951d32869d9f01fdf90826b13736c55c2f553a6ad5b",
+   "size": 139911,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+   "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+  },
+  {
+   "id": "1a501bedc2a7c826",
+   "game": "Pro Mahjong Tsuwamono GB",
+   "variant": "ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1461D8D8",
+   "target_crc32": "43E5A5A2",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamonoGBC_0.9/ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "1a501bedc2a7c82674ec7fa0ca41f4f866b29eaa195c4e59e4f61c7f93bc7509",
+   "size": 150029,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9",
+   "notes": "**Pro Mahjong Tsuwamono GB** (Culture Brain, 1999) is a riichi mahjong game with 16 real professional players as opponents. It has a free match with many rules to choose, three tournaments, four mahjong parlors to conquer and a mode with lessons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1461D8D8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB.EN.v0.9.bps` | normal | 568D6E22 |\n| `ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 43E5A5A2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Pro Mahjong Tsuwamono GB (EN …"
+  }
+ ],
+ "produced_by": []
+}

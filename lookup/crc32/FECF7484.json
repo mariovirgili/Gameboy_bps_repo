@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FECF7484"
+ },
+ "crc32": "FECF7484",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b9935ef21b224020",
+   "game": "Real Pro Yakyuu! - Pacific League Hen",
+   "variant": "RealProYakyuuPacificLeague.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "16B81C36",
+   "target_crc32": "FECF7484",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/RealProYakyuuPacificGBC_0.9/RealProYakyuuPacificLeague.EN.v0.9.bps",
+   "sha256": "b9935ef21b2240200c2cc4ec3420c6f14a3e92fcbac1a8bfd25c9151db9eb3d0",
+   "size": 30373,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RealProYakyuuPacificGBC_0.9",
+   "notes": "**Real Pro Yakyuu! - Pacific League Hen** (Natsume, 1999) is a baseball game played with cards: you are the manager of one of the six Pacific League teams of 1999, choose the pitches and the swings, and train your players between the seasons.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Real Pro Yakyuu! - Pacific League Hen (Japan)*, 512 KB, CRC32 16B81C36) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RealProYakyuuPacificLeague.EN.v0.9.bps` | normal | FECF7484 |\n| `RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F47A9993 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9).gbc\"\n    flips --apply \"RealProYakyuuPacificLeague.EN.v0.9.ALL.CAPS.bps\" \"Real Pro Yakyuu! - Pacific League Hen (Japan).gbc\" \"Real Pro Yakyuu! - Pacific League Hen (EN v0.9 ALL …"
+  }
+ ]
+}

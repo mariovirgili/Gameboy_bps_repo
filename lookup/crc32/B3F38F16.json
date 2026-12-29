@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B3F38F16"
+ },
+ "crc32": "B3F38F16",
+ "size": 1048576,
+ "names": [
+  "J.League Excite Stage GB",
+  "J.League Excite Stage GB (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "5a8ac4584d2c02bc",
+   "game": "J.League Excite Stage GB",
+   "variant": "JLeagueExciteStageGB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B3F38F16",
+   "target_crc32": "D37202F2",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.bps",
+   "sha256": "5a8ac4584d2c02bcdd803d5cd45d51327e610abce02a3be2ba650fd53bbf19f7",
+   "size": 54393,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+   "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  },
+  {
+   "id": "04c499625c991959",
+   "game": "J.League Excite Stage GB",
+   "variant": "JLeagueExciteStageGB.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B3F38F16",
+   "target_crc32": "60C46A49",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JLeagueExciteStageGBC_0.9/JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "04c499625c991959815d0db88b84bff8fe9a6a7a73108370b62c9c583261758b",
+   "size": 54774,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9",
+   "notes": "**J.League Excite Stage GB** (Epoch, 1999) is a football game with the 16 clubs of the J.League 1999 season: a preseason match, a whole league with two stages and the championship, and the link match.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage GB (Japan)*, 1 MB, CRC32 B3F38F16) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JLeagueExciteStageGB.EN.v0.9.bps` | normal | D37202F2 |\n| `JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 60C46A49 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9).gbc\"\n    flips --apply \"JLeagueExciteStageGB.EN.v0.9.ALL.CAPS.bps\" \"J.League Excite Stage GB (Japan).gbc\" \"J.League Excite Stage GB (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ],
+ "produced_by": []
+}

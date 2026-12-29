@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9AC22B08"
+ },
+ "crc32": "9AC22B08",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7b1b45bb8a252ea3",
+   "game": "Pro Mahjong Tsuwamono GB 2",
+   "variant": "ProMahjongTsuwamonoGB2.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F03016F5",
+   "target_crc32": "9AC22B08",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ProMahjongTsuwamono2GBC_0.9/ProMahjongTsuwamonoGB2.EN.v0.9.bps",
+   "sha256": "7b1b45bb8a252ea352dfc7b874805b68cae509e718efb9068b55dff0a3eb3c90",
+   "size": 126054,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9",
+   "notes": "**Pro Mahjong Tsuwamono GB 2** (Culture Brain, 2000) is the second riichi mahjong game with 16 real professional players as opponents. New are the title matches: six titles with their own rules and opponents, and a last match against the best.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pro Mahjong Tsuwamono GB 2 (Japan)*, 1 MB, CRC32 F03016F5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.bps` | normal | 9AC22B08 |\n| `ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 797293B3 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9).gbc\"\n    flips --apply \"ProMahjongTsuwamonoGB2.EN.v0.9.ALL.CAPS.bps\" \"Pro Mahjong Tsuwamono GB 2 (Japan).gbc\" \"Pro Mahjong Tsuwamono GB 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+  }
+ ]
+}
