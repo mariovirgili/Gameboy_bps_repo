@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-29T16:42:41+00:00",
+  "generated_at": "2026-12-29T17:40:44+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 759,
+  "count": 761,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -24972,6 +24972,114 @@
         "release_notes": "**Monster Traveler** is Taito's 2001 Game Boy Color monster-raising RPG, released only in Japan. In the Troastar Area, far from Earth, people live alongside the Cosmon, space monsters that grow fond of humans when raised from eggs. On your birthday in Sand Village, on the desert planet Sunastar, you get your first Cosmon egg. You train it at Training Centers, teach it Technics, fight wild Cosmon and rivals, and travel between Sunastar, the forest planet Moristar and the water planet Mizustar, all the way to the secret of Pyramidda and the Dogma Darks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Monster Traveler (Japan) (Rev 1).gbc* (No-Intro, 4 MB, CRC32 F60A376E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is the same size (4 MB, CRC32 35944BF0).\n\n    flips --apply \"Monster.Traveler.GBC.EN.v0.9.2.bps\" \"Monster Traveler (Japan) (Rev 1).gbc\" \"Monster Traveler (EN v0.9.2).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM keeps the original MBC5 mapper with battery save, so it runs in any Game Boy Color emulator (mGBA, SameBoy, Gambatte, BGB) and on flash carts. You can also play it in the …"
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "1161d25fb655224f",
+      "game": "Muscle Ranking GB",
+      "variant": "MuscleRankingGB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E2E4328B",
+      "target_crc32": "C8369BFB",
+      "source_rom": {
+        "crc32": "E2E4328B",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "C8369BFB",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "MuscleRankingGB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.ALL.CAPS.bps",
+      "size": 47716,
+      "sha256": "1161d25fb655224f807f8ad99c9f27ab3cdcf4ed7dea8d88331aa1aee2289f47",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "A907DA7D",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MuscleRankingGBGBC_0.9",
+        "release_name": "[GBC Release] Muscle Ranking GB (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGBGBC_0.9",
+        "published_at": "2026-12-29T17:39:03Z",
+        "prerelease": false,
+        "asset_name": "MuscleRankingGB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:966519030:2026-12-29T17:38:31Z:47716",
+        "release_notes": "**Muscle Ranking GB: The Challenger Is You!** (*Kinniku Banzuke GB - Chousensha wa Kimida!*) is a 1999 sports game by Konami, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Run through the SASUKE course or play the events of the show: Struck Out, Kick Target, Monster Box and Brain Panic. It is the first game of the series; the second one is out as *Muscle Ranking GB2*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 E2E4328B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MuscleRankingGB.EN.v0.9.bps` | normal | B1210A87 |\n| `MuscleRankingGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8369BFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MuscleRankingGB.EN.v0.9.bps\" \"Kinniku Banzuke GB - Chousensha wa …"
+      },
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "475e971819942af6",
+      "game": "Muscle Ranking GB",
+      "variant": "MuscleRankingGB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E2E4328B",
+      "target_crc32": "B1210A87",
+      "source_rom": {
+        "crc32": "E2E4328B",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "B1210A87",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "MuscleRankingGB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.bps",
+      "size": 47916,
+      "sha256": "475e971819942af6a4b5314cfd0e425d3eafc17d4d58cc6fe4527bd0dbedb89a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "1FFF0141",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MuscleRankingGBGBC_0.9",
+        "release_name": "[GBC Release] Muscle Ranking GB (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGBGBC_0.9",
+        "published_at": "2026-12-29T17:39:03Z",
+        "prerelease": false,
+        "asset_name": "MuscleRankingGB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:966518927:2026-12-29T17:38:30Z:47916",
+        "release_notes": "**Muscle Ranking GB: The Challenger Is You!** (*Kinniku Banzuke GB - Chousensha wa Kimida!*) is a 1999 sports game by Konami, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Run through the SASUKE course or play the events of the show: Struck Out, Kick Target, Monster Box and Brain Panic. It is the first game of the series; the second one is out as *Muscle Ranking GB2*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 E2E4328B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MuscleRankingGB.EN.v0.9.bps` | normal | B1210A87 |\n| `MuscleRankingGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8369BFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MuscleRankingGB.EN.v0.9.bps\" \"Kinniku Banzuke GB - Chousensha wa …"
+      },
+      "first_seen": "2026-12-29"
     },
     {
       "id": "46a050cf6257ae8f",

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B1210A87"
+ },
+ "crc32": "B1210A87",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "475e971819942af6",
+   "game": "Muscle Ranking GB",
+   "variant": "MuscleRankingGB.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E2E4328B",
+   "target_crc32": "B1210A87",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGBGBC_0.9/MuscleRankingGB.EN.v0.9.bps",
+   "sha256": "475e971819942af6a4b5314cfd0e425d3eafc17d4d58cc6fe4527bd0dbedb89a",
+   "size": 47916,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGBGBC_0.9",
+   "notes": "**Muscle Ranking GB: The Challenger Is You!** (*Kinniku Banzuke GB - Chousensha wa Kimida!*) is a 1999 sports game by Konami, released only in Japan. It is based on the TBS show *Kinniku Banzuke* (*Muscle Ranking*), the one that gave birth to *Sasuke*, known abroad as *Ninja Warrior*. Run through the SASUKE course or play the events of the show: Struck Out, Kick Target, Monster Box and Brain Panic. It is the first game of the series; the second one is out as *Muscle Ranking GB2*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 E2E4328B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MuscleRankingGB.EN.v0.9.bps` | normal | B1210A87 |\n| `MuscleRankingGB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C8369BFB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MuscleRankingGB.EN.v0.9.bps\" \"Kinniku Banzuke GB - Chousensha wa …"
+  }
+ ]
+}
