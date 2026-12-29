@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 218 |
+| Game Boy Color | 385 | 219 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (324)
+## Titles with translation patches (325)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -157,6 +157,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
 | ✅ | Kawaii Pet Shop Monogatari 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
+| ✅ | Keibajou e Ikou! Wide | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
 | ✅ | Kidou Senkan Nadesico - Ruri Ruri Mahjong | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nadesico-v1.2) |
 | ✅ | Kikou Keisatsu Metal Jack | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/metal-jack-v1.0) |
@@ -1002,7 +1003,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
 |  | Kawaii Pet Shop Monogatari | `44767443` | — |
 | ✅ | **Kawaii Pet Shop Monogatari 2** | `3791DCA1` `6FCE1AD0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
-|  | Keibajou e Ikou! Wide | `710286EA` | — |
+| ✅ | **Keibajou e Ikou! Wide** | `710286EA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9) |
 |  | Keitai Denjuu Telefang - Power Version | `8B61CFCC` | — |
 |  | Keitai Denjuu Telefang - Speed Version | `FB528F66` | — |
 |  | Kettou Transformers Beast Wars - Beast Senshi Saikyou Ketteisen | `72895639` | — |

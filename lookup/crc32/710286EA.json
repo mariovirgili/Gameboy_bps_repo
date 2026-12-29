@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "710286EA"
+ },
+ "crc32": "710286EA",
+ "size": 1048576,
+ "names": [
+  "Keibajou e Ikou! Wide",
+  "Keibajou e Ikou! Wide (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "bff84813c1ec5d53",
+   "game": "Keibajou e Ikou Wide",
+   "variant": "KeibajouEIkouWide.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "710286EA",
+   "target_crc32": "F4BBA4EA",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KeibajouEIkouWideGBC_0.9/KeibajouEIkouWide.EN.v0.9.bps",
+   "sha256": "bff84813c1ec5d5329d71d9df814216de200a3c74be7ae559ce1e2625477db8a",
+   "size": 191287,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9",
+   "notes": "**Keibajou e Ikou! Wide** (*Off to the Races! Wide*, Hect, 2000) is a helper for Japanese horse racing. You enter the race, the odds and your marks, choose a strategy, and the program suggests what to bet on. A small encyclopedia explains the words of the racecourse.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Keibajou e Ikou! Wide (Japan) (GB Compatible)*, 1 MB, CRC32 710286EA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KeibajouEIkouWide.EN.v0.9.bps` | normal | F4BBA4EA |\n| `KeibajouEIkouWide.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3CDCC26F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KeibajouEIkouWide.EN.v0.9.bps\" \"Keibajou e Ikou! Wide (Japan) (GB Compatible).gbc\" \"Keibajou e Ikou Wide (EN v0.9).gbc\"\n    flips --apply \"KeibajouEIkouWide.EN.v0.9.ALL.CAPS.bps\" \"Keibajou e Ikou! Wide (Japan) (GB Compatible).gbc\" \"Keibajou e Ikou Wide (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+  },
+  {
+   "id": "894a934f13620a26",
+   "game": "Keibajou e Ikou Wide",
+   "variant": "KeibajouEIkouWide.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "710286EA",
+   "target_crc32": "3CDCC26F",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KeibajouEIkouWideGBC_0.9/KeibajouEIkouWide.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "894a934f13620a263bc55c21f019cb8301098523ec8ce2a8048687223718e4d0",
+   "size": 208695,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9",
+   "notes": "**Keibajou e Ikou! Wide** (*Off to the Races! Wide*, Hect, 2000) is a helper for Japanese horse racing. You enter the race, the odds and your marks, choose a strategy, and the program suggests what to bet on. A small encyclopedia explains the words of the racecourse.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Keibajou e Ikou! Wide (Japan) (GB Compatible)*, 1 MB, CRC32 710286EA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KeibajouEIkouWide.EN.v0.9.bps` | normal | F4BBA4EA |\n| `KeibajouEIkouWide.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3CDCC26F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KeibajouEIkouWide.EN.v0.9.bps\" \"Keibajou e Ikou! Wide (Japan) (GB Compatible).gbc\" \"Keibajou e Ikou Wide (EN v0.9).gbc\"\n    flips --apply \"KeibajouEIkouWide.EN.v0.9.ALL.CAPS.bps\" \"Keibajou e Ikou! Wide (Japan) (GB Compatible).gbc\" \"Keibajou e Ikou Wide (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the …"
+  }
+ ],
+ "produced_by": []
+}
