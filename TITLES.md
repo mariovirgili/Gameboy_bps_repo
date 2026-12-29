@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 227 |
+| Game Boy Color | 385 | 228 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (333)
+## Titles with translation patches (334)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -136,6 +136,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Hunter x Hunter - Kindan no Hihou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HunterXHunterKindanNoHihouGBC_0.9) |
 | ✅ | J.League Excite Stage GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9) |
 | ✅ | J.League Excite Stage Tactics | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
+| ✅ | Jagainu-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Kirby Family | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9) |
 | ✅ | Jaguar Mishin Sashi Senyou Soft - Mario Family | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
 | ✅ | Jankyuusei - Cosplay Paradise | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9) |
@@ -983,7 +984,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Itsudemo Pachinko GB - CR Monster House | `834091BA` | — |
 | ✅ | **J.League Excite Stage GB** | `B3F38F16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueExciteStageGBC_0.9) |
 | ✅ | **J.League Excite Stage Tactics** | `558F4631` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JLeagueTacticsGBC_0.9) |
-|  | Jagainu-kun | `AEB634C5` | — |
+| ✅ | **Jagainu-kun** | `AEB634C5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9) |
 | ✅ | **Jaguar Mishin Sashi Senyou Soft - Kirby Family** | `BD65B109` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KirbyFamilyGBC_0.9) |
 | ✅ | **Jaguar Mishin Sashi Senyou Soft - Mario Family** | `AB3F3CEF` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MarioFamilyGBC_0.9) |
 | ✅ | **Jankyuusei - Cosplay Paradise** | `D60E1C0A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9) |

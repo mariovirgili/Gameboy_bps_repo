@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AEB634C5"
+ },
+ "crc32": "AEB634C5",
+ "size": 1048576,
+ "names": [
+  "Jagainu-kun",
+  "Jagainu-kun (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "018fa6c8468d9bd9",
+   "game": "Jagainu-kun",
+   "variant": "JagainuKun.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AEB634C5",
+   "target_crc32": "0BC1BD60",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.bps",
+   "sha256": "018fa6c8468d9bd9655574c082315f09544c6f09dddf4bc65f55fa81109eb107",
+   "size": 268602,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+   "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+  },
+  {
+   "id": "0bb094e5860692dc",
+   "game": "Jagainu-kun",
+   "variant": "JagainuKun.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AEB634C5",
+   "target_crc32": "42ED5D46",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0bb094e5860692dcddd369a9471db6d29a4fd5612c66e244172556cbf2689d9b",
+   "size": 294578,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+   "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+  }
+ ],
+ "produced_by": []
+}

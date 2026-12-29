@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-29T22:37:12+00:00",
+  "generated_at": "2026-12-29T23:38:02+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 770,
+  "count": 772,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -13639,6 +13639,114 @@
         "release_notes": "**J.League Excite Stage Tactics** (Epoch / Natsume, 2001) is a football manager game. You coach one of the clubs of the 2001 J.League: training plans, scouting, signings and transfers, formation and tactics, a week by week season with two stages, the J1 Cup, the championship and international cups. You make a coach and a player of your own, answer the questions of a reporter and watch the matches, where you can only give orders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *J.League Excite Stage Tactics (Japan)*, 2 MB, CRC32 558F4631) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps` | normal | 0DA82E6D |\n| `J.League.Excite.Stage.Tactics.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C5574882 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"J.League.Excite.Stage.Tactics.GBC.EN.v0.9.bps\" \"J.League Excite Stage Tactics (Japan).gbc\" \"J.League Excite Stage Tactics (EN …"
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "0bb094e5860692dc",
+      "game": "Jagainu-kun",
+      "variant": "JagainuKun.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AEB634C5",
+      "target_crc32": "42ED5D46",
+      "source_rom": {
+        "crc32": "AEB634C5",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Jagainu-kun (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "42ED5D46",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "JagainuKun.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.ALL.CAPS.bps",
+      "size": 294578,
+      "sha256": "0bb094e5860692dcddd369a9471db6d29a4fd5612c66e244172556cbf2689d9b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "B3CE0BC8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JagainuKunGBC_0.9",
+        "release_name": "[GBC Release] Jagainu-kun (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+        "published_at": "2026-12-29T23:35:38Z",
+        "prerelease": false,
+        "asset_name": "JagainuKun.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:968170157:2026-12-29T23:35:22Z:294578",
+        "release_notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "018fa6c8468d9bd9",
+      "game": "Jagainu-kun",
+      "variant": "JagainuKun.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AEB634C5",
+      "target_crc32": "0BC1BD60",
+      "source_rom": {
+        "crc32": "AEB634C5",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Jagainu-kun (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "0BC1BD60",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "JagainuKun.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.bps",
+      "size": 268602,
+      "sha256": "018fa6c8468d9bd9655574c082315f09544c6f09dddf4bc65f55fa81109eb107",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "F2C5C432",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JagainuKunGBC_0.9",
+        "release_name": "[GBC Release] Jagainu-kun (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+        "published_at": "2026-12-29T23:35:38Z",
+        "prerelease": false,
+        "asset_name": "JagainuKun.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/JagainuKunGBC_0.9/JagainuKun.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:968170046:2026-12-29T23:35:21Z:268602",
+        "release_notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2026-12-29"
     },
     {
       "id": "2e6ad76dc2ac613f",
