@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AD3B1F9A"
+ },
+ "crc32": "AD3B1F9A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "07b63db1c655e160",
+   "game": "Super Chinese Land 1-2-3'",
+   "variant": "super-chinese-land-123-en-compatibility-edition-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7D1D8FDC",
+   "target_crc32": "AD3B1F9A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.3/super-chinese-land-123-en-compatibility-edition-1.0.3.bps",
+   "sha256": "07b63db1c655e160e178aa9caacf70983fb1ca2edae174f860590bbe5593f0de",
+   "size": 101142,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3",
+   "notes": "Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 7D1D8FDC).\n\nPatch details and instructions"
+  }
+ ]
+}

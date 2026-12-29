@@ -727,7 +727,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
@@ -3361,6 +3361,34 @@
     }
    ]
   },
+  "18E21AD7": {
+   "crc32": "18E21AD7",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e4d0a7714fdfcdc2",
+     "game": "Dai-2-ji Super Robot Taisen G",
+     "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF8B2B20",
+     "target_crc32": "18E21AD7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dai-2-ji-super-robot-taisen-g-v1.0.1/dai-2-ji-super-robot-taisen-g-en-v1.0.1.bps",
+     "sha256": "e4d0a7714fdfcdc2bd6cdf266f2b396dc387cd0b17e8bab6d3c7ca280e017b21",
+     "size": 125419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1",
+     "notes": "The title menu now lines up with the cursor on Game Boy and Super Game Boy. This update also fixes clipped ability and unit names, battle quote spacing, the K-17 floor marking and the Grendizer equipment menu.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 DF8B2B20).\n\nPatch details and instructions"
+    }
+   ]
+  },
   "193D7110": {
    "crc32": "193D7110",
    "size": 4194304,
@@ -5448,6 +5476,34 @@
     }
    ]
   },
+  "2B18A8FE": {
+   "crc32": "2B18A8FE",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a141fdf44ed876b0",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "2B18A8FE",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.3/super-chinese-land-123-en-1.0.3.bps",
+     "sha256": "a141fdf44ed876b089e2b43c442190b53677aba67d065aac7c87a2daddc780b0",
+     "size": 100782,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3",
+     "notes": "Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 7D1D8FDC).\n\nPatch details and instructions"
+    }
+   ]
+  },
   "2B401787": {
    "crc32": "2B401787",
    "size": 524288,
@@ -6311,7 +6367,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
@@ -8738,6 +8794,34 @@
     }
    ]
   },
+  "4413A86E": {
+   "crc32": "4413A86E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "474ead46ba971741",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "4413A86E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.2.bps",
+     "sha256": "474ead46ba971741b5ba9a77296d896fa6a6a6150dca24ab1fc4800b8537d8cc",
+     "size": 258480,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.2.bps` | normal | 4413A86E |\n| `BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | E0E50493 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.2.bps\" \"Bakusou Dekotora …"
+    }
+   ]
+  },
   "448B11D2": {
    "crc32": "448B11D2",
    "size": 262144,
@@ -9766,6 +9850,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9",
      "notes": "**Love Hina Party** (ラブひなパーティー) brings Keitaro and the residents of Hinata House to the Game Boy Color. Follow the story, answer questions about the anime and try the minigames. The collection screens keep track of the endings, quizzes and minigames you've unlocked.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Love.Hina.Party.GBC.EN.v0.9.bps` to your own clean copy of **Love Hina Party (Japan).gbc** (2 MiB, CRC32 `034D2686`) with Floating IPS, beat or ROM Patcher JS.\n\n| Patch | Patched ROM CRC32 |\n| --- | --- |\n| `Love.Hina.Party.GBC.EN.v0.9.bps` | `4A87911A` |\n\nWith Floating IPS on the command line\n\n```\nflips --apply \"Love.Hina.Party.GBC.EN.v0.9.bps\" \"Love Hina Party (Japan).gbc\" \"Love Hina Party (EN v0.9).gbc\"\n```\n\nStart the patched game normally. Avoid loading emulator states made with an earlier version. When a dialogue fills three lines, release A and press it again to read the next page.\n\nThe main ZIP contains the patch, this README and the screenshot collage. No ROM is included.\n\n## What is translated\n\n- Story dialogue, quiz questions and answer choices.\n- Title screen, options, collection menus, save and load screens and confirmation messages.\n- Ten speaker nameplates, with the original expressions beside them.\n\n## How it …"
+    }
+   ]
+  },
+  "4A99DCCF": {
+   "crc32": "4A99DCCF",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1cb662f068f35283",
+     "game": "Medarot 4: Kuwagata Version",
+     "variant": "medarot-4-kuwagata-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6A29B9D8",
+     "target_crc32": "4A99DCCF",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.2/medarot-4-kuwagata-en-1.0.2.bps",
+     "sha256": "1cb662f068f35283e1fd06e0bd90e40d4c6ca8171e74aeb6b2d0bd2ca953194c",
+     "size": 718718,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kuwagata ROM (CRC32 6A29B9D8). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     }
    ]
   },
@@ -12260,34 +12372,6 @@
     }
    ]
   },
-  "58C17067": {
-   "crc32": "58C17067",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "54c3a1525be8e6db",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "58C17067",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.bps",
-     "sha256": "54c3a1525be8e6dbeef23197abbe6e2f2f88b3e78e7ece44922f676ca451be45",
-     "size": 258354,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
-    }
-   ]
-  },
   "58F26F36": {
    "crc32": "58F26F36",
    "size": 2097152,
@@ -13462,7 +13546,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C192A368",
@@ -13769,34 +13853,6 @@
     }
    ],
    "produced_by": []
-  },
-  "625E5111": {
-   "crc32": "625E5111",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "dc989fb8ccbf603b",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "625E5111",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "dc989fb8ccbf603bb0c1ee71a0b2dcb8d28266ce9506f4a9108757c5484783bd",
-     "size": 259154,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
-    }
-   ]
   },
   "62689EF7": {
    "crc32": "62689EF7",
@@ -15196,44 +15252,44 @@
    ],
    "patches": [
     {
-     "id": "d62103d08ef4d019",
+     "id": "1cb662f068f35283",
      "game": "Medarot 4: Kuwagata Version",
-     "variant": "medarot-4-kuwagata-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-4-kuwagata-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6A29B9D8",
-     "target_crc32": "CAA8C683",
+     "target_crc32": "4A99DCCF",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.1/medarot-4-kuwagata-en-1.0.1.bps",
-     "sha256": "d62103d08ef4d019cc59b4c1a63e1106f5381d4282e58aed478eecb274cea194",
-     "size": 718719,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.2/medarot-4-kuwagata-en-1.0.2.bps",
+     "sha256": "1cb662f068f35283e1fd06e0bd90e40d4c6ca8171e74aeb6b2d0bd2ca953194c",
+     "size": 718718,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1",
-     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 6A29B9D8); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kuwagata ROM (CRC32 6A29B9D8). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     },
     {
-     "id": "1f533f4b94806bf8",
+     "id": "8d8168cfc7e3e0a2",
      "game": "Medarot 4: Kuwagata Version",
-     "variant": "medarot-4-kuwagata-en-medarot-names-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-4-kuwagata-en-medarot-names-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6A29B9D8",
-     "target_crc32": "95E19761",
+     "target_crc32": "9C27BCD0",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.1/medarot-4-kuwagata-en-medarot-names-1.0.1.bps",
-     "sha256": "1f533f4b94806bf8e012db2ae4c3d4da25e37bea04c31cee25bf468e10f5b34f",
-     "size": 717659,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.2/medarot-4-kuwagata-en-medarot-names-1.0.2.bps",
+     "sha256": "8d8168cfc7e3e0a240373176328d5cf802fd64ad2bbfaad4db3780a1a2f6b80d",
+     "size": 717658,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1",
-     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 6A29B9D8); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kuwagata ROM (CRC32 6A29B9D8). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     },
     {
      "id": "6e3a6455eb2d87ae",
@@ -15274,6 +15330,46 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Setup on the title screen. Original ROM CRC32 6A29B9D8.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
+    },
+    {
+     "id": "d62103d08ef4d019",
+     "game": "Medarot 4: Kuwagata Version",
+     "variant": "medarot-4-kuwagata-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6A29B9D8",
+     "target_crc32": "CAA8C683",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.1/medarot-4-kuwagata-en-1.0.1.bps",
+     "sha256": "d62103d08ef4d019cc59b4c1a63e1106f5381d4282e58aed478eecb274cea194",
+     "size": 718719,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1",
+     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 6A29B9D8); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
+    },
+    {
+     "id": "1f533f4b94806bf8",
+     "game": "Medarot 4: Kuwagata Version",
+     "variant": "medarot-4-kuwagata-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6A29B9D8",
+     "target_crc32": "95E19761",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.1/medarot-4-kuwagata-en-medarot-names-1.0.1.bps",
+     "sha256": "1f533f4b94806bf8e012db2ae4c3d4da25e37bea04c31cee25bf468e10f5b34f",
+     "size": 717659,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1",
+     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 6A29B9D8); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kuwagata/README.md"
     }
    ],
    "produced_by": []
@@ -16909,7 +17005,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DF8B2B20",
@@ -17369,44 +17465,44 @@
    ],
    "patches": [
     {
-     "id": "9e612f48fe1f9cd5",
+     "id": "a141fdf44ed876b0",
      "game": "Super Chinese Land 1-2-3'",
-     "variant": "super-chinese-land-123-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "super-chinese-land-123-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
-     "target_crc32": "06027EE7",
+     "target_crc32": "2B18A8FE",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-1.0.2.bps",
-     "sha256": "9e612f48fe1f9cd5311ab448be9d11459e7ff15d9b6167457b51c40215bc677f",
-     "size": 100595,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.3/super-chinese-land-123-en-1.0.3.bps",
+     "sha256": "a141fdf44ed876b089e2b43c442190b53677aba67d065aac7c87a2daddc780b0",
+     "size": 100782,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
-     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3",
+     "notes": "Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 7D1D8FDC).\n\nPatch details and instructions"
     },
     {
-     "id": "90b73ae3ca4b88d6",
+     "id": "07b63db1c655e160",
      "game": "Super Chinese Land 1-2-3'",
-     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.2",
-     "version": "1.0.2",
+     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D1D8FDC",
-     "target_crc32": "3169F741",
+     "target_crc32": "AD3B1F9A",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-compatibility-edition-1.0.2.bps",
-     "sha256": "90b73ae3ca4b88d64a1c43d97c3053c898099c69fd489106ce474fff9ba2a6fe",
-     "size": 100936,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.3/super-chinese-land-123-en-compatibility-edition-1.0.3.bps",
+     "sha256": "07b63db1c655e160e178aa9caacf70983fb1ca2edae174f860590bbe5593f0de",
+     "size": 101142,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
-     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3",
+     "notes": "Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 7D1D8FDC).\n\nPatch details and instructions"
     },
     {
      "id": "c3c275e0f8826722",
@@ -17427,6 +17523,46 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC; the patched ROM's CRC32 is 2673A803. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md"
+    },
+    {
+     "id": "9e612f48fe1f9cd5",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "06027EE7",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-1.0.2.bps",
+     "sha256": "9e612f48fe1f9cd5311ab448be9d11459e7ff15d9b6167457b51c40215bc677f",
+     "size": 100595,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
+    },
+    {
+     "id": "90b73ae3ca4b88d6",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "3169F741",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.2/super-chinese-land-123-en-compatibility-edition-1.0.2.bps",
+     "sha256": "90b73ae3ca4b88d64a1c43d97c3053c898099c69fd489106ce474fff9ba2a6fe",
+     "size": 100936,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2",
+     "notes": "English translation patch v1.0.2 (made with AI). Fixes a station sign in game 2 that read GJ (now Stn), and one line in game 3' now says Ki Arts like its menu. Apply to the original Super Chinese Land 1-2-3' (Japan), CRC32 7D1D8FDC (not to an earlier patched build); the patched ROM's CRC32 is 06027EE7. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/super-chinese-land-123/README.md\n\nAdded 2026-12-23: `super-chinese-land-123-en-compatibility-edition-1.0.2.bps`, a second patch for emulators that cannot start the games from the standard one (patched CRC32 3169F741). Apply one of the two to the original ROM."
     },
     {
      "id": "4aa1441c9a107d60",
@@ -20412,44 +20548,44 @@
    ],
    "patches": [
     {
-     "id": "54c3a1525be8e6db",
+     "id": "474ead46ba971741",
      "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
-     "target_crc32": "58C17067",
+     "target_crc32": "4413A86E",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.bps",
-     "sha256": "54c3a1525be8e6dbeef23197abbe6e2f2f88b3e78e7ece44922f676ca451be45",
-     "size": 258354,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.2.bps",
+     "sha256": "474ead46ba971741b5ba9a77296d896fa6a6a6150dca24ab1fc4800b8537d8cc",
+     "size": 258480,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.2.bps` | normal | 4413A86E |\n| `BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | E0E50493 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.2.bps\" \"Bakusou Dekotora …"
     },
     {
-     "id": "dc989fb8ccbf603b",
+     "id": "f8dbfdca667803bc",
      "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
-     "target_crc32": "625E5111",
+     "target_crc32": "E0E50493",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "dc989fb8ccbf603bb0c1ee71a0b2dcb8d28266ce9506f4a9108757c5484783bd",
-     "size": 259154,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "f8dbfdca667803bcf9ad22e1cf929327ccdef7fbe152063374bab51780fb442f",
+     "size": 259278,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.1.bps` | normal | 58C17067 |\n| `BakusouDekotora.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 625E5111 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.1.bps\" \"Bakusou Dekotora …"
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.2.bps` | normal | 4413A86E |\n| `BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | E0E50493 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.2.bps\" \"Bakusou Dekotora …"
     }
    ],
    "produced_by": []
@@ -20862,7 +20998,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6A29B9D8",
@@ -21697,6 +21833,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
      "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.bps` | mixed case | 9BDDAFEB |\n| `Perfect.Choro.Q.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | C3FB4B25 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.3.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
+  },
+  "9C27BCD0": {
+   "crc32": "9C27BCD0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8d8168cfc7e3e0a2",
+     "game": "Medarot 4: Kuwagata Version",
+     "variant": "medarot-4-kuwagata-en-medarot-names-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6A29B9D8",
+     "target_crc32": "9C27BCD0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.2/medarot-4-kuwagata-en-medarot-names-1.0.2.bps",
+     "sha256": "8d8168cfc7e3e0a240373176328d5cf802fd64ad2bbfaad4db3780a1a2f6b80d",
+     "size": 717658,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kuwagata ROM (CRC32 6A29B9D8). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     }
    ]
   },
@@ -24451,6 +24615,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
      "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
+    }
+   ]
+  },
+  "AD3B1F9A": {
+   "crc32": "AD3B1F9A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "07b63db1c655e160",
+     "game": "Super Chinese Land 1-2-3'",
+     "variant": "super-chinese-land-123-en-compatibility-edition-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D1D8FDC",
+     "target_crc32": "AD3B1F9A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/super-chinese-land-123-v1.0.3/super-chinese-land-123-en-compatibility-edition-1.0.3.bps",
+     "sha256": "07b63db1c655e160e178aa9caacf70983fb1ca2edae174f860590bbe5593f0de",
+     "size": 101142,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3",
+     "notes": "Shop and inn signs now read SHOP and INN in games 2 and 3′. The Red Sword has the same name in the shop and pickup message. Both the standard and Compatibility Edition patches include these changes. Apply only one patch.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 7D1D8FDC).\n\nPatch details and instructions"
     }
    ]
   },
@@ -27796,44 +27988,44 @@
    ],
    "patches": [
     {
-     "id": "5a402ae90d04069c",
+     "id": "e61fc015163c311a",
      "game": "Medarot 4: Kabuto Version",
-     "variant": "medarot-4-kabuto-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-4-kabuto-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C192A368",
-     "target_crc32": "6062F88F",
+     "target_crc32": "D3E79F9D",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.1/medarot-4-kabuto-en-1.0.1.bps",
-     "sha256": "5a402ae90d04069cbe13a9e27446c8db6319f841eec77453058d5007721e6b1b",
-     "size": 718507,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.2/medarot-4-kabuto-en-1.0.2.bps",
+     "sha256": "e61fc015163c311aeca3f4f21d485a0b5caf939ddb33d738056cb6286c7c64b0",
+     "size": 718506,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1",
-     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 C192A368); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kabuto ROM (CRC32 C192A368). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     },
     {
-     "id": "21b114051823f020",
+     "id": "d7fa87fd71d6d8ff",
      "game": "Medarot 4: Kabuto Version",
-     "variant": "medarot-4-kabuto-en-medarot-names-1.0.1",
-     "version": "1.0.1",
+     "variant": "medarot-4-kabuto-en-medarot-names-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C192A368",
-     "target_crc32": "E93B901B",
+     "target_crc32": "E5EA42D9",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.1/medarot-4-kabuto-en-medarot-names-1.0.1.bps",
-     "sha256": "21b114051823f02036b277dc8690f1173b1e4c7302269668fb55e54a677d7648",
-     "size": 717420,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.2/medarot-4-kabuto-en-medarot-names-1.0.2.bps",
+     "sha256": "d7fa87fd71d6d8ff0f8cbcf692af21505cdce3eeeccf662dc6f5a8917abd1f8d",
+     "size": 717419,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1",
-     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 C192A368); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kabuto ROM (CRC32 C192A368). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     },
     {
      "id": "dbf7f24a8da17497",
@@ -27874,6 +28066,46 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting under Setup on the title screen. Original ROM CRC32 C192A368.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
+    },
+    {
+     "id": "5a402ae90d04069c",
+     "game": "Medarot 4: Kabuto Version",
+     "variant": "medarot-4-kabuto-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C192A368",
+     "target_crc32": "6062F88F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.1/medarot-4-kabuto-en-1.0.1.bps",
+     "sha256": "5a402ae90d04069cbe13a9e27446c8db6319f841eec77453058d5007721e6b1b",
+     "size": 718507,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1",
+     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 C192A368); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
+    },
+    {
+     "id": "21b114051823f020",
+     "game": "Medarot 4: Kabuto Version",
+     "variant": "medarot-4-kabuto-en-medarot-names-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C192A368",
+     "target_crc32": "E93B901B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.1/medarot-4-kabuto-en-medarot-names-1.0.1.bps",
+     "sha256": "21b114051823f02036b277dc8690f1173b1e4c7302269668fb55e54a677d7648",
+     "size": 717420,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1",
+     "notes": "v1.0.1: fixes an empty text box in Terms, name entry, Link Dark Robo and Dark Robattle screens, letters lost after long names, and translates the last Japanese lettering found. Both editions (Medabots names or Medarot names). Patch a fresh copy of the Japanese ROM (CRC32 C192A368); saves carry over.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-4-kabuto/README.md"
     }
    ],
    "produced_by": []
@@ -29590,7 +29822,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6A29B9D8",
@@ -29920,6 +30152,34 @@
     }
    ],
    "produced_by": []
+  },
+  "CC5486A5": {
+   "crc32": "CC5486A5",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eab4a4289ab62eec",
+     "game": "Legend: Ashita e no Tsubasa",
+     "variant": "legend-tsubasa-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FC20EBF0",
+     "target_crc32": "CC5486A5",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/legend-tsubasa-v1.1/legend-tsubasa-en-v1.1.bps",
+     "sha256": "eab4a4289ab62eec126229423b8e8c34ab25fa9d060e356bbadc054f54e8acc7",
+     "size": 42642,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1",
+     "notes": "Press Start to confirm a name of one to six characters. B deletes a character. A still confirms a full name. This update clears a stray graphic on the naming screen, displays Hot Scorpion and Scorpion Crab in full, and fixes overlapping prompts, brief flashes of battle text, missing boss dialogue and pauses at rest stops and in caves.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 FC20EBF0).\n\nPatch details and instructions"
+    }
+   ]
   },
   "CD6476FC": {
    "crc32": "CD6476FC",
@@ -30817,6 +31077,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1",
      "notes": "# Gem Gem English v1.0.1\n\nNumbers now line up with names and labels on the file screens, in Sound Mode and on the area displays. The level symbols and battle HP readouts use the same baseline. Battle messages, nameplates, pickup text, staff cards and The End are now centered to within half a pixel. The title art, game balance, name codes and save layout are unchanged.\n\nApply `gem-gem-en-v1.0.1.bps` to the Japanese Game Boy game with CRC32 `A64A8710`. The result has CRC32 `D3C92774`. Use an English save or start fresh. Japanese saves use a different alphabet and their names will display as unrelated characters.\n\nPress Start to accept a name up to eight characters long. An empty name gives Ender. Enter Tamayama for Sound Mode. A+B on the map opens Give up. A+B+Select+Start resets the game. The original has disabled name codes for the ending and area presets, plus an unused pickup with no name. No debug menu was found.\n\nTested with scripted PyBoy runs from a fresh game, including a 90-minute movement and battle route. Separate emulator tests selected item and monster IDs, area transitions and the ending to check the complete text and staff roll. The scripted walk did not solve every room in sequence. Sound Mode checks covered the selectors only. All three slots loaded test saves from v1.0.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nSee the game page for screenshots, patching instructions and AI translation credits."
+    }
+   ]
+  },
+  "D3E79F9D": {
+   "crc32": "D3E79F9D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e61fc015163c311a",
+     "game": "Medarot 4: Kabuto Version",
+     "variant": "medarot-4-kabuto-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C192A368",
+     "target_crc32": "D3E79F9D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.2/medarot-4-kabuto-en-1.0.2.bps",
+     "sha256": "e61fc015163c311aeca3f4f21d485a0b5caf939ddb33d738056cb6286c7c64b0",
+     "size": 718506,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kabuto ROM (CRC32 C192A368). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     }
    ]
   },
@@ -32692,13 +32980,33 @@
    ],
    "patches": [
     {
+     "id": "e4d0a7714fdfcdc2",
+     "game": "Dai-2-ji Super Robot Taisen G",
+     "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DF8B2B20",
+     "target_crc32": "18E21AD7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dai-2-ji-super-robot-taisen-g-v1.0.1/dai-2-ji-super-robot-taisen-g-en-v1.0.1.bps",
+     "sha256": "e4d0a7714fdfcdc2bd6cdf266f2b396dc387cd0b17e8bab6d3c7ca280e017b21",
+     "size": 125419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1",
+     "notes": "The title menu now lines up with the cursor on Game Boy and Super Game Boy. This update also fixes clipped ability and unit names, battle quote spacing, the K-17 floor marking and the Grendizer equipment menu.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 DF8B2B20).\n\nPatch details and instructions"
+    },
+    {
      "id": "4314bd396a127761",
      "game": "Dai-2-ji Super Robot Taisen G",
      "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DF8B2B20",
@@ -32818,6 +33126,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9",
      "notes": "**Hamster Paradise 2** (Atlus, 2000) is a cozy pet game for all ages. Pick a hamster at the Ham Center, feed it, keep its cage clean, take it to town and to the park, play mini games to earn money and buy toys and new parts for the cage. When it is happy and grown up it can get married, and you go on with one of its babies. There is also an album with many kinds of hamsters, a family card, and a rumor about a hamster that can talk.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Paradise 2 (Japan)*, 2 MB, CRC32 542C78B6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterParadise2.GBC.EN.v0.9.bps` | normal | 7C6F380B |\n| `HamsterParadise2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F4892A6F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterParadise2.GBC.EN.v0.9.bps\" \"Hamster Paradise 2 (Japan).gbc\" \"Hamster Paradise 2 (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
+  "E0E50493": {
+   "crc32": "E0E50493",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f8dbfdca667803bc",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "E0E50493",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "f8dbfdca667803bcf9ad22e1cf929327ccdef7fbe152063374bab51780fb442f",
+     "size": 259278,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.2.bps` | normal | 4413A86E |\n| `BakusouDekotora.GBC.EN.v0.9.2.ALL.CAPS.bps` | ALL CAPS | E0E50493 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.2.bps\" \"Bakusou Dekotora …"
     }
    ]
   },
@@ -33663,6 +33999,34 @@
     }
    ]
   },
+  "E5EA42D9": {
+   "crc32": "E5EA42D9",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d7fa87fd71d6d8ff",
+     "game": "Medarot 4: Kabuto Version",
+     "variant": "medarot-4-kabuto-en-medarot-names-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C192A368",
+     "target_crc32": "E5EA42D9",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kabuto-v1.0.2/medarot-4-kabuto-en-medarot-names-1.0.2.bps",
+     "sha256": "d7fa87fd71d6d8ff0f8cbcf692af21505cdce3eeeccf662dc6f5a8917abd1f8d",
+     "size": 717419,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2",
+     "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kabuto ROM (CRC32 C192A368). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
+    }
+   ]
+  },
   "E655632C": {
    "crc32": "E655632C",
    "size": 4194304,
@@ -34298,7 +34662,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "FC20EBF0",
@@ -34326,7 +34690,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "C192A368",
@@ -37163,13 +37527,33 @@
    ],
    "patches": [
     {
+     "id": "eab4a4289ab62eec",
+     "game": "Legend: Ashita e no Tsubasa",
+     "variant": "legend-tsubasa-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FC20EBF0",
+     "target_crc32": "CC5486A5",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/legend-tsubasa-v1.1/legend-tsubasa-en-v1.1.bps",
+     "sha256": "eab4a4289ab62eec126229423b8e8c34ab25fa9d060e356bbadc054f54e8acc7",
+     "size": 42642,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1",
+     "notes": "Press Start to confirm a name of one to six characters. B deletes a character. A still confirms a full name. This update clears a stray graphic on the naming screen, displays Hot Scorpion and Scorpion Crab in full, and fixes overlapping prompts, brief flashes of battle text, missing boss dialogue and pauses at rest stops and in caves.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 FC20EBF0).\n\nPatch details and instructions"
+    },
+    {
      "id": "4bbe8c3132566284",
      "game": "Legend: Ashita e no Tsubasa",
      "variant": "legend-tsubasa-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "FC20EBF0",

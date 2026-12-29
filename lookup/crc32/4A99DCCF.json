@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4A99DCCF"
+ },
+ "crc32": "4A99DCCF",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1cb662f068f35283",
+   "game": "Medarot 4: Kuwagata Version",
+   "variant": "medarot-4-kuwagata-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6A29B9D8",
+   "target_crc32": "4A99DCCF",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/medarot-4-kuwagata-v1.0.2/medarot-4-kuwagata-en-1.0.2.bps",
+   "sha256": "1cb662f068f35283e1fd06e0bd90e40d4c6ca8171e74aeb6b2d0bd2ca953194c",
+   "size": 718718,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2",
+   "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kuwagata ROM (CRC32 6A29B9D8). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
+  }
+ ]
+}

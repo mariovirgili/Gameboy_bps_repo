@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "18E21AD7"
+ },
+ "crc32": "18E21AD7",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e4d0a7714fdfcdc2",
+   "game": "Dai-2-ji Super Robot Taisen G",
+   "variant": "dai-2-ji-super-robot-taisen-g-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DF8B2B20",
+   "target_crc32": "18E21AD7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/dai-2-ji-super-robot-taisen-g-v1.0.1/dai-2-ji-super-robot-taisen-g-en-v1.0.1.bps",
+   "sha256": "e4d0a7714fdfcdc2bd6cdf266f2b396dc387cd0b17e8bab6d3c7ca280e017b21",
+   "size": 125419,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1",
+   "notes": "The title menu now lines up with the cursor on Game Boy and Super Game Boy. This update also fixes clipped ability and unit names, battle quote spacing, the K-17 floor marking and the Grendizer equipment menu.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 DF8B2B20).\n\nPatch details and instructions"
+  }
+ ]
+}

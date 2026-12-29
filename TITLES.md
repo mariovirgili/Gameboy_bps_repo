@@ -27,7 +27,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
-| ✅ | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
+| ✅ | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | Bakuten Shoot Beyblade | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
 | ✅ | Barcode Taisen Bardigun | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
@@ -57,7 +57,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Cyborg Kuro-chan - Devil Fukkatsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 | ✅ | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9) |
-| ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
+| ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1) |
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
@@ -163,7 +163,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Konchuu Hakase 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
 | ✅ | Konchuu Hakase 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 | ✅ | Koukiatsu Boy | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1) |
-| ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
+| ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1) |
 | ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
 | ✅ | Love Hina Party | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
@@ -184,8 +184,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Medarot 3 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.2) |
 | ✅ | Medarot 3 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.2) |
 | ✅ | Medarot 3 - Parts Collection - Z kara no Chousenjou | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
-| ✅ | Medarot 4 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1) |
-| ✅ | Medarot 4 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1) |
+| ✅ | Medarot 4 - Kabuto Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2) |
+| ✅ | Medarot 4 - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2) |
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kabuto | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2) |
 | ✅ | Medarot 5 - Susutake Mura no Tenkousei - Kuwagata | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
 | ✅ | Medarot Cardrobottle - Kuwagata Version | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0) |
@@ -286,7 +286,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4) |
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1) |
-| ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
+| ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3) |
 | ✅ | Super Chinese Land 3 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0) |
 | ✅ | Super Doll Licca-chan - Kisekae Daisakusen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |
 | ✅ | Super Gals! Kotobuki Ran | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperGals1GBC_0.9) |
@@ -392,7 +392,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Crayon Shin-chan 4 - Ora no Itazura Daihenshin | `37D4AA8C` | — |
 |  | Cult Jump | `943059BA` | — |
 |  | Cult Master - Ultraman ni Miserarete | `C3EB82EF` | — |
-| ✅ | **Dai-2-ji Super Robot Taisen G** | `DF8B2B20` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0) |
+| ✅ | **Dai-2-ji Super Robot Taisen G** | `DF8B2B20` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone** | `26D2D5C2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | **Daiku no Gen-san - Robot Teikoku no Yabou** | `70819E03` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaikuNoGensanGB_0.9) |
 |  | Daisenryaku | `C8F80D90` | — |
@@ -557,7 +557,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Koukiatsu Boy** | `53FF8041` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1) |
 |  | Kuma no Puutarou - Takara Sagashi da Ooiri Game Battle! | `F01D0B87` | — |
 |  | Kuusou Kagaku Sekai Gulliver Boy - Kuusou Kagaku Puzzle Purittopon!! | `FB291E78` | — |
-| ✅ | **Legend - Ashita e no Tsubasa** | `FC20EBF0` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.0) |
+| ✅ | **Legend - Ashita e no Tsubasa** | `FC20EBF0` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1) |
 |  | Little Master - Raikuban no Densetsu | `31CD9670` | — |
 |  | Little Master 2 - Raikou no Kishi | `187DE7F8` | — |
 |  | Lunar Lander | `030D2054` | — |
@@ -743,7 +743,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Super Bikkuriman - Densetsu no Sekiban | `C1E1A041` | — |
 |  | Super Black Bass Pocket 2 | `68A553B6` | — |
 | ✅ | **Super Chinese Fighter GB** | `B526A116` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1) |
-| ✅ | **Super Chinese Land 1-2-3'** | `7D1D8FDC` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.2) |
+| ✅ | **Super Chinese Land 1-2-3'** | `7D1D8FDC` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3) |
 | ✅ | **Super Chinese Land 3** | `E01CAF0B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0) |
 |  | Super Momotarou Dentetsu | `4CA6D91A` | — |
 | ✅ | **Super Momotarou Dentetsu II** | `E8B4891F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-momotarou-dentetsu-2-v1.0) |
@@ -824,7 +824,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | **Bad Badtz-Maru Robo Battle** | `4DD29B09` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
 | ✅ | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | `5C95D5A2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
-| ✅ | **Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu** | `92C8B9B5` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
+| ✅ | **Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu** | `92C8B9B5` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | **Bakuten Shoot Beyblade** | `BC306EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
 |  | Balloon Fight GB | `D2AF64CE` | — |
 | ✅ | **Barcode Taisen Bardigun** | `DDFCF4B7` `F6D291A9` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
@@ -1029,8 +1029,8 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Medarot 3 - Kabuto Version** | `E655632C` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kabuto-v1.0.2) |
 | ✅ | **Medarot 3 - Kuwagata Version** | `BC617834` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-3-kuwagata-v1.0.2) |
 | ✅ | **Medarot 3 - Parts Collection - Z kara no Chousenjou** | `EE2D977F` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Medarot3PartsCollectionGBC_0.9) |
-| ✅ | **Medarot 4 - Kabuto Version** | `C192A368` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.1) |
-| ✅ | **Medarot 4 - Kuwagata Version** | `6A29B9D8` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.1) |
+| ✅ | **Medarot 4 - Kabuto Version** | `C192A368` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kabuto-v1.0.2) |
+| ✅ | **Medarot 4 - Kuwagata Version** | `6A29B9D8` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-4-kuwagata-v1.0.2) |
 | ✅ | **Medarot 5 - Susutake Mura no Tenkousei - Kabuto** | `A3C1756E` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.2) |
 | ✅ | **Medarot 5 - Susutake Mura no Tenkousei - Kuwagata** | `014083A8` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kuwagata-v1.2) |
 |  | Medarot Cardrobottle - Kabuto Version | `4F03D80A` | — |
