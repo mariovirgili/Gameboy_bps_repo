@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 201 |
+| Game Boy Color | 385 | 202 |
 
-Last change to the patch catalog: 2026-12-28.
+Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (307)
+## Titles with translation patches (308)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -117,6 +117,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | Hamster Paradise 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9) |
 | ✅ | Hamster Paradise 3 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | Hamster Paradise 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |
+| ✅ | Hanasaka Tenshi Tenten-kun no Beat Breaker | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 | ✅ | Hero Hero-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
@@ -938,7 +939,7 @@ Last change to the patch catalog: 2026-12-28.
 | ✅ | **Hamster Paradise 3** | `14CAC67C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | **Hamster Paradise 4** | `C460DC88` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |
 |  | Hana Yori Dango - Another Love Story | `469F0284` | — |
-|  | Hanasaka Tenshi Tenten-kun no Beat Breaker | `6E988C07` | — |
+| ✅ | **Hanasaka Tenshi Tenten-kun no Beat Breaker** | `6E988C07` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9) |
 | ✅ | **Hello Kitty no Beads Factory** | `12F74CD4` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 |  | Hello Kitty no Happy House | `159FE5E7` | — |
 |  | Hello Kitty no Magical Museum | `F6768930` | — |
