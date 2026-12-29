@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 223 |
+| Game Boy Color | 385 | 225 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (329)
+## Titles with translation patches (331)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -94,6 +94,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Game Boy Wars 3 | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2) |
 | ✅ | Game Boy Wars Turbo | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-turbo-v1.2) |
 | ✅ | Game Boy Wars Turbo - Famitsu Version | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameBoyWarsTurboGB_0.9) |
+| ✅ | Game Conveni 21 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9) |
 | ✅ | Game de Hakken!! Tamagotchi - Osutchi to Mesutchi | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tama-osumesu-v1.1) |
 | ✅ | Game de Hakken!! Tamagotchi 2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9) |
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
@@ -226,6 +227,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0.1) |
 | ✅ | Ohasuta Dance Dance Revolution GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
+| ✅ | Ohasuta Yama-chan & Raymond | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
 | ✅ | Oide Rascal | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
 | ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
@@ -925,7 +927,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Gambler Densetsu Tetsuya - Shinjuku Tenun Hen | `28356950` `91739DEF` | — |
 |  | Game Boy Wars 2 | `C69DC37B` | — |
 | ✅ | **Game Boy Wars 3** | `30C26262` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/game-boy-wars-3-v1.0.2) |
-|  | Game Conveni 21 | `994314B3` | — |
+| ✅ | **Game Conveni 21** | `994314B3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9) |
 | ✅ | **Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!** | `73311CFA` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.4) |
@@ -1088,7 +1090,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Nobunaga no Yabou - Game Boy Ban 2 | `233862D0` | — |
 |  | Nushi Tsuri Adventure - Kite no Bouken | `AC52F6EF` | — |
 | ✅ | **Ohasuta Dance Dance Revolution GB** | `E338C118` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
-|  | Ohasuta Yama-chan & Raymond | `840EF32F` | — |
+| ✅ | **Ohasuta Yama-chan & Raymond** | `840EF32F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
 | ✅ | **Oide Rascal** | `9E0799F4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
 |  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
 |  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |

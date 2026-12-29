@@ -6411,6 +6411,34 @@
    ],
    "produced_by": []
   },
+  "2EA32DA2": {
+   "crc32": "2EA32DA2",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0ab6fc7948340130",
+     "game": "Ohasuta Yama-chan and Raymond",
+     "variant": "OhasutaYamachanRaymond.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "840EF32F",
+     "target_crc32": "2EA32DA2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaYamachanRaymondGBC_0.9/OhasutaYamachanRaymond.EN.v0.9.bps",
+     "sha256": "0ab6fc7948340130993bf3ec33b9b537f3520257b6ec24c657b47d01ab8c0e51",
+     "size": 5378,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9",
+     "notes": "**Ohasuta Yama-chan & Raymond** (Epoch, 1999) is an action puzzle with the two hosts of *Oha Sta*, a Japanese morning show for children. Dr. Ohanomizu has kidnapped the Oha Girl, and Yama-chan and Raymond climb through his building full of traps, alone or together over the link cable. There is also a small lottery game with ladders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible)*, 256 KB, CRC32 840EF32F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaYamachanRaymond.EN.v0.9.bps` | normal | 2EA32DA2 |\n| `OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0064CC1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaYamachanRaymond.EN.v0.9.bps\" \"Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Ohasuta Yama-chan and Raymond (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "2EA8D9D4": {
    "crc32": "2EA8D9D4",
    "size": 1048576,
@@ -19370,6 +19398,57 @@
     }
    ]
   },
+  "840EF32F": {
+   "crc32": "840EF32F",
+   "size": 262144,
+   "names": [
+    "Ohasuta Yama-chan & Raymond",
+    "Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "0ab6fc7948340130",
+     "game": "Ohasuta Yama-chan and Raymond",
+     "variant": "OhasutaYamachanRaymond.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "840EF32F",
+     "target_crc32": "2EA32DA2",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaYamachanRaymondGBC_0.9/OhasutaYamachanRaymond.EN.v0.9.bps",
+     "sha256": "0ab6fc7948340130993bf3ec33b9b537f3520257b6ec24c657b47d01ab8c0e51",
+     "size": 5378,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9",
+     "notes": "**Ohasuta Yama-chan & Raymond** (Epoch, 1999) is an action puzzle with the two hosts of *Oha Sta*, a Japanese morning show for children. Dr. Ohanomizu has kidnapped the Oha Girl, and Yama-chan and Raymond climb through his building full of traps, alone or together over the link cable. There is also a small lottery game with ladders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible)*, 256 KB, CRC32 840EF32F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaYamachanRaymond.EN.v0.9.bps` | normal | 2EA32DA2 |\n| `OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0064CC1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaYamachanRaymond.EN.v0.9.bps\" \"Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Ohasuta Yama-chan and Raymond (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "016124de0be584f4",
+     "game": "Ohasuta Yama-chan and Raymond",
+     "variant": "OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "840EF32F",
+     "target_crc32": "D0064CC1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaYamachanRaymondGBC_0.9/OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "016124de0be584f40518029d10623c45a34c95385e78b84e099ac672dc55b91b",
+     "size": 5087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9",
+     "notes": "**Ohasuta Yama-chan & Raymond** (Epoch, 1999) is an action puzzle with the two hosts of *Oha Sta*, a Japanese morning show for children. Dr. Ohanomizu has kidnapped the Oha Girl, and Yama-chan and Raymond climb through his building full of traps, alone or together over the link cable. There is also a small lottery game with ladders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible)*, 256 KB, CRC32 840EF32F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaYamachanRaymond.EN.v0.9.bps` | normal | 2EA32DA2 |\n| `OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0064CC1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaYamachanRaymond.EN.v0.9.bps\" \"Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Ohasuta Yama-chan and Raymond (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "845BB677": {
    "crc32": "845BB677",
    "size": 524288,
@@ -22852,6 +22931,57 @@
      "notes": "First release. Apply to the original Command Master (Japan), CRC32 D10B5645. Patched CRC32: 991965DD. See games/command-master/README.md."
     }
    ]
+  },
+  "994314B3": {
+   "crc32": "994314B3",
+   "size": 1048576,
+   "names": [
+    "Game Conveni 21",
+    "Game Conveni 21 (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "28c33b182900fd32",
+     "game": "Game Conveni 21",
+     "variant": "GameConveni21.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "994314B3",
+     "target_crc32": "CE923CF9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameConveni21GBC_0.9/GameConveni21.EN.v0.9.bps",
+     "sha256": "28c33b182900fd32d3c662723e2d53eee4a463557854c119854c0358a935ce83",
+     "size": 94656,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9",
+     "notes": "**Game Conveni 21** (Starfish, 2000) is a \"convenience store\" of 21 small games on one cartridge: slide puzzle, seven card games and mah-jong, bass fishing, golf, air hockey, pachi-slot, a maze, a race, shooting ranges and more. Every game has its own help pages and gives you a password.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game Conveni 21 (Japan) (GB Compatible)*, 1 MB, CRC32 994314B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GameConveni21.EN.v0.9.bps` | normal | CE923CF9 |\n| `GameConveni21.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FFE410D4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GameConveni21.EN.v0.9.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9).gbc\"\n    flips --apply \"GameConveni21.EN.v0.9.ALL.CAPS.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    },
+    {
+     "id": "dcae3573a56e5f5a",
+     "game": "Game Conveni 21",
+     "variant": "GameConveni21.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "994314B3",
+     "target_crc32": "FFE410D4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameConveni21GBC_0.9/GameConveni21.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dcae3573a56e5f5a269db1cd50559eca379012147bc72cf4180daf7d1298f42a",
+     "size": 94678,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9",
+     "notes": "**Game Conveni 21** (Starfish, 2000) is a \"convenience store\" of 21 small games on one cartridge: slide puzzle, seven card games and mah-jong, bass fishing, golf, air hockey, pachi-slot, a maze, a race, shooting ranges and more. Every game has its own help pages and gives you a password.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game Conveni 21 (Japan) (GB Compatible)*, 1 MB, CRC32 994314B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GameConveni21.EN.v0.9.bps` | normal | CE923CF9 |\n| `GameConveni21.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FFE410D4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GameConveni21.EN.v0.9.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9).gbc\"\n    flips --apply \"GameConveni21.EN.v0.9.ALL.CAPS.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ],
+   "produced_by": []
   },
   "9949AABA": {
    "crc32": "9949AABA",
@@ -32212,6 +32342,34 @@
     }
    ]
   },
+  "CE923CF9": {
+   "crc32": "CE923CF9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "28c33b182900fd32",
+     "game": "Game Conveni 21",
+     "variant": "GameConveni21.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "994314B3",
+     "target_crc32": "CE923CF9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameConveni21GBC_0.9/GameConveni21.EN.v0.9.bps",
+     "sha256": "28c33b182900fd32d3c662723e2d53eee4a463557854c119854c0358a935ce83",
+     "size": 94656,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9",
+     "notes": "**Game Conveni 21** (Starfish, 2000) is a \"convenience store\" of 21 small games on one cartridge: slide puzzle, seven card games and mah-jong, bass fishing, golf, air hockey, pachi-slot, a maze, a race, shooting ranges and more. Every game has its own help pages and gives you a password.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game Conveni 21 (Japan) (GB Compatible)*, 1 MB, CRC32 994314B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GameConveni21.EN.v0.9.bps` | normal | CE923CF9 |\n| `GameConveni21.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FFE410D4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GameConveni21.EN.v0.9.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9).gbc\"\n    flips --apply \"GameConveni21.EN.v0.9.ALL.CAPS.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
+    }
+   ]
+  },
   "CEA8C2F9": {
    "crc32": "CEA8C2F9",
    "size": 1048576,
@@ -32321,6 +32479,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.0",
      "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - Red Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-red-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `CFFD8847`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ]
+  },
+  "D0064CC1": {
+   "crc32": "D0064CC1",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "016124de0be584f4",
+     "game": "Ohasuta Yama-chan and Raymond",
+     "variant": "OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "840EF32F",
+     "target_crc32": "D0064CC1",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OhasutaYamachanRaymondGBC_0.9/OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "016124de0be584f40518029d10623c45a34c95385e78b84e099ac672dc55b91b",
+     "size": 5087,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9",
+     "notes": "**Ohasuta Yama-chan & Raymond** (Epoch, 1999) is an action puzzle with the two hosts of *Oha Sta*, a Japanese morning show for children. Dr. Ohanomizu has kidnapped the Oha Girl, and Yama-chan and Raymond climb through his building full of traps, alone or together over the link cable. There is also a small lottery game with ladders.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible)*, 256 KB, CRC32 840EF32F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OhasutaYamachanRaymond.EN.v0.9.bps` | normal | 2EA32DA2 |\n| `OhasutaYamachanRaymond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0064CC1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OhasutaYamachanRaymond.EN.v0.9.bps\" \"Ohasuta Yama-chan & Raymond (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Ohasuta Yama-chan and Raymond (EN v0.9).gbc\"\n    flips --apply …"
     }
    ]
   },
@@ -40117,6 +40303,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2",
      "notes": "Battle animations can now be turned off in Options (this replaces the START + RIGHT shortcut), and a few faults are fixed. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: 277FA10A (medarot-pc-en-1.2.bps), FF97B24E (medarot-pc-en-medarot-names-1.2.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
+  "FFE410D4": {
+   "crc32": "FFE410D4",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dcae3573a56e5f5a",
+     "game": "Game Conveni 21",
+     "variant": "GameConveni21.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "994314B3",
+     "target_crc32": "FFE410D4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GameConveni21GBC_0.9/GameConveni21.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "dcae3573a56e5f5a269db1cd50559eca379012147bc72cf4180daf7d1298f42a",
+     "size": 94678,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameConveni21GBC_0.9",
+     "notes": "**Game Conveni 21** (Starfish, 2000) is a \"convenience store\" of 21 small games on one cartridge: slide puzzle, seven card games and mah-jong, bass fishing, golf, air hockey, pachi-slot, a maze, a race, shooting ranges and more. Every game has its own help pages and gives you a password.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game Conveni 21 (Japan) (GB Compatible)*, 1 MB, CRC32 994314B3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GameConveni21.EN.v0.9.bps` | normal | CE923CF9 |\n| `GameConveni21.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FFE410D4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GameConveni21.EN.v0.9.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9).gbc\"\n    flips --apply \"GameConveni21.EN.v0.9.ALL.CAPS.bps\" \"Game Conveni 21 (Japan) (GB Compatible).gbc\" \"Game Conveni 21 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game …"
     }
    ]
   }
