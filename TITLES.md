@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 222 |
+| Game Boy Color | 385 | 223 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (328)
+## Titles with translation patches (329)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -254,6 +254,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
 | ✅ | Power Pro Kun Pocket 2 | Game Boy Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4) |
+| ✅ | Pro Mahjong Kiwame II GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongKiwameIIGBGBC_0.9) |
 | ✅ | Pro Mahjong Tsuwamono GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9) |
 | ✅ | Pro Mahjong Tsuwamono GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | Puyo Puyo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0) |
@@ -1124,7 +1125,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Pop'n Music GB - Disney Tunes** | `48C3C6EF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9) |
 | ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
 | ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4) |
-|  | Pro Mahjong Kiwame II GB | `14F91F86` | — |
+| ✅ | **Pro Mahjong Kiwame II GB** | `14F91F86` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongKiwameIIGBGBC_0.9) |
 | ✅ | **Pro Mahjong Tsuwamono GB** | `1461D8D8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9) |
 | ✅ | **Pro Mahjong Tsuwamono GB 2** | `F03016F5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | **Puyo Puyo Gaiden - Puyo Wars** | `67350BC9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
