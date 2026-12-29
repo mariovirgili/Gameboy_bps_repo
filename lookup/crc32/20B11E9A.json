@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "20B11E9A"
+ },
+ "crc32": "20B11E9A",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "82cb023d724cc998",
+   "game": "Hana Yori Dango - Another Love Story",
+   "variant": "HanaYoriDango_EN_0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "469F0284",
+   "target_crc32": "20B11E9A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HanaYoriDangoGBC_0.9/HanaYoriDango_EN_0.9.bps",
+   "sha256": "82cb023d724cc998d3c98b0fe36a8bc6aec6202171730aa8be969d266826865d",
+   "size": 2132877,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9",
+   "notes": "# Hana Yori Dango - Another Love Story (GBC) – English v0.9\n\nAn unofficial AI-assisted English fan translation and ROM hacking project, shared as-is. Please do not upload it to ROM hacking sites.\n\n## What is translated\n- 10,757 mapped source dialogue pages, repaginated into 16,523 native English pages.\n- 735 mapped UI records plus direct system string edits.\n- English title, title menu, handset, mail, save/load and 70 textual sound-effect animations.\n\n## How to patch\nApply the BPS to your own unmodified Japanese ROM using Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n|---|---|---|\n| Original | 469F0284 | 2 MiB |\n| Patched | 20B11E9A | 4 MiB |\n\n## How it was made\nChatGPT reverse-engineered the dialogue pointers and encoding, translated mapped dialogue and UI, expanded and relocated text, drew English pixel lettering and tested representative screens in PyBoy. The technical kit contains build tools, README and HOWITSMADE, without ROM or private text tables.\n\n## Testing and limitations\nBPS reconstruction was verified byte for byte. Opening scenes, title menu, handset, mail, save/reload and continuation were tested in PyBoy. The mapped dialogue translation is complete; not every route was played, some debug or unmapped Japanese text/graphics may remain, and sound effects use simplified English lettering. Physical hardware was not tested.\n\nAll original game rights belong to their respective owners."
+  }
+ ]
+}

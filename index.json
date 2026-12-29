@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-29T21:50:29+00:00",
+  "generated_at": "2026-12-29T22:37:12+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 767,
+  "count": 770,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -11967,6 +11967,59 @@
         "release_notes": "**Hamster Monogatari GB + Magi Ham no Mahou Shoujo** (Culture Brain, 2002) is a cartridge with two games for all ages. In **Hamster Story GB** you raise a hamster for a strange old professor: choose its food, its cage and its training, watch it play, visit your friends and win the contests. In **Magiham's Magical Girl** a girl gets the gift of magic, turns into a hamster and goes on an adventure in Hamster World, to find out why there are no more acorns.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)*, 4 MB, CRC32 ABD59939) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.bps` | normal | 7AB53482 |\n| `HamsterMonogatariMagiHam.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A57723F0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterMonogatariMagiHam.GBC.EN.v0.9.bps\" \"Hamster Monogatari GB + Magi Ham no Mahou Shoujo …"
       },
       "first_seen": "2026-12-27"
+    },
+    {
+      "id": "82cb023d724cc998",
+      "game": "Hana Yori Dango - Another Love Story",
+      "variant": "HanaYoriDango_EN_0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "469F0284",
+      "target_crc32": "20B11E9A",
+      "source_rom": {
+        "crc32": "469F0284",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "20B11E9A",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "HanaYoriDango_EN_0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/HanaYoriDangoGBC_0.9/HanaYoriDango_EN_0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HanaYoriDangoGBC_0.9/HanaYoriDango_EN_0.9.bps",
+      "size": 2132877,
+      "sha256": "82cb023d724cc998d3c98b0fe36a8bc6aec6202171730aa8be969d266826865d",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "C999F5F6",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HanaYoriDangoGBC_0.9",
+        "release_name": "[GBC Release] Hana Yori Dango - Another Love Story (Game Boy Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9",
+        "published_at": "2026-12-29T22:21:20Z",
+        "prerelease": false,
+        "asset_name": "HanaYoriDango_EN_0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/HanaYoriDangoGBC_0.9/HanaYoriDango_EN_0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:967837115:2026-12-29T22:21:07Z:2132877",
+        "release_notes": "# Hana Yori Dango - Another Love Story (GBC) – English v0.9\n\nAn unofficial AI-assisted English fan translation and ROM hacking project, shared as-is. Please do not upload it to ROM hacking sites.\n\n## What is translated\n- 10,757 mapped source dialogue pages, repaginated into 16,523 native English pages.\n- 735 mapped UI records plus direct system string edits.\n- English title, title menu, handset, mail, save/load and 70 textual sound-effect animations.\n\n## How to patch\nApply the BPS to your own unmodified Japanese ROM using Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n|---|---|---|\n| Original | 469F0284 | 2 MiB |\n| Patched | 20B11E9A | 4 MiB |\n\n## How it was made\nChatGPT reverse-engineered the dialogue pointers and encoding, translated mapped dialogue and UI, expanded and relocated text, drew English pixel lettering and tested representative screens in PyBoy. The technical kit contains build tools, README and HOWITSMADE, without ROM or private text tables.\n\n## Testing and limitations\nBPS reconstruction was verified byte for byte. Opening scenes, title menu, handset, mail, save/reload and continuation were tested in PyBoy. The mapped dialogue translation is complete; not every route was played, some debug or unmapped Japanese text/graphics may remain, and sound effects use simplified English lettering. Physical hardware was not tested.\n\nAll original game rights belong to their respective owners."
+      },
+      "first_seen": "2026-12-29"
     },
     {
       "id": "7579870bd476e859",
@@ -28252,10 +28305,10 @@
       "first_seen": "2026-12-25"
     },
     {
-      "id": "3aace797307d00c9",
+      "id": "a9bafd1d0750cf10",
       "game": "Pocket Densha 2",
-      "variant": "Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -28265,7 +28318,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "4D26E880",
-      "target_crc32": "03B2C73A",
+      "target_crc32": "8FC9426F",
       "source_rom": {
         "crc32": "4D26E880",
         "size": 1048576,
@@ -28273,19 +28326,19 @@
         "name": "Pocket Densha 2 (Japan)"
       },
       "target_rom": {
-        "crc32": "03B2C73A",
+        "crc32": "8FC9426F",
         "size": 2097152,
         "crc32_from": "bps"
       },
-      "file_name": "Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
-      "size": 161304,
-      "sha256": "3aace797307d00c96a9705eb83b03b1fef1a4ba1bb8f4b1ec6bc92ad007b2dfe",
+      "file_name": "Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 161232,
+      "sha256": "a9bafd1d0750cf1027051ced32ccfb3acc04296645a572e0c196affac88649b2",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 2097152,
-      "patch_crc32_footer": "7E87BD12",
+      "patch_crc32_footer": "A2459906",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -28293,23 +28346,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PocketDensha2GBC_0.9",
-        "release_name": "[GBC Release] Pocket Densha 2 (Game Boy Color) - English v0.9.c",
+        "release_name": "[GBC Release] Pocket Densha 2 (Game Boy Color) - English v0.9.1.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9",
         "published_at": "2026-12-24T14:32:47Z",
         "prerelease": false,
-        "asset_name": "Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:934988985:2026-12-24T14:32:22Z:161304",
-        "release_notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.bps` | normal | 47633366 |\n| `Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 03B2C73A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha 2 (Japan).gbc\" …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:967894009:2026-12-29T22:32:41Z:161232",
+        "release_notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.bps` | normal | 2AE6B305 |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 8FC9426F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9.1).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Pocket Densha 2 …"
       },
-      "first_seen": "2026-12-24"
+      "first_seen": "2026-12-29"
     },
     {
-      "id": "607f5553fc5e84fc",
+      "id": "d9418c2bc2950075",
       "game": "Pocket Densha 2",
-      "variant": "Pocket.Densha.2.GBC.EN.v0.9",
-      "version": "0.9",
+      "variant": "Pocket.Densha.2.GBC.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -28319,7 +28372,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "4D26E880",
-      "target_crc32": "47633366",
+      "target_crc32": "2AE6B305",
       "source_rom": {
         "crc32": "4D26E880",
         "size": 1048576,
@@ -28327,19 +28380,19 @@
         "name": "Pocket Densha 2 (Japan)"
       },
       "target_rom": {
-        "crc32": "47633366",
+        "crc32": "2AE6B305",
         "size": 2097152,
         "crc32_from": "bps"
       },
-      "file_name": "Pocket.Densha.2.GBC.EN.v0.9.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.bps",
-      "size": 159167,
-      "sha256": "607f5553fc5e84fca5616602f1844752f5a5edeb0dad6c834d02880fefbd41f2",
+      "file_name": "Pocket.Densha.2.GBC.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.bps",
+      "size": 159320,
+      "sha256": "d9418c2bc2950075dc7dc6569bf7771ce5cfcf43e65c5e5fad4b5f40a8cb9d78",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 2097152,
-      "patch_crc32_footer": "6F4E42C9",
+      "patch_crc32_footer": "FC77F194",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -28347,17 +28400,17 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PocketDensha2GBC_0.9",
-        "release_name": "[GBC Release] Pocket Densha 2 (Game Boy Color) - English v0.9.c",
+        "release_name": "[GBC Release] Pocket Densha 2 (Game Boy Color) - English v0.9.1.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9",
         "published_at": "2026-12-24T14:32:47Z",
         "prerelease": false,
-        "asset_name": "Pocket.Densha.2.GBC.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.bps",
+        "asset_name": "Pocket.Densha.2.GBC.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketDensha2GBC_0.9/Pocket.Densha.2.GBC.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:934988834:2026-12-24T14:32:21Z:159167",
-        "release_notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.bps` | normal | 47633366 |\n| `Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 03B2C73A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.ALL.CAPS.bps\" \"Pocket Densha 2 (Japan).gbc\" …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:967893908:2026-12-29T22:32:41Z:159320",
+        "release_notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.bps` | normal | 2AE6B305 |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 8FC9426F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9.1).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Pocket Densha 2 …"
       },
-      "first_seen": "2026-12-24"
+      "first_seen": "2026-12-29"
     },
     {
       "id": "26e6bc2092c08c1e",
@@ -30793,6 +30846,114 @@
         "release_notes": "**Puyo Puyo Gaiden: Puyo Wars** is a 1999 turn-based strategy game by Compile for the Game Boy (Color, with Super Game Boy support), released only in Japan. On the planet Gaiarth humans and Puyo live together, and Puyo pilot fighting machines called Tectors. Daichi and his partner Puyorin only wanted to win against that show-off Pucci, but masked warriors from another world are after the power that sleeps inside the Puyo. Move your units on the map, use the five elements, recruit wild Puyo, combine two or three Tectors into one, and let the Professor remodel everything between two battles.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Puyo Puyo Gaiden - Puyo Wars (Japan).gbc* (No-Intro, 1 MB, CRC32 67350BC9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps` | mixed case | 67BCA137 |\n| `Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07BA8799 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Puyo.Puyo.Gaiden.Puyo.Wars.GBC.EN.v0.9.bps\" \"Puyo Puyo Gaiden - …"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "b247d22f5a0fe73a",
+      "game": "Puzzle Showdown! Wootama-chan",
+      "variant": "PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "73ED3042",
+      "target_crc32": "C921A8D1",
+      "source_rom": {
+        "crc32": "73ED3042",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "C921A8D1",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+      "size": 160866,
+      "sha256": "b247d22f5a0fe73a42c16c70fd2f5fd31e45dbfa80ac6e3b91c5418429e21a34",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "9C0522B0",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PuzzleShowdownWootamachanGBC_0.9",
+        "release_name": "[GBC Release] Puzzle Showdown! Wootama-chan (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9",
+        "published_at": "2026-12-29T22:24:13Z",
+        "prerelease": false,
+        "asset_name": "PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:967910112:2026-12-29T22:35:55Z:160866",
+        "release_notes": "**Puzzle Showdown! Wootama-chan** (*Puzzle de Shoubu yo! Wootama-chan*, Naxat, 2000) is a fast puzzle game with a very greedy pink idol. Turn squares of four balls (*Tamarins*) until four of the same kind stand together, then add more of them for a chain. There is an endless mode, a mode with ten stages against the clock, a mode with fields to clear without a time limit, and a two-player duel over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)*, 1 MB, CRC32 73ED3042) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PuzzleShowdownWootamachan.EN.v0.9.bps` | normal | 9A669365 |\n| `PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C921A8D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PuzzleShowdownWootamachan.EN.v0.9.bps\" \"Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible).gbc\" \"Puzzle Showdown! Wootama-chan …"
+      },
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "c656318b238a4877",
+      "game": "Puzzle Showdown! Wootama-chan",
+      "variant": "PuzzleShowdownWootamachan.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "73ED3042",
+      "target_crc32": "9A669365",
+      "source_rom": {
+        "crc32": "73ED3042",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "9A669365",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "PuzzleShowdownWootamachan.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.bps",
+      "size": 161033,
+      "sha256": "c656318b238a48772354ccb59a9830a72327e8e9785f45b7d952575e22b7e2aa",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "3FC0E97D",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PuzzleShowdownWootamachanGBC_0.9",
+        "release_name": "[GBC Release] Puzzle Showdown! Wootama-chan (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9",
+        "published_at": "2026-12-29T22:24:13Z",
+        "prerelease": false,
+        "asset_name": "PuzzleShowdownWootamachan.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:967910042:2026-12-29T22:35:55Z:161033",
+        "release_notes": "**Puzzle Showdown! Wootama-chan** (*Puzzle de Shoubu yo! Wootama-chan*, Naxat, 2000) is a fast puzzle game with a very greedy pink idol. Turn squares of four balls (*Tamarins*) until four of the same kind stand together, then add more of them for a chain. There is an endless mode, a mode with ten stages against the clock, a mode with fields to clear without a time limit, and a two-player duel over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)*, 1 MB, CRC32 73ED3042) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PuzzleShowdownWootamachan.EN.v0.9.bps` | normal | 9A669365 |\n| `PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C921A8D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PuzzleShowdownWootamachan.EN.v0.9.bps\" \"Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible).gbc\" \"Puzzle Showdown! Wootama-chan …"
+      },
+      "first_seen": "2026-12-29"
     },
     {
       "id": "678bdc580668c6cb",

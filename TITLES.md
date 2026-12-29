@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 225 |
+| Game Boy Color | 385 | 227 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (331)
+## Titles with translation patches (333)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -122,6 +122,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Hamster Paradise 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9) |
 | ✅ | Hamster Paradise 3 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | Hamster Paradise 4 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |
+| ✅ | Hana Yori Dango - Another Love Story | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9) |
 | ✅ | Hanasaka Tenshi Tenten-kun no Beat Breaker | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 | ✅ | Hero Hero-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9) |
@@ -241,7 +242,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Pocket Color Mahjong | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
 | ✅ | Pocket Densha | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9) |
-| ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
+| ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 | ✅ | Pocket Golf | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1) |
 | ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
@@ -261,6 +262,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Pro Mahjong Tsuwamono GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | Puyo Puyo | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/puyo-puyo-v1.0) |
 | ✅ | Puyo Puyo Gaiden - Puyo Wars | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
+| ✅ | Puzzle de Shoubuyo! - Wootama-chan | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9) |
 | ✅ | Qui Qui | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 | ✅ | Raku x Raku - Cut Shuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9) |
 | ✅ | Raku x Raku - Mishin | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuMishinGBC_0.9) |
@@ -961,7 +963,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Hamster Paradise 2** | `542C78B6` `B9E1F3B0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise2GBC_0.9) |
 | ✅ | **Hamster Paradise 3** | `14CAC67C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise3GBC_0.9) |
 | ✅ | **Hamster Paradise 4** | `C460DC88` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterParadise4GBC_0.9) |
-|  | Hana Yori Dango - Another Love Story | `469F0284` | — |
+| ✅ | **Hana Yori Dango - Another Love Story** | `469F0284` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9) |
 | ✅ | **Hanasaka Tenshi Tenten-kun no Beat Breaker** | `6E988C07` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9) |
 | ✅ | **Hello Kitty no Beads Factory** | `12F74CD4` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 |  | Hello Kitty no Happy House | `159FE5E7` | — |
@@ -1109,7 +1111,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Pocket Color Mahjong** | `08DC0AF4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9) |
 | ✅ | **Pocket Color Trump** | `C73EB10E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
 |  | Pocket Cooking | `F5AB554D` | — |
-| ✅ | **Pocket Densha 2** | `4D26E880` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
+| ✅ | **Pocket Densha 2** | `4D26E880` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 |  | Pocket Family GB 2 | `2A273244` | — |
 |  | Pocket GI Stable | `C424874E` | — |
 | ✅ | **Pocket Hanafuda** | `AF0C51B8` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1) |
@@ -1131,7 +1133,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Pro Mahjong Tsuwamono GB** | `1461D8D8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamonoGBC_0.9) |
 | ✅ | **Pro Mahjong Tsuwamono GB 2** | `F03016F5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ProMahjongTsuwamono2GBC_0.9) |
 | ✅ | **Puyo Puyo Gaiden - Puyo Wars** | `67350BC9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuyoWarsGBC_0.9) |
-|  | Puzzle de Shoubuyo! - Wootama-chan | `73ED3042` | — |
+| ✅ | **Puzzle de Shoubuyo! - Wootama-chan** | `73ED3042` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9) |
 | ✅ | **Qui Qui** | `56D76BA2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0) |
 |  | R-Type DX - Music Encore | `0F0001F7` | — |
 | ✅ | **Raku x Raku - Cut Shuu** | `430CFCF3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RakuRakuCutShuuGBC_0.9) |

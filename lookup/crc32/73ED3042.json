@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "73ED3042"
+ },
+ "crc32": "73ED3042",
+ "size": 1048576,
+ "names": [
+  "Puzzle de Shoubuyo! - Wootama-chan",
+  "Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "c656318b238a4877",
+   "game": "Puzzle Showdown! Wootama-chan",
+   "variant": "PuzzleShowdownWootamachan.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73ED3042",
+   "target_crc32": "9A669365",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.bps",
+   "sha256": "c656318b238a48772354ccb59a9830a72327e8e9785f45b7d952575e22b7e2aa",
+   "size": 161033,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9",
+   "notes": "**Puzzle Showdown! Wootama-chan** (*Puzzle de Shoubu yo! Wootama-chan*, Naxat, 2000) is a fast puzzle game with a very greedy pink idol. Turn squares of four balls (*Tamarins*) until four of the same kind stand together, then add more of them for a chain. There is an endless mode, a mode with ten stages against the clock, a mode with fields to clear without a time limit, and a two-player duel over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)*, 1 MB, CRC32 73ED3042) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PuzzleShowdownWootamachan.EN.v0.9.bps` | normal | 9A669365 |\n| `PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C921A8D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PuzzleShowdownWootamachan.EN.v0.9.bps\" \"Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible).gbc\" \"Puzzle Showdown! Wootama-chan …"
+  },
+  {
+   "id": "b247d22f5a0fe73a",
+   "game": "Puzzle Showdown! Wootama-chan",
+   "variant": "PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73ED3042",
+   "target_crc32": "C921A8D1",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PuzzleShowdownWootamachanGBC_0.9/PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b247d22f5a0fe73a42c16c70fd2f5fd31e45dbfa80ac6e3b91c5418429e21a34",
+   "size": 160866,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PuzzleShowdownWootamachanGBC_0.9",
+   "notes": "**Puzzle Showdown! Wootama-chan** (*Puzzle de Shoubu yo! Wootama-chan*, Naxat, 2000) is a fast puzzle game with a very greedy pink idol. Turn squares of four balls (*Tamarins*) until four of the same kind stand together, then add more of them for a chain. There is an endless mode, a mode with ten stages against the clock, a mode with fields to clear without a time limit, and a two-player duel over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)*, 1 MB, CRC32 73ED3042) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PuzzleShowdownWootamachan.EN.v0.9.bps` | normal | 9A669365 |\n| `PuzzleShowdownWootamachan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C921A8D1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PuzzleShowdownWootamachan.EN.v0.9.bps\" \"Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible).gbc\" \"Puzzle Showdown! Wootama-chan …"
+  }
+ ],
+ "produced_by": []
+}
