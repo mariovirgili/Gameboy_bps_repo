@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-29T16:05:57+00:00",
+  "generated_at": "2026-12-29T16:26:14+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 755,
+  "count": 757,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -39784,6 +39784,114 @@
         "release_notes": "# Versus Hero: Kakutou Ou e no Michi (Game Boy) - AI English translation patch v1.0.1\n\n**Versus Hero: Kakutou Ou e no Michi** (バーサスヒーロー 格闘王への道, \"Versus Hero: The Road to Fighting King\") is Banpresto's 1992 Game Boy fighting game, released only in Japan. Six super-deformed heroes from three Japanese franchises face off: Gundam F91 and Knight Gundam, Kamen Rider Black RX and Kamen Rider V3, and Ultraman Great and Ultraman Taro. Fight through a single or a tag tournament to become world champion, or link two Game Boys for one-on-one and 3-on-3 team matches. This is the first English patch for it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\nThe game has very little text, almost all of it in pictures, so the patch is mostly redrawn graphics:\n\n* **Title logo:** VERSUS HERO, hand-drawn in the original logo's chrome style, with the subtitle ROAD TO FIGHTING KING.\n* **Mode menu:** SINGLE and TAG, and the SINGLE TOURNAMENT and TAG TOURNAMENT banners.\n* **Character names** on the select, winner and champion screens, and the WORLD CHAMPION banner.\n* **Link-cable VS mode:** the menus (SINGLE / 3 …"
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "bd08f61070d537e7",
+      "game": "Warau Inu no Bouken - Silly Go Lucky",
+      "variant": "WarauInuNoBouken.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E93F1582",
+      "target_crc32": "B30DA92E",
+      "source_rom": {
+        "crc32": "E93F1582",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Warau Inu no Bouken - Silly Go Lucky! (Japan)"
+      },
+      "target_rom": {
+        "crc32": "B30DA92E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+      "size": 124887,
+      "sha256": "bd08f61070d537e7c6009146347348e24d816e00a621e0bfc3166477fc8d1f16",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "8EB27183",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "WarauInuNoBoukenGBC_0.9",
+        "release_name": "[GBC Release] Warau Inu no Bouken - Silly Go Lucky (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9",
+        "published_at": "2026-12-29T16:24:48Z",
+        "prerelease": false,
+        "asset_name": "WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:966155323:2026-12-29T16:24:25Z:124887",
+        "release_notes": "**Warau Inu no Bouken GB: Silly Go Lucky!** (*Adventures of the Laughing Dog*, Capcom, 2001) is the game of a Japanese TV comedy show. You are the new director: each week you choose a sketch, rehearse it and put it on air. The sketches are 20 short mini-games, and the ratings decide if the show lives on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Warau Inu no Bouken - Silly Go Lucky! (Japan)*, 1 MB, CRC32 E93F1582) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WarauInuNoBouken.EN.v0.9.bps` | normal | BCE8465A |\n| `WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B30DA92E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WarauInuNoBouken.EN.v0.9.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go Lucky (EN v0.9).gbc\"\n    flips --apply \"WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go …"
+      },
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "601865f34d77a76a",
+      "game": "Warau Inu no Bouken - Silly Go Lucky",
+      "variant": "WarauInuNoBouken.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E93F1582",
+      "target_crc32": "BCE8465A",
+      "source_rom": {
+        "crc32": "E93F1582",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Warau Inu no Bouken - Silly Go Lucky! (Japan)"
+      },
+      "target_rom": {
+        "crc32": "BCE8465A",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "WarauInuNoBouken.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.bps",
+      "size": 124273,
+      "sha256": "601865f34d77a76ad2c93c5b96e160895cfda64b35a10e2ad1fb1a9043578466",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "CAC1F9A3",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "WarauInuNoBoukenGBC_0.9",
+        "release_name": "[GBC Release] Warau Inu no Bouken - Silly Go Lucky (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9",
+        "published_at": "2026-12-29T16:24:48Z",
+        "prerelease": false,
+        "asset_name": "WarauInuNoBouken.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:966155205:2026-12-29T16:24:24Z:124273",
+        "release_notes": "**Warau Inu no Bouken GB: Silly Go Lucky!** (*Adventures of the Laughing Dog*, Capcom, 2001) is the game of a Japanese TV comedy show. You are the new director: each week you choose a sketch, rehearse it and put it on air. The sketches are 20 short mini-games, and the ratings decide if the show lives on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Warau Inu no Bouken - Silly Go Lucky! (Japan)*, 1 MB, CRC32 E93F1582) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WarauInuNoBouken.EN.v0.9.bps` | normal | BCE8465A |\n| `WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B30DA92E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WarauInuNoBouken.EN.v0.9.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go Lucky (EN v0.9).gbc\"\n    flips --apply \"WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go …"
+      },
+      "first_seen": "2026-12-29"
     },
     {
       "id": "abfc098a161714bf",

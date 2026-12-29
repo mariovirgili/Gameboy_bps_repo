@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E93F1582"
+ },
+ "crc32": "E93F1582",
+ "size": 1048576,
+ "names": [
+  "Warau Inu no Bouken - Silly Go Lucky!",
+  "Warau Inu no Bouken - Silly Go Lucky! (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "601865f34d77a76a",
+   "game": "Warau Inu no Bouken - Silly Go Lucky",
+   "variant": "WarauInuNoBouken.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E93F1582",
+   "target_crc32": "BCE8465A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.bps",
+   "sha256": "601865f34d77a76ad2c93c5b96e160895cfda64b35a10e2ad1fb1a9043578466",
+   "size": 124273,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9",
+   "notes": "**Warau Inu no Bouken GB: Silly Go Lucky!** (*Adventures of the Laughing Dog*, Capcom, 2001) is the game of a Japanese TV comedy show. You are the new director: each week you choose a sketch, rehearse it and put it on air. The sketches are 20 short mini-games, and the ratings decide if the show lives on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Warau Inu no Bouken - Silly Go Lucky! (Japan)*, 1 MB, CRC32 E93F1582) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WarauInuNoBouken.EN.v0.9.bps` | normal | BCE8465A |\n| `WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B30DA92E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WarauInuNoBouken.EN.v0.9.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go Lucky (EN v0.9).gbc\"\n    flips --apply \"WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go …"
+  },
+  {
+   "id": "bd08f61070d537e7",
+   "game": "Warau Inu no Bouken - Silly Go Lucky",
+   "variant": "WarauInuNoBouken.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E93F1582",
+   "target_crc32": "B30DA92E",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WarauInuNoBoukenGBC_0.9/WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "bd08f61070d537e7c6009146347348e24d816e00a621e0bfc3166477fc8d1f16",
+   "size": 124887,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9",
+   "notes": "**Warau Inu no Bouken GB: Silly Go Lucky!** (*Adventures of the Laughing Dog*, Capcom, 2001) is the game of a Japanese TV comedy show. You are the new director: each week you choose a sketch, rehearse it and put it on air. The sketches are 20 short mini-games, and the ratings decide if the show lives on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Warau Inu no Bouken - Silly Go Lucky! (Japan)*, 1 MB, CRC32 E93F1582) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WarauInuNoBouken.EN.v0.9.bps` | normal | BCE8465A |\n| `WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | B30DA92E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WarauInuNoBouken.EN.v0.9.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go Lucky (EN v0.9).gbc\"\n    flips --apply \"WarauInuNoBouken.EN.v0.9.ALL.CAPS.bps\" \"Warau Inu no Bouken - Silly Go Lucky! (Japan).gbc\" \"Warau Inu no Bouken - Silly Go …"
+  }
+ ],
+ "produced_by": []
+}

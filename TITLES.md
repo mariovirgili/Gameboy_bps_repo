@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 219 |
+| Game Boy Color | 385 | 220 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (325)
+## Titles with translation patches (326)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -330,6 +330,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Uno - Small World | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/UnoSmallWorldGB_0.9) |
 | ✅ | Uno 2 - Small World | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Uno2SmallWorldGB_0.9) |
 | ✅ | Versus Hero - Kakutou Ou e no Michi | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0.1) |
+| ✅ | Warau Inu no Bouken - Silly Go Lucky! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9) |
 | ✅ | Watashi no Kitchen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9) |
 | ✅ | Watashi no Restaurant | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 | ✅ | Welcome Nakayoshi Park | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9) |
@@ -1198,7 +1199,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Tsuri Sensei 2** | `1BE00A6E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
 | ✅ | **Tsuriiko!!** | `6F2CBD1D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoneFishinGBC_0.9) |
 |  | Uchuujin Tanaka Tarou de - RPG Tsukuru GB 2 | `219E42E3` | — |
-|  | Warau Inu no Bouken - Silly Go Lucky! | `E93F1582` | — |
+| ✅ | **Warau Inu no Bouken - Silly Go Lucky!** | `E93F1582` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WarauInuNoBoukenGBC_0.9) |
 | ✅ | **Watashi no Kitchen** | `584669E4` `BC767B25` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9) |
 | ✅ | **Watashi no Restaurant** | `395003EF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 |  | Wizardry Empire | `7ADC90E1` `FA82620F` | — |
