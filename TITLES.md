@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 220 |
+| Game Boy Color | 385 | 221 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (326)
+## Titles with translation patches (327)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -225,6 +225,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
 | ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0.1) |
 | ✅ | Ohasuta Dance Dance Revolution GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
+| ✅ | Oide Rascal | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
 | ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
@@ -1086,7 +1087,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | Nushi Tsuri Adventure - Kite no Bouken | `AC52F6EF` | — |
 | ✅ | **Ohasuta Dance Dance Revolution GB** | `E338C118` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
 |  | Ohasuta Yama-chan & Raymond | `840EF32F` | — |
-|  | Oide Rascal | `9E0799F4` | — |
+| ✅ | **Oide Rascal** | `9E0799F4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
 |  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
 |  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |
 |  | Othello Millennium | `C7800576` | — |

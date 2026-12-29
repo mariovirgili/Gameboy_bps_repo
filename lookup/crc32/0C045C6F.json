@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0C045C6F"
+ },
+ "crc32": "0C045C6F",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b212f4cec792bb02",
+   "game": "Oide Rascal",
+   "variant": "OideRascal.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9E0799F4",
+   "target_crc32": "0C045C6F",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OideRascalGBC_0.9/OideRascal.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b212f4cec792bb02492da5998dbe989226fa89f62be9724aa60ef92b0eee0862",
+   "size": 72694,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9",
+   "notes": "**Oide Rascal** (*Come, Rascal!*, Tam, 2001) is a pet game based on the anime *Rascal the Raccoon*. You find a baby raccoon in the forest, give him a name and take care of him for one year: feed him, play with him in five places, decorate his room and win items in two minigames.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Oide Rascal (Japan)*, 1 MB, CRC32 9E0799F4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OideRascal.EN.v0.9.bps` | normal | 953E73AF |\n| `OideRascal.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 0C045C6F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OideRascal.EN.v0.9.bps\" \"Oide Rascal (Japan).gbc\" \"Oide Rascal (EN v0.9).gbc\"\n    flips --apply \"OideRascal.EN.v0.9.ALL.CAPS.bps\" \"Oide Rascal (Japan).gbc\" \"Oide Rascal (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: …"
+  }
+ ]
+}
