@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3F5901F5"
+ },
+ "crc32": "3F5901F5",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "58ad0b367c339cfe",
+   "game": "GeGeGe no Kitaro: The Yokai Creator Appears!",
+   "variant": "gegege-kitarou-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "28E507B0",
+   "target_crc32": "3F5901F5",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/gegege-kitarou-v1.0.2/gegege-kitarou-en-1.0.2.bps",
+   "sha256": "58ad0b367c339cfe0134ea9e09f44bf8b31d648c1cc9d385aa7f3f8f6ddd2eb7",
+   "size": 61715,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2",
+   "notes": "Version 1.0.2 restores the menu after you leave Settings. It also fixes the picture book, item counts and HP bars while scrolling, and the action menu for reserve yokai.\n\nApply `gegege-kitarou-en-1.0.2.bps` to your original Japanese ROM (CRC32 `28E507B0`). The patched ROM has CRC32 `3F5901F5`. Back up your save before updating.\n\nTested with scripted emulator play and paired screenshots. Not played through by hand. Not tested on real hardware.\n\nPatch instructions, screenshots and translation credits"
+  }
+ ]
+}

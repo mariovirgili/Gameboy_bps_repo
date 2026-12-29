@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 217 |
+| Game Boy Color | 385 | 218 |
 
 Last change to the patch catalog: 2026-12-29.
 
-## Titles with translation patches (323)
+## Titles with translation patches (324)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -101,7 +101,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.4) |
 | ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | GB Karan Koron Gakuen - Hanafuda Mahjong | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
-| ✅ | Gegege no Kitarou - Youkai Souzoushu Arawaru! | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1) |
+| ✅ | Gegege no Kitarou - Youkai Souzoushu Arawaru! | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2) |
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1) |
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
@@ -243,6 +243,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 | ✅ | Pocket Lure Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
 | ✅ | Pocket Pro Wrestling - Perfect Wrestler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
+| ✅ | Pocket Pro Yakyuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProYakyuuGBC_0.9) |
 | ✅ | Pocket Puyo Puyo-n | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
 | ✅ | Pocket Stadium | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0) |
 | ✅ | Pop'n Music GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicGBC_0.9) |
@@ -461,7 +462,7 @@ Last change to the patch catalog: 2026-12-29.
 |  | GB Genjin Land - Viva! Chikkun Oukoku | `B08BB116` | — |
 |  | GB Pachi-Slot Hisshouhou! Jr. | `A2E210E9` | — |
 |  | GBKiss Mini Games | `92A03FC3` | — |
-| ✅ | **Gegege no Kitarou - Youkai Souzoushu Arawaru!** | `28E507B0` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.1) |
+| ✅ | **Gegege no Kitarou - Youkai Souzoushu Arawaru!** | `28E507B0` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2) |
 |  | Gekitou Power Modeller | `48C1EE22` | — |
 | ✅ | **Gem Gem** | `A64A8710` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1) |
 |  | Genjin Collection | `B2EEDD36` | — |
@@ -1109,7 +1110,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Pocket Lure Boy** | `35A29628` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
 |  | Pocket no Naka no Oukoku | `1EED33C6` | — |
 | ✅ | **Pocket Pro Wrestling - Perfect Wrestler** | `D4EBBA41` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
-|  | Pocket Pro Yakyuu | `2A6EF6A8` | — |
+| ✅ | **Pocket Pro Yakyuu** | `2A6EF6A8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProYakyuuGBC_0.9) |
 |  | Pocket Puyo Puyo Sun | `45661EC3` | — |
 | ✅ | **Pocket Puyo Puyo-n** | `573613D7` `870DB337` `C884037A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
 |  | Pokemon Card GB 2 - GR Dan Sanjou! | `6C933A14` | — |
