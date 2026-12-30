@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4FFF7F6E"
+ },
+ "crc32": "4FFF7F6E",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8ef8be443c9005d6",
+   "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+   "variant": "jibakukun-en-1.0.3",
+   "version": "1.0.3",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73250DD4",
+   "target_crc32": "4FFF7F6E",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.3/jibakukun-en-1.0.3.bps",
+   "sha256": "8ef8be443c9005d645b9c98911b9315978aacced7ff3eb61ce96aa14ef70af54",
+   "size": 233850,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.3",
+   "notes": "Fixes since v1.0.2:\n\n- Garbled Money title on Change Equip.\n- Aero Boots skill line overwriting its box.\n- Leftover kanji on the Cat City shop sign.\n- Jibaku Arts: old text left behind shorter description lines after moving the cursor.\n- Name keyboard: the cursor no longer stops on blank spaces, and the space key is labelled SP.\n- Shop Buy list: reduced a brief flicker while moving through the list.\n- Mood label \"Very Good\" is now \"Good\".\n\nApply `jibakukun-en-1.0.3.bps` to the original Japanese prototype ROM (CRC32 73250DD4, SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 4FFF7F6E.\n\nTesting: only about eight minutes were played straight through. Later parts were checked by setting up the game's state directly.\nNot tested on real hardware.\nNot played through by hand."
+  }
+ ]
+}

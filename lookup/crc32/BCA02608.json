@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BCA02608"
+ },
+ "crc32": "BCA02608",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7963a4c2445afb6a",
+   "game": "Hamster Club 2",
+   "variant": "HamsterClub2.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2FB398F9",
+   "target_crc32": "BCA02608",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClub2GBC_0.9/HamsterClub2.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "7963a4c2445afb6a8a9f01e1124fbac467b823765264971d30e8411027157028",
+   "size": 259663,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClub2GBC_0.9",
+   "notes": "**Hamster Club 2** (Jorudan, 2000) goes on where the first game ended: raise hamsters from small to old, look after the cage, teach them manners and funny moves, and win the cups. There are new people, new kinds of contests such as pole climbing and swimming, and new drawings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club 2 (Japan) (GB Compatible)*, 4 MB, CRC32 2FB398F9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub2.EN.v0.9.bps` | normal | E1F4A52C |\n| `HamsterClub2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BCA02608 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub2.EN.v0.9.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9).gbc\"\n    flips --apply \"HamsterClub2.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+  }
+ ]
+}

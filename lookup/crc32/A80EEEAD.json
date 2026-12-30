@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A80EEEAD"
+ },
+ "crc32": "A80EEEAD",
+ "size": 1048576,
+ "names": [
+  "Soreike! Anpanman - Fushigina Nikoniko Album"
+ ],
+ "patches": [
+  {
+   "id": "02740eb2bdfc1528",
+   "game": "Go! Anpanman: The Mysterious Smile Album",
+   "variant": "anpanman-nikoniko-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A80EEEAD",
+   "target_crc32": "D4818C21",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/anpanman-nikoniko-v1.0/anpanman-nikoniko-en-v1.0.bps",
+   "sha256": "02740eb2bdfc152886a7c7983411d10a6378c4fcdd8f1f34e592cc194b3ff90a",
+   "size": 69868,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/anpanman-nikoniko-v1.0",
+   "notes": "First release of the English translation of Soreike! Anpanman: Fushigi na Nikoniko Album. Apply the BPS to the Japanese ROM with CRC32 A80EEEAD; the result has CRC32 D4818C21. Made with AI. Not played through by hand. Not tested on real hardware."
+  }
+ ],
+ "produced_by": []
+}

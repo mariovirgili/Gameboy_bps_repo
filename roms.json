@@ -137,6 +137,34 @@
     }
    ]
   },
+  "00E2064C": {
+   "crc32": "00E2064C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7274835235a34259",
+     "game": "Doraemon Study Boy: Times Tables",
+     "variant": "doraemon-kuku-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A8A353D8",
+     "target_crc32": "00E2064C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kuku-v1.0/doraemon-kuku-en-v1.0.bps",
+     "sha256": "7274835235a342597d22e1154fc7a05c53e5c045e10710698166623220252786",
+     "size": 43741,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0",
+     "notes": "First release of the AI English translation of Doraemon no Study Boy: Kuku Game (Game Boy Color).\n\nApply doraemon-kuku-en-v1.0.bps to the Japanese ROM (CRC32 A8A353D8). The result has CRC32 00E2064C.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
+    }
+   ]
+  },
   "00E737B0": {
    "crc32": "00E737B0",
    "size": 4194304,
@@ -337,7 +365,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B14920F0",
@@ -388,24 +416,24 @@
    ],
    "patches": [
     {
-     "id": "5d9d557600a8d210",
+     "id": "7a643b2b6362b403",
      "game": "Space-Net: Cosmo Red",
-     "variant": "space-net-cosmo-red-en-1.0.4",
-     "version": "1.0.4",
+     "variant": "space-net-cosmo-red-en-1.0.5",
+     "version": "1.0.5",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
-     "target_crc32": "AD2C85BC",
+     "target_crc32": "42BFF562",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.4/space-net-cosmo-red-en-1.0.4.bps",
-     "sha256": "5d9d557600a8d210833a42265ed3d26e9adc7fe9507ce866657ab87d79c588c5",
-     "size": 489451,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.5/space-net-cosmo-red-en-1.0.5.bps",
+     "sha256": "7a643b2b6362b4031b188b62af61bb8596aafcf111f7d83da9df6256ff364d82",
+     "size": 489499,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
-     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.5",
+     "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Red ROM (CRC32 `01F96353`). The patched ROM has CRC32 `42BFF562`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
     },
     {
      "id": "16e1b0b267bdf4fb",
@@ -426,6 +454,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md"
+    },
+    {
+     "id": "5d9d557600a8d210",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "AD2C85BC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.4/space-net-cosmo-red-en-1.0.4.bps",
+     "sha256": "5d9d557600a8d210833a42265ed3d26e9adc7fe9507ce866657ab87d79c588c5",
+     "size": 489451,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-red/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     },
     {
      "id": "53db058bb326620e",
@@ -1400,28 +1448,29 @@
    "names": [
     "Aretha II",
     "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan)",
-    "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan)"
+    "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan)",
+    "to Aretha II (Japan)"
    ],
    "patches": [
     {
-     "id": "a2d2cf872ae12ba4",
+     "id": "acefa858ae9f9d16",
      "game": "Aretha II",
-     "variant": "aretha-2-en-1.0.1",
-     "version": "1.0.1",
+     "variant": "aretha-2-en-1.0.2",
+     "version": "1.0.2",
      "language": "en",
      "platform": "gb",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "086E4FC5",
-     "target_crc32": "6541728E",
+     "target_crc32": "E4D9A184",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
-     "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
-     "size": 90976,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.2/aretha-2-en-1.0.2.bps",
+     "sha256": "acefa858ae9f9d1645b6c1e92bbcacf43c247f1d64be6cbe4678791960e3de76",
+     "size": 90978,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
-     "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.2",
+     "notes": "This AI-assisted English patch fixes clipped equipment and party names, menu cursor spacing, and battle status and HP alignment. Portrait dialogue now waits for input before lines scroll away. Gold rewards stay visible as long as in Japanese. Rename now enters A on the first press and selects B with one press of Down.\n\nApply `aretha-2-en-1.0.2.bps` to Aretha II (Japan), CRC32 `086E4FC5`. The patched ROM has CRC32 `E4D9A184`. Saves from v1.0 and v1.0.1 carry over.\n\nOnly the opening was played as a scripted route. Later scenes, battles and menus were checked separately in an emulator. Not tested on real hardware. Not played through by hand.\n\nSee screenshots, patching instructions, secrets and the full changelog."
     },
     {
      "id": "7977a5bb03737d27",
@@ -1442,6 +1491,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0",
      "notes": "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 0924D996. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+    },
+    {
+     "id": "a2d2cf872ae12ba4",
+     "game": "Aretha II",
+     "variant": "aretha-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "086E4FC5",
+     "target_crc32": "6541728E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
+     "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
+     "size": 90976,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
+     "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
     }
    ],
    "produced_by": []
@@ -1849,7 +1918,7 @@
      "size": 268602,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
-     "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
     }
    ]
   },
@@ -2811,7 +2880,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "A1361642",
@@ -2954,6 +3023,34 @@
     }
    ],
    "produced_by": []
+  },
+  "143F3470": {
+   "crc32": "143F3470",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d96547c2415a2cf2",
+     "game": "Nisemon Puzzle da Mon! - Rescue Feromon!",
+     "variant": "NisemonPuzzle.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F7D62F3",
+     "target_crc32": "143F3470",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NisemonPuzzleGBC_0.9/NisemonPuzzle.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d96547c2415a2cf24409c171a64290c1824d82ae6cb17f8e29cdf8403b51577e",
+     "size": 204492,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9",
+     "notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
+    }
+   ]
   },
   "1461D8D8": {
    "crc32": "1461D8D8",
@@ -3445,6 +3542,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2",
      "notes": "A small fix for Dragon Slayer Gaiden. Apply to the original Japanese ROM (not to an already patched one): Dragon Slayer Gaiden - Nemuri no Oukan (Japan), CRC32 10DCBDC3. The patched ROM's CRC32 is 159A4B02. Saves made with earlier versions carry over.\n\n* One line in the Sun Flame scene now starts with a capital letter (\"Please let me go.\").\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/dragon-slayer-gaiden/README.md"
+    }
+   ]
+  },
+  "160CB573": {
+   "crc32": "160CB573",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fa814d4d9288518d",
+     "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+     "variant": "NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4631D8BF",
+     "target_crc32": "160CB573",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "fa814d4d9288518db8025e3adaca192237e760d9f8a5b5d5e269a8fb75d735f2",
+     "size": 88718,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+     "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
     }
    ]
   },
@@ -5559,6 +5684,34 @@
     }
    ]
   },
+  "251F238B": {
+   "crc32": "251F238B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "41bb978326370186",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.5",
+     "version": "1.0.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "251F238B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.5/space-net-cosmo-blue-en-1.0.5.bps",
+     "sha256": "41bb97832637018622c029f5fda999e0af2da0de42f3dc16d605ee89a5316998",
+     "size": 489342,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.5",
+     "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Blue ROM (CRC32 `F606D369`). The patched ROM has CRC32 `251F238B`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
+    }
+   ]
+  },
   "2673A803": {
    "crc32": "2673A803",
    "size": 1048576,
@@ -5979,6 +6132,36 @@
      "notes": "Fixes for both editions:\n\n- The row of red \"T\"s along the bottom of every winning-hand panel is gone.\n- Seven hand names that showed as a blank line (Chanta, Chinitsu, Chiitoitsu, Chankan, Chiihou, Chinroutou, Chuuren) now appear.\n- Hand names and ship place names are easier to read.\n- The third Sound setting reads \"SFX\".\n- The quips said when a wait reads the same both ways are now \"racecar\" and \"kayak\".\n\nApply one BPS to the original Japanese ROM (CRC32 6427CD7A), not on top of v1.0: nadesico-en-1.1.bps, or nadesico-en-debug-1.1.bps for the Debug Edition. See games/nadesico/README.md."
     }
    ]
+  },
+  "2A273244": {
+   "crc32": "2A273244",
+   "size": 2097152,
+   "names": [
+    "Pocket Family GB 2"
+   ],
+   "patches": [
+    {
+     "id": "2a99a460fd0caae6",
+     "game": "Pocket Family GB 2",
+     "variant": "pocket-family-gb2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A273244",
+     "target_crc32": "32614672",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-family-gb2-v1.0/pocket-family-gb2-en-v1.0.bps",
+     "sha256": "2a99a460fd0caae64755ed8ca21c6d2cd593d981b75cdd0006b218a2a9124048",
+     "size": 144557,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0",
+     "notes": "First release of the AI English translation of Pocket Family GB2 (Game Boy Color).\n\nApply pocket-family-gb2-en-v1.0.bps to the Japanese ROM (CRC32 2A273244). The result has CRC32 32614672.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
+    }
+   ],
+   "produced_by": []
   },
   "2A30D50B": {
    "crc32": "2A30D50B",
@@ -6905,6 +7088,57 @@
    ],
    "produced_by": []
   },
+  "2F7D62F3": {
+   "crc32": "2F7D62F3",
+   "size": 2097152,
+   "names": [
+    "Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen!",
+    "Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "115bb0da62ab6d57",
+     "game": "Nisemon Puzzle da Mon! - Rescue Feromon!",
+     "variant": "NisemonPuzzle.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F7D62F3",
+     "target_crc32": "CBFE3DEB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NisemonPuzzleGBC_0.9/NisemonPuzzle.EN.v0.9.bps",
+     "sha256": "115bb0da62ab6d57074a285e2eb1cf690aedcf7883bf7e2565e44d67bf30e0b9",
+     "size": 175386,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9",
+     "notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
+    },
+    {
+     "id": "d96547c2415a2cf2",
+     "game": "Nisemon Puzzle da Mon! - Rescue Feromon!",
+     "variant": "NisemonPuzzle.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F7D62F3",
+     "target_crc32": "143F3470",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NisemonPuzzleGBC_0.9/NisemonPuzzle.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d96547c2415a2cf24409c171a64290c1824d82ae6cb17f8e29cdf8403b51577e",
+     "size": 204492,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9",
+     "notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
+    }
+   ],
+   "produced_by": []
+  },
   "2FA46211": {
    "crc32": "2FA46211",
    "size": 1048576,
@@ -6931,6 +7165,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0",
      "notes": "English translation patch for Doraemon: Kimi to Pet no Monogatari (Game Boy Color). Apply doraemon-pet-en-v1.0.bps to the Japanese ROM (CRC32 2FA46211); the patched ROM has CRC32 7EF2CDAF. Details: games/doraemon-pet/README.md."
+    }
+   ],
+   "produced_by": []
+  },
+  "2FB398F9": {
+   "crc32": "2FB398F9",
+   "size": 4194304,
+   "names": [
+    "Hamster Club 2",
+    "Hamster Club 2 (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "89f5c62d99e33188",
+     "game": "Hamster Club 2",
+     "variant": "HamsterClub2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FB398F9",
+     "target_crc32": "E1F4A52C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClub2GBC_0.9/HamsterClub2.EN.v0.9.bps",
+     "sha256": "89f5c62d99e331884c15dca3e5cd9efb7358d4a4682ad3719599678667370b4e",
+     "size": 259629,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClub2GBC_0.9",
+     "notes": "**Hamster Club 2** (Jorudan, 2000) goes on where the first game ended: raise hamsters from small to old, look after the cage, teach them manners and funny moves, and win the cups. There are new people, new kinds of contests such as pole climbing and swimming, and new drawings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club 2 (Japan) (GB Compatible)*, 4 MB, CRC32 2FB398F9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub2.EN.v0.9.bps` | normal | E1F4A52C |\n| `HamsterClub2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BCA02608 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub2.EN.v0.9.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9).gbc\"\n    flips --apply \"HamsterClub2.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    },
+    {
+     "id": "7963a4c2445afb6a",
+     "game": "Hamster Club 2",
+     "variant": "HamsterClub2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FB398F9",
+     "target_crc32": "BCA02608",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClub2GBC_0.9/HamsterClub2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7963a4c2445afb6a8a9f01e1124fbac467b823765264971d30e8411027157028",
+     "size": 259663,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClub2GBC_0.9",
+     "notes": "**Hamster Club 2** (Jorudan, 2000) goes on where the first game ended: raise hamsters from small to old, look after the cage, teach them manners and funny moves, and win the cups. There are new people, new kinds of contests such as pole climbing and swimming, and new drawings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club 2 (Japan) (GB Compatible)*, 4 MB, CRC32 2FB398F9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub2.EN.v0.9.bps` | normal | E1F4A52C |\n| `HamsterClub2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BCA02608 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub2.EN.v0.9.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9).gbc\"\n    flips --apply \"HamsterClub2.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
     }
    ],
    "produced_by": []
@@ -7306,6 +7591,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
+  "32614672": {
+   "crc32": "32614672",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2a99a460fd0caae6",
+     "game": "Pocket Family GB 2",
+     "variant": "pocket-family-gb2-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2A273244",
+     "target_crc32": "32614672",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-family-gb2-v1.0/pocket-family-gb2-en-v1.0.bps",
+     "sha256": "2a99a460fd0caae64755ed8ca21c6d2cd593d981b75cdd0006b218a2a9124048",
+     "size": 144557,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0",
+     "notes": "First release of the AI English translation of Pocket Family GB2 (Game Boy Color).\n\nApply pocket-family-gb2-en-v1.0.bps to the Japanese ROM (CRC32 2A273244). The result has CRC32 32614672.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
     }
    ]
   },
@@ -8592,6 +8905,36 @@
     }
    ]
   },
+  "3BBF9EA8": {
+   "crc32": "3BBF9EA8",
+   "size": 1048576,
+   "names": [
+    "Doraemon no Quiz Boy"
+   ],
+   "patches": [
+    {
+     "id": "dc4f6bde53c79e75",
+     "game": "Doraemon's Quiz Boy",
+     "variant": "doraemon-quiz-boy-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3BBF9EA8",
+     "target_crc32": "93BA57C7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-quiz-boy-v1.0/doraemon-quiz-boy-en-v1.0.bps",
+     "sha256": "dc4f6bde53c79e750aac8e1066738c90eca3145985f670223c13ca6f290f524c",
+     "size": 617509,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0",
+     "notes": "First release of the English translation of Doraemon no Quiz Boy. Apply the BPS to the Japanese ROM with CRC32 3BBF9EA8; the result has CRC32 93BA57C7. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ],
+   "produced_by": []
+  },
   "3C1C5EB4": {
    "crc32": "3C1C5EB4",
    "size": 524288,
@@ -9537,7 +9880,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AA98687F",
@@ -9549,6 +9892,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1",
      "notes": "Bug-fix release for the English translation of **Nettou Garou Densetsu 2: Aratanaru Tatakai** (Game Boy, Takara 1994; the Game Boy version of Fatal Fury 2). Made with AI (Claude); every judgement call was decided by a person.\n\n- Krauser's three-page cutscene before the final fight is now in English (it was still Japanese in v1.0; thanks to the player who reported it)\n- One extra Jubei CHALLENGER screen translated\n\nApply `nettou-garou-2-en-1.1.bps` to `Nettou Garou Densetsu 2 - Aratanaru Tatakai (Japan) (SGB Enhanced).gb` (CRC32 AA98687F). Result: CRC32 422163A0.\n\nDetails and screenshots: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-garou-2/README.md"
+    }
+   ]
+  },
+  "42BFF562": {
+   "crc32": "42BFF562",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7a643b2b6362b403",
+     "game": "Space-Net: Cosmo Red",
+     "variant": "space-net-cosmo-red-en-1.0.5",
+     "version": "1.0.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "01F96353",
+     "target_crc32": "42BFF562",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.5/space-net-cosmo-red-en-1.0.5.bps",
+     "sha256": "7a643b2b6362b4031b188b62af61bb8596aafcf111f7d83da9df6256ff364d82",
+     "size": 489499,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.5",
+     "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Red ROM (CRC32 `01F96353`). The patched ROM has CRC32 `42BFF562`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
     }
    ]
   },
@@ -9675,6 +10046,35 @@
    ],
    "produced_by": []
   },
+  "42E532D4": {
+   "crc32": "42E532D4",
+   "size": 2097152,
+   "sha1": "c8011e6ebf070d49229c0374e25838ab3472afd7",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d3026dbbc24e1f0b",
+     "game": "Qui Qui",
+     "variant": "qui-qui-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "56D76BA2",
+     "target_crc32": "42E532D4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/qui-qui-v1.0.1/qui-qui-en-1.0.1.bps",
+     "sha256": "d3026dbbc24e1f0b6155f6a9acadb6e37a770ee84bff2b46f9fce475298771ef",
+     "size": 109865,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0.1",
+     "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0.1\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. I reviewed the original translation choices, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 876 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including alternate and unused lines.\n* Menu and screen text across 328 placements, including name entry (Latin letters), the main and training menus, the road map and road HUD, …"
+    }
+   ]
+  },
   "42E8BA89": {
    "crc32": "42E8BA89",
    "size": 524288,
@@ -9749,7 +10149,7 @@
      "size": 294578,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
-     "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
     }
    ]
   },
@@ -10383,6 +10783,57 @@
      "notes": "First release of the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan, 2000).\n\nApply `devil-children-white-en-1.0.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `462371AD`.\n\n**Start a new file.** Names saved by the Japanese game show as the wrong letters.\n\nScreenshots, known issues and how it was made: game page."
     }
    ]
+  },
+  "4631D8BF": {
+   "crc32": "4631D8BF",
+   "size": 1048576,
+   "names": [
+    "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan",
+    "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "59e86900117802a1",
+     "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+     "variant": "NintamaRantaroNinjaAcademy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4631D8BF",
+     "target_crc32": "F7D6CB78",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.bps",
+     "sha256": "59e86900117802a1f70fbbaf263654b3a430d13e88c51800330183733dfa05c8",
+     "size": 83356,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+     "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
+    },
+    {
+     "id": "fa814d4d9288518d",
+     "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+     "variant": "NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4631D8BF",
+     "target_crc32": "160CB573",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "fa814d4d9288518db8025e3adaca192237e760d9f8a5b5d5e269a8fb75d735f2",
+     "size": 88718,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+     "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
+    }
+   ],
+   "produced_by": []
   },
   "469F0284": {
    "crc32": "469F0284",
@@ -12078,6 +12529,34 @@
    ],
    "produced_by": []
   },
+  "4FFF7F6E": {
+   "crc32": "4FFF7F6E",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8ef8be443c9005d6",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+     "variant": "jibakukun-en-1.0.3",
+     "version": "1.0.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "4FFF7F6E",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.3/jibakukun-en-1.0.3.bps",
+     "sha256": "8ef8be443c9005d645b9c98911b9315978aacced7ff3eb61ce96aa14ef70af54",
+     "size": 233850,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.3",
+     "notes": "Fixes since v1.0.2:\n\n- Garbled Money title on Change Equip.\n- Aero Boots skill line overwriting its box.\n- Leftover kanji on the Cat City shop sign.\n- Jibaku Arts: old text left behind shorter description lines after moving the cursor.\n- Name keyboard: the cursor no longer stops on blank spaces, and the space key is labelled SP.\n- Shop Buy list: reduced a brief flicker while moving through the list.\n- Mood label \"Very Good\" is now \"Good\".\n\nApply `jibakukun-en-1.0.3.bps` to the original Japanese prototype ROM (CRC32 73250DD4, SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 4FFF7F6E.\n\nTesting: only about eight minutes were played straight through. Later parts were checked by setting up the game's state directly.\nNot tested on real hardware.\nNot played through by hand."
+    }
+   ]
+  },
   "5053506E": {
    "crc32": "5053506E",
    "size": 1048576,
@@ -12223,9 +12702,30 @@
    "size": 32768,
    "names": [
     "First release. Apply to the original Renju Club - Gomoku Narabe (Japan)",
-    "Renju Club - Gomoku Narabe"
+    "Renju Club - Gomoku Narabe",
+    "Renju Club - Gomoku Narabe (Japan)"
    ],
    "patches": [
+    {
+     "id": "d80895a598eec6c9",
+     "game": "Renju Club",
+     "variant": "renju-club-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "52F5E960",
+     "target_crc32": "DEC23DB2",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/renju-club-v1.0.1/renju-club-en-v1.0.1.bps",
+     "sha256": "d80895a598eec6c9e42bca66fd1aba28b12c846c9a1217de92823093dbaa5912",
+     "size": 6036,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0.1",
+     "notes": "Switching openings in either match mode now shows each name intact. Version 1.0.1 also centers “First” under the player badge and translates three unused labels (Yusei, Suisei and Back). The game still offers 24 openings.\n\nApply `renju-club-en-v1.0.1.bps` to your own copy of **Renju Club - Gomoku Narabe (Japan)** (32,768 bytes, CRC32 `52F5E960`). The patched ROM has CRC32 `DEC23DB2`.\n\nScripted emulator tests covered all 192 opening changes, all 50 puzzle boards, one solution per goal type, Super Game Boy colors and link play.\n\nNot tested on real hardware.\nNot played through by hand.\n\nHold A+B+Select+Start to return to the title. For a linked match, turn on one console and then the other. Choose Match and 1P VS 2P on the second console.\n\nGame page, screenshots, link quirks and AI translation credits"
+    },
     {
      "id": "969ff2ef42640e19",
      "game": "Renju Club",
@@ -12233,7 +12733,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "52F5E960",
@@ -13145,7 +13645,7 @@
      "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
@@ -13289,13 +13789,33 @@
    ],
    "patches": [
     {
+     "id": "d3026dbbc24e1f0b",
+     "game": "Qui Qui",
+     "variant": "qui-qui-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "56D76BA2",
+     "target_crc32": "42E532D4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/qui-qui-v1.0.1/qui-qui-en-1.0.1.bps",
+     "sha256": "d3026dbbc24e1f0b6155f6a9acadb6e37a770ee84bff2b46f9fce475298771ef",
+     "size": 109865,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0.1",
+     "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0.1\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. I reviewed the original translation choices, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 876 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including alternate and unused lines.\n* Menu and screen text across 328 placements, including name entry (Latin letters), the main and training menus, the road map and road HUD, …"
+    },
+    {
      "id": "678bdc580668c6cb",
      "game": "Qui Qui",
      "variant": "qui-qui-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "56D76BA2",
@@ -14905,6 +15425,34 @@
     }
    ]
   },
+  "5ED959F3": {
+   "crc32": "5ED959F3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2e7a0d029c057327",
+     "game": "Doraemon Study Boy: Kanji Game",
+     "variant": "doraemon-kanji-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67413F65",
+     "target_crc32": "5ED959F3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kanji-v1.0/doraemon-kanji-en-v1.0.bps",
+     "sha256": "2e7a0d029c05732723912fff4786d32bf15f31d57c49811c72b34e23d0183f8c",
+     "size": 767092,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0",
+     "notes": "First release of the English translation of Doraemon no Study Boy: Gakushuu Kanji Game. Apply the BPS to the Japanese ROM with CRC32 67413F65; the result has CRC32 5ED959F3. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ]
+  },
   "5EFA838D": {
    "crc32": "5EFA838D",
    "size": 4194304,
@@ -14930,6 +15478,35 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2",
      "notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What will you do?\") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-white-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `5EFA838D`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
+    }
+   ]
+  },
+  "5F44636A": {
+   "crc32": "5F44636A",
+   "size": 4194304,
+   "sha1": "c333c7e95689f8570b99dfdcf88a240d16af5f38",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "750fea6ab87858ae",
+     "game": "Animastar GB",
+     "variant": "animastar-gb-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B14920F0",
+     "target_crc32": "5F44636A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/animastar-gb-v1.0.1/animastar-gb-en-v1.0.1.bps",
+     "sha256": "750fea6ab87858ae383c844dc6ddf298f68e866497d39e436b50b36a80057709",
+     "size": 369846,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0.1",
+     "notes": "Animastar GB v1.0.1 fixes link races with the Japanese game, missing letters in saved names, name entry, card messages and clipped text. It also restores the red cost bars on the Special page.\n\nApply `animastar-gb-en-v1.0.1.bps` to the Japanese Game Boy Color ROM with CRC32 `B14920F0`. The patched ROM has CRC32 `5F44636A` and SHA-1 `c333c7e95689f8570b99dfdcf88a240d16af5f38`.\n\n**Saved names** use the English reading when the same codes could represent English or Japanese. This preserves English v1.0 names. For example, あい2 appears as “ab2”. The same rule applies to link partners.\n\nWe tested races and trades in SameBoy with two English copies and with one Japanese and one English copy. Not tested on real hardware. Not played through by hand.\n\nThe unused developer menu is translated. Anima Codes work from the title screen. See the game page for screenshots, secrets, patching instructions and the full changelog.\n\nThis is an AI-assisted hobby translation. Please don't upload it to ROM hacking sites."
     }
    ]
   },
@@ -16121,7 +16698,7 @@
      "version": "1.0.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "086E4FC5",
@@ -16424,6 +17001,64 @@
     }
    ],
    "produced_by": []
+  },
+  "67413F65": {
+   "crc32": "67413F65",
+   "size": 1048576,
+   "names": [
+    "Doraemon no Study Boy - Gakushuu Kanji Game"
+   ],
+   "patches": [
+    {
+     "id": "2e7a0d029c057327",
+     "game": "Doraemon Study Boy: Kanji Game",
+     "variant": "doraemon-kanji-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "67413F65",
+     "target_crc32": "5ED959F3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kanji-v1.0/doraemon-kanji-en-v1.0.bps",
+     "sha256": "2e7a0d029c05732723912fff4786d32bf15f31d57c49811c72b34e23d0183f8c",
+     "size": 767092,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0",
+     "notes": "First release of the English translation of Doraemon no Study Boy: Gakushuu Kanji Game. Apply the BPS to the Japanese ROM with CRC32 67413F65; the result has CRC32 5ED959F3. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ],
+   "produced_by": []
+  },
+  "6741D0B7": {
+   "crc32": "6741D0B7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "19b4819fa763b3ed",
+     "game": "Everybody's Shogi - Beginner Edition",
+     "variant": "EverybodysShogiBeginner.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F766015A",
+     "target_crc32": "6741D0B7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnaNoShougiGBC_0.9/EverybodysShogiBeginner.EN.v0.9.bps",
+     "sha256": "19b4819fa763b3ed317246892d087ceade383ad7a700f115299df342cee76e7b",
+     "size": 151047,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnaNoShougiGBC_0.9",
+     "notes": "**Minna no Shougi - Shokyuu Hen** (MTO, 1999) teaches shogi to beginners. You can play, alone or over the link cable, with or without handicap; look up 98 shogi terms; or climb from 7 Kyu to 1 Dan by solving mate puzzles and beating eight opponents. After a wrong answer the master explains why there is no mate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)*, 1 MB, CRC32 F766015A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `EverybodysShogiBeginner.EN.v0.9.bps` | normal | 6741D0B7 |\n| `EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F67F10C9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" \"Everybodys Shogi - Beginner Edition (EN v0.9).gbc\"\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" …"
+    }
+   ]
   },
   "67BCA137": {
    "crc32": "67BCA137",
@@ -17916,6 +18551,34 @@
    ],
    "produced_by": []
   },
+  "72F0C2DA": {
+   "crc32": "72F0C2DA",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fb40f6dcf00515dd",
+     "game": "Legend of the Holy Tiles",
+     "variant": "LegendOfTheHolyTiles.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8804F856",
+     "target_crc32": "72F0C2DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SeiHaiDensetsuGBC_0.9/LegendOfTheHolyTiles.EN.v0.9.bps",
+     "sha256": "fb40f6dcf00515dd332973fe8913af2ffab6b0271c87abd8b7dcd4a5d996c904",
+     "size": 192444,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
+     "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
+    }
+   ]
+  },
   "73250DD4": {
    "crc32": "73250DD4",
    "size": 2097152,
@@ -17925,24 +18588,24 @@
    ],
    "patches": [
     {
-     "id": "7df5cc14f7b8fe84",
+     "id": "8ef8be443c9005d6",
      "game": "Jibaku-kun: Zero no Ki no Kajitsu",
-     "variant": "jibakukun-en-1.0.2",
-     "version": "1.0.2",
+     "variant": "jibakukun-en-1.0.3",
+     "version": "1.0.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73250DD4",
-     "target_crc32": "8080CD1B",
+     "target_crc32": "4FFF7F6E",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
-     "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
-     "size": 233389,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.3/jibakukun-en-1.0.3.bps",
+     "sha256": "8ef8be443c9005d645b9c98911b9315978aacced7ff3eb61ce96aa14ef70af54",
+     "size": 233850,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
-     "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.3",
+     "notes": "Fixes since v1.0.2:\n\n- Garbled Money title on Change Equip.\n- Aero Boots skill line overwriting its box.\n- Leftover kanji on the Cat City shop sign.\n- Jibaku Arts: old text left behind shorter description lines after moving the cursor.\n- Name keyboard: the cursor no longer stops on blank spaces, and the space key is labelled SP.\n- Shop Buy list: reduced a brief flicker while moving through the list.\n- Mood label \"Very Good\" is now \"Good\".\n\nApply `jibakukun-en-1.0.3.bps` to the original Japanese prototype ROM (CRC32 73250DD4, SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 4FFF7F6E.\n\nTesting: only about eight minutes were played straight through. Later parts were checked by setting up the game's state directly.\nNot tested on real hardware.\nNot played through by hand."
     },
     {
      "id": "f489ae8b6cf3ee7f",
@@ -17963,6 +18626,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0",
      "notes": "English translation patch for Jibaku-kun: Zero no Ki no Kajitsu (Game Boy Color prototype). Apply jibakukun-en-1.0.bps to the original ROM with CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8); the patched ROM's CRC32 is EC1AB27C. See games/jibakukun/README.md for details. Translated with AI (Gemini), reviewed line by line by Claude; please don't upload to romhacking sites."
+    },
+    {
+     "id": "7df5cc14f7b8fe84",
+     "game": "Jibaku-kun: Zero no Ki no Kajitsu",
+     "variant": "jibakukun-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73250DD4",
+     "target_crc32": "8080CD1B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jibakukun-v1.0.2/jibakukun-en-1.0.2.bps",
+     "sha256": "7df5cc14f7b8fe840d5334a76c355a8390edb1e408a425bba5dc4428b4805b02",
+     "size": 233389,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.2",
+     "notes": "Fix: on the name-entry screen the cursor now sits on the next empty space, as in the original, instead of covering the letter just typed. Apply to the Japanese prototype ROM, CRC32 73250DD4 (SHA-1 2e7be45099251239f06c0b4097f27721ecfd88f8). Patched ROM CRC32: 8080CD1B."
     },
     {
      "id": "9ff5c8f812fd50bb",
@@ -18595,13 +19278,33 @@
    ],
    "patches": [
     {
+     "id": "66114df5af1412b5",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "D163E799",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.3/tokimeki-sport-en-1.3.bps",
+     "sha256": "66114df5af1412b512d85f912502c9905bb3c4ae3ad9660d835a62a9777d4b8b",
+     "size": 822729,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.3\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and v1.3 on the right. Names, dates and stats can vary between runs.\n\n**What's translated**\n\n* The whole script: 7,310 dialogue and list entries (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name entry, …"
+    },
+    {
      "id": "6f4421c0f7138497",
      "game": "Tokimeki Memorial Pocket: Sport Hen",
      "variant": "tokimeki-sport-en-1.2",
      "version": "1.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78E14FA9",
@@ -18890,7 +19593,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "52F5E960",
@@ -19146,6 +19849,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7D01C239": {
+   "crc32": "7D01C239",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4129fa864a4f7824",
+     "game": "The Kindaichi Case Files — The 10th-Year Invitation",
+     "variant": "kindaichi-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE52FFDC",
+     "target_crc32": "7D01C239",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.1/kindaichi-en-v1.1.bps",
+     "sha256": "4129fa864a4f7824685bd88c2b22d115adb9bfbccf9fc066d237f97171fa699e",
+     "size": 805356,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.1",
+     "notes": "# The Kindaichi Case Files — The 10th-Year Invitation v1.1\n\nThis update translates the staff roll, closing invitation and copyright panel in both ending sequences. The invitation repeats the exact wording of the earlier clue. The illustrations, existing English credits and original scrolling speed are preserved. The credits list **Kazuhiro Tsukuma** as planner and scenario writer. This is a reading estimate for 津久間 一裕.\n\nThe update also centers the story cards, room and character labels, and ending titles. Menu lettering and story choices now leave a gap above and below the text. Apply `kindaichi-en-v1.1.bps` to the Japanese game (CRC32 `DE52FFDC`). The English ROM has CRC32 `7D01C239`.\n\nA scripted playthrough from a fresh save reached ending 5 in both languages. Emulator checks also covered all nine ending titles, both rolls, the bonus picture, menus, saves, choices, location selectors and Recall. The other eight endings were checked from their final story blocks. Testers set the bonus percentages and late save position directly. The dialogue checks included forced displays outside the played route.\n\nGame Info tracks your reading progress and nine endings. Finish with at least 80% read to see the bonus illustration. The same picture appears at 100%. The search found no debug menu, cheat code or sound test.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and AI translation credits"
+    }
+   ]
   },
   "7D1D8FDC": {
    "crc32": "7D1D8FDC",
@@ -19732,7 +20463,7 @@
      "version": "1.0.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "73250DD4",
@@ -21034,6 +21765,57 @@
     }
    ]
   },
+  "8804F856": {
+   "crc32": "8804F856",
+   "size": 1048576,
+   "names": [
+    "Sei Hai Densetsu",
+    "Sei Hai Densetsu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "fb40f6dcf00515dd",
+     "game": "Legend of the Holy Tiles",
+     "variant": "LegendOfTheHolyTiles.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8804F856",
+     "target_crc32": "72F0C2DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SeiHaiDensetsuGBC_0.9/LegendOfTheHolyTiles.EN.v0.9.bps",
+     "sha256": "fb40f6dcf00515dd332973fe8913af2ffab6b0271c87abd8b7dcd4a5d996c904",
+     "size": 192444,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
+     "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
+    },
+    {
+     "id": "cb8c74ab2db2a3ef",
+     "game": "Legend of the Holy Tiles",
+     "variant": "LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8804F856",
+     "target_crc32": "F26DED46",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SeiHaiDensetsuGBC_0.9/LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cb8c74ab2db2a3ef8a8c562aa822447d02d8d5c4493f4b529df2f912b30140a8",
+     "size": 192768,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
+     "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
+    }
+   ],
+   "produced_by": []
+  },
   "8845C366": {
    "crc32": "8845C366",
    "size": 2097152,
@@ -21640,6 +22422,57 @@
     }
    ]
   },
+  "8A4D86A0": {
+   "crc32": "8A4D86A0",
+   "size": 2097152,
+   "names": [
+    "Hamster Club",
+    "Hamster Club (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "3194c153e297959d",
+     "game": "Hamster Club",
+     "variant": "HamsterClub.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8A4D86A0",
+     "target_crc32": "B7E0BCF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.bps",
+     "sha256": "3194c153e297959de1b9d38b2fd4c47e9fb9afae48118528da0bf381b73864e8",
+     "size": 422351,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+     "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    },
+    {
+     "id": "e6935ff59ae400db",
+     "game": "Hamster Club",
+     "variant": "HamsterClub.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8A4D86A0",
+     "target_crc32": "EB4CDD75",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e6935ff59ae400db8623aaf161fa69508593e002a6930c6b6c100a4e96df9822",
+     "size": 422392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+     "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ],
+   "produced_by": []
+  },
   "8A546DEC": {
    "crc32": "8A546DEC",
    "size": 524288,
@@ -21797,6 +22630,34 @@
     }
    ],
    "produced_by": []
+  },
+  "8C2549F1": {
+   "crc32": "8C2549F1",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ae3e3f61755c79c6",
+     "game": "Hunter x Hunter: Hunter no Keifu",
+     "variant": "hunter-x-hunter-keifu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1361642",
+     "target_crc32": "8C2549F1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0.1/hunter-x-hunter-keifu-en-1.0.1.bps",
+     "sha256": "ae3e3f61755c79c618abaa2f992886955b6bdb35042c95c619044ea9d4c40d71",
+     "size": 153750,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0.1",
+     "notes": "English patch for **Hunter x Hunter: Hunter no Keifu** on Game Boy Color.\n\nApply `hunter-x-hunter-keifu-en-1.0.1.bps` to your original Japanese ROM (CRC32 `A1361642`). The patched ROM has CRC32 `8C2549F1`.\n\n* Restores names after scrolling the hunter list and keeps the numbers on Trap 1 through Trap 5.\n* Keeps dialogue clear of the wait arrow and restores the original pauses and the full five or six seconds for timed choices.\n* Fixes the Height highlight, six-symbol names and blank cursor stops on the number page.\n* Translates the opening credit card and restores the gray artwork on the item card.\n* Corrects Toolbox, Deodorizer, Softshell Turtle, Preventive Meds and the last four dish names.\n* Repairs field unit names, the first applicant’s line and the attack message. The turn penalty now fits its window.\n* Leaves a gap between the pointing hand and the first letter of field commands, items and dishes.\n* Clears old captions after leaving the developer gallery or minigames.\n\n**Save compatibility and testing**\n\n* If you played the Japanese game, start a new save. The English patch uses different letters for saved names. We verified that a v1.0 English save resumed with its name intact.\n* We tested cable and infrared trades between emulated consoles on an earlier build.\n* Not tested on real hardware.\n* Not played through by hand.\n\n**What we replayed for v1.0.1**\n\nThe paired Japanese and English new-game run covered about 14 minutes, through Search and Wait in the first exam …"
+    }
+   ]
   },
   "8CABDCA4": {
    "crc32": "8CABDCA4",
@@ -22735,6 +23596,34 @@
     }
    ]
   },
+  "93BA57C7": {
+   "crc32": "93BA57C7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dc4f6bde53c79e75",
+     "game": "Doraemon's Quiz Boy",
+     "variant": "doraemon-quiz-boy-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3BBF9EA8",
+     "target_crc32": "93BA57C7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-quiz-boy-v1.0/doraemon-quiz-boy-en-v1.0.bps",
+     "sha256": "dc4f6bde53c79e750aac8e1066738c90eca3145985f670223c13ca6f290f524c",
+     "size": 617509,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0",
+     "notes": "First release of the English translation of Doraemon no Quiz Boy. Apply the BPS to the Japanese ROM with CRC32 3BBF9EA8; the result has CRC32 93BA57C7. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ]
+  },
   "93E5A245": {
    "crc32": "93E5A245",
    "size": 1048576,
@@ -23372,6 +24261,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GameDeHakkenTamagotchi2GB_0.9",
      "notes": "**Game de Hakken!! Tamagotchi 2** is a 1997 virtual pet game by Bandai for the Game Boy, released only in Japan. Mikachu looks for eggs of the forest and of the sea in her town, raises the Tamagotchi that hatch from them, trains them with three kinds of minigames and enters them in the race, the beauty contest and the quiz.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Game de Hakken!! Tamagotchi 2 (Japan)*, 512 KB, CRC32 19889C43) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps` | normal | 97061602 |\n| `Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A149C71C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9).gb\"\n    flips --apply \"Game.de.Hakken.Tamagotchi.2.GB.EN.v0.9.ALL.CAPS.bps\" \"Game de Hakken!! Tamagotchi 2 (Japan).gb\" \"Game de Hakken!! Tamagotchi 2 (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe patched ROM is …"
+    }
+   ]
+  },
+  "97AE6EA0": {
+   "crc32": "97AE6EA0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7bb10d00736b6582",
+     "game": "Ojarumaru - The Treasure of Moonlight Pond",
+     "variant": "OjarumaruMoonlightPond.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ED7461D2",
+     "target_crc32": "97AE6EA0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruMoonlightPondGBC_0.9/OjarumaruMoonlightPond.EN.v0.9.bps",
+     "sha256": "7bb10d00736b65820d5e7f55676e76b6fb6b55bbd665b4ef39133d3107827275",
+     "size": 159911,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruMoonlightPondGBC_0.9",
+     "notes": "**Ojarumaru - Tsukiyo ga Ike no Takaramono** (Success, 2000) is a board game with the people of the NHK series Ojarumaru. The little prince from the Heian age and the two guardian dogs race round Moonlight Town, collect things and points, and stumble into scenes with their neighbours. On some squares a minigame waits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)*, 2 MB, CRC32 ED7461D2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMoonlightPond.EN.v0.9.bps` | normal | 97AE6EA0 |\n| `OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C3DB9153 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.bps\" \"Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan).gbc\" \"Ojarumaru - The Treasure of Moonlight Pond (EN v0.9).gbc\"\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps\" \"Ojarumaru - Tsukiyo ga Ike no …"
     }
    ]
   },
@@ -24178,7 +25095,7 @@
      "version": "1.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "78E14FA9",
@@ -24787,6 +25704,36 @@
     }
    ]
   },
+  "9FA5CDB5": {
+   "crc32": "9FA5CDB5",
+   "size": 1048576,
+   "names": [
+    "Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene!"
+   ],
+   "patches": [
+    {
+     "id": "9adba0c299c523d5",
+     "game": "Challenge the Lady Pros GB",
+     "variant": "joryuu-janshi-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9FA5CDB5",
+     "target_crc32": "BEB6AF8A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/joryuu-janshi-v1.0/joryuu-janshi-en-v1.0.bps",
+     "sha256": "9adba0c299c523d589c69403b4d1333673c3a8418115bf817461591ce2e9fc69",
+     "size": 140621,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/joryuu-janshi-v1.0",
+     "notes": "First release of the English patch for Joryuu Janshi ni Chousen GB (Game Boy Color, Culture Brain, 1999).\n\nApply the BPS to the Japanese ROM (CRC32 `9FA5CDB5`). The patched ROM has CRC32 `BEB6AF8A`.\n\nPatch instructions, screenshots and secrets\n\nNot played through by hand and not tested on real hardware."
+    }
+   ],
+   "produced_by": []
+  },
   "A0789587": {
    "crc32": "A0789587",
    "size": 4194304,
@@ -24880,13 +25827,33 @@
    ],
    "patches": [
     {
+     "id": "ae3e3f61755c79c6",
+     "game": "Hunter x Hunter: Hunter no Keifu",
+     "variant": "hunter-x-hunter-keifu-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1361642",
+     "target_crc32": "8C2549F1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0.1/hunter-x-hunter-keifu-en-1.0.1.bps",
+     "sha256": "ae3e3f61755c79c618abaa2f992886955b6bdb35042c95c619044ea9d4c40d71",
+     "size": 153750,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0.1",
+     "notes": "English patch for **Hunter x Hunter: Hunter no Keifu** on Game Boy Color.\n\nApply `hunter-x-hunter-keifu-en-1.0.1.bps` to your original Japanese ROM (CRC32 `A1361642`). The patched ROM has CRC32 `8C2549F1`.\n\n* Restores names after scrolling the hunter list and keeps the numbers on Trap 1 through Trap 5.\n* Keeps dialogue clear of the wait arrow and restores the original pauses and the full five or six seconds for timed choices.\n* Fixes the Height highlight, six-symbol names and blank cursor stops on the number page.\n* Translates the opening credit card and restores the gray artwork on the item card.\n* Corrects Toolbox, Deodorizer, Softshell Turtle, Preventive Meds and the last four dish names.\n* Repairs field unit names, the first applicant’s line and the attack message. The turn penalty now fits its window.\n* Leaves a gap between the pointing hand and the first letter of field commands, items and dishes.\n* Clears old captions after leaving the developer gallery or minigames.\n\n**Save compatibility and testing**\n\n* If you played the Japanese game, start a new save. The English patch uses different letters for saved names. We verified that a v1.0 English save resumed with its name intact.\n* We tested cable and infrared trades between emulated consoles on an earlier build.\n* Not tested on real hardware.\n* Not played through by hand.\n\n**What we replayed for v1.0.1**\n\nThe paired Japanese and English new-game run covered about 14 minutes, through Search and Wait in the first exam …"
+    },
+    {
      "id": "8bc1c58a072482ae",
      "game": "Hunter x Hunter: Hunter no Keifu",
      "variant": "hunter-x-hunter-keifu-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "A1361642",
@@ -25156,7 +26123,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DE52FFDC",
@@ -26219,6 +27186,66 @@
    ],
    "produced_by": []
   },
+  "A80EEEAD": {
+   "crc32": "A80EEEAD",
+   "size": 1048576,
+   "names": [
+    "Soreike! Anpanman - Fushigina Nikoniko Album"
+   ],
+   "patches": [
+    {
+     "id": "02740eb2bdfc1528",
+     "game": "Go! Anpanman: The Mysterious Smile Album",
+     "variant": "anpanman-nikoniko-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A80EEEAD",
+     "target_crc32": "D4818C21",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/anpanman-nikoniko-v1.0/anpanman-nikoniko-en-v1.0.bps",
+     "sha256": "02740eb2bdfc152886a7c7983411d10a6378c4fcdd8f1f34e592cc194b3ff90a",
+     "size": 69868,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/anpanman-nikoniko-v1.0",
+     "notes": "First release of the English translation of Soreike! Anpanman: Fushigi na Nikoniko Album. Apply the BPS to the Japanese ROM with CRC32 A80EEEAD; the result has CRC32 D4818C21. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ],
+   "produced_by": []
+  },
+  "A8A353D8": {
+   "crc32": "A8A353D8",
+   "size": 1048576,
+   "names": [
+    "Doraemon no Study Boy - Kuku Game"
+   ],
+   "patches": [
+    {
+     "id": "7274835235a34259",
+     "game": "Doraemon Study Boy: Times Tables",
+     "variant": "doraemon-kuku-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A8A353D8",
+     "target_crc32": "00E2064C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kuku-v1.0/doraemon-kuku-en-v1.0.bps",
+     "sha256": "7274835235a342597d22e1154fc7a05c53e5c045e10710698166623220252786",
+     "size": 43741,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0",
+     "notes": "First release of the AI English translation of Doraemon no Study Boy: Kuku Game (Game Boy Color).\n\nApply doraemon-kuku-en-v1.0.bps to the Japanese ROM (CRC32 A8A353D8). The result has CRC32 00E2064C.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
+    }
+   ],
+   "produced_by": []
+  },
   "A8B028C3": {
    "crc32": "A8B028C3",
    "size": 4194304,
@@ -26499,13 +27526,33 @@
    ],
    "patches": [
     {
+     "id": "35db26da28fefe69",
+     "game": "Nettou Garou Densetsu 2",
+     "variant": "nettou-garou-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA98687F",
+     "target_crc32": "E3349866",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-garou-2-v1.2/nettou-garou-2-en-1.2.bps",
+     "sha256": "35db26da28fefe6949ca70147a09fe277e140d1f06cbab56fc69df49ed23411a",
+     "size": 43620,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.2",
+     "notes": "English patch for **Nettou Garou Densetsu 2 – Aratanaru Tatakai** (Fatal Fury 2 for Game Boy). This hobby translation was made with AI (Claude and Codex). The project owner decided the translation choices and approved the artwork. Please don’t upload the patch to ROM hacking sites.\n\nTen fighters now shout in English after winning a round. Terry and Billy keep their original “O·K!” Terry’s thrown cap no longer covers his name in the ending.\n\nThe opening caption now scrolls fully off screen, including the three dots after “returned,” even when it replays after Story.\n\nQuotes and endings are centered with a clear pixel row between lines. All six two-line move names now have a clear row above the letters. This update also translates the sign in Joe’s ending, the Super Game Boy border and an unused title screen. The hidden name-entry screen now lets you edit the first initial.\n\n## How to patch\n\nApply `nettou-garou-2-en-1.2.bps` directly to your original Japanese SGB Enhanced dump (CRC32 `AA98687F`). The English result has CRC32 `E3349866`. Start with a clean copy even if you already have an earlier patch.\n\nGame page and comparison screenshots\n\n## Secrets and hidden screens\n\n- Press SELECT three times on the TAKARA screen to unlock Billy, Axel, Laurence and Krauser for PLAYER SELECT.\n- To open SOUND TEST, highlight STORY MODE or VS MODE, hold SELECT and press START.\n\nUse one Game Genie code at a time. For BEST PLAYERS and NAME ENTRY, select **Game Boy** mode before starting. Both …"
+    },
+    {
      "id": "3b82f91c0d0c62ae",
      "game": "Nettou Garou Densetsu 2",
      "variant": "nettou-garou-2-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AA98687F",
@@ -27078,7 +28125,7 @@
      "version": "1.0.4",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "01F96353",
@@ -27345,8 +28392,7 @@
    "crc32": "AEB634C5",
    "size": 1048576,
    "names": [
-    "Jagainu-kun",
-    "Jagainu-kun (Japan) (GB Compatible)"
+    "Jagainu-kun"
    ],
    "patches": [
     {
@@ -27367,7 +28413,7 @@
      "size": 268602,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
-     "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
     },
     {
      "id": "0bb094e5860692dc",
@@ -27387,7 +28433,27 @@
      "size": 294578,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
-     "notes": "**Jagainu-kun** (Victor Interactive Software, 2000) is a gentle dance game about a potato that is also a dog. He wants to dance with his girlfriend Hedgetato at tonight's party, but he has never danced in his life. On his way across the island he meets beans that are chicks, a leek that is a crocodile and many more, and each of them teaches him some steps: watch the moves, then press the same buttons to the rhythm. The story has several paths, and every path becomes a page of a picture book.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jagainu-kun (Japan) (GB Compatible)*, 1 MB, CRC32 AEB634C5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JagainuKun.EN.v0.9.bps` | normal | 0BC1BD60 |\n| `JagainuKun.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 42ED5D46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JagainuKun.EN.v0.9.bps\" \"Jagainu-kun (Japan) (GB Compatible).gbc\" \"Jagainu-kun (EN v0.9).gbc\"\n    flips …"
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
+    },
+    {
+     "id": "a13f7bbbe39a2cfd",
+     "game": "Jagainu-kun",
+     "variant": "JagainuKun_EN_0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AEB634C5",
+     "target_crc32": "B1952477",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun_EN_0.9.bps",
+     "sha256": "a13f7bbbe39a2cfd1fd55f6fceb77d4c4134846368ac801f928756652a703649",
+     "size": 141249,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
     }
    ],
    "produced_by": []
@@ -27824,13 +28890,33 @@
    ],
    "patches": [
     {
+     "id": "750fea6ab87858ae",
+     "game": "Animastar GB",
+     "variant": "animastar-gb-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B14920F0",
+     "target_crc32": "5F44636A",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/animastar-gb-v1.0.1/animastar-gb-en-v1.0.1.bps",
+     "sha256": "750fea6ab87858ae383c844dc6ddf298f68e866497d39e436b50b36a80057709",
+     "size": 369846,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0.1",
+     "notes": "Animastar GB v1.0.1 fixes link races with the Japanese game, missing letters in saved names, name entry, card messages and clipped text. It also restores the red cost bars on the Special page.\n\nApply `animastar-gb-en-v1.0.1.bps` to the Japanese Game Boy Color ROM with CRC32 `B14920F0`. The patched ROM has CRC32 `5F44636A` and SHA-1 `c333c7e95689f8570b99dfdcf88a240d16af5f38`.\n\n**Saved names** use the English reading when the same codes could represent English or Japanese. This preserves English v1.0 names. For example, あい2 appears as “ab2”. The same rule applies to link partners.\n\nWe tested races and trades in SameBoy with two English copies and with one Japanese and one English copy. Not tested on real hardware. Not played through by hand.\n\nThe unused developer menu is translated. Anima Codes work from the title screen. See the game page for screenshots, secrets, patching instructions and the full changelog.\n\nThis is an AI-assisted hobby translation. Please don't upload it to ROM hacking sites."
+    },
+    {
      "id": "f749267683b888a2",
      "game": "Animastar GB",
      "variant": "animastar-gb-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B14920F0",
@@ -27896,6 +28982,34 @@
     }
    ],
    "produced_by": []
+  },
+  "B1952477": {
+   "crc32": "B1952477",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a13f7bbbe39a2cfd",
+     "game": "Jagainu-kun",
+     "variant": "JagainuKun_EN_0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AEB634C5",
+     "target_crc32": "B1952477",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun_EN_0.9.bps",
+     "sha256": "a13f7bbbe39a2cfd1fd55f6fceb77d4c4134846368ac801f928756652a703649",
+     "size": 141249,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+     "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
+    }
+   ]
   },
   "B2207ABE": {
    "crc32": "B2207ABE",
@@ -28929,6 +30043,34 @@
     }
    ]
   },
+  "B7E0BCF5": {
+   "crc32": "B7E0BCF5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3194c153e297959d",
+     "game": "Hamster Club",
+     "variant": "HamsterClub.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8A4D86A0",
+     "target_crc32": "B7E0BCF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.bps",
+     "sha256": "3194c153e297959de1b9d38b2fd4c47e9fb9afae48118528da0bf381b73864e8",
+     "size": 422351,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+     "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ]
+  },
   "B7E56EBC": {
    "crc32": "B7E56EBC",
    "size": 2097152,
@@ -29792,6 +30934,34 @@
    ],
    "produced_by": []
   },
+  "BCA02608": {
+   "crc32": "BCA02608",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7963a4c2445afb6a",
+     "game": "Hamster Club 2",
+     "variant": "HamsterClub2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FB398F9",
+     "target_crc32": "BCA02608",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClub2GBC_0.9/HamsterClub2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7963a4c2445afb6a8a9f01e1124fbac467b823765264971d30e8411027157028",
+     "size": 259663,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClub2GBC_0.9",
+     "notes": "**Hamster Club 2** (Jorudan, 2000) goes on where the first game ended: raise hamsters from small to old, look after the cage, teach them manners and funny moves, and win the cups. There are new people, new kinds of contests such as pole climbing and swimming, and new drawings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club 2 (Japan) (GB Compatible)*, 4 MB, CRC32 2FB398F9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub2.EN.v0.9.bps` | normal | E1F4A52C |\n| `HamsterClub2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BCA02608 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub2.EN.v0.9.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9).gbc\"\n    flips --apply \"HamsterClub2.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    }
+   ]
+  },
   "BCE8465A": {
    "crc32": "BCE8465A",
    "size": 1048576,
@@ -30101,6 +31271,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9",
      "notes": "**Magical Taruruuto-kun** (Bandai, 1991) is a platform game after the comedy manga and anime by Tatsuya Egawa. Clumsy schoolboy Honmaru and Taru, a boy from the Magic Country, hunt for treasure, take a walk in the sky and meet Taru's rival.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Magical Taruruuto-kun (Japan)*, 128 KB, CRC32 9C4F54F1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.bps` | normal | 1127349D |\n| `Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BEB30BB2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9).gb\"\n    flips --apply \"Magical.Taruruuto-kun.GB.EN.v0.9.ALL.CAPS.bps\" \"Magical Taruruuto-kun (Japan).gb\" \"Magical Taruruuto-kun (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game …"
+    }
+   ]
+  },
+  "BEB6AF8A": {
+   "crc32": "BEB6AF8A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9adba0c299c523d5",
+     "game": "Challenge the Lady Pros GB",
+     "variant": "joryuu-janshi-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9FA5CDB5",
+     "target_crc32": "BEB6AF8A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/joryuu-janshi-v1.0/joryuu-janshi-en-v1.0.bps",
+     "sha256": "9adba0c299c523d589c69403b4d1333673c3a8418115bf817461591ce2e9fc69",
+     "size": 140621,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/joryuu-janshi-v1.0",
+     "notes": "First release of the English patch for Joryuu Janshi ni Chousen GB (Game Boy Color, Culture Brain, 1999).\n\nApply the BPS to the Japanese ROM (CRC32 `9FA5CDB5`). The patched ROM has CRC32 `BEB6AF8A`.\n\nPatch instructions, screenshots and secrets\n\nNot played through by hand and not tested on real hardware."
     }
    ]
   },
@@ -31116,7 +32314,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "56D76BA2",
@@ -31235,6 +32433,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
      "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.1.bps` | normal | 8F21201C |\n| `MahjongOu.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.1.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9.1).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.1.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong …"
+    }
+   ]
+  },
+  "C3DB9153": {
+   "crc32": "C3DB9153",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0a983a03298141d0",
+     "game": "Ojarumaru - The Treasure of Moonlight Pond",
+     "variant": "OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ED7461D2",
+     "target_crc32": "C3DB9153",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruMoonlightPondGBC_0.9/OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0a983a03298141d024566426f06494f7767ab35c61de58ed8c9f41a603617e47",
+     "size": 161247,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruMoonlightPondGBC_0.9",
+     "notes": "**Ojarumaru - Tsukiyo ga Ike no Takaramono** (Success, 2000) is a board game with the people of the NHK series Ojarumaru. The little prince from the Heian age and the two guardian dogs race round Moonlight Town, collect things and points, and stumble into scenes with their neighbours. On some squares a minigame waits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)*, 2 MB, CRC32 ED7461D2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMoonlightPond.EN.v0.9.bps` | normal | 97AE6EA0 |\n| `OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C3DB9153 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.bps\" \"Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan).gbc\" \"Ojarumaru - The Treasure of Moonlight Pond (EN v0.9).gbc\"\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps\" \"Ojarumaru - Tsukiyo ga Ike no …"
     }
    ]
   },
@@ -33084,6 +34310,34 @@
     }
    ]
   },
+  "CBFE3DEB": {
+   "crc32": "CBFE3DEB",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "115bb0da62ab6d57",
+     "game": "Nisemon Puzzle da Mon! - Rescue Feromon!",
+     "variant": "NisemonPuzzle.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F7D62F3",
+     "target_crc32": "CBFE3DEB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NisemonPuzzleGBC_0.9/NisemonPuzzle.EN.v0.9.bps",
+     "sha256": "115bb0da62ab6d57074a285e2eb1cf690aedcf7883bf7e2565e44d67bf30e0b9",
+     "size": 175386,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9",
+     "notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
+    }
+   ]
+  },
   "CC19768E": {
    "crc32": "CC19768E",
    "size": 262144,
@@ -33855,6 +35109,35 @@
    ],
    "produced_by": []
   },
+  "D163E799": {
+   "crc32": "D163E799",
+   "size": 8388608,
+   "sha1": "a94c314fdcf66ea41e4b83298db069900f476970",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "66114df5af1412b5",
+     "game": "Tokimeki Memorial Pocket: Sport Hen",
+     "variant": "tokimeki-sport-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "78E14FA9",
+     "target_crc32": "D163E799",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/tokimeki-sport-v1.3/tokimeki-sport-en-1.3.bps",
+     "sha256": "66114df5af1412b512d85f912502c9905bb3c4ae3ad9660d835a62a9777d4b8b",
+     "size": 822729,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3",
+     "notes": "# Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph (Game Boy Color) - AI English translation patch v1.3\n\n**Tokimeki Memorial Pocket: Sport Hen - Koutei no Photograph** (ときめきメモリアルPocket スポーツ編 校庭のフォトグラフ, here titled \"Heartthrob Memorial Pocket: Sport Chapter - Photograph of the Schoolyard\") is Konami's 1999 Game Boy Color dating sim, released only in Japan. You spend three years at Kirameki High: you plan each week's study, club and rest, raise your stats, call girls on the phone, ask them out, and hope that on graduation day one of them confesses under the Legendary Tree. This \"Sport\" half of the Pocket pair centres on the athletic crowd: Shiori Fujisaki, Saki Nijino, Yukari Koshiki, Nozomi Kiyokawa, Yuko Asahina, the American exchange student Pat and the rest.\n\n> **Please read:** this translation was made **with AI** (Claude and Codex), as a hobby project. Nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and v1.3 on the right. Names, dates and stats can vary between runs.\n\n**What's translated**\n\n* The whole script: 7,310 dialogue and list entries (every date, phone call, event, gift, the RPG-style battle scenes, the confession endings and the bad ending) and the menu and system text (name entry, …"
+    }
+   ]
+  },
   "D1C8ADAA": {
    "crc32": "D1C8ADAA",
    "size": 1048576,
@@ -34462,6 +35745,34 @@
     }
    ],
    "produced_by": []
+  },
+  "D4818C21": {
+   "crc32": "D4818C21",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "02740eb2bdfc1528",
+     "game": "Go! Anpanman: The Mysterious Smile Album",
+     "variant": "anpanman-nikoniko-en-v1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A80EEEAD",
+     "target_crc32": "D4818C21",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/anpanman-nikoniko-v1.0/anpanman-nikoniko-en-v1.0.bps",
+     "sha256": "02740eb2bdfc152886a7c7983411d10a6378c4fcdd8f1f34e592cc194b3ff90a",
+     "size": 69868,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/anpanman-nikoniko-v1.0",
+     "notes": "First release of the English translation of Soreike! Anpanman: Fushigi na Nikoniko Album. Apply the BPS to the Japanese ROM with CRC32 A80EEEAD; the result has CRC32 D4818C21. Made with AI. Not played through by hand. Not tested on real hardware."
+    }
+   ]
   },
   "D482108E": {
    "crc32": "D482108E",
@@ -36263,13 +37574,33 @@
    ],
    "patches": [
     {
+     "id": "4129fa864a4f7824",
+     "game": "The Kindaichi Case Files — The 10th-Year Invitation",
+     "variant": "kindaichi-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE52FFDC",
+     "target_crc32": "7D01C239",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.1/kindaichi-en-v1.1.bps",
+     "sha256": "4129fa864a4f7824685bd88c2b22d115adb9bfbccf9fc066d237f97171fa699e",
+     "size": 805356,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.1",
+     "notes": "# The Kindaichi Case Files — The 10th-Year Invitation v1.1\n\nThis update translates the staff roll, closing invitation and copyright panel in both ending sequences. The invitation repeats the exact wording of the earlier clue. The illustrations, existing English credits and original scrolling speed are preserved. The credits list **Kazuhiro Tsukuma** as planner and scenario writer. This is a reading estimate for 津久間 一裕.\n\nThe update also centers the story cards, room and character labels, and ending titles. Menu lettering and story choices now leave a gap above and below the text. Apply `kindaichi-en-v1.1.bps` to the Japanese game (CRC32 `DE52FFDC`). The English ROM has CRC32 `7D01C239`.\n\nA scripted playthrough from a fresh save reached ending 5 in both languages. Emulator checks also covered all nine ending titles, both rolls, the bonus picture, menus, saves, choices, location selectors and Recall. The other eight endings were checked from their final story blocks. Testers set the bonus percentages and late save position directly. The dialogue checks included forced displays outside the played route.\n\nGame Info tracks your reading progress and nine endings. Finish with at least 80% read to see the bonus illustration. The same picture appears at 100%. The search found no debug menu, cheat code or sound test.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and AI translation credits"
+    },
+    {
      "id": "8fc67df12d370103",
      "game": "Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou",
      "variant": "kindaichi-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "DE52FFDC",
@@ -36284,6 +37615,34 @@
     }
    ],
    "produced_by": []
+  },
+  "DEC23DB2": {
+   "crc32": "DEC23DB2",
+   "size": 32768,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d80895a598eec6c9",
+     "game": "Renju Club",
+     "variant": "renju-club-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "52F5E960",
+     "target_crc32": "DEC23DB2",
+     "target_size": 32768,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/renju-club-v1.0.1/renju-club-en-v1.0.1.bps",
+     "sha256": "d80895a598eec6c9e42bca66fd1aba28b12c846c9a1217de92823093dbaa5912",
+     "size": 6036,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0.1",
+     "notes": "Switching openings in either match mode now shows each name intact. Version 1.0.1 also centers “First” under the player badge and translates three unused labels (Yusei, Suisei and Back). The game still offers 24 openings.\n\nApply `renju-club-en-v1.0.1.bps` to your own copy of **Renju Club - Gomoku Narabe (Japan)** (32,768 bytes, CRC32 `52F5E960`). The patched ROM has CRC32 `DEC23DB2`.\n\nScripted emulator tests covered all 192 opening changes, all 50 puzzle boards, one solution per goal type, Super Game Boy colors and link play.\n\nNot tested on real hardware.\nNot played through by hand.\n\nHold A+B+Select+Start to return to the title. For a linked match, turn on one console and then the other. Choose Match and 1P VS 2P on the second console.\n\nGame page, screenshots, link quirks and AI translation credits"
+    }
+   ]
   },
   "DEE7A4F0": {
    "crc32": "DEE7A4F0",
@@ -36657,6 +38016,34 @@
    ],
    "produced_by": []
   },
+  "E1F4A52C": {
+   "crc32": "E1F4A52C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "89f5c62d99e33188",
+     "game": "Hamster Club 2",
+     "variant": "HamsterClub2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FB398F9",
+     "target_crc32": "E1F4A52C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClub2GBC_0.9/HamsterClub2.EN.v0.9.bps",
+     "sha256": "89f5c62d99e331884c15dca3e5cd9efb7358d4a4682ad3719599678667370b4e",
+     "size": 259629,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClub2GBC_0.9",
+     "notes": "**Hamster Club 2** (Jorudan, 2000) goes on where the first game ended: raise hamsters from small to old, look after the cage, teach them manners and funny moves, and win the cups. There are new people, new kinds of contests such as pole climbing and swimming, and new drawings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club 2 (Japan) (GB Compatible)*, 4 MB, CRC32 2FB398F9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub2.EN.v0.9.bps` | normal | E1F4A52C |\n| `HamsterClub2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | BCA02608 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub2.EN.v0.9.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9).gbc\"\n    flips --apply \"HamsterClub2.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club 2 (Japan) (GB Compatible).gbc\" \"Hamster Club 2 (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe …"
+    }
+   ]
+  },
   "E1F7D179": {
    "crc32": "E1F7D179",
    "size": 4194304,
@@ -36975,6 +38362,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9",
      "notes": "**Hanasaka Tenshi Tenten-kun no Beat Breaker** (Konami, 1999) mixes a rhythm game with a falling-block puzzle. It is based on the gag manga *Hanasaka Tenshi Tenten-kun*: the story mode is a real little comic with about 100 colour pictures, in which the bald little angel Tenten loses his ice pop to a demon and the schoolboy Hideyuki only wants to finish his shopping.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hanasaka Tenshi Tenten-kun no Beat Breaker (Japan)*, 1 MB, CRC32 6E988C07) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TentenBeatBreaker.EN.v0.9.1.bps` | normal | E2FA6BDC |\n| `TentenBeatBreaker.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 3AE627BB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TentenBeatBreaker.EN.v0.9.1.bps\" \"Hanasaka Tenshi Tenten-kun no Beat Breaker (Japan).gbc\" \"Hanasaka Tenshi Tenten-kun no Beat Breaker (EN v0.9.1).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
+  "E3349866": {
+   "crc32": "E3349866",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "35db26da28fefe69",
+     "game": "Nettou Garou Densetsu 2",
+     "variant": "nettou-garou-2-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA98687F",
+     "target_crc32": "E3349866",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-garou-2-v1.2/nettou-garou-2-en-1.2.bps",
+     "sha256": "35db26da28fefe6949ca70147a09fe277e140d1f06cbab56fc69df49ed23411a",
+     "size": 43620,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.2",
+     "notes": "English patch for **Nettou Garou Densetsu 2 – Aratanaru Tatakai** (Fatal Fury 2 for Game Boy). This hobby translation was made with AI (Claude and Codex). The project owner decided the translation choices and approved the artwork. Please don’t upload the patch to ROM hacking sites.\n\nTen fighters now shout in English after winning a round. Terry and Billy keep their original “O·K!” Terry’s thrown cap no longer covers his name in the ending.\n\nThe opening caption now scrolls fully off screen, including the three dots after “returned,” even when it replays after Story.\n\nQuotes and endings are centered with a clear pixel row between lines. All six two-line move names now have a clear row above the letters. This update also translates the sign in Joe’s ending, the Super Game Boy border and an unused title screen. The hidden name-entry screen now lets you edit the first initial.\n\n## How to patch\n\nApply `nettou-garou-2-en-1.2.bps` directly to your original Japanese SGB Enhanced dump (CRC32 `AA98687F`). The English result has CRC32 `E3349866`. Start with a clean copy even if you already have an earlier patch.\n\nGame page and comparison screenshots\n\n## Secrets and hidden screens\n\n- Press SELECT three times on the TAKARA screen to unlock Billy, Axel, Laurence and Krauser for PLAYER SELECT.\n- To open SOUND TEST, highlight STORY MODE or VS MODE, hold SELECT and press START.\n\nUse one Game Genie code at a time. For BEST PLAYERS and NAME ENTRY, select **Game Boy** mode before starting. Both …"
     }
    ]
   },
@@ -37334,6 +38749,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E4D9A184": {
+   "crc32": "E4D9A184",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "acefa858ae9f9d16",
+     "game": "Aretha II",
+     "variant": "aretha-2-en-1.0.2",
+     "version": "1.0.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "086E4FC5",
+     "target_crc32": "E4D9A184",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.2/aretha-2-en-1.0.2.bps",
+     "sha256": "acefa858ae9f9d1645b6c1e92bbcacf43c247f1d64be6cbe4678791960e3de76",
+     "size": 90978,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.2",
+     "notes": "This AI-assisted English patch fixes clipped equipment and party names, menu cursor spacing, and battle status and HP alignment. Portrait dialogue now waits for input before lines scroll away. Gold rewards stay visible as long as in Japanese. Rename now enters A on the first press and selects B with one press of Down.\n\nApply `aretha-2-en-1.0.2.bps` to Aretha II (Japan), CRC32 `086E4FC5`. The patched ROM has CRC32 `E4D9A184`. Saves from v1.0 and v1.0.1 carry over.\n\nOnly the opening was played as a scripted route. Later scenes, battles and menus were checked separately in an emulator. Not tested on real hardware. Not played through by hand.\n\nSee screenshots, patching instructions, secrets and the full changelog."
+    }
+   ]
   },
   "E4EF71E1": {
    "crc32": "E4EF71E1",
@@ -38580,6 +40023,34 @@
    ],
    "produced_by": []
   },
+  "EB4CDD75": {
+   "crc32": "EB4CDD75",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e6935ff59ae400db",
+     "game": "Hamster Club",
+     "variant": "HamsterClub.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8A4D86A0",
+     "target_crc32": "EB4CDD75",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e6935ff59ae400db8623aaf161fa69508593e002a6930c6b6c100a4e96df9822",
+     "size": 422392,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+     "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+    }
+   ]
+  },
   "EC168A61": {
    "crc32": "EC168A61",
    "size": 2097152,
@@ -38859,6 +40330,57 @@
      "notes": "First release. A full English translation of Gensoumaden Saiyuuki - Sabaku no Shikami (Japan), J-Wing's 2001 Game Boy Color card battle RPG. Apply to the original Japanese ROM, CRC32 918A40E7. The patched ROM's CRC32 is ED6906B8.\n\n* All the story, the 132 cards, battle messages and menus, and the title screen are in English.\n* A crash in the original game's card prize screen is also fixed.\n\nNot played through by hand.\nNot tested on real hardware.\n\nScreenshots and notes: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/saiyuki/README.md"
     }
    ]
+  },
+  "ED7461D2": {
+   "crc32": "ED7461D2",
+   "size": 2097152,
+   "names": [
+    "Ojarumaru - Tsukiyo ga Ike no Takaramono",
+    "Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "7bb10d00736b6582",
+     "game": "Ojarumaru - The Treasure of Moonlight Pond",
+     "variant": "OjarumaruMoonlightPond.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ED7461D2",
+     "target_crc32": "97AE6EA0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruMoonlightPondGBC_0.9/OjarumaruMoonlightPond.EN.v0.9.bps",
+     "sha256": "7bb10d00736b65820d5e7f55676e76b6fb6b55bbd665b4ef39133d3107827275",
+     "size": 159911,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruMoonlightPondGBC_0.9",
+     "notes": "**Ojarumaru - Tsukiyo ga Ike no Takaramono** (Success, 2000) is a board game with the people of the NHK series Ojarumaru. The little prince from the Heian age and the two guardian dogs race round Moonlight Town, collect things and points, and stumble into scenes with their neighbours. On some squares a minigame waits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)*, 2 MB, CRC32 ED7461D2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMoonlightPond.EN.v0.9.bps` | normal | 97AE6EA0 |\n| `OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C3DB9153 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.bps\" \"Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan).gbc\" \"Ojarumaru - The Treasure of Moonlight Pond (EN v0.9).gbc\"\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps\" \"Ojarumaru - Tsukiyo ga Ike no …"
+    },
+    {
+     "id": "0a983a03298141d0",
+     "game": "Ojarumaru - The Treasure of Moonlight Pond",
+     "variant": "OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ED7461D2",
+     "target_crc32": "C3DB9153",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruMoonlightPondGBC_0.9/OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "0a983a03298141d024566426f06494f7767ab35c61de58ed8c9f41a603617e47",
+     "size": 161247,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruMoonlightPondGBC_0.9",
+     "notes": "**Ojarumaru - Tsukiyo ga Ike no Takaramono** (Success, 2000) is a board game with the people of the NHK series Ojarumaru. The little prince from the Heian age and the two guardian dogs race round Moonlight Town, collect things and points, and stumble into scenes with their neighbours. On some squares a minigame waits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)*, 2 MB, CRC32 ED7461D2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMoonlightPond.EN.v0.9.bps` | normal | 97AE6EA0 |\n| `OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C3DB9153 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.bps\" \"Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan).gbc\" \"Ojarumaru - The Treasure of Moonlight Pond (EN v0.9).gbc\"\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps\" \"Ojarumaru - Tsukiyo ga Ike no …"
+    }
+   ],
+   "produced_by": []
   },
   "EDA53453": {
    "crc32": "EDA53453",
@@ -39627,6 +41149,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-v1.0",
      "notes": "English translation patch for Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 857B4019. Patched ROM CRC32 F25D76BB. See the game page for how to patch and known issues."
+    }
+   ]
+  },
+  "F26DED46": {
+   "crc32": "F26DED46",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cb8c74ab2db2a3ef",
+     "game": "Legend of the Holy Tiles",
+     "variant": "LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8804F856",
+     "target_crc32": "F26DED46",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SeiHaiDensetsuGBC_0.9/LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cb8c74ab2db2a3ef8a8c562aa822447d02d8d5c4493f4b529df2f912b30140a8",
+     "size": 192768,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
+     "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
     }
    ]
   },
@@ -40473,24 +42023,24 @@
    ],
    "patches": [
     {
-     "id": "581c46bfa4249db3",
+     "id": "41bb978326370186",
      "game": "Space-Net: Cosmo Blue",
-     "variant": "space-net-cosmo-blue-en-1.0.4",
-     "version": "1.0.4",
+     "variant": "space-net-cosmo-blue-en-1.0.5",
+     "version": "1.0.5",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "F606D369",
-     "target_crc32": "56ADCD41",
+     "target_crc32": "251F238B",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.4/space-net-cosmo-blue-en-1.0.4.bps",
-     "sha256": "581c46bfa4249db30fac10af9038a29626bf4bb10f91afbb216a03fd227c1b2d",
-     "size": 489294,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.5/space-net-cosmo-blue-en-1.0.5.bps",
+     "sha256": "41bb97832637018622c029f5fda999e0af2da0de42f3dc16d605ee89a5316998",
+     "size": 489342,
      "source": "PokemonGoDB/gameboy-english-patches",
-     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.4",
-     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.5",
+     "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Blue ROM (CRC32 `F606D369`). The patched ROM has CRC32 `251F238B`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
     },
     {
      "id": "edc33da616f2f3ea",
@@ -40511,6 +42061,26 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0",
      "notes": "First release. Patch instructions and pictures: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md"
+    },
+    {
+     "id": "581c46bfa4249db3",
+     "game": "Space-Net: Cosmo Blue",
+     "variant": "space-net-cosmo-blue-en-1.0.4",
+     "version": "1.0.4",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F606D369",
+     "target_crc32": "56ADCD41",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-blue-v1.0.4/space-net-cosmo-blue-en-1.0.4.bps",
+     "sha256": "581c46bfa4249db30fac10af9038a29626bf4bb10f91afbb216a03fd227c1b2d",
+     "size": 489294,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.4",
+     "notes": "The nickname screen after a battle now asks for a name in English. The name field no longer flickers or shifts while you type, the choose-character screen no longer shows a stray underscore, the numbers on the agent card line up, and five mail reply titles and several call questions that were cut off now fit. Saves carry on. Apply to the original Japanese ROM: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/space-net-cosmo-blue/README.md\n\nNot tested on real hardware. Not played through by hand. Some screens were checked by setting them up in emulator memory."
     },
     {
      "id": "1af14a9eb40c89e2",
@@ -40679,6 +42249,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1",
      "notes": "Play Daifugo, Speed and Memory in English on Game Boy. This release candidate includes translated menus, opponent names, match results and the hidden sound test.\n\n### Applying the patch\n\n1. Make a copy of your Japanese Trump Boy ROM (32 KiB, CRC32 `FD16AC45`).\n2. Apply `trump-boy-en-1.0-rc1.bps` to the copy with ROM Patcher JS or another BPS patcher.\n3. Check that the English ROM has CRC32 `F635C6BB`. No ROM is included.\n\n### Sound test and credits\n\nLeave **1PLAYER** selected at the title screen. Tap **Up, Down, Left, Right** twice, releasing each direction, then press **Start**. Up and Down switch between BGM and SFX. Left and Right select a track. **A** plays it and **B** stops it.\n\n### Testing and credits\n\nBuild 37 corrects Memory’s single-player timing while preserving linked play. Emulator tests compared two full Daifugo tournaments and 22 Speed and Memory matches with the Japanese game. Link tests included English and Japanese players in both host positions. Physical link hardware remains untested.\n\nLocal AI models produced the initial translation. Codex reviewed and revised the text, lettering and game code. Independent review and final editorial decisions are still pending. Please don’t repost this hobby translation on ROM hacking sites.\n\nThe screenshot archive shows the Japanese original on the left and English on the right, starting with the title, then game selection, Daifugo results, Speed results, Memory results and the sound test."
+    }
+   ]
+  },
+  "F67F10C9": {
+   "crc32": "F67F10C9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "79a157e16aed0020",
+     "game": "Everybody's Shogi - Beginner Edition",
+     "variant": "EverybodysShogiBeginner.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F766015A",
+     "target_crc32": "F67F10C9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnaNoShougiGBC_0.9/EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "79a157e16aed002057ec747a5809613060a411fe22ff9f40817776de78b611c2",
+     "size": 163781,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnaNoShougiGBC_0.9",
+     "notes": "**Minna no Shougi - Shokyuu Hen** (MTO, 1999) teaches shogi to beginners. You can play, alone or over the link cable, with or without handicap; look up 98 shogi terms; or climb from 7 Kyu to 1 Dan by solving mate puzzles and beating eight opponents. After a wrong answer the master explains why there is no mate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)*, 1 MB, CRC32 F766015A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `EverybodysShogiBeginner.EN.v0.9.bps` | normal | 6741D0B7 |\n| `EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F67F10C9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" \"Everybodys Shogi - Beginner Edition (EN v0.9).gbc\"\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" …"
     }
    ]
   },
@@ -40899,6 +42497,57 @@
     }
    ]
   },
+  "F766015A": {
+   "crc32": "F766015A",
+   "size": 1048576,
+   "names": [
+    "Minna no Shougi - Shokyuu Hen",
+    "Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)"
+   ],
+   "patches": [
+    {
+     "id": "19b4819fa763b3ed",
+     "game": "Everybody's Shogi - Beginner Edition",
+     "variant": "EverybodysShogiBeginner.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F766015A",
+     "target_crc32": "6741D0B7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnaNoShougiGBC_0.9/EverybodysShogiBeginner.EN.v0.9.bps",
+     "sha256": "19b4819fa763b3ed317246892d087ceade383ad7a700f115299df342cee76e7b",
+     "size": 151047,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnaNoShougiGBC_0.9",
+     "notes": "**Minna no Shougi - Shokyuu Hen** (MTO, 1999) teaches shogi to beginners. You can play, alone or over the link cable, with or without handicap; look up 98 shogi terms; or climb from 7 Kyu to 1 Dan by solving mate puzzles and beating eight opponents. After a wrong answer the master explains why there is no mate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)*, 1 MB, CRC32 F766015A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `EverybodysShogiBeginner.EN.v0.9.bps` | normal | 6741D0B7 |\n| `EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F67F10C9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" \"Everybodys Shogi - Beginner Edition (EN v0.9).gbc\"\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" …"
+    },
+    {
+     "id": "79a157e16aed0020",
+     "game": "Everybody's Shogi - Beginner Edition",
+     "variant": "EverybodysShogiBeginner.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F766015A",
+     "target_crc32": "F67F10C9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnaNoShougiGBC_0.9/EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "79a157e16aed002057ec747a5809613060a411fe22ff9f40817776de78b611c2",
+     "size": 163781,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnaNoShougiGBC_0.9",
+     "notes": "**Minna no Shougi - Shokyuu Hen** (MTO, 1999) teaches shogi to beginners. You can play, alone or over the link cable, with or without handicap; look up 98 shogi terms; or climb from 7 Kyu to 1 Dan by solving mate puzzles and beating eight opponents. After a wrong answer the master explains why there is no mate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)*, 1 MB, CRC32 F766015A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `EverybodysShogiBeginner.EN.v0.9.bps` | normal | 6741D0B7 |\n| `EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F67F10C9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" \"Everybodys Shogi - Beginner Edition (EN v0.9).gbc\"\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" …"
+    }
+   ],
+   "produced_by": []
+  },
   "F78FAD70": {
    "crc32": "F78FAD70",
    "size": 1048576,
@@ -40924,6 +42573,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
      "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
+  "F7D6CB78": {
+   "crc32": "F7D6CB78",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "59e86900117802a1",
+     "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+     "variant": "NintamaRantaroNinjaAcademy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4631D8BF",
+     "target_crc32": "F7D6CB78",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.bps",
+     "sha256": "59e86900117802a1f70fbbaf263654b3a430d13e88c51800330183733dfa05c8",
+     "size": 83356,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+     "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
     }
    ]
   },
@@ -41966,13 +43643,16 @@
   "9b6ebc6d5c861411708ec258341db5d0f51fb736": "7C4B929D",
   "9b6f5e723a8a9399c2f3160feb1160299c2b2d87": "797CFF2B",
   "a4e05ea05a33b0bbdd5002d2b2611ab017bdfc62": "ECDBC79A",
+  "a94c314fdcf66ea41e4b83298db069900f476970": "D163E799",
   "ac60beecccea7537ad6c6779176d92056c1436fe": "449CF2E4",
   "ad0c9fb994bd591dd24fffa7644d976d27d829fe": "BC4A428F",
   "aed640c52e9ddb73cba4a56244ab1d0d4c3b5c7f": "BA678010",
   "b35c25ae2a621748abb68a7c2fc7a3c7927467e8": "9F8440B5",
   "b490a4de689b1d114f6231353372305a929f7843": "5E4ADBE1",
   "b87e0d529d91bc8f5e566a397dc82bc6b409ad16": "65067FDB",
+  "c333c7e95689f8570b99dfdcf88a240d16af5f38": "5F44636A",
   "c6798e4e0b649d4e30f12058d30dcc0a9754963d": "EE7F86E8",
+  "c8011e6ebf070d49229c0374e25838ab3472afd7": "42E532D4",
   "ce39fcf903bb3b0529205cab4a412bfa0e8a2ebf": "78E14FA9",
   "ceb52a433965c1f8c3d7dcdd4bc2249b2d7811ca": "1398D0CF",
   "d6b8aa1d04536c4b800f83875aa8f95faaa73456": "132F1139",

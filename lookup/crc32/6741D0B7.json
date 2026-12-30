@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6741D0B7"
+ },
+ "crc32": "6741D0B7",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "19b4819fa763b3ed",
+   "game": "Everybody's Shogi - Beginner Edition",
+   "variant": "EverybodysShogiBeginner.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F766015A",
+   "target_crc32": "6741D0B7",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MinnaNoShougiGBC_0.9/EverybodysShogiBeginner.EN.v0.9.bps",
+   "sha256": "19b4819fa763b3ed317246892d087ceade383ad7a700f115299df342cee76e7b",
+   "size": 151047,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MinnaNoShougiGBC_0.9",
+   "notes": "**Minna no Shougi - Shokyuu Hen** (MTO, 1999) teaches shogi to beginners. You can play, alone or over the link cable, with or without handicap; look up 98 shogi terms; or climb from 7 Kyu to 1 Dan by solving mate puzzles and beating eight opponents. After a wrong answer the master explains why there is no mate.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Minna no Shougi - Shokyuu Hen (Japan) (Rev 1)*, 1 MB, CRC32 F766015A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `EverybodysShogiBeginner.EN.v0.9.bps` | normal | 6741D0B7 |\n| `EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F67F10C9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" \"Everybodys Shogi - Beginner Edition (EN v0.9).gbc\"\n    flips --apply \"EverybodysShogiBeginner.EN.v0.9.ALL.CAPS.bps\" \"Minna no Shougi - Shokyuu Hen (Japan) (Rev 1).gbc\" …"
+  }
+ ]
+}

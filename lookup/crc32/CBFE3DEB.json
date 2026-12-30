@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CBFE3DEB"
+ },
+ "crc32": "CBFE3DEB",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "115bb0da62ab6d57",
+   "game": "Nisemon Puzzle da Mon! - Rescue Feromon!",
+   "variant": "NisemonPuzzle.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2F7D62F3",
+   "target_crc32": "CBFE3DEB",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NisemonPuzzleGBC_0.9/NisemonPuzzle.EN.v0.9.bps",
+   "sha256": "115bb0da62ab6d57074a285e2eb1cf690aedcf7883bf7e2565e44d67bf30e0b9",
+   "size": 175386,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9",
+   "notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
+  }
+ ]
+}

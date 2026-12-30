@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "42BFF562"
+ },
+ "crc32": "42BFF562",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7a643b2b6362b403",
+   "game": "Space-Net: Cosmo Red",
+   "variant": "space-net-cosmo-red-en-1.0.5",
+   "version": "1.0.5",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "01F96353",
+   "target_crc32": "42BFF562",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/space-net-cosmo-red-v1.0.5/space-net-cosmo-red-en-1.0.5.bps",
+   "sha256": "7a643b2b6362b4031b188b62af61bb8596aafcf111f7d83da9df6256ff364d82",
+   "size": 489499,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.5",
+   "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Red ROM (CRC32 `01F96353`). The patched ROM has CRC32 `42BFF562`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
+  }
+ ]
+}

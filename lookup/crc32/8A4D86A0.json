@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8A4D86A0"
+ },
+ "crc32": "8A4D86A0",
+ "size": 2097152,
+ "names": [
+  "Hamster Club",
+  "Hamster Club (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "3194c153e297959d",
+   "game": "Hamster Club",
+   "variant": "HamsterClub.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8A4D86A0",
+   "target_crc32": "B7E0BCF5",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.bps",
+   "sha256": "3194c153e297959de1b9d38b2fd4c47e9fb9afae48118528da0bf381b73864e8",
+   "size": 422351,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+   "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+  },
+  {
+   "id": "e6935ff59ae400db",
+   "game": "Hamster Club",
+   "variant": "HamsterClub.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8A4D86A0",
+   "target_crc32": "EB4CDD75",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HamsterClubGBC_0.9/HamsterClub.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "e6935ff59ae400db8623aaf161fa69508593e002a6930c6b6c100a4e96df9822",
+   "size": 422392,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9",
+   "notes": "**Hamster Club** (Jorudan, 1999) is about keeping hamsters. You name them, feed them, clean the cage, teach them manners and funny moves, and enter them in cups: from the Pretty Cup, where the judges give marks for moves, to running, jumping and climbing.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hamster Club (Japan) (GB Compatible)*, 2 MB, CRC32 8A4D86A0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HamsterClub.EN.v0.9.bps` | normal | B7E0BCF5 |\n| `HamsterClub.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB4CDD75 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HamsterClub.EN.v0.9.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9).gbc\"\n    flips --apply \"HamsterClub.EN.v0.9.ALL.CAPS.bps\" \"Hamster Club (Japan) (GB Compatible).gbc\" \"Hamster Club (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the …"
+  }
+ ],
+ "produced_by": []
+}

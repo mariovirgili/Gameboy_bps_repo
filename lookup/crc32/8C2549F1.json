@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8C2549F1"
+ },
+ "crc32": "8C2549F1",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ae3e3f61755c79c6",
+   "game": "Hunter x Hunter: Hunter no Keifu",
+   "variant": "hunter-x-hunter-keifu-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A1361642",
+   "target_crc32": "8C2549F1",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/hunter-x-hunter-keifu-v1.0.1/hunter-x-hunter-keifu-en-1.0.1.bps",
+   "sha256": "ae3e3f61755c79c618abaa2f992886955b6bdb35042c95c619044ea9d4c40d71",
+   "size": 153750,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0.1",
+   "notes": "English patch for **Hunter x Hunter: Hunter no Keifu** on Game Boy Color.\n\nApply `hunter-x-hunter-keifu-en-1.0.1.bps` to your original Japanese ROM (CRC32 `A1361642`). The patched ROM has CRC32 `8C2549F1`.\n\n* Restores names after scrolling the hunter list and keeps the numbers on Trap 1 through Trap 5.\n* Keeps dialogue clear of the wait arrow and restores the original pauses and the full five or six seconds for timed choices.\n* Fixes the Height highlight, six-symbol names and blank cursor stops on the number page.\n* Translates the opening credit card and restores the gray artwork on the item card.\n* Corrects Toolbox, Deodorizer, Softshell Turtle, Preventive Meds and the last four dish names.\n* Repairs field unit names, the first applicant’s line and the attack message. The turn penalty now fits its window.\n* Leaves a gap between the pointing hand and the first letter of field commands, items and dishes.\n* Clears old captions after leaving the developer gallery or minigames.\n\n**Save compatibility and testing**\n\n* If you played the Japanese game, start a new save. The English patch uses different letters for saved names. We verified that a v1.0 English save resumed with its name intact.\n* We tested cable and infrared trades between emulated consoles on an earlier build.\n* Not tested on real hardware.\n* Not played through by hand.\n\n**What we replayed for v1.0.1**\n\nThe paired Japanese and English new-game run covered about 14 minutes, through Search and Wait in the first exam …"
+  }
+ ]
+}

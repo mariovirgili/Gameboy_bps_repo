@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "c333c7e95689f8570b99dfdcf88a240d16af5f38"
+ },
+ "crc32": "5F44636A",
+ "size": 4194304,
+ "sha1": "c333c7e95689f8570b99dfdcf88a240d16af5f38",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "750fea6ab87858ae",
+   "game": "Animastar GB",
+   "variant": "animastar-gb-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B14920F0",
+   "target_crc32": "5F44636A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/animastar-gb-v1.0.1/animastar-gb-en-v1.0.1.bps",
+   "sha256": "750fea6ab87858ae383c844dc6ddf298f68e866497d39e436b50b36a80057709",
+   "size": 369846,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0.1",
+   "notes": "Animastar GB v1.0.1 fixes link races with the Japanese game, missing letters in saved names, name entry, card messages and clipped text. It also restores the red cost bars on the Special page.\n\nApply `animastar-gb-en-v1.0.1.bps` to the Japanese Game Boy Color ROM with CRC32 `B14920F0`. The patched ROM has CRC32 `5F44636A` and SHA-1 `c333c7e95689f8570b99dfdcf88a240d16af5f38`.\n\n**Saved names** use the English reading when the same codes could represent English or Japanese. This preserves English v1.0 names. For example, あい2 appears as “ab2”. The same rule applies to link partners.\n\nWe tested races and trades in SameBoy with two English copies and with one Japanese and one English copy. Not tested on real hardware. Not played through by hand.\n\nThe unused developer menu is translated. Anima Codes work from the title screen. See the game page for screenshots, secrets, patching instructions and the full changelog.\n\nThis is an AI-assisted hobby translation. Please don't upload it to ROM hacking sites."
+  }
+ ]
+}

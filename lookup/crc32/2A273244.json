@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2A273244"
+ },
+ "crc32": "2A273244",
+ "size": 2097152,
+ "names": [
+  "Pocket Family GB 2"
+ ],
+ "patches": [
+  {
+   "id": "2a99a460fd0caae6",
+   "game": "Pocket Family GB 2",
+   "variant": "pocket-family-gb2-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2A273244",
+   "target_crc32": "32614672",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-family-gb2-v1.0/pocket-family-gb2-en-v1.0.bps",
+   "sha256": "2a99a460fd0caae64755ed8ca21c6d2cd593d981b75cdd0006b218a2a9124048",
+   "size": 144557,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0",
+   "notes": "First release of the AI English translation of Pocket Family GB2 (Game Boy Color).\n\nApply pocket-family-gb2-en-v1.0.bps to the Japanese ROM (CRC32 2A273244). The result has CRC32 32614672.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
+  }
+ ],
+ "produced_by": []
+}

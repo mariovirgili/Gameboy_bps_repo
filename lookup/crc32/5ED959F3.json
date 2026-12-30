@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5ED959F3"
+ },
+ "crc32": "5ED959F3",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2e7a0d029c057327",
+   "game": "Doraemon Study Boy: Kanji Game",
+   "variant": "doraemon-kanji-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "67413F65",
+   "target_crc32": "5ED959F3",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kanji-v1.0/doraemon-kanji-en-v1.0.bps",
+   "sha256": "2e7a0d029c05732723912fff4786d32bf15f31d57c49811c72b34e23d0183f8c",
+   "size": 767092,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0",
+   "notes": "First release of the English translation of Doraemon no Study Boy: Gakushuu Kanji Game. Apply the BPS to the Japanese ROM with CRC32 67413F65; the result has CRC32 5ED959F3. Made with AI. Not played through by hand. Not tested on real hardware."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E4D9A184"
+ },
+ "crc32": "E4D9A184",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "acefa858ae9f9d16",
+   "game": "Aretha II",
+   "variant": "aretha-2-en-1.0.2",
+   "version": "1.0.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "086E4FC5",
+   "target_crc32": "E4D9A184",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.2/aretha-2-en-1.0.2.bps",
+   "sha256": "acefa858ae9f9d1645b6c1e92bbcacf43c247f1d64be6cbe4678791960e3de76",
+   "size": 90978,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.2",
+   "notes": "This AI-assisted English patch fixes clipped equipment and party names, menu cursor spacing, and battle status and HP alignment. Portrait dialogue now waits for input before lines scroll away. Gold rewards stay visible as long as in Japanese. Rename now enters A on the first press and selects B with one press of Down.\n\nApply `aretha-2-en-1.0.2.bps` to Aretha II (Japan), CRC32 `086E4FC5`. The patched ROM has CRC32 `E4D9A184`. Saves from v1.0 and v1.0.1 carry over.\n\nOnly the opening was played as a scripted route. Later scenes, battles and menus were checked separately in an emulator. Not tested on real hardware. Not played through by hand.\n\nSee screenshots, patching instructions, secrets and the full changelog."
+  }
+ ]
+}

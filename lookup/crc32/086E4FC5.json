@@ -8,28 +8,29 @@
  "names": [
   "Aretha II",
   "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan)",
-  "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan)"
+  "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan)",
+  "to Aretha II (Japan)"
  ],
  "patches": [
   {
-   "id": "a2d2cf872ae12ba4",
+   "id": "acefa858ae9f9d16",
    "game": "Aretha II",
-   "variant": "aretha-2-en-1.0.1",
-   "version": "1.0.1",
+   "variant": "aretha-2-en-1.0.2",
+   "version": "1.0.2",
    "language": "en",
    "platform": "gb",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "086E4FC5",
-   "target_crc32": "6541728E",
+   "target_crc32": "E4D9A184",
    "target_size": 524288,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
-   "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
-   "size": 90976,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.2/aretha-2-en-1.0.2.bps",
+   "sha256": "acefa858ae9f9d1645b6c1e92bbcacf43c247f1d64be6cbe4678791960e3de76",
+   "size": 90978,
    "source": "PokemonGoDB/gameboy-english-patches",
-   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
-   "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.2",
+   "notes": "This AI-assisted English patch fixes clipped equipment and party names, menu cursor spacing, and battle status and HP alignment. Portrait dialogue now waits for input before lines scroll away. Gold rewards stay visible as long as in Japanese. Rename now enters A on the first press and selects B with one press of Down.\n\nApply `aretha-2-en-1.0.2.bps` to Aretha II (Japan), CRC32 `086E4FC5`. The patched ROM has CRC32 `E4D9A184`. Saves from v1.0 and v1.0.1 carry over.\n\nOnly the opening was played as a scripted route. Later scenes, battles and menus were checked separately in an emulator. Not tested on real hardware. Not played through by hand.\n\nSee screenshots, patching instructions, secrets and the full changelog."
   },
   {
    "id": "7977a5bb03737d27",
@@ -50,6 +51,26 @@
    "source": "PokemonGoDB/gameboy-english-patches",
    "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0",
    "notes": "English translation patch v1.0 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 0924D996. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
+  },
+  {
+   "id": "a2d2cf872ae12ba4",
+   "game": "Aretha II",
+   "variant": "aretha-2-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": false,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "086E4FC5",
+   "target_crc32": "6541728E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/aretha-2-v1.0.1/aretha-2-en-1.0.1.bps",
+   "sha256": "a2d2cf872ae12ba48daeba0aa1d12ad524ae6d7059c500f0618d5ece89bd17ec",
+   "size": 90976,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.1",
+   "notes": "English translation patch v1.0.1 (made with AI). Apply to Aretha II (Japan), CRC32 086E4FC5; the patched ROM's CRC32 is 6541728E.\n\nThis update fixes a freeze when using a MachoVite healing drug. A save made with v1.0 carries over. See the game page for details: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/aretha-2/README.md"
   }
  ],
  "produced_by": []

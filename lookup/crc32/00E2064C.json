@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "00E2064C"
+ },
+ "crc32": "00E2064C",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7274835235a34259",
+   "game": "Doraemon Study Boy: Times Tables",
+   "variant": "doraemon-kuku-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A8A353D8",
+   "target_crc32": "00E2064C",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-kuku-v1.0/doraemon-kuku-en-v1.0.bps",
+   "sha256": "7274835235a342597d22e1154fc7a05c53e5c045e10710698166623220252786",
+   "size": 43741,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0",
+   "notes": "First release of the AI English translation of Doraemon no Study Boy: Kuku Game (Game Boy Color).\n\nApply doraemon-kuku-en-v1.0.bps to the Japanese ROM (CRC32 A8A353D8). The result has CRC32 00E2064C.\n\nNot tested on real hardware. Not played through by hand. See the game page for details."
+  }
+ ]
+}

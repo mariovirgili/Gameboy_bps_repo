@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F26DED46"
+ },
+ "crc32": "F26DED46",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "cb8c74ab2db2a3ef",
+   "game": "Legend of the Holy Tiles",
+   "variant": "LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8804F856",
+   "target_crc32": "F26DED46",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SeiHaiDensetsuGBC_0.9/LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "cb8c74ab2db2a3ef8a8c562aa822447d02d8d5c4493f4b529df2f912b30140a8",
+   "size": 192768,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
+   "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
+  }
+ ]
+}

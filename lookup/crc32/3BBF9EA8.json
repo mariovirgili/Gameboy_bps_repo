@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3BBF9EA8"
+ },
+ "crc32": "3BBF9EA8",
+ "size": 1048576,
+ "names": [
+  "Doraemon no Quiz Boy"
+ ],
+ "patches": [
+  {
+   "id": "dc4f6bde53c79e75",
+   "game": "Doraemon's Quiz Boy",
+   "variant": "doraemon-quiz-boy-en-v1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3BBF9EA8",
+   "target_crc32": "93BA57C7",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-quiz-boy-v1.0/doraemon-quiz-boy-en-v1.0.bps",
+   "sha256": "dc4f6bde53c79e750aac8e1066738c90eca3145985f670223c13ca6f290f524c",
+   "size": 617509,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0",
+   "notes": "First release of the English translation of Doraemon no Quiz Boy. Apply the BPS to the Japanese ROM with CRC32 3BBF9EA8; the result has CRC32 93BA57C7. Made with AI. Not played through by hand. Not tested on real hardware."
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DEC23DB2"
+ },
+ "crc32": "DEC23DB2",
+ "size": 32768,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d80895a598eec6c9",
+   "game": "Renju Club",
+   "variant": "renju-club-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "52F5E960",
+   "target_crc32": "DEC23DB2",
+   "target_size": 32768,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/renju-club-v1.0.1/renju-club-en-v1.0.1.bps",
+   "sha256": "d80895a598eec6c9e42bca66fd1aba28b12c846c9a1217de92823093dbaa5912",
+   "size": 6036,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/renju-club-v1.0.1",
+   "notes": "Switching openings in either match mode now shows each name intact. Version 1.0.1 also centers “First” under the player badge and translates three unused labels (Yusei, Suisei and Back). The game still offers 24 openings.\n\nApply `renju-club-en-v1.0.1.bps` to your own copy of **Renju Club - Gomoku Narabe (Japan)** (32,768 bytes, CRC32 `52F5E960`). The patched ROM has CRC32 `DEC23DB2`.\n\nScripted emulator tests covered all 192 opening changes, all 50 puzzle boards, one solution per goal type, Super Game Boy colors and link play.\n\nNot tested on real hardware.\nNot played through by hand.\n\nHold A+B+Select+Start to return to the title. For a linked match, turn on one console and then the other. Choose Match and 1P VS 2P on the second console.\n\nGame page, screenshots, link quirks and AI translation credits"
+  }
+ ]
+}

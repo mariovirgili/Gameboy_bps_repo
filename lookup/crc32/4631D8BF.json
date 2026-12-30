@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4631D8BF"
+ },
+ "crc32": "4631D8BF",
+ "size": 1048576,
+ "names": [
+  "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan",
+  "Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "59e86900117802a1",
+   "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+   "variant": "NintamaRantaroNinjaAcademy.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4631D8BF",
+   "target_crc32": "F7D6CB78",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.bps",
+   "sha256": "59e86900117802a1f70fbbaf263654b3a430d13e88c51800330183733dfa05c8",
+   "size": 83356,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+   "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
+  },
+  {
+   "id": "fa814d4d9288518d",
+   "game": "Nintama Rantaro - Let's Join Ninja Academy!",
+   "variant": "NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4631D8BF",
+   "target_crc32": "160CB573",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NintamaRantarouNyuugakuGBC_0.9/NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "fa814d4d9288518db8025e3adaca192237e760d9f8a5b5d5e269a8fb75d735f2",
+   "size": 88718,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9",
+   "notes": "**Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** (ASK, 2001) is a collection of ninja skills with the pupils of the NHK series Nintama Rantarou: wall jumping, gunnery, shuriken, pedaling a duck boat and swimming, plus a hide-and-seek match for scrolls against a friend or the teachers.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan)*, 1 MB, CRC32 4631D8BF) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.bps` | normal | F7D6CB78 |\n| `NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 160CB573 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.bps\" \"Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan (Japan).gbc\" \"Nintama Rantaro - Lets Join Ninja Academy (EN v0.9).gbc\"\n    flips --apply \"NintamaRantaroNinjaAcademy.EN.v0.9.ALL.CAPS.bps\" …"
+  }
+ ],
+ "produced_by": []
+}

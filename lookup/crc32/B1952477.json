@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B1952477"
+ },
+ "crc32": "B1952477",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a13f7bbbe39a2cfd",
+   "game": "Jagainu-kun",
+   "variant": "JagainuKun_EN_0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AEB634C5",
+   "target_crc32": "B1952477",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JagainuKunGBC_0.9/JagainuKun_EN_0.9.bps",
+   "sha256": "a13f7bbbe39a2cfd1fd55f6fceb77d4c4134846368ac801f928756652a703649",
+   "size": 141249,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JagainuKunGBC_0.9",
+   "notes": "# Jagainu-kun (GBC) – English v0.9\n\n**Jagainu-kun** (Victor Interactive Software, 2000) is a charming rhythm adventure about a potato dog who learns to dance with his friends. This is the new independent ChatGPT English localization and ROM-hacking revision, following the original v0.9.c release by Claude.\n\n> **Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n\n- Story dialogue and dialogue choices, native two-line pagination and all seven main menu labels.\n- 94 picture book pages, 48 Friend File profiles, dance instructions and song selection, 16 song score pages, status, link/trade screens and achievement messages.\n- Title graphics, attract-mode greeting, dance rating graphics and all 28 staff credit pages.\n- Names follow the Japanese source, with compact spelling where the original interface requires it.\n\n## How to patch\n\nApply **JagainuKun_EN_0.9.bps** to your own clean Japanese ROM, *Jagainu-kun (Japan) (GB Compatible)*, with Floating IPS, beat or ROM Patcher JS.\n\n| Image | CRC32 | Size |\n| --- | --- | --- |\n| Original | AEB634C5 | 1 MiB |\n| Patched | B1952477 | 1 MiB |\n\nUse the new underscore-named files for v0.9: BPS, tools ZIP, README and collage. The earlier dot-named patches and GBC-named ZIP/collage attachments are the legacy v0.9.c build, not the current patch. Never apply the two editions on top of each other.\n\n## How it was made\n\nChatGPT reverse-engineered the original …"
+  }
+ ]
+}

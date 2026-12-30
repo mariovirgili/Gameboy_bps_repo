@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C3DB9153"
+ },
+ "crc32": "C3DB9153",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0a983a03298141d0",
+   "game": "Ojarumaru - The Treasure of Moonlight Pond",
+   "variant": "OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ED7461D2",
+   "target_crc32": "C3DB9153",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruMoonlightPondGBC_0.9/OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0a983a03298141d024566426f06494f7767ab35c61de58ed8c9f41a603617e47",
+   "size": 161247,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruMoonlightPondGBC_0.9",
+   "notes": "**Ojarumaru - Tsukiyo ga Ike no Takaramono** (Success, 2000) is a board game with the people of the NHK series Ojarumaru. The little prince from the Heian age and the two guardian dogs race round Moonlight Town, collect things and points, and stumble into scenes with their neighbours. On some squares a minigame waits.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan)*, 2 MB, CRC32 ED7461D2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMoonlightPond.EN.v0.9.bps` | normal | 97AE6EA0 |\n| `OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C3DB9153 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.bps\" \"Ojarumaru - Tsukiyo ga Ike no Takaramono (Japan).gbc\" \"Ojarumaru - The Treasure of Moonlight Pond (EN v0.9).gbc\"\n    flips --apply \"OjarumaruMoonlightPond.EN.v0.9.ALL.CAPS.bps\" \"Ojarumaru - Tsukiyo ga Ike no …"
+  }
+ ]
+}

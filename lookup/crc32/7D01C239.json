@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7D01C239"
+ },
+ "crc32": "7D01C239",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4129fa864a4f7824",
+   "game": "The Kindaichi Case Files — The 10th-Year Invitation",
+   "variant": "kindaichi-en-v1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DE52FFDC",
+   "target_crc32": "7D01C239",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/kindaichi-v1.1/kindaichi-en-v1.1.bps",
+   "sha256": "4129fa864a4f7824685bd88c2b22d115adb9bfbccf9fc066d237f97171fa699e",
+   "size": 805356,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.1",
+   "notes": "# The Kindaichi Case Files — The 10th-Year Invitation v1.1\n\nThis update translates the staff roll, closing invitation and copyright panel in both ending sequences. The invitation repeats the exact wording of the earlier clue. The illustrations, existing English credits and original scrolling speed are preserved. The credits list **Kazuhiro Tsukuma** as planner and scenario writer. This is a reading estimate for 津久間 一裕.\n\nThe update also centers the story cards, room and character labels, and ending titles. Menu lettering and story choices now leave a gap above and below the text. Apply `kindaichi-en-v1.1.bps` to the Japanese game (CRC32 `DE52FFDC`). The English ROM has CRC32 `7D01C239`.\n\nA scripted playthrough from a fresh save reached ending 5 in both languages. Emulator checks also covered all nine ending titles, both rolls, the bonus picture, menus, saves, choices, location selectors and Recall. The other eight endings were checked from their final story blocks. Testers set the bonus percentages and late save position directly. The dialogue checks included forced displays outside the played route.\n\nGame Info tracks your reading progress and nine endings. Finish with at least 80% read to see the bonus illustration. The same picture appears at 100%. The search found no debug menu, cheat code or sound test.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\nGame page, screenshots and AI translation credits"
+  }
+ ]
+}
