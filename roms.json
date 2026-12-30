@@ -816,6 +816,34 @@
     }
    ]
   },
+  "0598D6AA": {
+   "crc32": "0598D6AA",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "98d50a80e0e15588",
+     "game": "Pachi Pachi Pachisuro - New Pulsar",
+     "variant": "PachiPachiPachisuro.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E443D1B",
+     "target_crc32": "0598D6AA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PachiPachiPachisuroGBC_0.9/PachiPachiPachisuro.EN.v0.9.bps",
+     "sha256": "98d50a80e0e15588d2d851354ae504c573d7077791497385a581a6c59b5a6c5b",
+     "size": 285798,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9",
+     "notes": "**Pachipachi Pachisurou - New Pulsar Hen** (Starfish, 1999) is a pachislot game with real machines of the maker Yamasa. Study Mode lets you play the machines with all settings open. In the story, *Pachisuro's Big Adventure*, an old slot machine is struck by lightning and comes to life: he travels from parlor to parlor, helps people against cheaters and ends up facing the Pachislot Demon King. Medals can be traded for pictures, and a glossary explains the terms in 25 pages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB Compatible)*, 1 MB, CRC32 1E443D1B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PachiPachiPachisuro.EN.v0.9.bps` | normal | 0598D6AA |\n| `PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0CA2BE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PachiPachiPachisuro.EN.v0.9.bps\" \"Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB …"
+    }
+   ]
+  },
   "06027EE7": {
    "crc32": "06027EE7",
    "size": 1048576,
@@ -4367,6 +4395,57 @@
      "notes": "Bug fixes. Apply to the original Gran Duel - Shinki Dungeon no Hihou (Japan), CRC32 D589C501. Patched CRC32: 1E2EBAA0. See games/granduel/README.md for the list of fixes."
     }
    ]
+  },
+  "1E443D1B": {
+   "crc32": "1E443D1B",
+   "size": 1048576,
+   "names": [
+    "Pachipachi Pachisurou - New Pulsar Hen",
+    "Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "98d50a80e0e15588",
+     "game": "Pachi Pachi Pachisuro - New Pulsar",
+     "variant": "PachiPachiPachisuro.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E443D1B",
+     "target_crc32": "0598D6AA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PachiPachiPachisuroGBC_0.9/PachiPachiPachisuro.EN.v0.9.bps",
+     "sha256": "98d50a80e0e15588d2d851354ae504c573d7077791497385a581a6c59b5a6c5b",
+     "size": 285798,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9",
+     "notes": "**Pachipachi Pachisurou - New Pulsar Hen** (Starfish, 1999) is a pachislot game with real machines of the maker Yamasa. Study Mode lets you play the machines with all settings open. In the story, *Pachisuro's Big Adventure*, an old slot machine is struck by lightning and comes to life: he travels from parlor to parlor, helps people against cheaters and ends up facing the Pachislot Demon King. Medals can be traded for pictures, and a glossary explains the terms in 25 pages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB Compatible)*, 1 MB, CRC32 1E443D1B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PachiPachiPachisuro.EN.v0.9.bps` | normal | 0598D6AA |\n| `PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0CA2BE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PachiPachiPachisuro.EN.v0.9.bps\" \"Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB …"
+    },
+    {
+     "id": "69f67dcceff3f2f2",
+     "game": "Pachi Pachi Pachisuro - New Pulsar",
+     "variant": "PachiPachiPachisuro.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E443D1B",
+     "target_crc32": "D0CA2BE6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PachiPachiPachisuroGBC_0.9/PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "69f67dcceff3f2f20866a30204a57123d1fec03e095a33a37f3bed4687f45816",
+     "size": 280825,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9",
+     "notes": "**Pachipachi Pachisurou - New Pulsar Hen** (Starfish, 1999) is a pachislot game with real machines of the maker Yamasa. Study Mode lets you play the machines with all settings open. In the story, *Pachisuro's Big Adventure*, an old slot machine is struck by lightning and comes to life: he travels from parlor to parlor, helps people against cheaters and ends up facing the Pachislot Demon King. Medals can be traded for pictures, and a glossary explains the terms in 25 pages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB Compatible)*, 1 MB, CRC32 1E443D1B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PachiPachiPachisuro.EN.v0.9.bps` | normal | 0598D6AA |\n| `PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0CA2BE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PachiPachiPachisuro.EN.v0.9.bps\" \"Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB …"
+    }
+   ],
+   "produced_by": []
   },
   "1EC9DB95": {
    "crc32": "1EC9DB95",
@@ -13628,6 +13707,34 @@
    ],
    "produced_by": []
   },
+  "590FD9CB": {
+   "crc32": "590FD9CB",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9fd2dad35f60ced4",
+     "game": "Nakayoshi Cooking Series 3 - Fun Lunch Box",
+     "variant": "NakayoshiCooking3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD7666CE",
+     "target_crc32": "590FD9CB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking3GBC_0.9/NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9fd2dad35f60ced473fafc7434857e7d2064c0471604c6f2f98a6a8d10af3c70",
+     "size": 247272,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 3 - Tanoshii Obentou** (MTO, 2001) is the third cooking game with Komugi and her friend, the rabbit Usako. Each month of the year brings a small story and somebody who needs a lunch box. You learn recipes from the people in town, cook them in six mini games (slice, boil, deep-fry, pan-fry, mix, bake) and put everything into the box. Taste, colors, calories and balance count.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)*, 1 MB, CRC32 DD7666CE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking3.EN.v0.9.bps` | normal | 7027F752 |\n| `NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 590FD9CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking3.EN.v0.9.bps\" \"Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan).gbc\" \"Nakayoshi Cooking Series 3 - Fun Lunch Box (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "591CBD49": {
    "crc32": "591CBD49",
    "size": 4194304,
@@ -15016,6 +15123,34 @@
     }
    ],
    "produced_by": []
+  },
+  "6144A56E": {
+   "crc32": "6144A56E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b4513ef06e0132f5",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "6144A56E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b4513ef06e0132f57b38378a7f3f58e74ae93eefcf0258448b3ff1a8efd6722b",
+     "size": 19605,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "614C9F8B": {
    "crc32": "614C9F8B",
@@ -17194,6 +17329,34 @@
    ],
    "produced_by": []
   },
+  "7027F752": {
+   "crc32": "7027F752",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4bc7b0643b9114db",
+     "game": "Nakayoshi Cooking Series 3 - Fun Lunch Box",
+     "variant": "NakayoshiCooking3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD7666CE",
+     "target_crc32": "7027F752",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking3GBC_0.9/NakayoshiCooking3.EN.v0.9.bps",
+     "sha256": "4bc7b0643b9114db122eef7a25cb6d4c7787d1d1820df5648363b80081c1cd4f",
+     "size": 247269,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 3 - Tanoshii Obentou** (MTO, 2001) is the third cooking game with Komugi and her friend, the rabbit Usako. Each month of the year brings a small story and somebody who needs a lunch box. You learn recipes from the people in town, cook them in six mini games (slice, boil, deep-fry, pan-fry, mix, bake) and put everything into the box. Taste, colors, calories and balance count.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)*, 1 MB, CRC32 DD7666CE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking3.EN.v0.9.bps` | normal | 7027F752 |\n| `NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 590FD9CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking3.EN.v0.9.bps\" \"Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan).gbc\" \"Nakayoshi Cooking Series 3 - Fun Lunch Box (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "70819E03": {
    "crc32": "70819E03",
    "size": 262144,
@@ -19031,6 +19194,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DXJinseiGameGBC_0.9",
      "notes": "**DX Jinsei Game** (Takara, 2001) is the Japanese *Game of Life* for the Game Boy Color. One to four players spin the wheel and walk from kindergarten through school, exams, jobs, love and marriage to the Goal, or get lost in the jungle, in space, in Antarctica and in jail. There are about 2,000 little comic scenes, a job ladder for every profession, cards, pets, property, ten mini games and an island that grows with every game you play.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *DX Jinsei Game (Japan)*, 2 MB, CRC32 7E15B3DD) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DX.Jinsei.Game.GBC.EN.v0.9.bps` | normal | C751C393 |\n| `DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88C9B350 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.bps\" \"DX Jinsei Game (Japan).gbc\" \"DX Jinsei Game (EN v0.9).gbc\"\n    flips --apply \"DX.Jinsei.Game.GBC.EN.v0.9.ALL.CAPS.bps\" \"DX Jinsei …"
+    }
+   ],
+   "produced_by": []
+  },
+  "7E5C8542": {
+   "crc32": "7E5C8542",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Cooking Series 4 - Tanoshii Dessert",
+    "Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "6895d6d203253312",
+     "game": "Nakayoshi Cooking Series 4 - Fun Desserts",
+     "variant": "NakayoshiCooking4.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E5C8542",
+     "target_crc32": "9076DB1B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking4GBC_0.9/NakayoshiCooking4.EN.v0.9.bps",
+     "sha256": "6895d6d203253312e4a64ab4d320c7fc58c33a83f0b3f47c05b9e4f3507df3b6",
+     "size": 281113,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 4 - Tanoshii Dessert** (MTO, 2001) is the dessert part of the cooking series with Komugi and the rabbit Usako. Month by month you make ice cream, cakes, puddings and parfaits for the people in town. There are ten mini games, from an ice shaver in the shape of a penguin to a game of memory with cookies, and at the end you dish everything up as you like.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)*, 1 MB, CRC32 7E5C8542) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking4.EN.v0.9.bps` | normal | 9076DB1B |\n| `NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A4A3C707 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking4.EN.v0.9.bps\" \"Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan).gbc\" \"Nakayoshi Cooking Series 4 - Fun Desserts (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "89080fa8a3b024a7",
+     "game": "Nakayoshi Cooking Series 4 - Fun Desserts",
+     "variant": "NakayoshiCooking4.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E5C8542",
+     "target_crc32": "A4A3C707",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking4GBC_0.9/NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "89080fa8a3b024a779096cf23d83be15b44f73c32cb9678a0b3f7b15383308cd",
+     "size": 281137,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 4 - Tanoshii Dessert** (MTO, 2001) is the dessert part of the cooking series with Komugi and the rabbit Usako. Month by month you make ice cream, cakes, puddings and parfaits for the people in town. There are ten mini games, from an ice shaver in the shape of a penguin to a game of memory with cookies, and at the end you dish everything up as you like.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)*, 1 MB, CRC32 7E5C8542) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking4.EN.v0.9.bps` | normal | 9076DB1B |\n| `NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A4A3C707 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking4.EN.v0.9.bps\" \"Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan).gbc\" \"Nakayoshi Cooking Series 4 - Fun Desserts (EN v0.9).gbc\"\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -21767,6 +21981,34 @@
    ],
    "produced_by": []
   },
+  "9076DB1B": {
+   "crc32": "9076DB1B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6895d6d203253312",
+     "game": "Nakayoshi Cooking Series 4 - Fun Desserts",
+     "variant": "NakayoshiCooking4.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E5C8542",
+     "target_crc32": "9076DB1B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking4GBC_0.9/NakayoshiCooking4.EN.v0.9.bps",
+     "sha256": "6895d6d203253312e4a64ab4d320c7fc58c33a83f0b3f47c05b9e4f3507df3b6",
+     "size": 281113,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 4 - Tanoshii Dessert** (MTO, 2001) is the dessert part of the cooking series with Komugi and the rabbit Usako. Month by month you make ice cream, cakes, puddings and parfaits for the people in town. There are ten mini games, from an ice shaver in the shape of a penguin to a game of memory with cookies, and at the end you dish everything up as you like.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)*, 1 MB, CRC32 7E5C8542) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking4.EN.v0.9.bps` | normal | 9076DB1B |\n| `NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A4A3C707 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking4.EN.v0.9.bps\" \"Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan).gbc\" \"Nakayoshi Cooking Series 4 - Fun Desserts (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "9092B0EB": {
    "crc32": "9092B0EB",
    "size": 1048576,
@@ -24481,6 +24723,77 @@
     }
    ]
   },
+  "A262269F": {
+   "crc32": "A262269F",
+   "size": 1048576,
+   "names": [
+    "Katou Hifumi Kudan - Shougi Kyoushitsu",
+    "Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "dcc634f16db5ef2b",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "ABD7E426",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.bps",
+     "sha256": "dcc634f16db5ef2bb9a31e064170f43b7839e831e123911cc70ea0f4349b853b",
+     "size": 19513,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "b4513ef06e0132f5",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "6144A56E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b4513ef06e0132f57b38378a7f3f58e74ae93eefcf0258448b3ff1a8efd6722b",
+     "size": 19605,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "89726d5babd3d51b",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "F58CEF31",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "89726d5babd3d51b61e77efbbd770243e5521d5af861d0b62bfbbd342935c60b",
+     "size": 22874,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "A344D904": {
    "crc32": "A344D904",
    "size": 4194304,
@@ -24851,6 +25164,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
      "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
+  "A4A3C707": {
+   "crc32": "A4A3C707",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "89080fa8a3b024a7",
+     "game": "Nakayoshi Cooking Series 4 - Fun Desserts",
+     "variant": "NakayoshiCooking4.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7E5C8542",
+     "target_crc32": "A4A3C707",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking4GBC_0.9/NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "89080fa8a3b024a779096cf23d83be15b44f73c32cb9678a0b3f7b15383308cd",
+     "size": 281137,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 4 - Tanoshii Dessert** (MTO, 2001) is the dessert part of the cooking series with Komugi and the rabbit Usako. Month by month you make ice cream, cakes, puddings and parfaits for the people in town. There are ten mini games, from an ice shaver in the shape of a penguin to a game of memory with cookies, and at the end you dish everything up as you like.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)*, 1 MB, CRC32 7E5C8542) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking4.EN.v0.9.bps` | normal | 9076DB1B |\n| `NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A4A3C707 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking4.EN.v0.9.bps\" \"Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan).gbc\" \"Nakayoshi Cooking Series 4 - Fun Desserts (EN v0.9).gbc\"\n    flips --apply …"
     }
    ]
   },
@@ -26082,6 +26423,34 @@
     }
    ],
    "produced_by": []
+  },
+  "ABD7E426": {
+   "crc32": "ABD7E426",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dcc634f16db5ef2b",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "ABD7E426",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.bps",
+     "sha256": "dcc634f16db5ef2bb9a31e064170f43b7839e831e123911cc70ea0f4349b853b",
+     "size": 19513,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "ABDD4282": {
    "crc32": "ABDD4282",
@@ -27515,6 +27884,34 @@
     }
    ],
    "produced_by": []
+  },
+  "B35207FD": {
+   "crc32": "B35207FD",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7cd038d435f608f7",
+     "game": "Nakayoshi Cooking Series 5 - Komugi's Let's Bake a Cake!",
+     "variant": "NakayoshiCooking5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C04539F8",
+     "target_crc32": "B35207FD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking5GBC_0.9/NakayoshiCooking5.EN.v0.9.bps",
+     "sha256": "7cd038d435f608f7241a502dfb10df76502eeb10d17c31944fbfa49e196c4ad6",
+     "size": 290419,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 5 - Komugi-chan no Cake o Tsukurou!** (MTO, 2002) is the last and largest game of the cooking series. Komugi and the rabbit Usako help Millefie, who runs the cake shop of Caketown in place of her weak father. In eight stories you help people with the right cake: collect ingredients and recipes in town, do the steps in eight mini games, then decorate the cake. There is also a free mode for decorating, and a database with all recipes and characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)*, 4 MB, CRC32 C04539F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking5.EN.v0.9.bps` | normal | B35207FD |\n| `NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F049F616 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking5.EN.v0.9.bps\" \"Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan).gbc\" …"
+    }
+   ]
   },
   "B3C4D382": {
    "crc32": "B3C4D382",
@@ -29691,6 +30088,57 @@
      "notes": "The signs in towns and buildings are now in English, and the capital O in menus no longer looks like a zero. Saves carry over; patch a clean original ROM (CRC32 D829EB2F). Patched CRC32: BFEA37F2."
     }
    ]
+  },
+  "C04539F8": {
+   "crc32": "C04539F8",
+   "size": 4194304,
+   "names": [
+    "Nakayoshi Cooking Series 5 - Cake o Tsukurou",
+    "Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "7cd038d435f608f7",
+     "game": "Nakayoshi Cooking Series 5 - Komugi's Let's Bake a Cake!",
+     "variant": "NakayoshiCooking5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C04539F8",
+     "target_crc32": "B35207FD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking5GBC_0.9/NakayoshiCooking5.EN.v0.9.bps",
+     "sha256": "7cd038d435f608f7241a502dfb10df76502eeb10d17c31944fbfa49e196c4ad6",
+     "size": 290419,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 5 - Komugi-chan no Cake o Tsukurou!** (MTO, 2002) is the last and largest game of the cooking series. Komugi and the rabbit Usako help Millefie, who runs the cake shop of Caketown in place of her weak father. In eight stories you help people with the right cake: collect ingredients and recipes in town, do the steps in eight mini games, then decorate the cake. There is also a free mode for decorating, and a database with all recipes and characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)*, 4 MB, CRC32 C04539F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking5.EN.v0.9.bps` | normal | B35207FD |\n| `NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F049F616 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking5.EN.v0.9.bps\" \"Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan).gbc\" …"
+    },
+    {
+     "id": "65b4702e4564e427",
+     "game": "Nakayoshi Cooking Series 5 - Komugi's Let's Bake a Cake!",
+     "variant": "NakayoshiCooking5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C04539F8",
+     "target_crc32": "F049F616",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking5GBC_0.9/NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "65b4702e4564e427d86cc0f0f3e4b68fba0fa8446884c2877fd78be4632321d7",
+     "size": 290431,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 5 - Komugi-chan no Cake o Tsukurou!** (MTO, 2002) is the last and largest game of the cooking series. Komugi and the rabbit Usako help Millefie, who runs the cake shop of Caketown in place of her weak father. In eight stories you help people with the right cake: collect ingredients and recipes in town, do the steps in eight mini games, then decorate the cake. There is also a free mode for decorating, and a database with all recipes and characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)*, 4 MB, CRC32 C04539F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking5.EN.v0.9.bps` | normal | B35207FD |\n| `NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F049F616 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking5.EN.v0.9.bps\" \"Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan).gbc\" …"
+    }
+   ],
+   "produced_by": []
   },
   "C06FBD67": {
    "crc32": "C06FBD67",
@@ -32838,6 +33286,34 @@
     }
    ]
   },
+  "D0CA2BE6": {
+   "crc32": "D0CA2BE6",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "69f67dcceff3f2f2",
+     "game": "Pachi Pachi Pachisuro - New Pulsar",
+     "variant": "PachiPachiPachisuro.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E443D1B",
+     "target_crc32": "D0CA2BE6",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PachiPachiPachisuroGBC_0.9/PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "69f67dcceff3f2f20866a30204a57123d1fec03e095a33a37f3bed4687f45816",
+     "size": 280825,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9",
+     "notes": "**Pachipachi Pachisurou - New Pulsar Hen** (Starfish, 1999) is a pachislot game with real machines of the maker Yamasa. Study Mode lets you play the machines with all settings open. In the story, *Pachisuro's Big Adventure*, an old slot machine is struck by lightning and comes to life: he travels from parlor to parlor, helps people against cheaters and ends up facing the Pachislot Demon King. Medals can be traded for pictures, and a glossary explains the terms in 25 pages.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB Compatible)*, 1 MB, CRC32 1E443D1B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PachiPachiPachisuro.EN.v0.9.bps` | normal | 0598D6AA |\n| `PachiPachiPachisuro.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D0CA2BE6 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PachiPachiPachisuro.EN.v0.9.bps\" \"Pachipachi Pachisurou - New Pulsar Hen (Japan) (GB …"
+    }
+   ]
+  },
   "D0E5D03F": {
    "crc32": "D0E5D03F",
    "size": 1048576,
@@ -35078,6 +35554,57 @@
      "notes": "**Raku x Raku - Moji** (\"Easy x Easy: Letters\", Jaguar / Natsume, 2000) is not a game: it is the lettering software for the embroidery unit of Jaguar's sewing machines. You plug the Game Boy Color into the machine with a cable, write a name or a word, choose size, colors and position, and the machine embroiders it.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Raku x Raku - Moji (Japan)*, 2 MB, CRC32 ABE58A8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `RakuRakuMoji.EN.v0.9.bps` | normal | DD284D9E |\n| `RakuRakuMoji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2C6B91B8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"RakuRakuMoji.EN.v0.9.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9).gbc\"\n    flips --apply \"RakuRakuMoji.EN.v0.9.ALL.CAPS.bps\" \"Raku x Raku - Moji (Japan).gbc\" \"Raku x Raku - Moji (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply …"
     }
    ]
+  },
+  "DD7666CE": {
+   "crc32": "DD7666CE",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Cooking Series 3 - Tanoshii Obentou",
+    "Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "4bc7b0643b9114db",
+     "game": "Nakayoshi Cooking Series 3 - Fun Lunch Box",
+     "variant": "NakayoshiCooking3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD7666CE",
+     "target_crc32": "7027F752",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking3GBC_0.9/NakayoshiCooking3.EN.v0.9.bps",
+     "sha256": "4bc7b0643b9114db122eef7a25cb6d4c7787d1d1820df5648363b80081c1cd4f",
+     "size": 247269,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 3 - Tanoshii Obentou** (MTO, 2001) is the third cooking game with Komugi and her friend, the rabbit Usako. Each month of the year brings a small story and somebody who needs a lunch box. You learn recipes from the people in town, cook them in six mini games (slice, boil, deep-fry, pan-fry, mix, bake) and put everything into the box. Taste, colors, calories and balance count.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)*, 1 MB, CRC32 DD7666CE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking3.EN.v0.9.bps` | normal | 7027F752 |\n| `NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 590FD9CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking3.EN.v0.9.bps\" \"Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan).gbc\" \"Nakayoshi Cooking Series 3 - Fun Lunch Box (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "9fd2dad35f60ced4",
+     "game": "Nakayoshi Cooking Series 3 - Fun Lunch Box",
+     "variant": "NakayoshiCooking3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DD7666CE",
+     "target_crc32": "590FD9CB",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking3GBC_0.9/NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "9fd2dad35f60ced473fafc7434857e7d2064c0471604c6f2f98a6a8d10af3c70",
+     "size": 247272,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 3 - Tanoshii Obentou** (MTO, 2001) is the third cooking game with Komugi and her friend, the rabbit Usako. Each month of the year brings a small story and somebody who needs a lunch box. You learn recipes from the people in town, cook them in six mini games (slice, boil, deep-fry, pan-fry, mix, bake) and put everything into the box. Taste, colors, calories and balance count.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)*, 1 MB, CRC32 DD7666CE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking3.EN.v0.9.bps` | normal | 7027F752 |\n| `NakayoshiCooking3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 590FD9CB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking3.EN.v0.9.bps\" \"Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan).gbc\" \"Nakayoshi Cooking Series 3 - Fun Lunch Box (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "DD948071": {
    "crc32": "DD948071",
@@ -38265,6 +38792,34 @@
    ],
    "produced_by": []
   },
+  "F049F616": {
+   "crc32": "F049F616",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "65b4702e4564e427",
+     "game": "Nakayoshi Cooking Series 5 - Komugi's Let's Bake a Cake!",
+     "variant": "NakayoshiCooking5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C04539F8",
+     "target_crc32": "F049F616",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking5GBC_0.9/NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "65b4702e4564e427d86cc0f0f3e4b68fba0fa8446884c2877fd78be4632321d7",
+     "size": 290431,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9",
+     "notes": "**Nakayoshi Cooking Series 5 - Komugi-chan no Cake o Tsukurou!** (MTO, 2002) is the last and largest game of the cooking series. Komugi and the rabbit Usako help Millefie, who runs the cake shop of Caketown in place of her weak father. In eight stories you help people with the right cake: collect ingredients and recipes in town, do the steps in eight mini games, then decorate the cake. There is also a free mode for decorating, and a database with all recipes and characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)*, 4 MB, CRC32 C04539F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking5.EN.v0.9.bps` | normal | B35207FD |\n| `NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F049F616 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking5.EN.v0.9.bps\" \"Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan).gbc\" …"
+    }
+   ]
+  },
   "F062089E": {
    "crc32": "F062089E",
    "size": 1048576,
@@ -39234,6 +39789,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F58CEF31": {
+   "crc32": "F58CEF31",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "89726d5babd3d51b",
+     "game": "Kato Hifumi's Shogi Class",
+     "variant": "KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A262269F",
+     "target_crc32": "F58CEF31",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps",
+     "sha256": "89726d5babd3d51b61e77efbbd770243e5521d5af861d0b62bfbbd342935c60b",
+     "size": 22874,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+     "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "F58D387C": {
    "crc32": "F58D387C",

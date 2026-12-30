@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "ABD7E426"
+ },
+ "crc32": "ABD7E426",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "dcc634f16db5ef2b",
+   "game": "Kato Hifumi's Shogi Class",
+   "variant": "KatoHifumiShogiClass.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A262269F",
+   "target_crc32": "ABD7E426",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KatoHifumiShogiClassGBC_0.9/KatoHifumiShogiClass.EN.v0.9.bps",
+   "sha256": "dcc634f16db5ef2bb9a31e064170f43b7839e831e123911cc70ea0f4349b853b",
+   "size": 19513,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
+   "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B35207FD"
+ },
+ "crc32": "B35207FD",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7cd038d435f608f7",
+   "game": "Nakayoshi Cooking Series 5 - Komugi's Let's Bake a Cake!",
+   "variant": "NakayoshiCooking5.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C04539F8",
+   "target_crc32": "B35207FD",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking5GBC_0.9/NakayoshiCooking5.EN.v0.9.bps",
+   "sha256": "7cd038d435f608f7241a502dfb10df76502eeb10d17c31944fbfa49e196c4ad6",
+   "size": 290419,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9",
+   "notes": "**Nakayoshi Cooking Series 5 - Komugi-chan no Cake o Tsukurou!** (MTO, 2002) is the last and largest game of the cooking series. Komugi and the rabbit Usako help Millefie, who runs the cake shop of Caketown in place of her weak father. In eight stories you help people with the right cake: collect ingredients and recipes in town, do the steps in eight mini games, then decorate the cake. There is also a free mode for decorating, and a database with all recipes and characters.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)*, 4 MB, CRC32 C04539F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking5.EN.v0.9.bps` | normal | B35207FD |\n| `NakayoshiCooking5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F049F616 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking5.EN.v0.9.bps\" \"Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan).gbc\" …"
+  }
+ ]
+}

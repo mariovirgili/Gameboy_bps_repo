@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 229 |
+| Game Boy Color | 385 | 234 |
 
 Last change to the patch catalog: 2026-12-30.
 
-## Titles with translation patches (335)
+## Titles with translation patches (340)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -159,6 +159,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |
 | ✅ | Kaseki Sousei Reborn | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KasekiSouseiRebornGB_0.9) |
 | ✅ | Kaseki Sousei Reborn II - Monster Digger | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
+| ✅ | Katou Hifumi Kudan - Shougi Kyoushitsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9) |
 | ✅ | Kawaii Pet Shop Monogatari 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
 | ✅ | Keibajou e Ikou! Wide | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9) |
 | ✅ | Kenyuu Densetsu Yaiba | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KenyuuDensetsuYaibaGB_0.9) |
@@ -224,6 +225,9 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Muteki Ou Tri-Zenon | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 1 - Oishii Cake-ya-san | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 2 - Oishii Panya-san | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9) |
+| ✅ | Nakayoshi Cooking Series 3 - Tanoshii Obentou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9) |
+| ✅ | Nakayoshi Cooking Series 4 - Tanoshii Dessert | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9) |
+| ✅ | Nakayoshi Cooking Series 5 - Cake o Tsukurou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9) |
 | ✅ | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0) |
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
@@ -238,6 +242,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Otogibanashi Taisen | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.2) |
 | ✅ | Ou Dorobou Jing - Angel Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2) |
 | ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2) |
+| ✅ | Pachipachi Pachisurou - New Pulsar Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
 | ✅ | Pocket Color Billiards | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
@@ -1010,7 +1015,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Karamuchou wa Oosawagi! - Okawari!** | `6C568E06` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
 | ✅ | **Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** | `DD948071` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |
 | ✅ | **Kaseki Sousei Reborn II - Monster Digger** | `BF80C897` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterDiggerGBC_0.9) |
-|  | Katou Hifumi Kudan - Shougi Kyoushitsu | `A262269F` | — |
+| ✅ | **Katou Hifumi Kudan - Shougi Kyoushitsu** | `A262269F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9) |
 |  | Kawaii Pet Shop Monogatari | `44767443` | — |
 | ✅ | **Kawaii Pet Shop Monogatari 2** | `3791DCA1` `6FCE1AD0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KawaiiPetShop2GBC_0.9) |
 | ✅ | **Keibajou e Ikou! Wide** | `710286EA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KeibajouEIkouWideGBC_0.9) |
@@ -1078,9 +1083,9 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Muteki Ou Tri-Zenon** | `0BAB7A61` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TriZenonGBC_0.9) |
 | ✅ | **Nakayoshi Cooking Series 1 - Oishii Cake-ya-san** | `E5C9569A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiCakeYasanGBC_0.9) |
 | ✅ | **Nakayoshi Cooking Series 2 - Oishii Panya-san** | `B9FA3CE4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OishiiPanyasanGBC_0.9) |
-|  | Nakayoshi Cooking Series 3 - Tanoshii Obentou | `DD7666CE` | — |
-|  | Nakayoshi Cooking Series 4 - Tanoshii Dessert | `7E5C8542` | — |
-|  | Nakayoshi Cooking Series 5 - Cake o Tsukurou | `C04539F8` | — |
+| ✅ | **Nakayoshi Cooking Series 3 - Tanoshii Obentou** | `DD7666CE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9) |
+| ✅ | **Nakayoshi Cooking Series 4 - Tanoshii Dessert** | `7E5C8542` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9) |
+| ✅ | **Nakayoshi Cooking Series 5 - Cake o Tsukurou** | `C04539F8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9) |
 |  | Nakayoshi Pet Series 1 - Kawaii Hamster | `98D0FCB0` | — |
 |  | Nakayoshi Pet Series 2 - Kawaii Usagi | `866095C2` | — |
 |  | Nakayoshi Pet Series 3 - Kawaii Koinu | `FA4E9896` | — |
@@ -1104,7 +1109,7 @@ Last change to the patch catalog: 2026-12-30.
 |  | Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume | `3F635A4F` | — |
 |  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
-|  | Pachipachi Pachisurou - New Pulsar Hen | `1E443D1B` | — |
+| ✅ | **Pachipachi Pachisurou - New Pulsar Hen** | `1E443D1B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
 | ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 |  | Phantom Zona | `3E43F25F` | — |
 | ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |

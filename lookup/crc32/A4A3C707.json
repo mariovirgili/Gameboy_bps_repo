@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A4A3C707"
+ },
+ "crc32": "A4A3C707",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "89080fa8a3b024a7",
+   "game": "Nakayoshi Cooking Series 4 - Fun Desserts",
+   "variant": "NakayoshiCooking4.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7E5C8542",
+   "target_crc32": "A4A3C707",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiCooking4GBC_0.9/NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "89080fa8a3b024a779096cf23d83be15b44f73c32cb9678a0b3f7b15383308cd",
+   "size": 281137,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9",
+   "notes": "**Nakayoshi Cooking Series 4 - Tanoshii Dessert** (MTO, 2001) is the dessert part of the cooking series with Komugi and the rabbit Usako. Month by month you make ice cream, cakes, puddings and parfaits for the people in town. There are ten mini games, from an ice shaver in the shape of a penguin to a game of memory with cookies, and at the end you dish everything up as you like.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan)*, 1 MB, CRC32 7E5C8542) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiCooking4.EN.v0.9.bps` | normal | 9076DB1B |\n| `NakayoshiCooking4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A4A3C707 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiCooking4.EN.v0.9.bps\" \"Nakayoshi Cooking Series 4 - Tanoshii Dessert (Japan).gbc\" \"Nakayoshi Cooking Series 4 - Fun Desserts (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ]
+}
