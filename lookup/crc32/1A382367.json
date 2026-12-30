@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1A382367"
+ },
+ "crc32": "1A382367",
+ "size": 1048576,
+ "names": [
+  "Nakayoshi Pet Series 4 - Kawaii Koneko",
+  "Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "35935024b997b0d1",
+   "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+   "variant": "NakayoshiPet4.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1A382367",
+   "target_crc32": "21CDE7DD",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.bps",
+   "sha256": "35935024b997b0d130d50d27fafb36c323b8bb15e11a0ee788bc6c32308b3bc8",
+   "size": 157199,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+  },
+  {
+   "id": "80632807b8b79f97",
+   "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+   "variant": "NakayoshiPet4.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1A382367",
+   "target_crc32": "6EA5519A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "80632807b8b79f97050afdb78679c06ad5f0f6a16d7e1200f684b67fac2b88a4",
+   "size": 157212,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+  }
+ ],
+ "produced_by": []
+}

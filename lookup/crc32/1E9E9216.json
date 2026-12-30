@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1E9E9216"
+ },
+ "crc32": "1E9E9216",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f03335a29d2a578c",
+   "game": "Nakayoshi Pet Series 5 - Cute Hamster 2",
+   "variant": "NakayoshiPet5.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E5EC7BE5",
+   "target_crc32": "1E9E9216",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet5GBC_0.9/NakayoshiPet5.EN.v0.9.bps",
+   "sha256": "f03335a29d2a578c11e811729d638a96195e8f3b82fb5875ac3bf42f25d3cb36",
+   "size": 143688,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 5 - Kawaii Hamster 2** (MTO, 2001) is the fifth pet game of the series. You say who you are, choose one of five kinds of hamsters in the pet shop and raise it with your allowance: food, toys and things for the cage cost money now. Now and then a test shows how much you know about hamsters. The album has 140 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)*, 1 MB, CRC32 E5EC7BE5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet5.EN.v0.9.bps` | normal | 1E9E9216 |\n| `NakayoshiPet5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CA7D42A0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet5.EN.v0.9.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc\" \"Nakayoshi Pet Series 5 - Cute Hamster 2 (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet5.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 …"
+  }
+ ]
+}

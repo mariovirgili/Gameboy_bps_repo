@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E2C8E976"
+ },
+ "crc32": "E2C8E976",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "04209d57fb881b0a",
+   "game": "Ojarumaru - Mangan Shrine Festival!",
+   "variant": "OjarumaruMangan.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D86507C9",
+   "target_crc32": "E2C8E976",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruManganGBC_0.9/OjarumaruMangan.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "04209d57fb881b0af13f2a58ad9ee81235630ec02695cd3b0781e9864d3ff453",
+   "size": 117140,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9",
+   "notes": "**Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** (MTO, 2000) is a game for the NHK series Ojarumaru. The little prince from the Heian age and his friend Kazuma visit a shrine festival with eleven stalls: takoyaki, yo-yo fishing, goldfish, ring toss, a shooting range, whack-a-mole, pinball, cotton candy, masks, a lucky draw and a fortune teller. The prizes are Menko cards, which you can collect, trade and play against a friend over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)*, 1 MB, CRC32 D86507C9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMangan.EN.v0.9.bps` | normal | 419B05B3 |\n| `OjarumaruMangan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E2C8E976 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMangan.EN.v0.9.bps\" \"Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan).gbc\" \"Ojarumaru - Mangan Shrine Festival! …"
+  }
+ ]
+}

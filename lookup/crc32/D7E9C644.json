@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D7E9C644"
+ },
+ "crc32": "D7E9C644",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e11ebaebc4cf26c0",
+   "game": "Nakayoshi Pet Series 3 - Cute Puppy",
+   "variant": "NakayoshiPet3.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FA4E9896",
+   "target_crc32": "D7E9C644",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet3GBC_0.9/NakayoshiPet3.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "e11ebaebc4cf26c0cfecbbc3fadede213089a28af9501be7f012e8811081f0f7",
+   "size": 125905,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 3 - Kawaii Koinu** (MTO, 2001) is the third pet game of the series. Doctor Puppy leaves you one of five kinds of puppies. It walks around in the garden, and you point at things with a hand: food, water, kennel, gate. You train it to sit, to give its paw and to fetch, and take it for walks past the apartments, along the river or through the shopping street.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)*, 1 MB, CRC32 FA4E9896) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet3.EN.v0.9.bps` | normal | 7679F944 |\n| `NakayoshiPet3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D7E9C644 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet3.EN.v0.9.bps\" \"Nakayoshi Pet Series 3 - Kawaii Koinu (Japan).gbc\" \"Nakayoshi Pet Series 3 - Cute Puppy (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet3.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 3 …"
+  }
+ ]
+}

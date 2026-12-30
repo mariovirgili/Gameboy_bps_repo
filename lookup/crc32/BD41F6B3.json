@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BD41F6B3"
+ },
+ "crc32": "BD41F6B3",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e2c08ffc37628513",
+   "game": "Nakayoshi Pet Series 1 - Cute Hamster",
+   "variant": "NakayoshiPet1.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "98D0FCB0",
+   "target_crc32": "BD41F6B3",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet1GBC_0.9/NakayoshiPet1.EN.v0.9.bps",
+   "sha256": "e2c08ffc37628513aed0b6c01312d24b7a4a2cd26a7e11697b5cd8a4a47c02f2",
+   "size": 92951,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 1 - Kawaii Hamster** (MTO, 2000) is the first part of a series of small pet games. A strange lady with hamster ears hands a girl a box, and a hamster sits in it. You feed it, clean the cage, let it run in the wheel and look things up in the memo book. The better you care, the more care points you get for each day, and the album fills with 120 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)*, 1 MB, CRC32 98D0FCB0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet1.EN.v0.9.bps` | normal | BD41F6B3 |\n| `NakayoshiPet1.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CCF1B19C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet1.EN.v0.9.bps\" \"Nakayoshi Pet Series 1 - Kawaii Hamster (Japan).gbc\" \"Nakayoshi Pet Series 1 - Cute Hamster (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet1.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 1 …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "88DE3049"
+ },
+ "crc32": "88DE3049",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "61b2750de2fe8ba4",
+   "game": "Nakayoshi Pet Series 2 - Cute Rabbit",
+   "variant": "NakayoshiPet2.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "866095C2",
+   "target_crc32": "88DE3049",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet2GBC_0.9/NakayoshiPet2.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "61b2750de2fe8ba4e41d08c2780f1a4e2bc0d20b1d0e4bb7b70ac16b55304934",
+   "size": 95459,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
+   "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
+  }
+ ]
+}

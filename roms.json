@@ -4063,6 +4063,57 @@
     }
    ]
   },
+  "1A382367": {
+   "crc32": "1A382367",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Pet Series 4 - Kawaii Koneko",
+    "Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "35935024b997b0d1",
+     "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+     "variant": "NakayoshiPet4.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1A382367",
+     "target_crc32": "21CDE7DD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.bps",
+     "sha256": "35935024b997b0d130d50d27fafb36c323b8bb15e11a0ee788bc6c32308b3bc8",
+     "size": 157199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+    },
+    {
+     "id": "80632807b8b79f97",
+     "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+     "variant": "NakayoshiPet4.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1A382367",
+     "target_crc32": "6EA5519A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "80632807b8b79f97050afdb78679c06ad5f0f6a16d7e1200f684b67fac2b88a4",
+     "size": 157212,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+    }
+   ],
+   "produced_by": []
+  },
   "1A6A6A48": {
    "crc32": "1A6A6A48",
    "size": 1048576,
@@ -4447,6 +4498,34 @@
    ],
    "produced_by": []
   },
+  "1E9E9216": {
+   "crc32": "1E9E9216",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f03335a29d2a578c",
+     "game": "Nakayoshi Pet Series 5 - Cute Hamster 2",
+     "variant": "NakayoshiPet5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5EC7BE5",
+     "target_crc32": "1E9E9216",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet5GBC_0.9/NakayoshiPet5.EN.v0.9.bps",
+     "sha256": "f03335a29d2a578c11e811729d638a96195e8f3b82fb5875ac3bf42f25d3cb36",
+     "size": 143688,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 5 - Kawaii Hamster 2** (MTO, 2001) is the fifth pet game of the series. You say who you are, choose one of five kinds of hamsters in the pet shop and raise it with your allowance: food, toys and things for the cage cost money now. Now and then a test shows how much you know about hamsters. The album has 140 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)*, 1 MB, CRC32 E5EC7BE5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet5.EN.v0.9.bps` | normal | 1E9E9216 |\n| `NakayoshiPet5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CA7D42A0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet5.EN.v0.9.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc\" \"Nakayoshi Pet Series 5 - Cute Hamster 2 (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet5.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 …"
+    }
+   ]
+  },
   "1EC9DB95": {
    "crc32": "1EC9DB95",
    "size": 2097152,
@@ -4801,6 +4880,34 @@
     }
    ],
    "produced_by": []
+  },
+  "21CDE7DD": {
+   "crc32": "21CDE7DD",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "35935024b997b0d1",
+     "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+     "variant": "NakayoshiPet4.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1A382367",
+     "target_crc32": "21CDE7DD",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.bps",
+     "sha256": "35935024b997b0d130d50d27fafb36c323b8bb15e11a0ee788bc6c32308b3bc8",
+     "size": 157199,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+    }
+   ]
   },
   "21D63ED2": {
    "crc32": "21D63ED2",
@@ -8564,6 +8671,34 @@
     }
    ]
   },
+  "3C9B59F7": {
+   "crc32": "3C9B59F7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9d7ff00d37a6af64",
+     "game": "Nakayoshi Pet Series 2 - Cute Rabbit",
+     "variant": "NakayoshiPet2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "866095C2",
+     "target_crc32": "3C9B59F7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet2GBC_0.9/NakayoshiPet2.EN.v0.9.bps",
+     "sha256": "9d7ff00d37a6af64096b267991754dfb4fa9b65e7e35bae5bc6823ff8fc46baf",
+     "size": 95452,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
+    }
+   ]
+  },
   "3CDCC26F": {
    "crc32": "3CDCC26F",
    "size": 1048576,
@@ -9274,6 +9409,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SweetAngeGBC_0.9",
      "notes": "**Sweet Ange** (スウィートアンジェ) is a baking and friendship game for the Game Boy Color. Collect ingredients and recipes, make sweets, build friendships and compete in the Rose Contest.\n\n> **Please read:** This AI-assisted translation is a personal project, shared as-is. Please do not upload it to ROM hacking sites (including romhacking.net). It has not had exhaustive human playtesting.\n\n## How to patch\nApply `Sweet.Ange.GBC.EN.v0.9.bps` to your own clean `Sweet Ange (Japan) (SGB Enhanced) (GB Compatible).gbc` (1 MiB), with Floating IPS, beat or ROM Patcher JS.\n\n| Original CRC32 | Patched CRC32 |\n|---|---|\n| `4BE9B159` | `418717F4` |\n\nKeep the .gbc extension. No ROM is included.\n\n## What's translated\n- All 2,374 extracted script records, 573 static entries and 267 additional UI fields, revised against Japanese.\n- Title, main menus, recipes, ingredient cards, shop, name input, character and location labels, Extras and results.\n- Rebuilt pointers, preserved controls, fitted text; fixed fan-screen blank tile corruption and result percentage alignment.\n\n## How it was made\nChatGPT reviewed the Japanese and English, rebuilt script banks and graphics, and checked BPS round-trip using Python and PyBoy.\n\n## Testing / known issues\nTested opening, tutorial, baking/shopping, 15 preliminary outings, save/load and cold boot Continue, Extras, link cancellation/errors, contest and elimination/victory endings (Tulip). Qualification and victory paths used temporary emulator-RAM QA fixtures, not …"
+    }
+   ]
+  },
+  "419B05B3": {
+   "crc32": "419B05B3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "55d897bc6b9f4940",
+     "game": "Ojarumaru - Mangan Shrine Festival!",
+     "variant": "OjarumaruMangan.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D86507C9",
+     "target_crc32": "419B05B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruManganGBC_0.9/OjarumaruMangan.EN.v0.9.bps",
+     "sha256": "55d897bc6b9f49402299d8ecc4ce860a5a68c8052538451a49dde1c96288039f",
+     "size": 117119,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9",
+     "notes": "**Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** (MTO, 2000) is a game for the NHK series Ojarumaru. The little prince from the Heian age and his friend Kazuma visit a shrine festival with eleven stalls: takoyaki, yo-yo fishing, goldfish, ring toss, a shooting range, whack-a-mole, pinball, cotton candy, masks, a lucky draw and a fortune teller. The prizes are Menko cards, which you can collect, trade and play against a friend over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)*, 1 MB, CRC32 D86507C9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMangan.EN.v0.9.bps` | normal | 419B05B3 |\n| `OjarumaruMangan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E2C8E976 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMangan.EN.v0.9.bps\" \"Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan).gbc\" \"Ojarumaru - Mangan Shrine Festival! …"
     }
    ]
   },
@@ -17171,6 +17334,34 @@
    ],
    "produced_by": []
   },
+  "6EA5519A": {
+   "crc32": "6EA5519A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "80632807b8b79f97",
+     "game": "Nakayoshi Pet Series 4 - Cute Kitten",
+     "variant": "NakayoshiPet4.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1A382367",
+     "target_crc32": "6EA5519A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet4GBC_0.9/NakayoshiPet4.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "80632807b8b79f97050afdb78679c06ad5f0f6a16d7e1200f684b67fac2b88a4",
+     "size": 157212,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 4 - Kawaii Koneko** (MTO, 2001) is the fourth pet game of the series and the one with the most text. An old lady gives you one of five kinds of kittens. It lives in your room, scratches, hides, sneaks out over the roofs at night and brings fleas home. You feed it, comb it, play with it and learn what it wants to say. The album has 178 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 4 - Kawaii Koneko (Japan)*, 1 MB, CRC32 1A382367) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet4.EN.v0.9.bps` | normal | 21CDE7DD |\n| `NakayoshiPet4.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6EA5519A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet4.EN.v0.9.bps\" \"Nakayoshi Pet Series 4 - Kawaii Koneko (Japan).gbc\" \"Nakayoshi Pet Series 4 - Cute Kitten (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet4.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 4 - Kawaii …"
+    }
+   ]
+  },
   "6EAF0658": {
    "crc32": "6EAF0658",
    "size": 262144,
@@ -18187,6 +18378,34 @@
     }
    ],
    "produced_by": []
+  },
+  "7679F944": {
+   "crc32": "7679F944",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "eff4656cb82663bd",
+     "game": "Nakayoshi Pet Series 3 - Cute Puppy",
+     "variant": "NakayoshiPet3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FA4E9896",
+     "target_crc32": "7679F944",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet3GBC_0.9/NakayoshiPet3.EN.v0.9.bps",
+     "sha256": "eff4656cb82663bdbda656a8b5891966ec7b46011228448bfa91ce66fa3ef151",
+     "size": 125885,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 3 - Kawaii Koinu** (MTO, 2001) is the third pet game of the series. Doctor Puppy leaves you one of five kinds of puppies. It walks around in the garden, and you point at things with a hand: food, water, kennel, gate. You train it to sit, to give its paw and to fetch, and take it for walks past the apartments, along the river or through the shopping street.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)*, 1 MB, CRC32 FA4E9896) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet3.EN.v0.9.bps` | normal | 7679F944 |\n| `NakayoshiPet3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D7E9C644 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet3.EN.v0.9.bps\" \"Nakayoshi Pet Series 3 - Kawaii Koinu (Japan).gbc\" \"Nakayoshi Pet Series 3 - Cute Puppy (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet3.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 3 …"
+    }
+   ]
   },
   "76F0BB15": {
    "crc32": "76F0BB15",
@@ -20424,6 +20643,57 @@
     }
    ]
   },
+  "866095C2": {
+   "crc32": "866095C2",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Pet Series 2 - Kawaii Usagi",
+    "Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9d7ff00d37a6af64",
+     "game": "Nakayoshi Pet Series 2 - Cute Rabbit",
+     "variant": "NakayoshiPet2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "866095C2",
+     "target_crc32": "3C9B59F7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet2GBC_0.9/NakayoshiPet2.EN.v0.9.bps",
+     "sha256": "9d7ff00d37a6af64096b267991754dfb4fa9b65e7e35bae5bc6823ff8fc46baf",
+     "size": 95452,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
+    },
+    {
+     "id": "61b2750de2fe8ba4",
+     "game": "Nakayoshi Pet Series 2 - Cute Rabbit",
+     "variant": "NakayoshiPet2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "866095C2",
+     "target_crc32": "88DE3049",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet2GBC_0.9/NakayoshiPet2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "61b2750de2fe8ba4e41d08c2780f1a4e2bc0d20b1d0e4bb7b70ac16b55304934",
+     "size": 95459,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
+    }
+   ],
+   "produced_by": []
+  },
   "86D04BFB": {
    "crc32": "86D04BFB",
    "size": 262144,
@@ -20845,6 +21115,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RocknMonsterGB_0.9",
      "notes": "**Rock'n! Monster!!** (Hori, 1994) is a falling-block puzzle game with a comic fantasy story. Clear long chains to throw stones at your opponent. In Story mode you choose one of four heroes: the priestess Miltiades, who looks for her kidnapped sister, the mercenary Lancaster, the little wizard Pii-chan, who wants to grow up right now, or Sarsurahn, a monkey. You fight your way over the map against golems, gargoyles and angels up to the Red Dragon, and every hero has a different talk with him and a different ending. There is also a 1P mode with a ranking, and on the Super Game Boy a mode for two players and many colourful borders. The game was never released outside Japan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Rock'n! Monster!! (Japan) (SGB Enhanced)*, 512 KB, CRC32 630299C1) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Rockn.Monster.GB.EN.v0.9.bps` | normal | 88CE143C |\n| …"
+    }
+   ]
+  },
+  "88DE3049": {
+   "crc32": "88DE3049",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "61b2750de2fe8ba4",
+     "game": "Nakayoshi Pet Series 2 - Cute Rabbit",
+     "variant": "NakayoshiPet2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "866095C2",
+     "target_crc32": "88DE3049",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet2GBC_0.9/NakayoshiPet2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "61b2750de2fe8ba4e41d08c2780f1a4e2bc0d20b1d0e4bb7b70ac16b55304934",
+     "size": 95459,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
     }
    ]
   },
@@ -23231,6 +23529,57 @@
      "notes": "**Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** is a 2001 game by King Records and Studio Saizensen for the Game Boy Color, released only in Japan. It is the video game of the Shaman King trading card game: the children who test the cards at the toy shop Kameya collect more than 300 cards, build decks, play each other in map and story mode, and go to the national tournament. It came out in two editions, *Funbari Hen* and *Meramera Hen*. They share the cards and most of the texts, but not all the scenes. **Both are translated**; the other one is here.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan)*, 4 MB, CRC32 EF10272E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps` | normal | 98AACD1A |\n| `Shaman.King.Funbari.Hen.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FE1EFF7B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shaman.King.Funbari.Hen.GBC.EN.v0.9.bps\" \"Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen (Japan).gbc\" \"Shaman King Card …"
     }
    ]
+  },
+  "98D0FCB0": {
+   "crc32": "98D0FCB0",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Pet Series 1 - Kawaii Hamster",
+    "Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "e2c08ffc37628513",
+     "game": "Nakayoshi Pet Series 1 - Cute Hamster",
+     "variant": "NakayoshiPet1.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98D0FCB0",
+     "target_crc32": "BD41F6B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet1GBC_0.9/NakayoshiPet1.EN.v0.9.bps",
+     "sha256": "e2c08ffc37628513aed0b6c01312d24b7a4a2cd26a7e11697b5cd8a4a47c02f2",
+     "size": 92951,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 1 - Kawaii Hamster** (MTO, 2000) is the first part of a series of small pet games. A strange lady with hamster ears hands a girl a box, and a hamster sits in it. You feed it, clean the cage, let it run in the wheel and look things up in the memo book. The better you care, the more care points you get for each day, and the album fills with 120 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)*, 1 MB, CRC32 98D0FCB0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet1.EN.v0.9.bps` | normal | BD41F6B3 |\n| `NakayoshiPet1.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CCF1B19C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet1.EN.v0.9.bps\" \"Nakayoshi Pet Series 1 - Kawaii Hamster (Japan).gbc\" \"Nakayoshi Pet Series 1 - Cute Hamster (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet1.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 1 …"
+    },
+    {
+     "id": "2689c9038f411048",
+     "game": "Nakayoshi Pet Series 1 - Cute Hamster",
+     "variant": "NakayoshiPet1.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98D0FCB0",
+     "target_crc32": "CCF1B19C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet1GBC_0.9/NakayoshiPet1.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2689c9038f411048e938e96779d04fc66eb3affc2d770c48572a98ff39e85a45",
+     "size": 92969,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 1 - Kawaii Hamster** (MTO, 2000) is the first part of a series of small pet games. A strange lady with hamster ears hands a girl a box, and a hamster sits in it. You feed it, clean the cage, let it run in the wheel and look things up in the memo book. The better you care, the more care points you get for each day, and the album fills with 120 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)*, 1 MB, CRC32 98D0FCB0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet1.EN.v0.9.bps` | normal | BD41F6B3 |\n| `NakayoshiPet1.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CCF1B19C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet1.EN.v0.9.bps\" \"Nakayoshi Pet Series 1 - Kawaii Hamster (Japan).gbc\" \"Nakayoshi Pet Series 1 - Cute Hamster (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet1.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 1 …"
+    }
+   ],
+   "produced_by": []
   },
   "98D2F4DA": {
    "crc32": "98D2F4DA",
@@ -29595,6 +29944,34 @@
    ],
    "produced_by": []
   },
+  "BD41F6B3": {
+   "crc32": "BD41F6B3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e2c08ffc37628513",
+     "game": "Nakayoshi Pet Series 1 - Cute Hamster",
+     "variant": "NakayoshiPet1.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98D0FCB0",
+     "target_crc32": "BD41F6B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet1GBC_0.9/NakayoshiPet1.EN.v0.9.bps",
+     "sha256": "e2c08ffc37628513aed0b6c01312d24b7a4a2cd26a7e11697b5cd8a4a47c02f2",
+     "size": 92951,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 1 - Kawaii Hamster** (MTO, 2000) is the first part of a series of small pet games. A strange lady with hamster ears hands a girl a box, and a hamster sits in it. You feed it, clean the cage, let it run in the wheel and look things up in the memo book. The better you care, the more care points you get for each day, and the album fills with 120 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)*, 1 MB, CRC32 98D0FCB0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet1.EN.v0.9.bps` | normal | BD41F6B3 |\n| `NakayoshiPet1.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CCF1B19C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet1.EN.v0.9.bps\" \"Nakayoshi Pet Series 1 - Kawaii Hamster (Japan).gbc\" \"Nakayoshi Pet Series 1 - Cute Hamster (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet1.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 1 …"
+    }
+   ]
+  },
   "BD65B109": {
    "crc32": "BD65B109",
    "size": 2097152,
@@ -32386,6 +32763,34 @@
    ],
    "produced_by": []
   },
+  "CA7D42A0": {
+   "crc32": "CA7D42A0",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "41b7d5c8edf22e24",
+     "game": "Nakayoshi Pet Series 5 - Cute Hamster 2",
+     "variant": "NakayoshiPet5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5EC7BE5",
+     "target_crc32": "CA7D42A0",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet5GBC_0.9/NakayoshiPet5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "41b7d5c8edf22e2469428483673a6a2800337f16980ac7f50112e21dec82f355",
+     "size": 143724,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 5 - Kawaii Hamster 2** (MTO, 2001) is the fifth pet game of the series. You say who you are, choose one of five kinds of hamsters in the pet shop and raise it with your allowance: food, toys and things for the cage cost money now. Now and then a test shows how much you know about hamsters. The album has 140 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)*, 1 MB, CRC32 E5EC7BE5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet5.EN.v0.9.bps` | normal | 1E9E9216 |\n| `NakayoshiPet5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CA7D42A0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet5.EN.v0.9.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc\" \"Nakayoshi Pet Series 5 - Cute Hamster 2 (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet5.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 …"
+    }
+   ]
+  },
   "CAA8C683": {
    "crc32": "CAA8C683",
    "size": 4194304,
@@ -32755,6 +33160,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1",
      "notes": "Press Start to confirm a name of one to six characters. B deletes a character. A still confirms a full name. This update clears a stray graphic on the naming screen, displays Hot Scorpion and Scorpion Crab in full, and fixes overlapping prompts, brief flashes of battle text, missing boss dialogue and pauses at rest stops and in caves.\n\nApply the BPS patch to a clean Japanese ROM (CRC32 FC20EBF0).\n\nPatch details and instructions"
+    }
+   ]
+  },
+  "CCF1B19C": {
+   "crc32": "CCF1B19C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2689c9038f411048",
+     "game": "Nakayoshi Pet Series 1 - Cute Hamster",
+     "variant": "NakayoshiPet1.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "98D0FCB0",
+     "target_crc32": "CCF1B19C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet1GBC_0.9/NakayoshiPet1.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "2689c9038f411048e938e96779d04fc66eb3affc2d770c48572a98ff39e85a45",
+     "size": 92969,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 1 - Kawaii Hamster** (MTO, 2000) is the first part of a series of small pet games. A strange lady with hamster ears hands a girl a box, and a hamster sits in it. You feed it, clean the cage, let it run in the wheel and look things up in the memo book. The better you care, the more care points you get for each day, and the album fills with 120 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 1 - Kawaii Hamster (Japan)*, 1 MB, CRC32 98D0FCB0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet1.EN.v0.9.bps` | normal | BD41F6B3 |\n| `NakayoshiPet1.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CCF1B19C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet1.EN.v0.9.bps\" \"Nakayoshi Pet Series 1 - Kawaii Hamster (Japan).gbc\" \"Nakayoshi Pet Series 1 - Cute Hamster (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet1.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 1 …"
     }
    ]
   },
@@ -34741,6 +35174,34 @@
     }
    ]
   },
+  "D7E9C644": {
+   "crc32": "D7E9C644",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e11ebaebc4cf26c0",
+     "game": "Nakayoshi Pet Series 3 - Cute Puppy",
+     "variant": "NakayoshiPet3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FA4E9896",
+     "target_crc32": "D7E9C644",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet3GBC_0.9/NakayoshiPet3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e11ebaebc4cf26c0cfecbbc3fadede213089a28af9501be7f012e8811081f0f7",
+     "size": 125905,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 3 - Kawaii Koinu** (MTO, 2001) is the third pet game of the series. Doctor Puppy leaves you one of five kinds of puppies. It walks around in the garden, and you point at things with a hand: food, water, kennel, gate. You train it to sit, to give its paw and to fetch, and take it for walks past the apartments, along the river or through the shopping street.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)*, 1 MB, CRC32 FA4E9896) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet3.EN.v0.9.bps` | normal | 7679F944 |\n| `NakayoshiPet3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D7E9C644 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet3.EN.v0.9.bps\" \"Nakayoshi Pet Series 3 - Kawaii Koinu (Japan).gbc\" \"Nakayoshi Pet Series 3 - Cute Puppy (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet3.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 3 …"
+    }
+   ]
+  },
   "D804DD7E": {
    "crc32": "D804DD7E",
    "size": 1048576,
@@ -34877,6 +35338,57 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.0",
      "notes": "AI English translation patch for **Ganbare Goemon: Tengutou no Gyakushuu** (がんばれゴエモン 天狗党の逆襲, Konami, 1998, Game Boy Color): all 1,088 messages, menus, name entry, battles, captions and a redrawn title logo, with Konami's official English Goemon names.\n\n- `goemon-tengu-en-1.0.bps`: the patch.\n\nOriginal ROM: Ganbare Goemon - Tengutou no Gyakushuu (Japan), CRC32 `D829EB2F`. Patched ROM CRC32: `078E378D`. Apply with Floating IPS, beat or ROM Patcher JS.\n\nMade with AI (Claude) as a hobby project; every judgement call was decided by a person. Please don't upload it to romhacking sites. Details: game page."
+    }
+   ],
+   "produced_by": []
+  },
+  "D86507C9": {
+   "crc32": "D86507C9",
+   "size": 1048576,
+   "names": [
+    "Ojarumaru - Mangan Jinja no Ennichi de Ojaru!",
+    "Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "55d897bc6b9f4940",
+     "game": "Ojarumaru - Mangan Shrine Festival!",
+     "variant": "OjarumaruMangan.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D86507C9",
+     "target_crc32": "419B05B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruManganGBC_0.9/OjarumaruMangan.EN.v0.9.bps",
+     "sha256": "55d897bc6b9f49402299d8ecc4ce860a5a68c8052538451a49dde1c96288039f",
+     "size": 117119,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9",
+     "notes": "**Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** (MTO, 2000) is a game for the NHK series Ojarumaru. The little prince from the Heian age and his friend Kazuma visit a shrine festival with eleven stalls: takoyaki, yo-yo fishing, goldfish, ring toss, a shooting range, whack-a-mole, pinball, cotton candy, masks, a lucky draw and a fortune teller. The prizes are Menko cards, which you can collect, trade and play against a friend over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)*, 1 MB, CRC32 D86507C9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMangan.EN.v0.9.bps` | normal | 419B05B3 |\n| `OjarumaruMangan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E2C8E976 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMangan.EN.v0.9.bps\" \"Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan).gbc\" \"Ojarumaru - Mangan Shrine Festival! …"
+    },
+    {
+     "id": "04209d57fb881b0a",
+     "game": "Ojarumaru - Mangan Shrine Festival!",
+     "variant": "OjarumaruMangan.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D86507C9",
+     "target_crc32": "E2C8E976",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruManganGBC_0.9/OjarumaruMangan.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "04209d57fb881b0af13f2a58ad9ee81235630ec02695cd3b0781e9864d3ff453",
+     "size": 117140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9",
+     "notes": "**Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** (MTO, 2000) is a game for the NHK series Ojarumaru. The little prince from the Heian age and his friend Kazuma visit a shrine festival with eleven stalls: takoyaki, yo-yo fishing, goldfish, ring toss, a shooting range, whack-a-mole, pinball, cotton candy, masks, a lucky draw and a fortune teller. The prizes are Menko cards, which you can collect, trade and play against a friend over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)*, 1 MB, CRC32 D86507C9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMangan.EN.v0.9.bps` | normal | 419B05B3 |\n| `OjarumaruMangan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E2C8E976 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMangan.EN.v0.9.bps\" \"Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan).gbc\" \"Ojarumaru - Mangan Shrine Festival! …"
     }
    ],
    "produced_by": []
@@ -36308,6 +36820,34 @@
     }
    ]
   },
+  "E2C8E976": {
+   "crc32": "E2C8E976",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "04209d57fb881b0a",
+     "game": "Ojarumaru - Mangan Shrine Festival!",
+     "variant": "OjarumaruMangan.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D86507C9",
+     "target_crc32": "E2C8E976",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OjarumaruManganGBC_0.9/OjarumaruMangan.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "04209d57fb881b0af13f2a58ad9ee81235630ec02695cd3b0781e9864d3ff453",
+     "size": 117140,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9",
+     "notes": "**Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** (MTO, 2000) is a game for the NHK series Ojarumaru. The little prince from the Heian age and his friend Kazuma visit a shrine festival with eleven stalls: takoyaki, yo-yo fishing, goldfish, ring toss, a shooting range, whack-a-mole, pinball, cotton candy, masks, a lucky draw and a fortune teller. The prizes are Menko cards, which you can collect, trade and play against a friend over the link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan)*, 1 MB, CRC32 D86507C9) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OjarumaruMangan.EN.v0.9.bps` | normal | 419B05B3 |\n| `OjarumaruMangan.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E2C8E976 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"OjarumaruMangan.EN.v0.9.bps\" \"Ojarumaru - Mangan Jinja no Ennichi de Ojaru! (Japan).gbc\" \"Ojarumaru - Mangan Shrine Festival! …"
+    }
+   ]
+  },
   "E2E4328B": {
    "crc32": "E2E4328B",
    "size": 1048576,
@@ -37092,6 +37632,57 @@
      "notes": "Fixes a black-screen freeze when entering Meda Speed-King. Both naming options are included.\n\nApply one BPS patch to a clean Japanese Kabuto ROM (CRC32 C192A368). Load your in-game save from before the race. A frozen emulator state can resume at the broken instruction.\n\nPatch details and instructions"
     }
    ]
+  },
+  "E5EC7BE5": {
+   "crc32": "E5EC7BE5",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Pet Series 5 - Kawaii Hamster 2",
+    "Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "f03335a29d2a578c",
+     "game": "Nakayoshi Pet Series 5 - Cute Hamster 2",
+     "variant": "NakayoshiPet5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5EC7BE5",
+     "target_crc32": "1E9E9216",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet5GBC_0.9/NakayoshiPet5.EN.v0.9.bps",
+     "sha256": "f03335a29d2a578c11e811729d638a96195e8f3b82fb5875ac3bf42f25d3cb36",
+     "size": 143688,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 5 - Kawaii Hamster 2** (MTO, 2001) is the fifth pet game of the series. You say who you are, choose one of five kinds of hamsters in the pet shop and raise it with your allowance: food, toys and things for the cage cost money now. Now and then a test shows how much you know about hamsters. The album has 140 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)*, 1 MB, CRC32 E5EC7BE5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet5.EN.v0.9.bps` | normal | 1E9E9216 |\n| `NakayoshiPet5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CA7D42A0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet5.EN.v0.9.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc\" \"Nakayoshi Pet Series 5 - Cute Hamster 2 (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet5.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 …"
+    },
+    {
+     "id": "41b7d5c8edf22e24",
+     "game": "Nakayoshi Pet Series 5 - Cute Hamster 2",
+     "variant": "NakayoshiPet5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E5EC7BE5",
+     "target_crc32": "CA7D42A0",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet5GBC_0.9/NakayoshiPet5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "41b7d5c8edf22e2469428483673a6a2800337f16980ac7f50112e21dec82f355",
+     "size": 143724,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 5 - Kawaii Hamster 2** (MTO, 2001) is the fifth pet game of the series. You say who you are, choose one of five kinds of hamsters in the pet shop and raise it with your allowance: food, toys and things for the cage cost money now. Now and then a test shows how much you know about hamsters. The album has 140 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan)*, 1 MB, CRC32 E5EC7BE5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet5.EN.v0.9.bps` | normal | 1E9E9216 |\n| `NakayoshiPet5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CA7D42A0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet5.EN.v0.9.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc\" \"Nakayoshi Pet Series 5 - Cute Hamster 2 (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet5.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 5 - Kawaii Hamster 2 …"
+    }
+   ],
+   "produced_by": []
   },
   "E655632C": {
    "crc32": "E655632C",
@@ -40670,6 +41261,57 @@
      "notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
     }
    ]
+  },
+  "FA4E9896": {
+   "crc32": "FA4E9896",
+   "size": 1048576,
+   "names": [
+    "Nakayoshi Pet Series 3 - Kawaii Koinu",
+    "Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "eff4656cb82663bd",
+     "game": "Nakayoshi Pet Series 3 - Cute Puppy",
+     "variant": "NakayoshiPet3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FA4E9896",
+     "target_crc32": "7679F944",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet3GBC_0.9/NakayoshiPet3.EN.v0.9.bps",
+     "sha256": "eff4656cb82663bdbda656a8b5891966ec7b46011228448bfa91ce66fa3ef151",
+     "size": 125885,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 3 - Kawaii Koinu** (MTO, 2001) is the third pet game of the series. Doctor Puppy leaves you one of five kinds of puppies. It walks around in the garden, and you point at things with a hand: food, water, kennel, gate. You train it to sit, to give its paw and to fetch, and take it for walks past the apartments, along the river or through the shopping street.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)*, 1 MB, CRC32 FA4E9896) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet3.EN.v0.9.bps` | normal | 7679F944 |\n| `NakayoshiPet3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D7E9C644 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet3.EN.v0.9.bps\" \"Nakayoshi Pet Series 3 - Kawaii Koinu (Japan).gbc\" \"Nakayoshi Pet Series 3 - Cute Puppy (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet3.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 3 …"
+    },
+    {
+     "id": "e11ebaebc4cf26c0",
+     "game": "Nakayoshi Pet Series 3 - Cute Puppy",
+     "variant": "NakayoshiPet3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "FA4E9896",
+     "target_crc32": "D7E9C644",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NakayoshiPet3GBC_0.9/NakayoshiPet3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "e11ebaebc4cf26c0cfecbbc3fadede213089a28af9501be7f012e8811081f0f7",
+     "size": 125905,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9",
+     "notes": "**Nakayoshi Pet Series 3 - Kawaii Koinu** (MTO, 2001) is the third pet game of the series. Doctor Puppy leaves you one of five kinds of puppies. It walks around in the garden, and you point at things with a hand: food, water, kennel, gate. You train it to sit, to give its paw and to fetch, and take it for walks past the apartments, along the river or through the shopping street.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 3 - Kawaii Koinu (Japan)*, 1 MB, CRC32 FA4E9896) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet3.EN.v0.9.bps` | normal | 7679F944 |\n| `NakayoshiPet3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D7E9C644 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet3.EN.v0.9.bps\" \"Nakayoshi Pet Series 3 - Kawaii Koinu (Japan).gbc\" \"Nakayoshi Pet Series 3 - Cute Puppy (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet3.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 3 …"
+    }
+   ],
+   "produced_by": []
   },
   "FA9887D2": {
    "crc32": "FA9887D2",

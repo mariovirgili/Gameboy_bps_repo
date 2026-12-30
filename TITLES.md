@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 234 |
+| Game Boy Color | 385 | 240 |
 
 Last change to the patch catalog: 2026-12-30.
 
-## Titles with translation patches (340)
+## Titles with translation patches (346)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -228,6 +228,11 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Nakayoshi Cooking Series 3 - Tanoshii Obentou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 4 - Tanoshii Dessert | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9) |
 | ✅ | Nakayoshi Cooking Series 5 - Cake o Tsukurou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9) |
+| ✅ | Nakayoshi Pet Series 1 - Kawaii Hamster | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9) |
+| ✅ | Nakayoshi Pet Series 2 - Kawaii Usagi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9) |
+| ✅ | Nakayoshi Pet Series 3 - Kawaii Koinu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9) |
+| ✅ | Nakayoshi Pet Series 4 - Kawaii Koneko | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9) |
+| ✅ | Nakayoshi Pet Series 5 - Kawaii Hamster 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9) |
 | ✅ | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0) |
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.1) |
@@ -236,6 +241,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Ohasuta Dance Dance Revolution GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
 | ✅ | Ohasuta Yama-chan & Raymond | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
 | ✅ | Oide Rascal | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
+| ✅ | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9) |
 | ✅ | Oni IV - Kijin no Ketsuzoku | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/oni-iv-v1.0.1) |
 | ✅ | Oni V - Oni wo Tsugumono | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OniVGB_0.9) |
 | ✅ | Othello World | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0.1) |
@@ -1086,11 +1092,11 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Nakayoshi Cooking Series 3 - Tanoshii Obentou** | `DD7666CE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking3GBC_0.9) |
 | ✅ | **Nakayoshi Cooking Series 4 - Tanoshii Dessert** | `7E5C8542` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking4GBC_0.9) |
 | ✅ | **Nakayoshi Cooking Series 5 - Cake o Tsukurou** | `C04539F8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiCooking5GBC_0.9) |
-|  | Nakayoshi Pet Series 1 - Kawaii Hamster | `98D0FCB0` | — |
-|  | Nakayoshi Pet Series 2 - Kawaii Usagi | `866095C2` | — |
-|  | Nakayoshi Pet Series 3 - Kawaii Koinu | `FA4E9896` | — |
-|  | Nakayoshi Pet Series 4 - Kawaii Koneko | `1A382367` | — |
-|  | Nakayoshi Pet Series 5 - Kawaii Hamster 2 | `E5EC7BE5` | — |
+| ✅ | **Nakayoshi Pet Series 1 - Kawaii Hamster** | `98D0FCB0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet1GBC_0.9) |
+| ✅ | **Nakayoshi Pet Series 2 - Kawaii Usagi** | `866095C2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9) |
+| ✅ | **Nakayoshi Pet Series 3 - Kawaii Koinu** | `FA4E9896` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet3GBC_0.9) |
+| ✅ | **Nakayoshi Pet Series 4 - Kawaii Koneko** | `1A382367` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet4GBC_0.9) |
+| ✅ | **Nakayoshi Pet Series 5 - Kawaii Hamster 2** | `E5EC7BE5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet5GBC_0.9) |
 |  | Net de Get - Minigame @ 100 | `6E33D509` | — |
 |  | Network Boukenki Bugsite - Alpha Version | `D65C8BA1` | — |
 |  | Network Boukenki Bugsite - Beta Version | `56F52663` | — |
@@ -1101,7 +1107,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Ohasuta Dance Dance Revolution GB** | `E338C118` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
 | ✅ | **Ohasuta Yama-chan & Raymond** | `840EF32F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
 | ✅ | **Oide Rascal** | `9E0799F4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
-|  | Ojarumaru - Mangan Jinja no Ennichi de Ojaru! | `D86507C9` | — |
+| ✅ | **Ojarumaru - Mangan Jinja no Ennichi de Ojaru!** | `D86507C9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OjarumaruManganGBC_0.9) |
 |  | Ojarumaru - Tsukiyo ga Ike no Takaramono | `ED7461D2` | — |
 |  | Othello Millennium | `C7800576` | — |
 | ✅ | **Ou Dorobou Jing - Angel Version** | `D47C0DCF` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2) |
