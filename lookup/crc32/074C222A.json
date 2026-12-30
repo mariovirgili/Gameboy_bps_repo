@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "074C222A"
+ },
+ "crc32": "074C222A",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f8b7d344747926cd",
+   "game": "Muscle Ranking GB3 - Survival Legends!",
+   "variant": "MuscleRankingGB3.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E2F6253E",
+   "target_crc32": "074C222A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MuscleRankingGB3GBC_0.9/MuscleRankingGB3.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "f8b7d344747926cdde6ae14b6ff0f1a9792a95d0a16ec7d0aaaf9ebce14d9212",
+   "size": 193999,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB3GBC_0.9",
+   "notes": "**Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!** (Konami, 2001) is the third game after the TBS television show *Muscle Ranking*. You take an athlete such as Kane Kosugi through the obstacle course of *SASUKE*, known in the West as *Ninja Warrior*: three stages with a time limit and the rope of the Final Stage. Muscle Mode has five more events: Service Ace (tennis), Super Shot (golf), Struck Out Bingo (baseball), Spray Hitter (batting) and Power Force (a duel of strength). An announcer comments on everything, and he can get very emotional.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! (Japan)*, 4 MB, CRC32 E2F6253E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MuscleRankingGB3.EN.v0.9.bps` | normal | C06FBD67 |\n| `MuscleRankingGB3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 074C222A |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}

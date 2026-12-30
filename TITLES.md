@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 228 |
+| Game Boy Color | 385 | 229 |
 
-Last change to the patch catalog: 2026-12-29.
+Last change to the patch catalog: 2026-12-30.
 
-## Titles with translation patches (334)
+## Titles with translation patches (335)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -167,6 +167,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 | ✅ | Kinniku Banzuke GB - Chousensha wa Kimida! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGBGBC_0.9) |
 | ✅ | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
+| ✅ | Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB3GBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1) |
 | ✅ | Koguru Guruguru - Guruguru to Nakayoshi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
@@ -1021,7 +1022,7 @@ Last change to the patch catalog: 2026-12-29.
 | ✅ | **Kindaichi Shounen no Jikenbo - 10 Nenme no Shoutaijou** | `DE52FFDC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) |
 | ✅ | **Kinniku Banzuke GB - Chousensha wa Kimida!** | `E2E4328B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGBGBC_0.9) |
 | ✅ | **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | `42DE9092` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
-|  | Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! | `E2F6253E` | — |
+| ✅ | **Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!** | `E2F6253E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB3GBC_0.9) |
 |  | Kisekae Series 2 - Oshare Nikki | `948F4A96` `E915337C` | — |
 |  | Kisekae Series 3 - Kisekae Hamster | `A29D862F` | — |
 | ✅ | **Koguru Guruguru - Guruguru to Nakayoshi** | `D6050F64` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
