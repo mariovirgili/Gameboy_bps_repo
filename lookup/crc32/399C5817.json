@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "399C5817"
+ },
+ "crc32": "399C5817",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8c9ed7599c249dc8",
+   "game": "Pocket Color Mahjong",
+   "variant": "PocketColorMahjong.EN.v0.9.1.ALL.CAPS",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "08DC0AF4",
+   "target_crc32": "399C5817",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketColorMahjongGBC_0.9/PocketColorMahjong.EN.v0.9.1.ALL.CAPS.bps",
+   "sha256": "8c9ed7599c249dc82c6597eb109bacda2d5dabe19e7e4bc987e298a2e42155f9",
+   "size": 32734,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9",
+   "notes": "**Pocket Color Mahjong** (Bottom Up) is a game of Japanese riichi mahjong against three of twelve funny opponents, for the Game Boy Color and the old Game Boy, alone or with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Mahjong (Japan) (GB Compatible)*, 1 MB, CRC32 08DC0AF4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorMahjong.EN.v0.9.1.bps` | normal | 9819C87C |\n| `PocketColorMahjong.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 399C5817 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorMahjong.EN.v0.9.1.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9.1).gbc\"\n    flips --apply \"PocketColorMahjong.EN.v0.9.1.ALL.CAPS.bps\" \"Pocket Color Mahjong (Japan) (GB Compatible).gbc\" \"Pocket Color Mahjong (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried …"
+  }
+ ]
+}

@@ -11,30 +11,30 @@
  ],
  "patches": [
   {
-   "id": "1cd204389375f7f2",
+   "id": "26111da5c40c3fa3",
    "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
-   "variant": "MahjongOu.EN.v0.9",
-   "version": "0.9",
+   "variant": "MahjongOu.EN.v0.9.1",
+   "version": "0.9.1",
    "language": "en",
    "platform": "gbc",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "8ED4BBBA",
-   "target_crc32": "E6D83024",
+   "target_crc32": "8F21201C",
    "target_size": 1048576,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.bps",
-   "sha256": "1cd204389375f7f2f385ad261e3af753ee4de08db4d1281369f183f52565fb5e",
-   "size": 61199,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.1.bps",
+   "sha256": "26111da5c40c3fa30924bdef33ea18bb35fa025219b17ab371c6bf3ac4bd038b",
+   "size": 61202,
    "source": "mariovirgili/Gameboy-AI_Translation",
    "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
-   "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+   "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.1.bps` | normal | 8F21201C |\n| `MahjongOu.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.1.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9.1).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.1.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong …"
   },
   {
    "id": "220270de1a947776",
    "game": "Honkaku Yonin Uchi Mahjong - Mahjong Ou",
-   "variant": "MahjongOu.EN.v0.9.ALL.CAPS",
-   "version": "0.9",
+   "variant": "MahjongOu.EN.v0.9.1.ALL.CAPS",
+   "version": "0.9.1",
    "language": "en",
    "platform": "gbc",
    "latest": true,
@@ -43,12 +43,12 @@
    "source_crc32": "8ED4BBBA",
    "target_crc32": "C36A198E",
    "target_size": 1048576,
-   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.ALL.CAPS.bps",
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/MahjongOuGBC_0.9/MahjongOu.EN.v0.9.1.ALL.CAPS.bps",
    "sha256": "220270de1a947776f01f33e250f54240ce0dbff0dcbab9827c1af99e30c2a91a",
    "size": 61751,
    "source": "mariovirgili/Gameboy-AI_Translation",
    "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongOuGBC_0.9",
-   "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.bps` | normal | E6D83024 |\n| `MahjongOu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou …"
+   "notes": "**Honkaku Yonin Uchi Mahjong: Mahjong Ou** (\"Authentic Four-Player Mahjong: Mahjong King\", Warashi, 1999) is a serious mahjong game with four players at the table. There are free matches against opponents of your choice and a story, the Training Trip: you travel through Japan, from city to city, and beat twelve players on your way to the title of Mahjong King.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan)*, 1 MB, CRC32 8ED4BBBA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `MahjongOu.EN.v0.9.1.bps` | normal | 8F21201C |\n| `MahjongOu.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C36A198E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongOu.EN.v0.9.1.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan).gbc\" \"Honkaku Yonin Uchi Mahjong - Mahjong Ou (EN v0.9.1).gbc\"\n    flips --apply \"MahjongOu.EN.v0.9.1.ALL.CAPS.bps\" \"Honkaku Yonin Uchi Mahjong - Mahjong …"
   }
  ],
  "produced_by": []

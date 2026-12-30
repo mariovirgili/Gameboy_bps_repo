@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "228F0B85"
+ },
+ "crc32": "228F0B85",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7a58868ad47acaef",
+   "game": "Jissen ni Yakudatsu Tsumego",
+   "variant": "JissenTsumego.EN.v0.9.1.ALL.CAPS",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "55EFA05E",
+   "target_crc32": "228F0B85",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JissenTsumegoGBC_0.9/JissenTsumego.EN.v0.9.1.ALL.CAPS.bps",
+   "sha256": "7a58868ad47acaef27665f28de2d64d0946927ef92a81e6ee0b385bbd418790a",
+   "size": 6968,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9",
+   "notes": "**Jissen ni Yakudatsu Tsumego** (Pony Canyon, 2000), \"Tsumego for Real Games\", is a book of go problems for the Game Boy Color: 15 examples with their solutions and 100 problems to solve against the computer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jissen ni Yakudatsu Tsumego (Japan) (Rev 1)*, 256 KB, CRC32 55EFA05E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `JissenTsumego.EN.v0.9.1.bps` | normal | 38F45989 |\n| `JissenTsumego.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 228F0B85 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"JissenTsumego.EN.v0.9.1.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9.1).gbc\"\n    flips --apply \"JissenTsumego.EN.v0.9.1.ALL.CAPS.bps\" \"Jissen ni Yakudatsu Tsumego (Japan) (Rev 1).gbc\" \"Jissen ni Yakudatsu Tsumego (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can …"
+  }
+ ]
+}

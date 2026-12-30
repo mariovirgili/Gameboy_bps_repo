@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C9A875EE"
+ },
+ "crc32": "C9A875EE",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6a109bb1e8fcf2cb",
+   "game": "Shougi 2",
+   "variant": "Shougi2.EN.v0.9.1.WESTERN.PIECES",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A7748D2B",
+   "target_crc32": "C9A875EE",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/Shougi2GBC_0.9/Shougi2.EN.v0.9.1.WESTERN.PIECES.bps",
+   "sha256": "6a109bb1e8fcf2cbf82b3b046bc761a3ba9984b221c61f674286a7e6637d2a8b",
+   "size": 11488,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9",
+   "notes": "**Shougi 2** (Pony Canyon, 1999) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: a normal game, mate problems (tsume shogi) and a strange variant.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 2 (Japan) (GB Compatible)*, 256 KB, CRC32 A7748D2B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi2.EN.v0.9.1.bps` | normal | B28927A9 |\n| `Shougi2.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | C64E7524 |\n| `Shougi2.EN.v0.9.1.WESTERN.PIECES.bps` | normal, pieces with letters | C9A875EE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi2.EN.v0.9.1.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9.1).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.1.ALL.CAPS.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9.1 ALL CAPS).gbc\"\n    flips --apply \"Shougi2.EN.v0.9.1.WESTERN.PIECES.bps\" \"Shougi 2 (Japan) (GB Compatible).gbc\" \"Shougi 2 (EN v0.9.1 …"
+  }
+ ]
+}

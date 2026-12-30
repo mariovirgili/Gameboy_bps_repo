@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "DB6CD580"
+ },
+ "crc32": "DB6CD580",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "838bc2029f4afa16",
+   "game": "Hissatsu Pachinko Boy - CR Monster House",
+   "variant": "HissatsuPachinkoBoy.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "70F10315",
+   "target_crc32": "DB6CD580",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HissatsuPachinkoBoyGBC_0.9/HissatsuPachinkoBoy.EN.v0.9.1.bps",
+   "sha256": "838bc2029f4afa169294c8cf48da9a59896406f4c10d176b7686b91f755f952b",
+   "size": 34091,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9",
+   "notes": "**Hissatsu Pachinko Boy - CR Monster House** (Sunsoft, 2000), here \"Killer Pachinko Boy\", is a faithful copy of a real pachinko machine by Takeya for the Game Boy Color: with money, statistics, settings of the machine and a catalog of all its animations.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hissatsu Pachinko Boy - CR Monster House (Japan)*, 1 MB, CRC32 70F10315) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HissatsuPachinkoBoy.EN.v0.9.1.bps` | normal | DB6CD580 |\n| `HissatsuPachinkoBoy.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 24BB0D61 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.1.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN v0.9.1).gbc\"\n    flips --apply \"HissatsuPachinkoBoy.EN.v0.9.1.ALL.CAPS.bps\" \"Hissatsu Pachinko Boy - CR Monster House (Japan).gbc\" \"Hissatsu Pachinko Boy - CR Monster House (EN …"
+  }
+ ]
+}

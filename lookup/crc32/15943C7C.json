@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "15943C7C"
+ },
+ "crc32": "15943C7C",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "52798c9dc8df141d",
+   "game": "Honkaku Taisen Shougi Ayumu",
+   "variant": "HonkakuTaisenShougiAyumu.EN.v0.9.1.ALL.CAPS",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "89140949",
+   "target_crc32": "15943C7C",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HonkakuTaisenShougiAyumuGBC_0.9/HonkakuTaisenShougiAyumu.EN.v0.9.1.ALL.CAPS.bps",
+   "sha256": "52798c9dc8df141d63aad6fdec22879f80108546e37a08d78862feb56b28d33b",
+   "size": 6948,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HonkakuTaisenShougiAyumuGBC_0.9",
+   "notes": "**Honkaku Taisen Shougi Ayumu** (Culture Brain, 1999), here \"Real Shogi Match Ayumu\", is a game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy: against the computer with three levels, against a friend, with handicaps, mate problems (the classroom) and saved games. It is a sister game of Shougi Ou.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)*, 1 MB, CRC32 89140949) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.1.bps` | normal | 2B31DED7 |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 15943C7C |\n| `HonkakuTaisenShougiAyumu.EN.v0.9.1.WESTERN.PIECES.bps` | normal, pieces with letters | FBA0CB2F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HonkakuTaisenShougiAyumu.EN.v0.9.1.bps\" \"Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible).gbc\" \"Honkaku Taisen Shougi Ayumu (EN …"
+  }
+ ]
+}

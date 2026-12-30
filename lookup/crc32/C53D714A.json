@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C53D714A"
+ },
+ "crc32": "C53D714A",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "48f39cd0a32aa43b",
+   "game": "Taisen Tsume Shougi",
+   "variant": "TaisenTsumeShougi.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "95310C8B",
+   "target_crc32": "C53D714A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TaisenTsumeShougiGBC_0.9/TaisenTsumeShougi.EN.v0.9.1.bps",
+   "sha256": "48f39cd0a32aa43b1978c93c0a924340614cb30e2dd7e3ac191224e36b37308a",
+   "size": 12720,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9",
+   "notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.1.bps` | normal | C53D714A |\n| `TaisenTsumeShougi.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 6DD40BE2 |\n| `TaisenTsumeShougi.EN.v0.9.1.WESTERN.PIECES.bps` | normal, pieces with letters | 8E79C447 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.1.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9.1).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.1.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9.1 ALL CAPS).gbc\"\n   …"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E2FA6BDC"
+ },
+ "crc32": "E2FA6BDC",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ba87e2df41116ae8",
+   "game": "Hanasaka Tenshi Tenten-kun no Beat Breaker",
+   "variant": "TentenBeatBreaker.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6E988C07",
+   "target_crc32": "E2FA6BDC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TentenBeatBreakerGBC_0.9/TentenBeatBreaker.EN.v0.9.1.bps",
+   "sha256": "ba87e2df41116ae887e4580ec331ce9ebf9dd38a60e7f32c63627c570a332f0f",
+   "size": 392003,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9",
+   "notes": "**Hanasaka Tenshi Tenten-kun no Beat Breaker** (Konami, 1999) mixes a rhythm game with a falling-block puzzle. It is based on the gag manga *Hanasaka Tenshi Tenten-kun*: the story mode is a real little comic with about 100 colour pictures, in which the bald little angel Tenten loses his ice pop to a demon and the schoolboy Hideyuki only wants to finish his shopping.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hanasaka Tenshi Tenten-kun no Beat Breaker (Japan)*, 1 MB, CRC32 6E988C07) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TentenBeatBreaker.EN.v0.9.1.bps` | normal | E2FA6BDC |\n| `TentenBeatBreaker.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 3AE627BB |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TentenBeatBreaker.EN.v0.9.1.bps\" \"Hanasaka Tenshi Tenten-kun no Beat Breaker (Japan).gbc\" \"Hanasaka Tenshi Tenten-kun no Beat Breaker (EN v0.9.1).gbc\"\n    flips --apply …"
+  }
+ ]
+}
