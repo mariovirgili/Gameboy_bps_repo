@@ -272,7 +272,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Pachinko CR Mouretsu Genshijin T | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9) |
 | ✅ | Pachinko Hisshou Guide - Data no Ousama | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachinkoGuideDataKingGBC_0.9) |
 | ✅ | Pachipachi Pachisurou - New Pulsar Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
-| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
 | ✅ | Pocket Color Billiards | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
 | ✅ | Pocket Color Mahjong | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9) |
@@ -1147,7 +1147,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Pachinko CR Mouretsu Genshijin T** | `F75E269E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9) |
 | ✅ | **Pachinko Hisshou Guide - Data no Ousama** | `1A631BAB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachinkoGuideDataKingGBC_0.9) |
 | ✅ | **Pachipachi Pachisurou - New Pulsar Hen** | `1E443D1B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
-| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
+| ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 |  | Phantom Zona | `3E43F25F` | — |
 | ✅ | **Pia Carrot e Youkoso!! 2.2** | `2267360B` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
 |  | Pocket Billiards - Funk the 9 Ball | `3B46E7C9` | — |
