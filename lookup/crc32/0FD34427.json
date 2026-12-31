@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0FD34427"
+ },
+ "crc32": "0FD34427",
+ "size": 1048576,
+ "names": [
+  "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+  "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "3378116bbf3b58dd",
+   "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+   "variant": "DearDanielSweetAdventure.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0FD34427",
+   "target_crc32": "FA158E16",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.bps",
+   "sha256": "3378116bbf3b58dddd4ad4ddaa96179c19d994d0652e6bb428469264b3a53dd7",
+   "size": 187968,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+   "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+  },
+  {
+   "id": "63106cc1f754df73",
+   "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+   "variant": "DearDanielSweetAdventure.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0FD34427",
+   "target_crc32": "F16EAFBA",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "63106cc1f754df731374f089cc65eebfe047e7b33f9db5e5f61ff8252ab2090f",
+   "size": 189100,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+   "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+  }
+ ],
+ "produced_by": []
+}

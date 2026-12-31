@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9F32055D"
+ },
+ "crc32": "9F32055D",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ad78b572748e5223",
+   "game": "Pocket Cooking",
+   "variant": "PocketCooking.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F5AB554D",
+   "target_crc32": "9F32055D",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketCookingGBC_0.9/PocketCooking.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "ad78b572748e5223629b9b8b6df627bbca297dda8301feb472473a9084e417c6",
+   "size": 474890,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9",
+   "notes": "**Pocket Cooking** (J-Wing, 2001) is a cooking game with a story in eight chapters. The family restaurant Honobono has no customers, so a girl or a boy learns to cook with the help of a food angel. Buy or grow ingredients, rinse, chop, fry and season them step by step, set the menu and the prices, win regulars, and keep an eye on health and money. Later you cook against rivals on TV and in the stadium, all the way to the Master Chef.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Cooking (Japan)*, 4 MB, CRC32 F5AB554D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketCooking.EN.v0.9.bps` | normal | 0AC87D5D |\n| `PocketCooking.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9F32055D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketCooking.EN.v0.9.bps\" \"Pocket Cooking (Japan).gbc\" \"Pocket Cooking (EN v0.9).gbc\"\n    flips --apply \"PocketCooking.EN.v0.9.ALL.CAPS.bps\" \"Pocket Cooking (Japan).gbc\" …"
+  }
+ ]
+}

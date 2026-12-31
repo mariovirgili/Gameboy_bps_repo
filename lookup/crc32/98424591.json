@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "98424591"
+ },
+ "crc32": "98424591",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "66062a5299b4244d",
+   "game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+   "variant": "HelloKittySweetAdventure.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "45F4159B",
+   "target_crc32": "98424591",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HelloKittySweetAdventureGBC_0.9/HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "66062a5299b4244d49b019a2ad22b7c75bc04a3091d94ec1e29b7f79bcf94045",
+   "size": 189410,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9",
+   "notes": "**Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** (Imagineer, 2000) is a jump and run around the world. Daniel is away with his papa again, and his letters are not enough: Kitty sets off to New York to surprise him, but he has just left with his camera. She follows him from country to country, takes photos, collects costumes and Love Points, and meets her Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 45F4159B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HelloKittySweetAdventure.EN.v0.9.bps` | normal | 6C07A847 |\n| `HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 98424591 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HelloKittySweetAdventure.EN.v0.9.bps\" \"Hello …"
+  }
+ ]
+}

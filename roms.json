@@ -1032,6 +1032,57 @@
     }
    ]
   },
+  "06FCCEFC": {
+   "crc32": "06FCCEFC",
+   "size": 2097152,
+   "names": [
+    "Gekisou Dangun Racer - Onsoku Buster Dangun Dan",
+    "Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "276e35b2e8ddf5c6",
+     "game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan",
+     "variant": "DangunRacer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "06FCCEFC",
+     "target_crc32": "D80AD367",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DangunRacerGBC_0.9/DangunRacer.EN.v0.9.bps",
+     "sha256": "276e35b2e8ddf5c604a0856c973696b23bf3f4be52695d282643211bcb6a75c2",
+     "size": 531442,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9",
+     "notes": "**Gekisou Dangun Racer - Onsoku Buster Dangun Dan** (Imagineer, 2001) is a racing role-playing game about small toy racing cars, after the manga by Takashi Teshirogi. A boy who has just moved to town gets his first machine, makes friends with Dan and enters one cup after another against the Bombers, a team with a very bad coach and a mad squid scientist behind it. Buy and tune parts, learn skills and shout their names in the race.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan)*, 2 MB, CRC32 06FCCEFC) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DangunRacer.EN.v0.9.bps` | normal | D80AD367 |\n| `DangunRacer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F53CA5C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DangunRacer.EN.v0.9.bps\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan).gbc\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (EN …"
+    },
+    {
+     "id": "7eafe09907c22812",
+     "game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan",
+     "variant": "DangunRacer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "06FCCEFC",
+     "target_crc32": "F53CA5C2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DangunRacerGBC_0.9/DangunRacer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7eafe09907c2281259d3263ab6b5f6476321d615a395f0149badfb4b50e6af6b",
+     "size": 536577,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9",
+     "notes": "**Gekisou Dangun Racer - Onsoku Buster Dangun Dan** (Imagineer, 2001) is a racing role-playing game about small toy racing cars, after the manga by Takashi Teshirogi. A boy who has just moved to town gets his first machine, makes friends with Dan and enters one cup after another against the Bombers, a team with a very bad coach and a mad squid scientist behind it. Buy and tune parts, learn skills and shout their names in the race.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan)*, 2 MB, CRC32 06FCCEFC) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DangunRacer.EN.v0.9.bps` | normal | D80AD367 |\n| `DangunRacer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F53CA5C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DangunRacer.EN.v0.9.bps\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan).gbc\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (EN …"
+    }
+   ],
+   "produced_by": []
+  },
   "06FD3EDE": {
    "crc32": "06FD3EDE",
    "size": 2097152,
@@ -1734,6 +1785,34 @@
     }
    ]
   },
+  "0AC87D5D": {
+   "crc32": "0AC87D5D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bd6ac110d44e532d",
+     "game": "Pocket Cooking",
+     "variant": "PocketCooking.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F5AB554D",
+     "target_crc32": "0AC87D5D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketCookingGBC_0.9/PocketCooking.EN.v0.9.bps",
+     "sha256": "bd6ac110d44e532d421c1a304d937eca8dc24ac39be005a677eea409fe7036db",
+     "size": 473818,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9",
+     "notes": "**Pocket Cooking** (J-Wing, 2001) is a cooking game with a story in eight chapters. The family restaurant Honobono has no customers, so a girl or a boy learns to cook with the help of a food angel. Buy or grow ingredients, rinse, chop, fry and season them step by step, set the menu and the prices, win regulars, and keep an eye on health and money. Later you cook against rivals on TV and in the stadium, all the way to the Master Chef.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Cooking (Japan)*, 4 MB, CRC32 F5AB554D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketCooking.EN.v0.9.bps` | normal | 0AC87D5D |\n| `PocketCooking.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9F32055D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketCooking.EN.v0.9.bps\" \"Pocket Cooking (Japan).gbc\" \"Pocket Cooking (EN v0.9).gbc\"\n    flips --apply \"PocketCooking.EN.v0.9.ALL.CAPS.bps\" \"Pocket Cooking (Japan).gbc\" …"
+    }
+   ]
+  },
   "0B1B928C": {
    "crc32": "0B1B928C",
    "size": 2097152,
@@ -2264,6 +2343,57 @@
      "notes": "# Medarot 5: Kabuto Version - English v1.2\n\nFix: the climbing minigame no longer turns the screen white and freezes after a few seconds.\nVersions 1.0 and 1.1 had this fault. The translation itself is unchanged.\n\nSaves made with 1.1 carry over. Save states made with 1.1 should not be used: save in the game instead.\n\nApply one patch to the original Japanese Kabuto ROM, CRC32 A3C1756E. `-medarot-names` keeps the Japanese series names.\nThe `-for-F8A6FEE2` files are for dumps with that CRC32, which differ only in the header title.\n\n| Patch | Result CRC32 |\n|---|---|\n| medarot-5-kabuto-en-1.2 | 0ED075B0 |\n| medarot-5-kabuto-en-medarot-names-1.2 | 8DCBD175 |\n\nKnown: a name in kana kept from an older save can show wrong letters. Opening the hidden developer menu\n(only possible by editing memory or with cheats) can leave garbled text on the screen behind it.\n\n## What was not tested\n\n- The story after the first school hallway, the tutorials, and the ending with its staff roll have not been seen on screen.\n- Link play screens, popups in the two minigames and the part won or part lost screens have not been seen.\n- Part sell lists, part and medal detail pages, 9 of the 12 sweets names and popups outside the opening are unseen.\n- Only one robattle was checked in the list sweep, started from a saved state: other foes, skills, terrains and the results are unseen.\n- Messages that close by themselves were checked by page count only, not watched on screen.\n- The text-reading (OCR) scan and the …"
     }
    ]
+  },
+  "0FD34427": {
+   "crc32": "0FD34427",
+   "size": 1048576,
+   "names": [
+    "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+    "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "3378116bbf3b58dd",
+     "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+     "variant": "DearDanielSweetAdventure.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0FD34427",
+     "target_crc32": "FA158E16",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.bps",
+     "sha256": "3378116bbf3b58dddd4ad4ddaa96179c19d994d0652e6bb428469264b3a53dd7",
+     "size": 187968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+     "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+    },
+    {
+     "id": "63106cc1f754df73",
+     "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+     "variant": "DearDanielSweetAdventure.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0FD34427",
+     "target_crc32": "F16EAFBA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "63106cc1f754df731374f089cc65eebfe047e7b33f9db5e5f61ff8252ab2090f",
+     "size": 189100,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+     "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+    }
+   ],
+   "produced_by": []
   },
   "0FFB1EA1": {
    "crc32": "0FFB1EA1",
@@ -11027,6 +11157,57 @@
     }
    ]
   },
+  "45F4159B": {
+   "crc32": "45F4159B",
+   "size": 1048576,
+   "names": [
+    "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+    "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "5672253ffeadcfc8",
+     "game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+     "variant": "HelloKittySweetAdventure.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "45F4159B",
+     "target_crc32": "6C07A847",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HelloKittySweetAdventureGBC_0.9/HelloKittySweetAdventure.EN.v0.9.bps",
+     "sha256": "5672253ffeadcfc8ac56406ac7fc2c53ec2863bd33a7138fa7d42f6a54b0d246",
+     "size": 188299,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9",
+     "notes": "**Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** (Imagineer, 2000) is a jump and run around the world. Daniel is away with his papa again, and his letters are not enough: Kitty sets off to New York to surprise him, but he has just left with his camera. She follows him from country to country, takes photos, collects costumes and Love Points, and meets her Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 45F4159B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HelloKittySweetAdventure.EN.v0.9.bps` | normal | 6C07A847 |\n| `HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 98424591 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HelloKittySweetAdventure.EN.v0.9.bps\" \"Hello …"
+    },
+    {
+     "id": "66062a5299b4244d",
+     "game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+     "variant": "HelloKittySweetAdventure.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "45F4159B",
+     "target_crc32": "98424591",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HelloKittySweetAdventureGBC_0.9/HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "66062a5299b4244d49b019a2ad22b7c75bc04a3091d94ec1e29b7f79bcf94045",
+     "size": 189410,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9",
+     "notes": "**Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** (Imagineer, 2000) is a jump and run around the world. Daniel is away with his papa again, and his letters are not enough: Kitty sets off to New York to surprise him, but he has just left with his camera. She follows him from country to country, takes photos, collects costumes and Love Points, and meets her Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 45F4159B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HelloKittySweetAdventure.EN.v0.9.bps` | normal | 6C07A847 |\n| `HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 98424591 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HelloKittySweetAdventure.EN.v0.9.bps\" \"Hello …"
+    }
+   ],
+   "produced_by": []
+  },
   "462371AD": {
    "crc32": "462371AD",
    "size": 4194304,
@@ -18034,6 +18215,34 @@
     }
    ]
   },
+  "6C07A847": {
+   "crc32": "6C07A847",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5672253ffeadcfc8",
+     "game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+     "variant": "HelloKittySweetAdventure.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "45F4159B",
+     "target_crc32": "6C07A847",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HelloKittySweetAdventureGBC_0.9/HelloKittySweetAdventure.EN.v0.9.bps",
+     "sha256": "5672253ffeadcfc8ac56406ac7fc2c53ec2863bd33a7138fa7d42f6a54b0d246",
+     "size": 188299,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9",
+     "notes": "**Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** (Imagineer, 2000) is a jump and run around the world. Daniel is away with his papa again, and his letters are not enough: Kitty sets off to New York to surprise him, but he has just left with his camera. She follows him from country to country, takes photos, collects costumes and Love Points, and meets her Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 45F4159B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HelloKittySweetAdventure.EN.v0.9.bps` | normal | 6C07A847 |\n| `HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 98424591 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HelloKittySweetAdventure.EN.v0.9.bps\" \"Hello …"
+    }
+   ]
+  },
   "6C568E06": {
    "crc32": "6C568E06",
    "size": 1048576,
@@ -24830,6 +25039,34 @@
     }
    ]
   },
+  "98424591": {
+   "crc32": "98424591",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "66062a5299b4244d",
+     "game": "Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai",
+     "variant": "HelloKittySweetAdventure.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "45F4159B",
+     "target_crc32": "98424591",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/HelloKittySweetAdventureGBC_0.9/HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "66062a5299b4244d49b019a2ad22b7c75bc04a3091d94ec1e29b7f79bcf94045",
+     "size": 189410,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9",
+     "notes": "**Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** (Imagineer, 2000) is a jump and run around the world. Daniel is away with his papa again, and his letters are not enough: Kitty sets off to New York to surprise him, but he has just left with his camera. She follows him from country to country, takes photos, collects costumes and Love Points, and meets her Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 45F4159B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `HelloKittySweetAdventure.EN.v0.9.bps` | normal | 6C07A847 |\n| `HelloKittySweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 98424591 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"HelloKittySweetAdventure.EN.v0.9.bps\" \"Hello …"
+    }
+   ]
+  },
   "98500521": {
    "crc32": "98500521",
    "size": 262144,
@@ -26085,6 +26322,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
      "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+    }
+   ]
+  },
+  "9F32055D": {
+   "crc32": "9F32055D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ad78b572748e5223",
+     "game": "Pocket Cooking",
+     "variant": "PocketCooking.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F5AB554D",
+     "target_crc32": "9F32055D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketCookingGBC_0.9/PocketCooking.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ad78b572748e5223629b9b8b6df627bbca297dda8301feb472473a9084e417c6",
+     "size": 474890,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9",
+     "notes": "**Pocket Cooking** (J-Wing, 2001) is a cooking game with a story in eight chapters. The family restaurant Honobono has no customers, so a girl or a boy learns to cook with the help of a food angel. Buy or grow ingredients, rinse, chop, fry and season them step by step, set the menu and the prices, win regulars, and keep an eye on health and money. Later you cook against rivals on TV and in the stadium, all the way to the Master Chef.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Cooking (Japan)*, 4 MB, CRC32 F5AB554D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketCooking.EN.v0.9.bps` | normal | 0AC87D5D |\n| `PocketCooking.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9F32055D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketCooking.EN.v0.9.bps\" \"Pocket Cooking (Japan).gbc\" \"Pocket Cooking (EN v0.9).gbc\"\n    flips --apply \"PocketCooking.EN.v0.9.ALL.CAPS.bps\" \"Pocket Cooking (Japan).gbc\" …"
     }
    ]
   },
@@ -37429,6 +37694,34 @@
     }
    ]
   },
+  "D80AD367": {
+   "crc32": "D80AD367",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "276e35b2e8ddf5c6",
+     "game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan",
+     "variant": "DangunRacer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "06FCCEFC",
+     "target_crc32": "D80AD367",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DangunRacerGBC_0.9/DangunRacer.EN.v0.9.bps",
+     "sha256": "276e35b2e8ddf5c604a0856c973696b23bf3f4be52695d282643211bcb6a75c2",
+     "size": 531442,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9",
+     "notes": "**Gekisou Dangun Racer - Onsoku Buster Dangun Dan** (Imagineer, 2001) is a racing role-playing game about small toy racing cars, after the manga by Takashi Teshirogi. A boy who has just moved to town gets his first machine, makes friends with Dan and enters one cup after another against the Bombers, a team with a very bad coach and a mad squid scientist behind it. Buy and tune parts, learn skills and shout their names in the race.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan)*, 2 MB, CRC32 06FCCEFC) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DangunRacer.EN.v0.9.bps` | normal | D80AD367 |\n| `DangunRacer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F53CA5C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DangunRacer.EN.v0.9.bps\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan).gbc\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (EN …"
+    }
+   ]
+  },
   "D829EB2F": {
    "crc32": "D829EB2F",
    "size": 1048576,
@@ -42026,6 +42319,34 @@
    ],
    "produced_by": []
   },
+  "F16EAFBA": {
+   "crc32": "F16EAFBA",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "63106cc1f754df73",
+     "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+     "variant": "DearDanielSweetAdventure.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0FD34427",
+     "target_crc32": "F16EAFBA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "63106cc1f754df731374f089cc65eebfe047e7b33f9db5e5f61ff8252ab2090f",
+     "size": 189100,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+     "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+    }
+   ]
+  },
   "F18ABDD1": {
    "crc32": "F18ABDD1",
    "size": 4194304,
@@ -42918,6 +43239,34 @@
    ],
    "produced_by": []
   },
+  "F53CA5C2": {
+   "crc32": "F53CA5C2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7eafe09907c22812",
+     "game": "Gekisou Dangun Racer - Onsoku Buster Dangun Dan",
+     "variant": "DangunRacer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "06FCCEFC",
+     "target_crc32": "F53CA5C2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DangunRacerGBC_0.9/DangunRacer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7eafe09907c2281259d3263ab6b5f6476321d615a395f0149badfb4b50e6af6b",
+     "size": 536577,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9",
+     "notes": "**Gekisou Dangun Racer - Onsoku Buster Dangun Dan** (Imagineer, 2001) is a racing role-playing game about small toy racing cars, after the manga by Takashi Teshirogi. A boy who has just moved to town gets his first machine, makes friends with Dan and enters one cup after another against the Bombers, a team with a very bad coach and a mad squid scientist behind it. Buy and tune parts, learn skills and shout their names in the race.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan)*, 2 MB, CRC32 06FCCEFC) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DangunRacer.EN.v0.9.bps` | normal | D80AD367 |\n| `DangunRacer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F53CA5C2 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DangunRacer.EN.v0.9.bps\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (Japan).gbc\" \"Gekisou Dangun Racer - Onsoku Buster Dangun Dan (EN …"
+    }
+   ]
+  },
   "F58CEF31": {
    "crc32": "F58CEF31",
    "size": 1048576,
@@ -42973,6 +43322,57 @@
      "notes": "**Front Row** (KID, 1999) is a Formula One racing game for the Game Boy Color, with single races, a world tour and a two-player mode. The whole game was in English from the start. This tiny patch translates the only Japanese text left: the notice that an old Game Boy shows.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Front Row (Japan)*, 1 MB, CRC32 6EEA9243) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `FrontRow.EN.v0.9.bps` | normal | 06963E40 |\n| `FrontRow.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F58D387C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"FrontRow.EN.v0.9.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9).gbc\"\n    flips --apply \"FrontRow.EN.v0.9.ALL.CAPS.bps\" \"Front Row (Japan).gbc\" \"Front Row (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also be tried in the browser: https://mariovirgili.github.io/wonderswan-web/ (load …"
     }
    ]
+  },
+  "F5AB554D": {
+   "crc32": "F5AB554D",
+   "size": 4194304,
+   "names": [
+    "Pocket Cooking",
+    "Pocket Cooking (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "bd6ac110d44e532d",
+     "game": "Pocket Cooking",
+     "variant": "PocketCooking.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F5AB554D",
+     "target_crc32": "0AC87D5D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketCookingGBC_0.9/PocketCooking.EN.v0.9.bps",
+     "sha256": "bd6ac110d44e532d421c1a304d937eca8dc24ac39be005a677eea409fe7036db",
+     "size": 473818,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9",
+     "notes": "**Pocket Cooking** (J-Wing, 2001) is a cooking game with a story in eight chapters. The family restaurant Honobono has no customers, so a girl or a boy learns to cook with the help of a food angel. Buy or grow ingredients, rinse, chop, fry and season them step by step, set the menu and the prices, win regulars, and keep an eye on health and money. Later you cook against rivals on TV and in the stadium, all the way to the Master Chef.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Cooking (Japan)*, 4 MB, CRC32 F5AB554D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketCooking.EN.v0.9.bps` | normal | 0AC87D5D |\n| `PocketCooking.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9F32055D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketCooking.EN.v0.9.bps\" \"Pocket Cooking (Japan).gbc\" \"Pocket Cooking (EN v0.9).gbc\"\n    flips --apply \"PocketCooking.EN.v0.9.ALL.CAPS.bps\" \"Pocket Cooking (Japan).gbc\" …"
+    },
+    {
+     "id": "ad78b572748e5223",
+     "game": "Pocket Cooking",
+     "variant": "PocketCooking.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F5AB554D",
+     "target_crc32": "9F32055D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketCookingGBC_0.9/PocketCooking.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ad78b572748e5223629b9b8b6df627bbca297dda8301feb472473a9084e417c6",
+     "size": 474890,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9",
+     "notes": "**Pocket Cooking** (J-Wing, 2001) is a cooking game with a story in eight chapters. The family restaurant Honobono has no customers, so a girl or a boy learns to cook with the help of a food angel. Buy or grow ingredients, rinse, chop, fry and season them step by step, set the menu and the prices, win regulars, and keep an eye on health and money. Later you cook against rivals on TV and in the stadium, all the way to the Master Chef.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Cooking (Japan)*, 4 MB, CRC32 F5AB554D) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketCooking.EN.v0.9.bps` | normal | 0AC87D5D |\n| `PocketCooking.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9F32055D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketCooking.EN.v0.9.bps\" \"Pocket Cooking (Japan).gbc\" \"Pocket Cooking (EN v0.9).gbc\"\n    flips --apply \"PocketCooking.EN.v0.9.ALL.CAPS.bps\" \"Pocket Cooking (Japan).gbc\" …"
+    }
+   ],
+   "produced_by": []
   },
   "F5CB9203": {
    "crc32": "F5CB9203",
@@ -43966,6 +44366,34 @@
     }
    ],
    "produced_by": []
+  },
+  "FA158E16": {
+   "crc32": "FA158E16",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3378116bbf3b58dd",
+     "game": "Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite",
+     "variant": "DearDanielSweetAdventure.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0FD34427",
+     "target_crc32": "FA158E16",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DearDanielSweetAdventureGBC_0.9/DearDanielSweetAdventure.EN.v0.9.bps",
+     "sha256": "3378116bbf3b58dddd4ad4ddaa96179c19d994d0652e6bb428469264b3a53dd7",
+     "size": 187968,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9",
+     "notes": "**Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** (Imagineer, 2000) is the other half of *Hello Kitty no Sweet Adventure*. A letter from Kitty makes Daniel leave New York for London, but Kitty is not at home. He looks for her all over the world, earns points with jump actions, takes photos, collects items and Love Points, and meets the Sanrio friends in Puroland. You can also write letters, compose melodies and play small games with a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 0FD34427) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DearDanielSweetAdventure.EN.v0.9.bps` | normal | FA158E16 |\n| `DearDanielSweetAdventure.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F16EAFBA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DearDanielSweetAdventure.EN.v0.9.bps\" \"Dear Daniel no Sweet …"
+    }
+   ]
   },
   "FA420FCA": {
    "crc32": "FA420FCA",

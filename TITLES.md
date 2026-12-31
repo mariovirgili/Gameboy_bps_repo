@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 258 |
+| Game Boy Color | 385 | 262 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (364)
+## Titles with translation patches (368)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -69,6 +69,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Dance Dance Revolution GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
 | ✅ | Dance Dance Revolution GB 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9) |
 | ✅ | Dancing Furby | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
+| ✅ | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | Densha de Go! 2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
@@ -107,6 +108,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | GB Karan Koron Gakuen - Hanafuda Mahjong | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 | ✅ | Gegege no Kitarou - Youkai Souzoushu Arawaru! | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2) |
+| ✅ | Gekisou Dangun Racer - Onsoku Buster Dangun Dan | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9) |
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1) |
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
@@ -131,6 +133,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Hana Yori Dango - Another Love Story | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HanaYoriDangoGBC_0.9) |
 | ✅ | Hanasaka Tenshi Tenten-kun no Beat Breaker | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TentenBeatBreakerGBC_0.9) |
 | ✅ | Hello Kitty no Beads Factory | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
+| ✅ | Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9) |
 | ✅ | Hero Hero-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9) |
 | ✅ | Hiryuu no Ken - Retsuden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
 | ✅ | Hissatsu Pachinko Boy - CR Monster House | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HissatsuPachinkoBoyGBC_0.9) |
@@ -266,6 +269,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Pocket Color Billiards | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
 | ✅ | Pocket Color Mahjong | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9) |
 | ✅ | Pocket Color Trump | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
+| ✅ | Pocket Cooking | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9) |
 | ✅ | Pocket Densha | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9) |
 | ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 | ✅ | Pocket Family GB 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0) |
@@ -924,7 +928,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Dancing Furby** | `3263F692` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
 |  | Data-Navi Pro Yakyuu | `C958AD75` | — |
 |  | Data-Navi Pro Yakyuu 2 | `96071AD0` | — |
-|  | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | `0FD34427` | — |
+| ✅ | **Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** | `0FD34427` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9) |
 | ✅ | **Dejiko no Mahjong Party** | `C5501FCE` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
 | ✅ | **Densha de Go! 2** | `B72603FC` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-2-v1.2) |
@@ -968,7 +972,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **GB Harobots** | `1C0368FA` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | **GB Karan Koron Gakuen - Hanafuda Mahjong** | `AABA1EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 |  | GB-Memory Multi Menu | `EC823CC1` | — |
-|  | Gekisou Dangun Racer - Onsoku Buster Dangun Dan | `06FCCEFC` | — |
+| ✅ | **Gekisou Dangun Racer - Onsoku Buster Dangun Dan** | `06FCCEFC` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DangunRacerGBC_0.9) |
 | ✅ | **Gensou Maden Saiyuuki - Sabaku no Shijin** | `918A40E7` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
 |  | Get Chuu Club - Minna no Konchuu Daizukan | `9EBDB6C6` | — |
 |  | Get!! Loto Club | `910E6FDE` | — |
@@ -999,7 +1003,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Hello Kitty no Beads Factory** | `12F74CD4` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.1) |
 |  | Hello Kitty no Happy House | `159FE5E7` | — |
 |  | Hello Kitty no Magical Museum | `F6768930` | — |
-|  | Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai | `45F4159B` | — |
+| ✅ | **Hello Kitty no Sweet Adventure - Daniel-kun ni Aitai** | `45F4159B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HelloKittySweetAdventureGBC_0.9) |
 |  | Hello Kitty to Dear Daniel no Dream Adventure | `018EED29` | — |
 | ✅ | **Hero Hero-kun** | `8CABDCA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HeroHeroKunGBC_0.9) |
 | ✅ | **Hiryuu no Ken - Retsuden GB** | `BDAE91E8` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hiryuu-no-ken-retsuden-v1.0.1) |
@@ -1141,7 +1145,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Pocket Color Billiards** | `911007E1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9) |
 | ✅ | **Pocket Color Mahjong** | `08DC0AF4` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorMahjongGBC_0.9) |
 | ✅ | **Pocket Color Trump** | `C73EB10E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-color-trump-v1.0) |
-|  | Pocket Cooking | `F5AB554D` | — |
+| ✅ | **Pocket Cooking** | `F5AB554D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketCookingGBC_0.9) |
 | ✅ | **Pocket Densha 2** | `4D26E880` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 | ✅ | **Pocket Family GB 2** | `2A273244` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0) |
 |  | Pocket GI Stable | `C424874E` | — |
