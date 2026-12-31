@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 107 |
-| Game Boy Color | 385 | 263 |
+| Game Boy Color | 385 | 264 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (370)
+## Titles with translation patches (371)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -166,6 +166,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Kakurenbo Battle - Monster Tactics | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kakurenbo-battle-monster-tactics-v1.0) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
+| ✅ | Kanji Shishuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | Kanzume Monsters Parfait | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | Karamuchou wa Oosawagi! - Okawari! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
 | ✅ | Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |
@@ -1040,7 +1041,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Kanji Boy 2 | `81FD8918` | — |
 |  | Kanji Boy 3 | `2D4D8597` | — |
 |  | Kanji de Puzzle | `25EFA1D7` | — |
-|  | Kanji Shishuu | `29A1932F` | — |
+| ✅ | **Kanji Shishuu** | `29A1932F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | **Kanzume Monsters Parfait** | `6D5B59C0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | **Karamuchou wa Oosawagi! - Okawari!** | `6C568E06` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
 | ✅ | **Karamuchou wa Oosawagi! - Polinkies to Okashina Nakama-tachi** | `DD948071` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoGBC_0.9) |

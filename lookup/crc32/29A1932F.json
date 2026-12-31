@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "29A1932F"
+ },
+ "crc32": "29A1932F",
+ "size": 8388608,
+ "names": [
+  "Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)",
+  "Kanji Shishuu"
+ ],
+ "patches": [
+  {
+   "id": "3bde6a7b3a49016d",
+   "game": "Kanji Shishuu",
+   "variant": "KanjiShishuu.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "29A1932F",
+   "target_crc32": "4D6BE9F2",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.bps",
+   "sha256": "3bde6a7b3a49016d5411ec76582b2e15f3ddda5d49f2e84396a16ded9e42f163",
+   "size": 28782,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9",
+   "notes": "**Kanji Shishuu** (\"Kanji Embroidery\", Jaguar / Natsume 2001) is not a game: it turns the Game Boy Color into the control panel of a Jaguar sewing machine. You type a few characters (kanji, kana, letters or signs), choose the size, the direction and the place, keep favorites, and the machine embroiders them.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)*, 8 MB, CRC32 29A1932F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiShishuu.EN.v0.9.bps` | normal | 4D6BE9F2 |\n| `KanjiShishuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AA5535CE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiShishuu.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9).gbc\"\n    flips --apply \"KanjiShishuu.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9 ALL …"
+  },
+  {
+   "id": "67c4e1b7925840ae",
+   "game": "Kanji Shishuu",
+   "variant": "KanjiShishuu.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "29A1932F",
+   "target_crc32": "AA5535CE",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "67c4e1b7925840aecaa10885c695653f97b2ee494814dda629510ba649117642",
+   "size": 32829,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9",
+   "notes": "**Kanji Shishuu** (\"Kanji Embroidery\", Jaguar / Natsume 2001) is not a game: it turns the Game Boy Color into the control panel of a Jaguar sewing machine. You type a few characters (kanji, kana, letters or signs), choose the size, the direction and the place, keep favorites, and the machine embroiders them.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)*, 8 MB, CRC32 29A1932F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiShishuu.EN.v0.9.bps` | normal | 4D6BE9F2 |\n| `KanjiShishuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AA5535CE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiShishuu.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9).gbc\"\n    flips --apply \"KanjiShishuu.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9 ALL …"
+  }
+ ],
+ "produced_by": []
+}

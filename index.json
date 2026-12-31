@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T13:49:28+00:00",
+  "generated_at": "2026-12-31T15:51:45+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 863,
+  "count": 865,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -16706,6 +16706,114 @@
         "release_notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. It is the sequel of *Gekitou Foodon Battle Hen*: Zen has freed his father Tsukiji from the mask of Crown, and now he must storm Bistgarm, the island fortress of Don Cook and his Bishokker, beat the Big Four in their tower, free the captured Bistras and find out what Don Cook is planning. Cook dishes, turn them into fighting Foodons, battle rival Bistras, learn their recipes, try the casino and the minigames of Yatai Land, and use Pitan's new Topping Studies.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*, and it uses the same names and terms as the English translation of *Gekitou Foodon Battle Hen*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 4FBEC464) with Floating IPS, beat or …"
       },
       "first_seen": "2026-12-17"
+    },
+    {
+      "id": "67c4e1b7925840ae",
+      "game": "Kanji Shishuu",
+      "variant": "KanjiShishuu.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "29A1932F",
+      "target_crc32": "AA5535CE",
+      "source_rom": {
+        "crc32": "29A1932F",
+        "size": 8388608,
+        "crc32_from": "bps",
+        "name": "Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "AA5535CE",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+      "size": 32829,
+      "sha256": "67c4e1b7925840aecaa10885c695653f97b2ee494814dda629510ba649117642",
+      "patch_crc32": "2144DF1C",
+      "source_size": 8388608,
+      "target_size": 8388608,
+      "patch_crc32_footer": "3A0CC01C",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KanjiShishuuGBC_0.9",
+        "release_name": "[GBC Release] Kanji Shishuu (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9",
+        "published_at": "2026-12-31T15:49:32Z",
+        "prerelease": false,
+        "asset_name": "KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978873696:2026-12-31T15:49:09Z:32829",
+        "release_notes": "**Kanji Shishuu** (\"Kanji Embroidery\", Jaguar / Natsume 2001) is not a game: it turns the Game Boy Color into the control panel of a Jaguar sewing machine. You type a few characters (kanji, kana, letters or signs), choose the size, the direction and the place, keep favorites, and the machine embroiders them.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)*, 8 MB, CRC32 29A1932F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiShishuu.EN.v0.9.bps` | normal | 4D6BE9F2 |\n| `KanjiShishuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AA5535CE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiShishuu.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9).gbc\"\n    flips --apply \"KanjiShishuu.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "3bde6a7b3a49016d",
+      "game": "Kanji Shishuu",
+      "variant": "KanjiShishuu.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "29A1932F",
+      "target_crc32": "4D6BE9F2",
+      "source_rom": {
+        "crc32": "29A1932F",
+        "size": 8388608,
+        "crc32_from": "bps",
+        "name": "Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)"
+      },
+      "target_rom": {
+        "crc32": "4D6BE9F2",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "KanjiShishuu.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.bps",
+      "size": 28782,
+      "sha256": "3bde6a7b3a49016d5411ec76582b2e15f3ddda5d49f2e84396a16ded9e42f163",
+      "patch_crc32": "2144DF1C",
+      "source_size": 8388608,
+      "target_size": 8388608,
+      "patch_crc32_footer": "CF646638",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KanjiShishuuGBC_0.9",
+        "release_name": "[GBC Release] Kanji Shishuu (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9",
+        "published_at": "2026-12-31T15:49:32Z",
+        "prerelease": false,
+        "asset_name": "KanjiShishuu.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KanjiShishuuGBC_0.9/KanjiShishuu.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978873773:2026-12-31T15:49:10Z:28782",
+        "release_notes": "**Kanji Shishuu** (\"Kanji Embroidery\", Jaguar / Natsume 2001) is not a game: it turns the Game Boy Color into the control panel of a Jaguar sewing machine. You type a few characters (kanji, kana, letters or signs), choose the size, the direction and the place, keep favorites, and the machine embroiders them.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan)*, 8 MB, CRC32 29A1932F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiShishuu.EN.v0.9.bps` | normal | 4D6BE9F2 |\n| `KanjiShishuu.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AA5535CE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiShishuu.EN.v0.9.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9).gbc\"\n    flips --apply \"KanjiShishuu.EN.v0.9.ALL.CAPS.bps\" \"Jaguar Mishin Sashi Senyou Soft - Kanji Shishuu (Japan).gbc\" \"Kanji Shishuu (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "8131b7f67cde8324",
