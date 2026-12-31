@@ -757,6 +757,57 @@
     }
    ]
   },
+  "0356A509": {
+   "crc32": "0356A509",
+   "size": 524288,
+   "names": [
+    "Doraemon no Study Boy 3 - Ku Ku Master",
+    "Doraemon no Study Boy 3 - Ku Ku Master (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "a9cc504399a87981",
+     "game": "Doraemon no Study Boy 3 - Ku Ku Master",
+     "variant": "StudyBoy3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0356A509",
+     "target_crc32": "C45656A9",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy3GB_0.9/StudyBoy3.EN.v0.9.bps",
+     "sha256": "a9cc504399a879815ee76d233edcaca9ac271d162ab36ef4ec37097a65114026",
+     "size": 31521,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9",
+     "notes": "**Doraemon no Study Boy 3 - Ku Ku Master** (\"Times Table Master\", Shogakukan) teaches children the times tables from 1 to 9. Doraemon goes through them line by line, so that you can say them along, and asks questions with hints and little counting films, and there are exams, two games, a movie room and four clocks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 3 - Ku Ku Master (Japan)*, 512 KB, CRC32 0356A509) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy3.EN.v0.9.bps` | normal | C45656A9 |\n| `StudyBoy3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 685DF059 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy3.EN.v0.9.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9).gb\"\n    flips --apply \"StudyBoy3.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9 …"
+    },
+    {
+     "id": "d38985bfd9eccdbd",
+     "game": "Doraemon no Study Boy 3 - Ku Ku Master",
+     "variant": "StudyBoy3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0356A509",
+     "target_crc32": "685DF059",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy3GB_0.9/StudyBoy3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d38985bfd9eccdbd7ac7c23abc5df8e1deb485b43a54d136cf313e7df5675121",
+     "size": 29763,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9",
+     "notes": "**Doraemon no Study Boy 3 - Ku Ku Master** (\"Times Table Master\", Shogakukan) teaches children the times tables from 1 to 9. Doraemon goes through them line by line, so that you can say them along, and asks questions with hints and little counting films, and there are exams, two games, a movie room and four clocks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 3 - Ku Ku Master (Japan)*, 512 KB, CRC32 0356A509) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy3.EN.v0.9.bps` | normal | C45656A9 |\n| `StudyBoy3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 685DF059 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy3.EN.v0.9.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9).gb\"\n    flips --apply \"StudyBoy3.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9 …"
+    }
+   ],
+   "produced_by": []
+  },
   "03F02655": {
    "crc32": "03F02655",
    "size": 262144,
@@ -9088,6 +9139,34 @@
    ],
    "produced_by": []
   },
+  "39CCACBB": {
+   "crc32": "39CCACBB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "99647530cd524c51",
+     "game": "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan",
+     "variant": "StudyBoy5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6B39F607",
+     "target_crc32": "39CCACBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy5GB_0.9/StudyBoy5.EN.v0.9.bps",
+     "sha256": "99647530cd524c510033fd17884d73d30b1783f76a8adb9a5b1593872db2823a",
+     "size": 39172,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9",
+     "notes": "**Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan** (\"Grade 2 Math - Calculation\", Shogakukan) teaches children of the second year of primary school to add, subtract and multiply on paper, one column after the other. The problems follow the three terms of the Japanese school year. There is a calculator that shows every step of a sum, a kart race with math problems in the pit, and a slot machine for the times tables.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan)*, 512 KB, CRC32 6B39F607) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy5.EN.v0.9.bps` | normal | 39CCACBB |\n| `StudyBoy5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FD76236 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy5.EN.v0.9.bps\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply …"
+    }
+   ]
+  },
   "39E1E48D": {
    "crc32": "39E1E48D",
    "size": 524288,
@@ -13363,6 +13442,57 @@
      "notes": "**Kaseki Sousei Reborn** is a 1998 game by Starfish for the Game Boy, released only in Japan. The title screen now says *Fossil Genesis Reborn*. In a world under the ground, you dig up fossils and bring more than a hundred odd creatures back to life with the Reborn Machine. They fight for you in caves that change every time, in the turn based style of the Mystery Dungeon games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nThere are two versions of the Japanese ROM. Look at the CRC32 (or the name) of yours and apply **one** patch to it with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension. Always start from the original Japanese ROM (No-Intro, 512 KB).\n\n| Patch | Japanese ROM | Text | Japanese ROM CRC32 | Patched CRC32 |\n| --- | --- | --- | --- | --- |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.bps` | first release | normal | 42E8BA89 | 4C9D5211 |\n| `Kaseki.Sousei.Reborn.GB.EN.v0.9.ALL.CAPS.bps` | first release | ALL CAPS | 42E8BA89 | 079AED4D |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.bps` | Rev 1 | normal | 7C94197C | 74684883 |\n| `Kaseki.Sousei.Reborn.GB.Rev.1.EN.v0.9.ALL.CAPS.bps` | Rev 1 | ALL CAPS | 7C94197C | 53022FD9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
+  },
+  "5333D083": {
+   "crc32": "5333D083",
+   "size": 524288,
+   "names": [
+    "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+    "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "49ce33f2d934dd55",
+     "game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+     "variant": "StudyBoy2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5333D083",
+     "target_crc32": "C30C50C6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy2GB_0.9/StudyBoy2.EN.v0.9.bps",
+     "sha256": "49ce33f2d934dd55eeb061b62023f132eef6b344f94a0fc9050c063dc39e3c52",
+     "size": 40188,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9",
+     "notes": "**Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** (\"Grade 1 Math - Calculation\", Shogakukan) teaches adding and subtracting to children of the first year of primary school. The problems follow the order of the school textbooks, from counting dorayaki to word problems and sums with tens and ones. There are courses for addition and subtraction, a master course and three games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)*, 512 KB, CRC32 5333D083) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy2.EN.v0.9.bps` | normal | C30C50C6 |\n| `StudyBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F292C7A7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy2.EN.v0.9.bps\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply \"StudyBoy2.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+    },
+    {
+     "id": "b6ef601e8b1b35a4",
+     "game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+     "variant": "StudyBoy2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5333D083",
+     "target_crc32": "F292C7A7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy2GB_0.9/StudyBoy2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b6ef601e8b1b35a4154daf9fa3677e87423bd79908fca113e29cb78f2f8e5708",
+     "size": 42152,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9",
+     "notes": "**Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** (\"Grade 1 Math - Calculation\", Shogakukan) teaches adding and subtracting to children of the first year of primary school. The problems follow the order of the school textbooks, from counting dorayaki to word problems and sums with tens and ones. There are courses for addition and subtraction, a master course and three games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)*, 512 KB, CRC32 5333D083) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy2.EN.v0.9.bps` | normal | C30C50C6 |\n| `StudyBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F292C7A7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy2.EN.v0.9.bps\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply \"StudyBoy2.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+    }
+   ],
+   "produced_by": []
   },
   "5337FF55": {
    "crc32": "5337FF55",
@@ -17703,6 +17833,34 @@
     }
    ]
   },
+  "685DF059": {
+   "crc32": "685DF059",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d38985bfd9eccdbd",
+     "game": "Doraemon no Study Boy 3 - Ku Ku Master",
+     "variant": "StudyBoy3.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0356A509",
+     "target_crc32": "685DF059",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy3GB_0.9/StudyBoy3.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d38985bfd9eccdbd7ac7c23abc5df8e1deb485b43a54d136cf313e7df5675121",
+     "size": 29763,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9",
+     "notes": "**Doraemon no Study Boy 3 - Ku Ku Master** (\"Times Table Master\", Shogakukan) teaches children the times tables from 1 to 9. Doraemon goes through them line by line, so that you can say them along, and asks questions with hints and little counting films, and there are exams, two games, a movie room and four clocks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 3 - Ku Ku Master (Japan)*, 512 KB, CRC32 0356A509) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy3.EN.v0.9.bps` | normal | C45656A9 |\n| `StudyBoy3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 685DF059 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy3.EN.v0.9.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9).gb\"\n    flips --apply \"StudyBoy3.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9 …"
+    }
+   ]
+  },
   "6867C053": {
    "crc32": "6867C053",
    "size": 524288,
@@ -18237,6 +18395,57 @@
      "notes": "**Pocket Color Billiards** (Bottom Up, 1999) is a pool game for the Game Boy Color with Nine-ball, Eight-ball and Rotation, against the computer or a second player. Most of the menus were in English from the start; the title, the link mode and the whole rule book were in Japanese.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Billiards (Japan)*, 1 MB, CRC32 911007E1) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorBilliards.EN.v0.9.bps` | normal | 6B144025 |\n| `PocketColorBilliards.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FDC1C354 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorBilliards.EN.v0.9.bps\" \"Pocket Color Billiards (Japan).gbc\" \"Pocket Color Billiards (EN v0.9).gbc\"\n    flips --apply \"PocketColorBilliards.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Billiards (Japan).gbc\" \"Pocket Color Billiards (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
     }
    ]
+  },
+  "6B39F607": {
+   "crc32": "6B39F607",
+   "size": 524288,
+   "names": [
+    "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan",
+    "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "99647530cd524c51",
+     "game": "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan",
+     "variant": "StudyBoy5.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6B39F607",
+     "target_crc32": "39CCACBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy5GB_0.9/StudyBoy5.EN.v0.9.bps",
+     "sha256": "99647530cd524c510033fd17884d73d30b1783f76a8adb9a5b1593872db2823a",
+     "size": 39172,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9",
+     "notes": "**Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan** (\"Grade 2 Math - Calculation\", Shogakukan) teaches children of the second year of primary school to add, subtract and multiply on paper, one column after the other. The problems follow the three terms of the Japanese school year. There is a calculator that shows every step of a sum, a kart race with math problems in the pit, and a slot machine for the times tables.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan)*, 512 KB, CRC32 6B39F607) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy5.EN.v0.9.bps` | normal | 39CCACBB |\n| `StudyBoy5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FD76236 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy5.EN.v0.9.bps\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply …"
+    },
+    {
+     "id": "cdc02f43a3010dd0",
+     "game": "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan",
+     "variant": "StudyBoy5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6B39F607",
+     "target_crc32": "8FD76236",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy5GB_0.9/StudyBoy5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cdc02f43a3010dd0811cfac97b9423880916c4aa74976d7e0d593b81ac00ba46",
+     "size": 43157,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9",
+     "notes": "**Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan** (\"Grade 2 Math - Calculation\", Shogakukan) teaches children of the second year of primary school to add, subtract and multiply on paper, one column after the other. The problems follow the three terms of the Japanese school year. There is a calculator that shows every step of a sum, a kart race with math problems in the pit, and a slot machine for the times tables.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan)*, 512 KB, CRC32 6B39F607) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy5.EN.v0.9.bps` | normal | 39CCACBB |\n| `StudyBoy5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FD76236 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy5.EN.v0.9.bps\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "6B4AEFF7": {
    "crc32": "6B4AEFF7",
@@ -23874,6 +24083,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9",
      "notes": "**Pocket Densha 2** (\"Pocket Train 2\", Coconuts Japan, 1999) is a small train driving game. You sit in the cab of a Romancecar on the Odakyu lines or of the Rapi:t to Kansai Airport: leave on time, keep to the speed limits, brake when the cue comes and stop exactly at the line. There are return trips, a metro mode, two hidden lines, special trains and a bullet express across Europe, all opened with passwords.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Densha 2 (Japan)*, 1 MB, CRC32 4D26E880) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.bps` | normal | 2AE6B305 |\n| `Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 8FC9426F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.bps\" \"Pocket Densha 2 (Japan).gbc\" \"Pocket Densha 2 (EN v0.9.1).gbc\"\n    flips --apply \"Pocket.Densha.2.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Pocket Densha 2 …"
+    }
+   ]
+  },
+  "8FD76236": {
+   "crc32": "8FD76236",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cdc02f43a3010dd0",
+     "game": "Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan",
+     "variant": "StudyBoy5.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6B39F607",
+     "target_crc32": "8FD76236",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy5GB_0.9/StudyBoy5.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "cdc02f43a3010dd0811cfac97b9423880916c4aa74976d7e0d593b81ac00ba46",
+     "size": 43157,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9",
+     "notes": "**Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan** (\"Grade 2 Math - Calculation\", Shogakukan) teaches children of the second year of primary school to add, subtract and multiply on paper, one column after the other. The problems follow the three terms of the Japanese school year. There is a calculator that shows every step of a sum, a kart race with math problems in the pit, and a slot machine for the times tables.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan)*, 512 KB, CRC32 6B39F607) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy5.EN.v0.9.bps` | normal | 39CCACBB |\n| `StudyBoy5.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 8FD76236 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy5.EN.v0.9.bps\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply …"
     }
    ]
   },
@@ -33778,6 +34015,34 @@
    ],
    "produced_by": []
   },
+  "C30C50C6": {
+   "crc32": "C30C50C6",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "49ce33f2d934dd55",
+     "game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+     "variant": "StudyBoy2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5333D083",
+     "target_crc32": "C30C50C6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy2GB_0.9/StudyBoy2.EN.v0.9.bps",
+     "sha256": "49ce33f2d934dd55eeb061b62023f132eef6b344f94a0fc9050c063dc39e3c52",
+     "size": 40188,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9",
+     "notes": "**Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** (\"Grade 1 Math - Calculation\", Shogakukan) teaches adding and subtracting to children of the first year of primary school. The problems follow the order of the school textbooks, from counting dorayaki to word problems and sums with tens and ones. There are courses for addition and subtraction, a master course and three games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)*, 512 KB, CRC32 5333D083) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy2.EN.v0.9.bps` | normal | C30C50C6 |\n| `StudyBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F292C7A7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy2.EN.v0.9.bps\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply \"StudyBoy2.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+    }
+   ]
+  },
   "C36A198E": {
    "crc32": "C36A198E",
    "size": 1048576,
@@ -33887,6 +34152,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/RoboponIR_1.0",
      "notes": "In the Robopon games some things need a real TV remote control pointed at the infrared port of the cartridge: locked chests, a bridge, some evolutions, the training of a Robopon. Emulators, flash carts and most phones cannot do that. With this small patch the game takes a **button of the Game Boy** instead of the remote control. Nothing else is changed.\n\n> This is an **add-on**, not a translation. The English versions of Star, Moon and the two Comic BomBom games are by **PokemonGoDB (Cloogr)**: https://github.com/PokemonGoDB/gameboy-english-patches . Patch the Japanese ROM with his patch first, then apply the add-on to the result. Sun Version is the official US game.\n\n> It was made with AI (Claude) as a personal project and must not be uploaded to romhacking sites.\n\n**How to use it**\n\nWhen the game asks for the remote control (\"Press any button on your remote control\", \"Press a remote key\"), press a button:\n\n| Button | Signal |\n| --- | --- |\n| Up | Star light |\n| Right | Sun light |\n| Down | Moon light |\n| Left | Fire light |\n| A | Rainbow light |\n| START | Aurora light |\n| SELECT | special: a chest gives its rare prize, the one that needs the right brand of remote control |\n| B | cancel, as before |\n\n* The six kinds of light matter only in Moon Version and in the Game Boy Color BomBom game (TVs with antennas, \"the Rainbow builds a bridge\"). In Sun and Star every button works everywhere.\n* Every press sends one of 16 different codes, chosen by the moment you press. So …"
+    }
+   ]
+  },
+  "C45656A9": {
+   "crc32": "C45656A9",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a9cc504399a87981",
+     "game": "Doraemon no Study Boy 3 - Ku Ku Master",
+     "variant": "StudyBoy3.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0356A509",
+     "target_crc32": "C45656A9",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy3GB_0.9/StudyBoy3.EN.v0.9.bps",
+     "sha256": "a9cc504399a879815ee76d233edcaca9ac271d162ab36ef4ec37097a65114026",
+     "size": 31521,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9",
+     "notes": "**Doraemon no Study Boy 3 - Ku Ku Master** (\"Times Table Master\", Shogakukan) teaches children the times tables from 1 to 9. Doraemon goes through them line by line, so that you can say them along, and asks questions with hints and little counting films, and there are exams, two games, a movie room and four clocks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 3 - Ku Ku Master (Japan)*, 512 KB, CRC32 0356A509) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy3.EN.v0.9.bps` | normal | C45656A9 |\n| `StudyBoy3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 685DF059 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy3.EN.v0.9.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9).gb\"\n    flips --apply \"StudyBoy3.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9 …"
     }
    ]
   },
@@ -42806,6 +43099,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9",
      "notes": "**Sei Hai Densetsu** (GAPS, 2000) is a mahjong adventure. The title is a pun: seihai means holy grail, and written with another sign, holy tile. The Kingdom of Janso owes its peace to the Holy Tiles, until the Great Demon King Eega comes. A boy who is easily scared sets out through the lands of Bamboo, Dots and Characters, and every quarrel is settled with a game of mahjong for two.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sei Hai Densetsu (Japan)*, 1 MB, CRC32 8804F856) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LegendOfTheHolyTiles.EN.v0.9.bps` | normal | 72F0C2DA |\n| `LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F26DED46 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of the Holy Tiles (EN v0.9).gbc\"\n    flips --apply \"LegendOfTheHolyTiles.EN.v0.9.ALL.CAPS.bps\" \"Sei Hai Densetsu (Japan).gbc\" \"Legend of …"
+    }
+   ]
+  },
+  "F292C7A7": {
+   "crc32": "F292C7A7",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b6ef601e8b1b35a4",
+     "game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+     "variant": "StudyBoy2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5333D083",
+     "target_crc32": "F292C7A7",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy2GB_0.9/StudyBoy2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b6ef601e8b1b35a4154daf9fa3677e87423bd79908fca113e29cb78f2f8e5708",
+     "size": 42152,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9",
+     "notes": "**Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** (\"Grade 1 Math - Calculation\", Shogakukan) teaches adding and subtracting to children of the first year of primary school. The problems follow the order of the school textbooks, from counting dorayaki to word problems and sums with tens and ones. There are courses for addition and subtraction, a master course and three games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)*, 512 KB, CRC32 5333D083) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy2.EN.v0.9.bps` | normal | C30C50C6 |\n| `StudyBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F292C7A7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy2.EN.v0.9.bps\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply \"StudyBoy2.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
     }
    ]
   },

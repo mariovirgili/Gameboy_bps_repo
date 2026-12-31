@@ -4,12 +4,12 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 107 |
+| Game Boy | 483 | 110 |
 | Game Boy Color | 385 | 264 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (371)
+## Titles with translation patches (374)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -84,6 +84,9 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Doraemon no Study Boy - Gakushuu Kanji Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
 | ✅ | Doraemon no Study Boy - Kanji Yomikaki Master | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9) |
 | ✅ | Doraemon no Study Boy - Kuku Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |
+| ✅ | Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9) |
+| ✅ | Doraemon no Study Boy 3 - Ku Ku Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9) |
+| ✅ | Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9) |
 | ✅ | Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/daiundoukai-v1.0) |
 | ✅ | Dr. Rin ni Kiitemite! - Koi no Rin Fuusui | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9) |
 | ✅ | Dragon Slayer Gaiden - Nemuri no Oukan | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dragon-slayer-gaiden-v1.2) |
@@ -468,10 +471,10 @@ Last change to the patch catalog: 2026-12-31.
 |  | Doraemon Kart | `DD4E588F` | — |
 |  | Doraemon no Game Boy de Asobouyo Deluxe 10 | `B368E717` | — |
 |  | Doraemon no Study Boy 1 - Shou 1 Kokugo Kanji | `652B3CA4` | — |
-|  | Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan | `5333D083` | — |
-|  | Doraemon no Study Boy 3 - Ku Ku Master | `0356A509` | — |
+| ✅ | **Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** | `5333D083` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9) |
+| ✅ | **Doraemon no Study Boy 3 - Ku Ku Master** | `0356A509` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9) |
 |  | Doraemon no Study Boy 4 - Shou ni Kokugo Kanji | `45E3E8F2` | — |
-|  | Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan | `6B39F607` | — |
+| ✅ | **Doraemon no Study Boy 5 - Shou 2 Sansuu Keisan** | `6B39F607` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy5GB_0.9) |
 |  | Doraemon no Study Boy 6 - Gakushuu Kanji Master 1006 | `5A16C88D` | — |
 |  | Double Yakuman | `252C32B5` | — |
 |  | Double Yakuman II | `A3D77A55` | — |

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C45656A9"
+ },
+ "crc32": "C45656A9",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a9cc504399a87981",
+   "game": "Doraemon no Study Boy 3 - Ku Ku Master",
+   "variant": "StudyBoy3.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0356A509",
+   "target_crc32": "C45656A9",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy3GB_0.9/StudyBoy3.EN.v0.9.bps",
+   "sha256": "a9cc504399a879815ee76d233edcaca9ac271d162ab36ef4ec37097a65114026",
+   "size": 31521,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy3GB_0.9",
+   "notes": "**Doraemon no Study Boy 3 - Ku Ku Master** (\"Times Table Master\", Shogakukan) teaches children the times tables from 1 to 9. Doraemon goes through them line by line, so that you can say them along, and asks questions with hints and little counting films, and there are exams, two games, a movie room and four clocks.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 3 - Ku Ku Master (Japan)*, 512 KB, CRC32 0356A509) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy3.EN.v0.9.bps` | normal | C45656A9 |\n| `StudyBoy3.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 685DF059 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy3.EN.v0.9.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9).gb\"\n    flips --apply \"StudyBoy3.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no Study Boy 3 - Ku Ku Master (Japan).gb\" \"Doraemon no Study Boy 3 - Ku Ku Master (EN v0.9 …"
+  }
+ ]
+}

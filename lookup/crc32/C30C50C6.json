@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C30C50C6"
+ },
+ "crc32": "C30C50C6",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "49ce33f2d934dd55",
+   "game": "Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan",
+   "variant": "StudyBoy2.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5333D083",
+   "target_crc32": "C30C50C6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoy2GB_0.9/StudyBoy2.EN.v0.9.bps",
+   "sha256": "49ce33f2d934dd55eeb061b62023f132eef6b344f94a0fc9050c063dc39e3c52",
+   "size": 40188,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoy2GB_0.9",
+   "notes": "**Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan** (\"Grade 1 Math - Calculation\", Shogakukan) teaches adding and subtracting to children of the first year of primary school. The problems follow the order of the school textbooks, from counting dorayaki to word problems and sums with tens and ones. There are courses for addition and subtraction, a master course and three games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan)*, 512 KB, CRC32 5333D083) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoy2.EN.v0.9.bps` | normal | C30C50C6 |\n| `StudyBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F292C7A7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoy2.EN.v0.9.bps\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (Japan).gb\" \"Doraemon no Study Boy 2 - Shou 1 Sansuu Keisan (EN v0.9).gb\"\n    flips --apply \"StudyBoy2.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+  }
+ ]
+}
