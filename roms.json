@@ -4315,6 +4315,57 @@
     }
    ]
   },
+  "1ABCEDBE": {
+   "crc32": "1ABCEDBE",
+   "size": 1048576,
+   "names": [
+    "Burger Burger Pocket - Hamburger Simulation",
+    "Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "6024cd1c5ce6e014",
+     "game": "Burger Burger Pocket - Hamburger Simulation",
+     "variant": "BurgerBurgerPocket.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1ABCEDBE",
+     "target_crc32": "F7BA87DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerBurgerPocketGBC_0.9/BurgerBurgerPocket.EN.v0.9.bps",
+     "sha256": "6024cd1c5ce6e014aa67397d42dbc08e8fd10a76dbd3f97baf25961ac00c5e7d",
+     "size": 75625,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9",
+     "notes": "**Burger Burger Pocket - Hamburger Simulation** (Gaps, 1999) is a board game for two to four burger chains. Spin the roulette, walk through the town, open shops on vacant lots, and collect a toll when a rival stops at your door. Gather 54 ingredients, stack your own burgers and win the Burger Contest. Cards let you start rumors, hack a rival or buy him out with the help of a politician.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1ABCEDBE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BurgerBurgerPocket.EN.v0.9.bps` | normal | F7BA87DA |\n| `BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 326BA0D9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BurgerBurgerPocket.EN.v0.9.bps\" \"Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Burger Burger Pocket - Hamburger …"
+    },
+    {
+     "id": "317418234102fef4",
+     "game": "Burger Burger Pocket - Hamburger Simulation",
+     "variant": "BurgerBurgerPocket.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1ABCEDBE",
+     "target_crc32": "326BA0D9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerBurgerPocketGBC_0.9/BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "317418234102fef40fb7a4799cc4f3f55a20c7f78dc57d7b8dabe24471db6132",
+     "size": 78900,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9",
+     "notes": "**Burger Burger Pocket - Hamburger Simulation** (Gaps, 1999) is a board game for two to four burger chains. Spin the roulette, walk through the town, open shops on vacant lots, and collect a toll when a rival stops at your door. Gather 54 ingredients, stack your own burgers and win the Burger Contest. Cards let you start rumors, hack a rival or buy him out with the help of a politician.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1ABCEDBE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BurgerBurgerPocket.EN.v0.9.bps` | normal | F7BA87DA |\n| `BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 326BA0D9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BurgerBurgerPocket.EN.v0.9.bps\" \"Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Burger Burger Pocket - Hamburger …"
+    }
+   ],
+   "produced_by": []
+  },
   "1AFC7DCA": {
    "crc32": "1AFC7DCA",
    "size": 4194304,
@@ -7761,6 +7812,34 @@
    ],
    "produced_by": []
   },
+  "326BA0D9": {
+   "crc32": "326BA0D9",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "317418234102fef4",
+     "game": "Burger Burger Pocket - Hamburger Simulation",
+     "variant": "BurgerBurgerPocket.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1ABCEDBE",
+     "target_crc32": "326BA0D9",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerBurgerPocketGBC_0.9/BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "317418234102fef40fb7a4799cc4f3f55a20c7f78dc57d7b8dabe24471db6132",
+     "size": 78900,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9",
+     "notes": "**Burger Burger Pocket - Hamburger Simulation** (Gaps, 1999) is a board game for two to four burger chains. Spin the roulette, walk through the town, open shops on vacant lots, and collect a toll when a rival stops at your door. Gather 54 ingredients, stack your own burgers and win the Burger Contest. Cards let you start rumors, hack a rival or buy him out with the help of a politician.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1ABCEDBE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BurgerBurgerPocket.EN.v0.9.bps` | normal | F7BA87DA |\n| `BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 326BA0D9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BurgerBurgerPocket.EN.v0.9.bps\" \"Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Burger Burger Pocket - Hamburger …"
+    }
+   ]
+  },
   "32CAEF11": {
    "crc32": "32CAEF11",
    "size": 1048576,
@@ -8440,6 +8519,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9",
      "notes": "**Monster Maker - Barcode Saga** is a 1993 strategy game by Namco and Sofel for the Game Boy, released only in Japan. You scan barcodes to call the heroes of the Monster Maker card game, pick a party and fight Gaiane, the Dark Queen, over seven stages. There is also a card battle for one or two players.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n> **No Barcode Boy? Take the \"No Barcode Boy\" patch.** The original game only works with the barcode reader that Namcot sold for the Game Boy. Since v0.9.1 there is a second edition that needs no reader: press A and the game draws a random card. It runs in any emulator and on any Game Boy. The normal edition still wants the real reader or an emulator that imitates it (GBE+ does).\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Monster Maker - Barcode Saga (Japan)*, 128 KB, CRC32 56BA6A71) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Cards | Text | Patched CRC32 |\n| --- | --- | --- | --- |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.2.No.Barcode.Boy.bps` | drawn with the A button | normal | 4F9A5025 |\n| `Monster.Maker.Barcode.Saga.GB.EN.v0.9.2.No.Barcode.Boy.ALL.CAPS.bps` | drawn with the A button | ALL CAPS | …"
+    }
+   ]
+  },
+  "3885A40B": {
+   "crc32": "3885A40B",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "84967d0e9e2c1e4f",
+     "game": "Pop'n Music GB - Animation Melody",
+     "variant": "PopAnimation_EN_0.9_jp_lyrics",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9B2429A7",
+     "target_crc32": "3885A40B",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_jp_lyrics.bps",
+     "sha256": "84967d0e9e2c1e4f5c3b78657b5c1e2acaca834a34c3ba64b304c5601ccd3083",
+     "size": 49645,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+     "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
     }
    ]
   },
@@ -25194,6 +25301,57 @@
     }
    ]
   },
+  "9B2429A7": {
+   "crc32": "9B2429A7",
+   "size": 1048576,
+   "names": [
+    "Pop'n Music GB - Animation Melody",
+    "Pop'n Music GB - Animation Melody (Japan).gbc"
+   ],
+   "patches": [
+    {
+     "id": "0f00431ed033f688",
+     "game": "Pop'n Music GB - Animation Melody",
+     "variant": "PopAnimation_EN_0.9_en_lyrics",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9B2429A7",
+     "target_crc32": "EBC01BFF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_en_lyrics.bps",
+     "sha256": "0f00431ed033f688c26459fabb18e993478f6b8f0d74b0d5bf6a335f6acdfcae",
+     "size": 58962,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+     "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
+    },
+    {
+     "id": "84967d0e9e2c1e4f",
+     "game": "Pop'n Music GB - Animation Melody",
+     "variant": "PopAnimation_EN_0.9_jp_lyrics",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9B2429A7",
+     "target_crc32": "3885A40B",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_jp_lyrics.bps",
+     "sha256": "84967d0e9e2c1e4f5c3b78657b5c1e2acaca834a34c3ba64b304c5601ccd3083",
+     "size": 49645,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+     "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
+    }
+   ],
+   "produced_by": []
+  },
   "9B4BC1C0": {
    "crc32": "9B4BC1C0",
    "size": 1048576,
@@ -40801,6 +40959,34 @@
     }
    ]
   },
+  "EBC01BFF": {
+   "crc32": "EBC01BFF",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0f00431ed033f688",
+     "game": "Pop'n Music GB - Animation Melody",
+     "variant": "PopAnimation_EN_0.9_en_lyrics",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9B2429A7",
+     "target_crc32": "EBC01BFF",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_en_lyrics.bps",
+     "sha256": "0f00431ed033f688c26459fabb18e993478f6b8f0d74b0d5bf6a335f6acdfcae",
+     "size": 58962,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+     "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
+    }
+   ]
+  },
   "EC168A61": {
    "crc32": "EC168A61",
    "size": 2097152,
@@ -43395,6 +43581,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-2-v1.0",
      "notes": "First release. Includes an optional battle animation skip: in a Robattle, hold START and press RIGHT (off at power-on; link battles always play in full). Apply one patch to the original Medarot - Parts Collection 2 (Japan), CRC32 89F94482. Patched CRC32: 13680DB5 (medarot-pc-2-en-1.0.bps, Medabots names), F78FAD70 (medarot-pc-2-en-medarot-names-1.0.bps, Medarot names). See games/medarot-pc-2/README.md."
+    }
+   ]
+  },
+  "F7BA87DA": {
+   "crc32": "F7BA87DA",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6024cd1c5ce6e014",
+     "game": "Burger Burger Pocket - Hamburger Simulation",
+     "variant": "BurgerBurgerPocket.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1ABCEDBE",
+     "target_crc32": "F7BA87DA",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerBurgerPocketGBC_0.9/BurgerBurgerPocket.EN.v0.9.bps",
+     "sha256": "6024cd1c5ce6e014aa67397d42dbc08e8fd10a76dbd3f97baf25961ac00c5e7d",
+     "size": 75625,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9",
+     "notes": "**Burger Burger Pocket - Hamburger Simulation** (Gaps, 1999) is a board game for two to four burger chains. Spin the roulette, walk through the town, open shops on vacant lots, and collect a toll when a rival stops at your door. Gather 54 ingredients, stack your own burgers and win the Burger Contest. Cards let you start rumors, hack a rival or buy him out with the help of a politician.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1ABCEDBE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BurgerBurgerPocket.EN.v0.9.bps` | normal | F7BA87DA |\n| `BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 326BA0D9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BurgerBurgerPocket.EN.v0.9.bps\" \"Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Burger Burger Pocket - Hamburger …"
     }
    ]
   },

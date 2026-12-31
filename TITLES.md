@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 256 |
+| Game Boy Color | 385 | 258 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (362)
+## Titles with translation patches (364)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -42,6 +42,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Bomberman Max - Ain Version | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
 | ✅ | Bouken! Dondoko Shima | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | Brave Saga - Shinshou Astaria | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
+| ✅ | Burger Burger Pocket - Hamburger Simulation | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9) |
 | ✅ | Burger Paradise International | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9) |
 | ✅ | Chachamaru Boukenki 3 - Abyss no Tou | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/chachamaru-3-v1.0) |
 | ✅ | Chee-Chai Alien | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CheeChaiAlienGBC_0.9) |
@@ -278,6 +279,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Pocket Puyo Puyo-n | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
 | ✅ | Pocket Stadium | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-stadium-v1.0) |
 | ✅ | Pop'n Music GB | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicGBC_0.9) |
+| ✅ | Pop'n Music GB - Animation Melody | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9) |
 | ✅ | Pop'n Music GB - Disney Tunes | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9) |
 | ✅ | Power Pro GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-gb-v1.1) |
 | ✅ | Power Pro Kun Pocket | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
@@ -894,7 +896,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Bomberman Max - Ain Version** | `545E0DA2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BombermanMaxAinGBC_0.9) |
 | ✅ | **Bouken! Dondoko Shima** | `5FE759C7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DondokoIslandGBC_0.9) |
 | ✅ | **Brave Saga - Shinshou Astaria** | `5D5D294A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/brave-saga-v1.0) |
-|  | Burger Burger Pocket - Hamburger Simulation | `1ABCEDBE` | — |
+| ✅ | **Burger Burger Pocket - Hamburger Simulation** | `1ABCEDBE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9) |
 | ✅ | **Burger Paradise International** | `9092B0EB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerParadiseGBC_0.9) |
 |  | Cardcaptor Sakura - Itsumo Sakura-chan to Issho | `43F28E22` `7243E258` `89BA58ED` | — |
 |  | Cardcaptor Sakura - Tomoeda Shougakkou Daiundoukai | `F78F7998` | — |
@@ -1154,7 +1156,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Pokemon Card GB 2 - GR Dan Sanjou! | `6C933A14` | — |
 |  | Pokemon Picross | `CF647F4B` | — |
 | ✅ | **Pop'n Music GB** | `07E6CA95` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicGBC_0.9) |
-|  | Pop'n Music GB - Animation Melody | `9B2429A7` | — |
+| ✅ | **Pop'n Music GB - Animation Melody** | `9B2429A7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9) |
 | ✅ | **Pop'n Music GB - Disney Tunes** | `48C3C6EF` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicDisneyGBC_0.9) |
 | ✅ | **Power Pro Kun Pocket** | `145540D8` `894D88F2` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-v1.3) |
 | ✅ | **Power Pro Kun Pocket 2** | `C2A4A3EB` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/power-pro-kun-pocket-2-v1.4) |

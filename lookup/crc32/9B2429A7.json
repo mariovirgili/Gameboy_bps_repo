@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9B2429A7"
+ },
+ "crc32": "9B2429A7",
+ "size": 1048576,
+ "names": [
+  "Pop'n Music GB - Animation Melody",
+  "Pop'n Music GB - Animation Melody (Japan).gbc"
+ ],
+ "patches": [
+  {
+   "id": "0f00431ed033f688",
+   "game": "Pop'n Music GB - Animation Melody",
+   "variant": "PopAnimation_EN_0.9_en_lyrics",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9B2429A7",
+   "target_crc32": "EBC01BFF",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_en_lyrics.bps",
+   "sha256": "0f00431ed033f688c26459fabb18e993478f6b8f0d74b0d5bf6a335f6acdfcae",
+   "size": 58962,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+   "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
+  },
+  {
+   "id": "84967d0e9e2c1e4f",
+   "game": "Pop'n Music GB - Animation Melody",
+   "variant": "PopAnimation_EN_0.9_jp_lyrics",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9B2429A7",
+   "target_crc32": "3885A40B",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PopnMusicAnimationGBC_0.9/PopAnimation_EN_0.9_jp_lyrics.bps",
+   "sha256": "84967d0e9e2c1e4f5c3b78657b5c1e2acaca834a34c3ba64b304c5601ccd3083",
+   "size": 49645,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PopnMusicAnimationGBC_0.9",
+   "notes": "# Pop'n Music GB - Animation Melody (GBC) – English v0.9\n\nAn AI-assisted English localization of the Japanese rhythm game. Two editions are available: English menus with the original Japanese visual lyrics, and English menus with English visual lyrics. The original music, charts and lyric timings are unmodified.\n\n**Please read:** This AI-assisted personal fan translation is shared as-is. Please do not upload it to ROM hacking sites.\n\n## What's translated\n- Title screen, main menus, options, mode and Survival course selectors, help panels, tutorial, and post-game controls.\n- All 20 song selection cards, title banners, and romanized credits.\n- English-lyrics edition: 445 song subtitle events and 22 tutorial events, with a second semantic review. The Japanese-lyrics edition retains the original Japanese song text.\n\n## How to patch\nApply **one** BPS patch to your own clean Japanese ROM: `Pop'n Music GB - Animation Melody (Japan).gbc` (1 MiB, CRC32 `9B2429A7`). Use Floating IPS, beat, or ROM Patcher JS. Do not apply the two patches on top of each other.\n\n| Patch | Visual lyrics | Patched CRC32 |\n|---|---|---|\n| `PopAnimation_EN_0.9_jp_lyrics.bps` | Japanese | `3885A40B` |\n| `PopAnimation_EN_0.9_en_lyrics.bps` | English | `EBC01BFF` |\n\n## How it was made\nChatGPT reverse-engineered the native text and graphical resources, translated and reviewed the source text, and tested the graphics and subtitle engine in PyBoy. The technical kit contains graphic rebuild scripts, BPS tooling, …"
+  }
+ ],
+ "produced_by": []
+}

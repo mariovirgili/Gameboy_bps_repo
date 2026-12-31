@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F7BA87DA"
+ },
+ "crc32": "F7BA87DA",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6024cd1c5ce6e014",
+   "game": "Burger Burger Pocket - Hamburger Simulation",
+   "variant": "BurgerBurgerPocket.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1ABCEDBE",
+   "target_crc32": "F7BA87DA",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BurgerBurgerPocketGBC_0.9/BurgerBurgerPocket.EN.v0.9.bps",
+   "sha256": "6024cd1c5ce6e014aa67397d42dbc08e8fd10a76dbd3f97baf25961ac00c5e7d",
+   "size": 75625,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BurgerBurgerPocketGBC_0.9",
+   "notes": "**Burger Burger Pocket - Hamburger Simulation** (Gaps, 1999) is a board game for two to four burger chains. Spin the roulette, walk through the town, open shops on vacant lots, and collect a toll when a rival stops at your door. Gather 54 ingredients, stack your own burgers and win the Burger Contest. Cards let you start rumors, hack a rival or buy him out with the help of a politician.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 1ABCEDBE) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BurgerBurgerPocket.EN.v0.9.bps` | normal | F7BA87DA |\n| `BurgerBurgerPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 326BA0D9 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BurgerBurgerPocket.EN.v0.9.bps\" \"Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Burger Burger Pocket - Hamburger …"
+  }
+ ]
+}
