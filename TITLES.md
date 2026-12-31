@@ -4,17 +4,18 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| Game Boy | 483 | 106 |
+| Game Boy | 483 | 107 |
 | Game Boy Color | 385 | 262 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (368)
+## Titles with translation patches (369)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
 | ✅ | 3-pun Yosou - Umaban Club | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/3-pun-yosou-v1.2) |
 | ✅ | Animal Breeder | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9) |
+| ✅ | Animal Breeder 2 | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder2GB_0.9) |
 | ✅ | Animal Breeder 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder3GBC_0.9) |
 | ✅ | Animastar GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/animastar-gb-v1.0.1) |
 | ✅ | Aqualife | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
@@ -397,7 +398,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | America Oudan Ultra Quiz Part 4 | `A76043C8` | — |
 |  | Amida | `60128AA8` | — |
 | ✅ | **Animal Breeder** | `C2EEC22F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreederGB_0.9) |
-|  | Animal Breeder 2 | `8D573F37` | — |
+| ✅ | **Animal Breeder 2** | `8D573F37` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder2GB_0.9) |
 |  | Another Bible | `4A486435` | — |
 |  | Aoki Densetsu Shoot! | `08727760` | — |
 |  | Aretha | `1DB65649` | — |

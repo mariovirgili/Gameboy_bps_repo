@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T13:02:54+00:00",
+  "generated_at": "2026-12-31T13:12:55+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 859,
+  "count": 861,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -228,6 +228,114 @@
         "release_notes": "**Animal Breeder** (J-Wing, 1997) is a pet raising game. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it and take it to five contests. When it is grown up it can marry, and the young ones may be of a new species: there are more than 200, from the koala to the mammoth, and some very strange ones.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder (Japan)*, 512 KB, CRC32 C2EEC22F) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.GB.EN.v0.9.bps` | normal | AC712CFE |\n| `Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 76F0BB15 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.GB.EN.v0.9.ALL.CAPS.bps\" \"Animal Breeder (Japan).gb\" \"Animal Breeder (EN v0.9 ALL CAPS).gb\"\n\nYou must provide your own …"
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "e5ea4b39b6eb3987",
+      "game": "Animal Breeder 2",
+      "variant": "Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8D573F37",
+      "target_crc32": "E122993A",
+      "source_rom": {
+        "crc32": "8D573F37",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Animal Breeder 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "E122993A",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps",
+      "size": 62989,
+      "sha256": "e5ea4b39b6eb39879bbce57f5e672ce956d75af07c17ffc9dc96be2ebe339e65",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "B8CBF031",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "AnimalBreeder2GB_0.9",
+        "release_name": "[GB Release] Animal Breeder 2 (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder2GB_0.9",
+        "published_at": "2026-12-31T13:10:54Z",
+        "prerelease": false,
+        "asset_name": "Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978131476:2026-12-31T13:09:46Z:62989",
+        "release_notes": "**Animal Breeder 2** (J-Wing, 1997) is a pet raising game, the sequel to Animal Breeder. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it, and take it to eight contests. When it is grown up it can marry, and the young ones may be of a new species. There are 224 of them, and a picture guide that fills up as you meet them. Whoever wins all eight trophies is a true Animal Breeder.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder 2 (Japan)*, 512 KB, CRC32 8D573F37) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.2.GB.EN.v0.9.bps` | normal | 9E96BC3D |\n| `Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E122993A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.2.GB.EN.v0.9.bps\" \"Animal Breeder 2 (Japan).gb\" \"Animal Breeder 2 (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps\" …"
+      },
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "26d11d377b80f476",
+      "game": "Animal Breeder 2",
+      "variant": "Animal.Breeder.2.GB.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8D573F37",
+      "target_crc32": "9E96BC3D",
+      "source_rom": {
+        "crc32": "8D573F37",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Animal Breeder 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "9E96BC3D",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Animal.Breeder.2.GB.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.bps",
+      "size": 63520,
+      "sha256": "26d11d377b80f476368be59c01ae862f4c5abce0d15b0dda3daac37c188a9e54",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 1048576,
+      "patch_crc32_footer": "4DDDCEBA",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "AnimalBreeder2GB_0.9",
+        "release_name": "[GB Release] Animal Breeder 2 (Game Boy) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AnimalBreeder2GB_0.9",
+        "published_at": "2026-12-31T13:10:54Z",
+        "prerelease": false,
+        "asset_name": "Animal.Breeder.2.GB.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/AnimalBreeder2GB_0.9/Animal.Breeder.2.GB.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978131572:2026-12-31T13:09:46Z:63520",
+        "release_notes": "**Animal Breeder 2** (J-Wing, 1997) is a pet raising game, the sequel to Animal Breeder. A witch shows you an animal in her crystal ball and you raise it week by week: feed it, play with it, teach it, and take it to eight contests. When it is grown up it can marry, and the young ones may be of a new species. There are 224 of them, and a picture guide that fills up as you meet them. Whoever wins all eight trophies is a true Animal Breeder.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Animal Breeder 2 (Japan)*, 512 KB, CRC32 8D573F37) with Floating IPS, beat or ROM Patcher JS. Keep the .gb extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Animal.Breeder.2.GB.EN.v0.9.bps` | normal | 9E96BC3D |\n| `Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E122993A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Animal.Breeder.2.GB.EN.v0.9.bps\" \"Animal Breeder 2 (Japan).gb\" \"Animal Breeder 2 (EN v0.9).gb\"\n    flips --apply \"Animal.Breeder.2.GB.EN.v0.9.ALL.CAPS.bps\" …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "05e92d2910254eee",
