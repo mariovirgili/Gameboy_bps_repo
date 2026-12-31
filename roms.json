@@ -4763,6 +4763,34 @@
     }
    ]
   },
+  "1CA74A26": {
+   "crc32": "1CA74A26",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7336b3e3fea0e143",
+     "game": "Chi to Ase to Namida no Koukou Yakyuu",
+     "variant": "ChiToAseToNamida.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3C39BCAB",
+     "target_crc32": "1CA74A26",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChiToAseToNamidaGBC_0.9/ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7336b3e3fea0e14383422a9c50f91eadaac4642cb16508ed2eecd6bbd02e8aef",
+     "size": 483422,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChiToAseToNamidaGBC_0.9",
+     "notes": "**Chi to Ase to Namida no Koukou Yakyuu** (\"Blood, Sweat & Tears High School Baseball\", J-Wing, 2000) is a baseball management game. You are the coach of a high school team: you choose one of about 4,000 schools of Japan, set the drills, talk with your players about their form and their worries, scout new ones, buy gear, and give the orders in every match on the way to Koshien, the stadium of the national finals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Chi to Ase to Namida no Koukou Yakyuu (Japan)*, 1 MB, CRC32 3C39BCAB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ChiToAseToNamida.EN.v0.9.bps` | normal | ED10FFDC |\n| `ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1CA74A26 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ChiToAseToNamida.EN.v0.9.bps\" \"Chi to Ase to Namida no Koukou Yakyuu (Japan).gbc\" \"Chi to Ase to Namida no Koukou Yakyuu (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "1D4C5466": {
    "crc32": "1D4C5466",
    "size": 2097152,
@@ -9623,6 +9651,57 @@
      "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
     }
    ]
+  },
+  "3C39BCAB": {
+   "crc32": "3C39BCAB",
+   "size": 1048576,
+   "names": [
+    "Chi to Ase to Namida no Koukou Yakyuu",
+    "Chi to Ase to Namida no Koukou Yakyuu (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "9e9ba456637a9805",
+     "game": "Chi to Ase to Namida no Koukou Yakyuu",
+     "variant": "ChiToAseToNamida.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3C39BCAB",
+     "target_crc32": "ED10FFDC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChiToAseToNamidaGBC_0.9/ChiToAseToNamida.EN.v0.9.bps",
+     "sha256": "9e9ba456637a980595151d240bc47bfc03253a1a9c5d83288b0a140ecde110b6",
+     "size": 469305,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChiToAseToNamidaGBC_0.9",
+     "notes": "**Chi to Ase to Namida no Koukou Yakyuu** (\"Blood, Sweat & Tears High School Baseball\", J-Wing, 2000) is a baseball management game. You are the coach of a high school team: you choose one of about 4,000 schools of Japan, set the drills, talk with your players about their form and their worries, scout new ones, buy gear, and give the orders in every match on the way to Koshien, the stadium of the national finals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Chi to Ase to Namida no Koukou Yakyuu (Japan)*, 1 MB, CRC32 3C39BCAB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ChiToAseToNamida.EN.v0.9.bps` | normal | ED10FFDC |\n| `ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1CA74A26 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ChiToAseToNamida.EN.v0.9.bps\" \"Chi to Ase to Namida no Koukou Yakyuu (Japan).gbc\" \"Chi to Ase to Namida no Koukou Yakyuu (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "7336b3e3fea0e143",
+     "game": "Chi to Ase to Namida no Koukou Yakyuu",
+     "variant": "ChiToAseToNamida.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3C39BCAB",
+     "target_crc32": "1CA74A26",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChiToAseToNamidaGBC_0.9/ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7336b3e3fea0e14383422a9c50f91eadaac4642cb16508ed2eecd6bbd02e8aef",
+     "size": 483422,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChiToAseToNamidaGBC_0.9",
+     "notes": "**Chi to Ase to Namida no Koukou Yakyuu** (\"Blood, Sweat & Tears High School Baseball\", J-Wing, 2000) is a baseball management game. You are the coach of a high school team: you choose one of about 4,000 schools of Japan, set the drills, talk with your players about their form and their worries, scout new ones, buy gear, and give the orders in every match on the way to Koshien, the stadium of the national finals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Chi to Ase to Namida no Koukou Yakyuu (Japan)*, 1 MB, CRC32 3C39BCAB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ChiToAseToNamida.EN.v0.9.bps` | normal | ED10FFDC |\n| `ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1CA74A26 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ChiToAseToNamida.EN.v0.9.bps\" \"Chi to Ase to Namida no Koukou Yakyuu (Japan).gbc\" \"Chi to Ase to Namida no Koukou Yakyuu (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "3C78310B": {
    "crc32": "3C78310B",
@@ -20911,34 +20990,6 @@
    ],
    "produced_by": []
   },
-  "7CF01A10": {
-   "crc32": "7CF01A10",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "a3f9b24ccb617d0c",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS",
-     "version": "0.9.5",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "7CF01A10",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
-     "sha256": "a3f9b24ccb617d0c526c3a1aa0f95e7a6f47e1b9f5930044aa57da41d2927c8a",
-     "size": 87271,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
-    }
-   ]
-  },
   "7D01C239": {
    "crc32": "7D01C239",
    "size": 4194304,
@@ -30241,44 +30292,44 @@
    ],
    "patches": [
     {
-     "id": "8bf45ca4d3de4e59",
+     "id": "a4cad2a894d31d62",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5",
-     "version": "0.9.5",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.6",
+     "version": "0.9.6",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "C937B13E",
+     "target_crc32": "F337CEAA",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
-     "sha256": "8bf45ca4d3de4e59c048cdb0174f5e45ea14d254d30bb90b0aeaac890c34f63e",
-     "size": 87469,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.6.bps",
+     "sha256": "a4cad2a894d31d625b616d300bfd9b1930057739e9fd36c82137a666a30cd5d5",
+     "size": 85722,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.bps` | mixed case | F337CEAA |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | E687D066 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.6.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     },
     {
-     "id": "a3f9b24ccb617d0c",
+     "id": "663fd15bab0d9a7b",
      "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS",
-     "version": "0.9.5",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS",
+     "version": "0.9.6",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "AFA1AAC3",
-     "target_crc32": "7CF01A10",
+     "target_crc32": "E687D066",
      "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
-     "sha256": "a3f9b24ccb617d0c526c3a1aa0f95e7a6f47e1b9f5930044aa57da41d2927c8a",
-     "size": 87271,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps",
+     "sha256": "663fd15bab0d9a7b89117581b2ef31a938f325a62284d4694e931c6d00e57678",
+     "size": 85524,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.bps` | mixed case | F337CEAA |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | E687D066 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.6.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ],
    "produced_by": []
@@ -35672,34 +35723,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi3GBC_0.9",
      "notes": "**Shougi 3** (Pony Canyon, 2001) is a plain game of shogi, the Japanese chess, for the Game Boy Color and the old Game Boy, for two players or against the computer with five levels.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Shougi 3 (Japan) (GB Compatible)*, 256 KB, CRC32 64B479FA) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Shougi3.EN.v0.9.1.bps` | normal | 558FB7D8 |\n| `Shougi3.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F43C6A44 |\n| `Shougi3.EN.v0.9.1.WESTERN.PIECES.bps` | normal, pieces with letters | C923A75D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Shougi3.EN.v0.9.1.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9.1).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.1.ALL.CAPS.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9.1 ALL CAPS).gbc\"\n    flips --apply \"Shougi3.EN.v0.9.1.WESTERN.PIECES.bps\" \"Shougi 3 (Japan) (GB Compatible).gbc\" \"Shougi 3 (EN v0.9.1 WESTERN …"
-    }
-   ]
-  },
-  "C937B13E": {
-   "crc32": "C937B13E",
-   "size": 4194304,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "8bf45ca4d3de4e59",
-     "game": "Perfect Choro Q",
-     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5",
-     "version": "0.9.5",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "AFA1AAC3",
-     "target_crc32": "C937B13E",
-     "target_size": 4194304,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
-     "sha256": "8bf45ca4d3de4e59c048cdb0174f5e45ea14d254d30bb90b0aeaac890c34f63e",
-     "size": 87469,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
-     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
@@ -41438,6 +41461,34 @@
    ],
    "produced_by": []
   },
+  "E687D066": {
+   "crc32": "E687D066",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "663fd15bab0d9a7b",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS",
+     "version": "0.9.6",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "E687D066",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps",
+     "sha256": "663fd15bab0d9a7b89117581b2ef31a938f325a62284d4694e931c6d00e57678",
+     "size": 85524,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.bps` | mixed case | F337CEAA |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | E687D066 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.6.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+    }
+   ]
+  },
   "E70E4066": {
    "crc32": "E70E4066",
    "size": 4194304,
@@ -42455,6 +42506,34 @@
     }
    ],
    "produced_by": []
+  },
+  "ED10FFDC": {
+   "crc32": "ED10FFDC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9e9ba456637a9805",
+     "game": "Chi to Ase to Namida no Koukou Yakyuu",
+     "variant": "ChiToAseToNamida.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3C39BCAB",
+     "target_crc32": "ED10FFDC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ChiToAseToNamidaGBC_0.9/ChiToAseToNamida.EN.v0.9.bps",
+     "sha256": "9e9ba456637a980595151d240bc47bfc03253a1a9c5d83288b0a140ecde110b6",
+     "size": 469305,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ChiToAseToNamidaGBC_0.9",
+     "notes": "**Chi to Ase to Namida no Koukou Yakyuu** (\"Blood, Sweat & Tears High School Baseball\", J-Wing, 2000) is a baseball management game. You are the coach of a high school team: you choose one of about 4,000 schools of Japan, set the drills, talk with your players about their form and their worries, scout new ones, buy gear, and give the orders in every match on the way to Koshien, the stadium of the national finals.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Chi to Ase to Namida no Koukou Yakyuu (Japan)*, 1 MB, CRC32 3C39BCAB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ChiToAseToNamida.EN.v0.9.bps` | normal | ED10FFDC |\n| `ChiToAseToNamida.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1CA74A26 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ChiToAseToNamida.EN.v0.9.bps\" \"Chi to Ase to Namida no Koukou Yakyuu (Japan).gbc\" \"Chi to Ase to Namida no Koukou Yakyuu (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
   },
   "ED128768": {
    "crc32": "ED128768",
@@ -43522,6 +43601,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
      "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
+  "F337CEAA": {
+   "crc32": "F337CEAA",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a4cad2a894d31d62",
+     "game": "Perfect Choro Q",
+     "variant": "Perfect.Choro.Q.GBC.EN.v0.9.6",
+     "version": "0.9.6",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AFA1AAC3",
+     "target_crc32": "F337CEAA",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.6.bps",
+     "sha256": "a4cad2a894d31d625b616d300bfd9b1930057739e9fd36c82137a666a30cd5d5",
+     "size": 85722,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
+     "notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.bps` | mixed case | F337CEAA |\n| `Perfect.Choro.Q.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | E687D066 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.6.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
     }
    ]
   },
