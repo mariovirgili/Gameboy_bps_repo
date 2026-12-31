@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T20:52:08+00:00",
+  "generated_at": "2026-12-31T21:15:05+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 879,
+  "count": 881,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -44624,6 +44624,114 @@
         "release_notes": "**Taisen Tsume Shougi** (Athena, 2000), \"Versus Tsume Shogi\", is a collection of mate problems of shogi, the Japanese chess, against the clock, for the Game Boy Color and the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Taisen Tsume Shougi (Japan) (NP) (GB Compatible)*, 1 MB, CRC32 95310C8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TaisenTsumeShougi.EN.v0.9.1.bps` | normal | C53D714A |\n| `TaisenTsumeShougi.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 6DD40BE2 |\n| `TaisenTsumeShougi.EN.v0.9.1.WESTERN.PIECES.bps` | normal, pieces with letters | 8E79C447 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.1.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9.1).gbc\"\n    flips --apply \"TaisenTsumeShougi.EN.v0.9.1.ALL.CAPS.bps\" \"Taisen Tsume Shougi (Japan) (NP) (GB Compatible).gbc\" \"Taisen Tsume Shougi (EN v0.9.1 ALL CAPS).gbc\"\n   …"
       },
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "38d7a9ad16a3c991",
+      "game": "Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku",
+      "variant": "DonQuijoteRides.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CE8AE58C",
+      "target_crc32": "1FC104A1",
+      "source_rom": {
+        "crc32": "CE8AE58C",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan)"
+      },
+      "target_rom": {
+        "crc32": "1FC104A1",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "DonQuijoteRides.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.ALL.CAPS.bps",
+      "size": 373075,
+      "sha256": "38d7a9ad16a3c9918748bda9d86db2a038a2040e4ee0d7969c07051e4c4afb1c",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "7BBB126E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DonQuijoteRidesGBC_0.9",
+        "release_name": "[GBC Release] Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9",
+        "published_at": "2026-12-31T21:10:14Z",
+        "prerelease": false,
+        "asset_name": "DonQuijoteRides.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:980230251:2026-12-31T21:09:51Z:373075",
+        "release_notes": "**Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku** (\"Tanimura Hitoshi's Pachinko Strategy: Don Quijote Rides!\", Atlus, 2000) is a pachinko strategy game with the manga artist Hitoshi Tanimura as your host and rival. You spend a day in a pachinko hall against him, ask for advice about a real hall, read his theories in 24 illustrated lessons, and take a quiz in his dojo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan)*, 2 MB, CRC32 CE8AE58C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DonQuijoteRides.EN.v0.9.bps` | normal | F4A4C186 |\n| `DonQuijoteRides.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1FC104A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DonQuijoteRides.EN.v0.9.bps\" \"Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan).gbc\" \"Tanimura Hitoshi Ryuu Pachinko Kouryaku …"
+      },
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "e63cdd7f8f88079c",
+      "game": "Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku",
+      "variant": "DonQuijoteRides.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "CE8AE58C",
+      "target_crc32": "F4A4C186",
+      "source_rom": {
+        "crc32": "CE8AE58C",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan)"
+      },
+      "target_rom": {
+        "crc32": "F4A4C186",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "DonQuijoteRides.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.bps",
+      "size": 356168,
+      "sha256": "e63cdd7f8f88079c7bd2ff7cd1d0633e1bf87b720c0cbd5c4397926c897be4f6",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "EBBBE831",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DonQuijoteRidesGBC_0.9",
+        "release_name": "[GBC Release] Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9",
+        "published_at": "2026-12-31T21:10:14Z",
+        "prerelease": false,
+        "asset_name": "DonQuijoteRides.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DonQuijoteRidesGBC_0.9/DonQuijoteRides.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:980230334:2026-12-31T21:09:52Z:356168",
+        "release_notes": "**Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku** (\"Tanimura Hitoshi's Pachinko Strategy: Don Quijote Rides!\", Atlus, 2000) is a pachinko strategy game with the manga artist Hitoshi Tanimura as your host and rival. You spend a day in a pachinko hall against him, ask for advice about a real hall, read his theories in 24 illustrated lessons, and take a quiz in his dojo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan)*, 2 MB, CRC32 CE8AE58C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DonQuijoteRides.EN.v0.9.bps` | normal | F4A4C186 |\n| `DonQuijoteRides.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1FC104A1 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DonQuijoteRides.EN.v0.9.bps\" \"Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku (Japan).gbc\" \"Tanimura Hitoshi Ryuu Pachinko Kouryaku …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "3f3c481ed1b39ac3",

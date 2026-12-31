@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 266 |
+| Game Boy Color | 385 | 267 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (376)
+## Titles with translation patches (377)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -363,6 +363,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Sylvanian Families 2 - Irozuku Mori no Fantasy | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies2GBC_0.9) |
 | ✅ | Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9) |
 | ✅ | Taisen Tsume Shougi | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9) |
+| ✅ | Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9) |
 | ✅ | Tekkyu Fight! - The Great Battle Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tekkyu-fight-v1.0) |
 | ✅ | Tezhong budui A jihua - Final Fantasy VIII | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
 | ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
@@ -1238,7 +1239,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Sylvanian Melodies - Mori no Nakama to Odori Masho! | `6DD8AC91` | — |
 | ✅ | **Taisen Tsume Shougi** | `95310C8B` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TaisenTsumeShougiGBC_0.9) |
 |  | Tales of Phantasia - Narikiri Dungeon | `725CF31C` | — |
-|  | Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku | `CE8AE58C` | — |
+| ✅ | **Tanimura Hitoshi Ryuu Pachinko Kouryaku Daisakusen - Don Quijote ga Iku** | `CE8AE58C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DonQuijoteRidesGBC_0.9) |
 | ✅ | **Tezhong budui A jihua - Final Fantasy VIII** | `C13653C5` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tezhong-budui-v1.1) |
 | ✅ | **Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody** | `4BE4A8ED` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
 | ✅ | **Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph** | `78E14FA9` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3) |
