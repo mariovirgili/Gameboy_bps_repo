@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T00:19:57+00:00",
+  "generated_at": "2026-12-31T01:50:20+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 834,
+  "count": 838,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1851,7 +1851,7 @@
       "version": "1.0",
       "language": "en",
       "platform": "gbc",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -1897,6 +1897,60 @@
         "release_notes": "English translation patch for Barcode Taisen Bardigun (Japan) (Rev 1), CRC32 F6D291A9. The patched ROM's CRC32 is 1DAAB1CD. No barcode reader? See the debug code on the game page: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/barcode-bardigun/README.md"
       },
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "986cda2861a4156c",
+      "game": "Barcode Taisen Bardigun",
+      "variant": "barcode-bardigun-en-v1.1",
+      "version": "1.1",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F6D291A9",
+      "target_crc32": "BF0D5B5D",
+      "source_rom": {
+        "crc32": "F6D291A9",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Barcode Taisen Bardigun (Japan) (Rev 1)"
+      },
+      "target_rom": {
+        "crc32": "BF0D5B5D",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "barcode-bardigun-en-v1.1.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/barcode-bardigun-v1.1/barcode-bardigun-en-v1.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/barcode-bardigun-v1.1/barcode-bardigun-en-v1.1.bps",
+      "size": 168009,
+      "sha256": "986cda2861a4156ceb8f2f0282f820daf9d450f68408cdc7199a9025a897d6f1",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "E3DB1DFB",
+      "patch_checksum_ok": true,
+      "bps_metadata": "barcode-bardigun-en-v1.1 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "barcode-bardigun-v1.1",
+        "release_name": "Barcode Taisen Bardigun - English v1.1",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.1",
+        "published_at": "2026-12-31T00:40:19Z",
+        "prerelease": false,
+        "asset_name": "barcode-bardigun-en-v1.1.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/barcode-bardigun-v1.1/barcode-bardigun-en-v1.1.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:975013843:2026-12-31T00:40:18Z:168009",
+        "release_notes": "Apply `barcode-bardigun-en-v1.1.bps` to **Barcode Taisen Bardigun (Japan) (Rev 1)**, CRC32 `F6D291A9`. The patched ROM has CRC32 `BF0D5B5D`.\n\nGame page, patching instructions and how to play without a barcode reader\n\n**Changes in v1.1**\n\nVersion 1.1 keeps dialogue and barcode instructions on screen until you can read them. The blinking name cursor leaves the last letter visible. Long names fit beside portraits, in team lists and under the Data and Order selectors. Menu labels line up with the numbers beside them and leave space for the cursor. Opening the Office or switching battle menus no longer flashes Japanese letters. Closing scanner help restores the original labels, and the battle skill viewer opens without garbled text. The Run minigame now shows START and GOAL in English. Results in the Library, Dojo, Training and Run now say how much each stat increased, even with a long nickname.\n\n**What we checked and what we missed**\n\n* We compared Japanese and English screens in emulators. The new-game script ran for about seven minutes before branching into separate tests. We did not replay the full first 90 minutes, every story branch, the ending or credits. We opened all 40 episode cards using shortcuts, without triggering every calendar event or gender-specific branch through play.\n* We checked the dialogue waits separately. We did not check every timed message or result for feeding, illness, healing, full farms, empty egg supplies, death, evolution, training, minigames, …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "5a2185098a517f94",
@@ -18154,6 +18208,114 @@
         "release_notes": "**Konchuu Hakase 3** (J-Wing, 2001; \"Bug Professor 3\" in this translation) is about a boy, his net and more than 200 real insects. It is summer, school is out, and the bugs are vanishing from town. You walk through streets, parks, swamps and deep woods, catch beetles, butterflies, cicadas and dragonflies with the right swing of the net, fill the Insect Guide and take part in Bug Battles, where the biggest or most beautiful catch wins.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Konchuu Hakase 3 (Japan)*, 2 MB, CRC32 380F19ED) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KonchuuHakase3.GBC.EN.v0.9.bps` | normal | FA420FCA |\n| `KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 07CAA293 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.bps\" \"Konchuu Hakase 3 (Japan).gbc\" \"Konchuu Hakase 3 (EN v0.9).gbc\"\n    flips --apply \"KonchuuHakase3.GBC.EN.v0.9.ALL.CAPS.bps\" …"
       },
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "b022109d52a24c80",
+      "game": "Koushien Pocket",
+      "variant": "KoushienPocket.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6910FF3A",
+      "target_crc32": "51DD08FA",
+      "source_rom": {
+        "crc32": "6910FF3A",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Koushien Pocket (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "51DD08FA",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+      "size": 568149,
+      "sha256": "b022109d52a24c806e4d1cc473ce45b90b542b9675bbdcb0068496dbc3ed2c7f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "3BBF78B8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KoushienPocketGBC_0.9",
+        "release_name": "[GBC Release] Koushien Pocket (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9",
+        "published_at": "2026-12-31T01:47:39Z",
+        "prerelease": false,
+        "asset_name": "KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:975287915:2026-12-31T01:47:17Z:568149",
+        "release_notes": "**Koushien Pocket** (Magical Company, 1999) lets you coach a high school baseball team. Choose one of 4089 schools from all over Japan, play practice games week after week, and lead your team through the qualifiers to the big tournament at Koshien Stadium. Third-years graduate in spring, new players arrive, and the manager of the club cheers you on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koushien Pocket (Japan) (GB Compatible)*, 1 MB, CRC32 6910FF3A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KoushienPocket.EN.v0.9.bps` | normal | C090FAC1 |\n| `KoushienPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 51DD08FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KoushienPocket.EN.v0.9.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9).gbc\"\n    flips --apply \"KoushienPocket.EN.v0.9.ALL.CAPS.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "ceed2af2316b0ab8",
+      "game": "Koushien Pocket",
+      "variant": "KoushienPocket.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6910FF3A",
+      "target_crc32": "C090FAC1",
+      "source_rom": {
+        "crc32": "6910FF3A",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Koushien Pocket (Japan) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "C090FAC1",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "KoushienPocket.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.bps",
+      "size": 561664,
+      "sha256": "ceed2af2316b0ab8bb7cc870af1c4e75df48febdbcffd501390fcc8645a92d70",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "92101B18",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KoushienPocketGBC_0.9",
+        "release_name": "[GBC Release] Koushien Pocket (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9",
+        "published_at": "2026-12-31T01:47:39Z",
+        "prerelease": false,
+        "asset_name": "KoushienPocket.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:975288178:2026-12-31T01:47:18Z:561664",
+        "release_notes": "**Koushien Pocket** (Magical Company, 1999) lets you coach a high school baseball team. Choose one of 4089 schools from all over Japan, play practice games week after week, and lead your team through the qualifiers to the big tournament at Koshien Stadium. Third-years graduate in spring, new players arrive, and the manager of the club cheers you on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koushien Pocket (Japan) (GB Compatible)*, 1 MB, CRC32 6910FF3A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KoushienPocket.EN.v0.9.bps` | normal | C090FAC1 |\n| `KoushienPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 51DD08FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KoushienPocket.EN.v0.9.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9).gbc\"\n    flips --apply \"KoushienPocket.EN.v0.9.ALL.CAPS.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9 ALL …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "cb8c74ab2db2a3ef",
@@ -38504,7 +38666,7 @@
       "version": "1.2",
       "language": "en",
       "platform": "gbc",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -38602,6 +38764,59 @@
         "release_notes": "Update to the English translation of **Shin Megami Tensei: Devil Children - White Book** (Game Boy Color, Japan).\n\n* Fixed: the heading of some choice boxes (\"What will you do?\") was too wide and overwrote the digit 0. Menus, prices and the save screen then showed odd marks in its place until the game reloaded its symbols. The heading now reads \"What now?\".\n\nApply `devil-children-white-en-1.2.bps` to your own copy of the Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `5EFA838D`.\n\nSaves from v1.0 and v1.1 carry over (use the in-game save, not an emulator save state).\n\nScreenshots, known issues and how it was made: game page."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "c066e839ef754798",
+      "game": "Shin Megami Tensei: Devil Children",
+      "variant": "devil-children-red-en-1.3",
+      "version": "1.3",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "F90C4977",
+      "target_crc32": "A557B587",
+      "source_rom": {
+        "crc32": "F90C4977",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "A557B587",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "devil-children-red-en-1.3.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.3/devil-children-red-en-1.3.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-red-v1.3/devil-children-red-en-1.3.bps",
+      "size": 223777,
+      "sha256": "c066e839ef75479877ddaf01910a16baa2fd5d9bc8f5fe39c190d5273cc2ea60",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "D6FB8A92",
+      "patch_checksum_ok": true,
+      "bps_metadata": "devil-children-red-en-1.3 - English translation",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "devil-children-red-v1.3",
+        "release_name": "Shin Megami Tensei: Devil Children - Red Book v1.3",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.3",
+        "published_at": "2026-12-31T01:19:46Z",
+        "prerelease": false,
+        "asset_name": "devil-children-red-en-1.3.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/devil-children-red-v1.3/devil-children-red-en-1.3.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:975177254:2026-12-31T01:19:45Z:223777",
+        "release_notes": "This update to the AI-assisted English translation of **Shin Megami Tensei: Devil Children - Red Book** for Game Boy Color fixes two display problems.\n\n* The Devidas Combo list now says “Combos” in place of garbled letters.\n* Removed stray question marks before twelve skill names, including Escape and Guard Up.\n\nApply `devil-children-red-en-1.3.bps` to your own Japanese ROM (CRC32 `F90C4977`, 2 MB). The patched ROM is 4 MB with CRC32 `A557B587`. Use an in-game save to carry over progress from v1.2.\n\n**What we checked for v1.3**\n\nWe compared Japanese and English screens in an emulator. We opened all 25 Devidas combos and their partner lists, including scrolling past both ends. We also drew all 160 skill names directly. We don't know whether the twelve corrected names appear in normal play.\n\n* The new game run reached the charm scene in the school hallway. We used saved states and direct calls for later screens and the staff roll. We did not replay the full first 90 minutes, all tutorials and modes, later story branches, chapter cards or endings, including Deep Hole.\n* The game looked up 806 of 4,301 messages during testing, including messages we called directly. We did not see the other 3,495 in context.\n* We sampled battles, shops, items, saves and debug menus. We did not try every battle outcome, item drop, shop stock, party, bag, bank, destination, save slot or error. We checked only some filtered lists, popups, nested debug options, event choices and timed or scrolling …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "f4d4e7f84680d3a2",

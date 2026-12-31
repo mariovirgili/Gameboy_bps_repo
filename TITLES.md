@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 254 |
+| Game Boy Color | 385 | 255 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (360)
+## Titles with translation patches (361)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -29,7 +29,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
 | ✅ | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | Game Boy Color | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | Bakuten Shoot Beyblade | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
-| ✅ | Barcode Taisen Bardigun | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
+| ✅ | Barcode Taisen Bardigun | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.1) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
 | ✅ | Battle Fishers | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | Beatmania GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9) |
@@ -182,6 +182,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Konchuu Hakase 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
 | ✅ | Konchuu Hakase 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 | ✅ | Koukiatsu Boy | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1) |
+| ✅ | Koushien Pocket | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9) |
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1) |
 | ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
@@ -316,7 +317,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
-| ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2) |
+| ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.3) |
 | ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
 | ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3) |
@@ -879,7 +880,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu** | `92C8B9B5` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | **Bakuten Shoot Beyblade** | `BC306EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
 |  | Balloon Fight GB | `D2AF64CE` | — |
-| ✅ | **Barcode Taisen Bardigun** | `DDFCF4B7` `F6D291A9` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.0) |
+| ✅ | **Barcode Taisen Bardigun** | `DDFCF4B7` `F6D291A9` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.1) |
 | ✅ | **Battle Fishers** | `C99CF3C5` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BattleFishersGBC_0.9) |
 | ✅ | **Beatmania GB** | `0D9CB195` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGBC_0.9) |
 | ✅ | **Beatmania GB - Gotcha Mix 2** | `B92A6D16` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeatmaniaGBGotchaMix2GBC_0.9) |
@@ -1055,7 +1056,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Konchuu Hakase 2** | `B6381744` `D390430E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
 | ✅ | **Konchuu Hakase 3** | `380F19ED` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 |  | Koto Battle - Tengai no Moribito | `430EB1E1` | — |
-|  | Koushien Pocket | `6910FF3A` | — |
+| ✅ | **Koushien Pocket** | `6910FF3A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9) |
 |  | Little Magic | `CA38283D` | — |
 | ✅ | **Lode Runner - Domudomu Dan no Yabou** | `ECEAB84E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | **Lodoss-tou Senki - Eiyuu Kishiden GB** | `66E166BB` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
@@ -1186,7 +1187,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori** | `23FA5F53` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** | `EF10272E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** | `5730393D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
-| ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.2) |
+| ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.3) |
 |  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
 | ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
 | ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |

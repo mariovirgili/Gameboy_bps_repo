@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6910FF3A"
+ },
+ "crc32": "6910FF3A",
+ "size": 1048576,
+ "names": [
+  "Koushien Pocket",
+  "Koushien Pocket (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "ceed2af2316b0ab8",
+   "game": "Koushien Pocket",
+   "variant": "KoushienPocket.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6910FF3A",
+   "target_crc32": "C090FAC1",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.bps",
+   "sha256": "ceed2af2316b0ab8bb7cc870af1c4e75df48febdbcffd501390fcc8645a92d70",
+   "size": 561664,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9",
+   "notes": "**Koushien Pocket** (Magical Company, 1999) lets you coach a high school baseball team. Choose one of 4089 schools from all over Japan, play practice games week after week, and lead your team through the qualifiers to the big tournament at Koshien Stadium. Third-years graduate in spring, new players arrive, and the manager of the club cheers you on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koushien Pocket (Japan) (GB Compatible)*, 1 MB, CRC32 6910FF3A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KoushienPocket.EN.v0.9.bps` | normal | C090FAC1 |\n| `KoushienPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 51DD08FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KoushienPocket.EN.v0.9.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9).gbc\"\n    flips --apply \"KoushienPocket.EN.v0.9.ALL.CAPS.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9 ALL …"
+  },
+  {
+   "id": "b022109d52a24c80",
+   "game": "Koushien Pocket",
+   "variant": "KoushienPocket.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6910FF3A",
+   "target_crc32": "51DD08FA",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KoushienPocketGBC_0.9/KoushienPocket.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b022109d52a24c806e4d1cc473ce45b90b542b9675bbdcb0068496dbc3ed2c7f",
+   "size": 568149,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9",
+   "notes": "**Koushien Pocket** (Magical Company, 1999) lets you coach a high school baseball team. Choose one of 4089 schools from all over Japan, play practice games week after week, and lead your team through the qualifiers to the big tournament at Koshien Stadium. Third-years graduate in spring, new players arrive, and the manager of the club cheers you on.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Koushien Pocket (Japan) (GB Compatible)*, 1 MB, CRC32 6910FF3A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KoushienPocket.EN.v0.9.bps` | normal | C090FAC1 |\n| `KoushienPocket.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 51DD08FA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KoushienPocket.EN.v0.9.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9).gbc\"\n    flips --apply \"KoushienPocket.EN.v0.9.ALL.CAPS.bps\" \"Koushien Pocket (Japan) (GB Compatible).gbc\" \"Koushien Pocket (EN v0.9 ALL …"
+  }
+ ],
+ "produced_by": []
+}
