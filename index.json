@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T21:59:14+00:00",
+  "generated_at": "2026-12-31T23:25:45+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -32670,10 +32670,10 @@
       "first_seen": "2026-12-31"
     },
     {
-      "id": "1a46a534aa4919cd",
+      "id": "a3f9b24ccb617d0c",
       "game": "Perfect Choro Q",
-      "variant": "Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS",
-      "version": "0.9.4",
+      "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS",
+      "version": "0.9.5",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -32683,7 +32683,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "AFA1AAC3",
-      "target_crc32": "7B871BE7",
+      "target_crc32": "7CF01A10",
       "source_rom": {
         "crc32": "AFA1AAC3",
         "size": 2097152,
@@ -32691,19 +32691,19 @@
         "name": "Perfect Choro Q (Japan).gbc"
       },
       "target_rom": {
-        "crc32": "7B871BE7",
+        "crc32": "7CF01A10",
         "size": 4194304,
         "crc32_from": "bps"
       },
-      "file_name": "Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps",
-      "size": 87121,
-      "sha256": "1a46a534aa4919cdddd7a35f3afbe6e299599ac6fa7cb60bf660f7648db35398",
+      "file_name": "Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
+      "size": 87271,
+      "sha256": "a3f9b24ccb617d0c526c3a1aa0f95e7a6f47e1b9f5930044aa57da41d2927c8a",
       "patch_crc32": "2144DF1C",
       "source_size": 2097152,
       "target_size": 4194304,
-      "patch_crc32_footer": "031EF653",
+      "patch_crc32_footer": "EF8264AC",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -32711,23 +32711,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PerfectChoroQGBC_0.9",
-        "release_name": "[GBC Release] Perfect Choro Q (Game Boy Color) - English v0.9.4",
+        "release_name": "[GBC Release] Perfect Choro Q (Game Boy Color) - English v0.9.5",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
         "published_at": "2026-12-18T18:17:45Z",
         "prerelease": false,
-        "asset_name": "Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps",
+        "asset_name": "Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:980418395:2026-12-31T21:57:38Z:87121",
-        "release_notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.4.bps` | mixed case | 4E9961A8 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 7B871BE7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.4.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:980727920:2026-12-31T23:24:16Z:87271",
+        "release_notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
       },
       "first_seen": "2026-12-31"
     },
     {
-      "id": "532986068e05855d",
+      "id": "8bf45ca4d3de4e59",
       "game": "Perfect Choro Q",
-      "variant": "Perfect.Choro.Q.GBC.EN.v0.9.4",
-      "version": "0.9.4",
+      "variant": "Perfect.Choro.Q.GBC.EN.v0.9.5",
+      "version": "0.9.5",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -32737,7 +32737,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "AFA1AAC3",
-      "target_crc32": "4E9961A8",
+      "target_crc32": "C937B13E",
       "source_rom": {
         "crc32": "AFA1AAC3",
         "size": 2097152,
@@ -32745,19 +32745,19 @@
         "name": "Perfect Choro Q (Japan).gbc"
       },
       "target_rom": {
-        "crc32": "4E9961A8",
+        "crc32": "C937B13E",
         "size": 4194304,
         "crc32_from": "bps"
       },
-      "file_name": "Perfect.Choro.Q.GBC.EN.v0.9.4.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.bps",
-      "size": 87339,
-      "sha256": "532986068e05855d0e534c2d34488f1cac89402fc7d553e7d594f51de6190f60",
+      "file_name": "Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
+      "size": 87469,
+      "sha256": "8bf45ca4d3de4e59c048cdb0174f5e45ea14d254d30bb90b0aeaac890c34f63e",
       "patch_crc32": "2144DF1C",
       "source_size": 2097152,
       "target_size": 4194304,
-      "patch_crc32_footer": "FAB8DE61",
+      "patch_crc32_footer": "650C1A67",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -32765,15 +32765,15 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "PerfectChoroQGBC_0.9",
-        "release_name": "[GBC Release] Perfect Choro Q (Game Boy Color) - English v0.9.4",
+        "release_name": "[GBC Release] Perfect Choro Q (Game Boy Color) - English v0.9.5",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9",
         "published_at": "2026-12-18T18:17:45Z",
         "prerelease": false,
-        "asset_name": "Perfect.Choro.Q.GBC.EN.v0.9.4.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.4.bps",
+        "asset_name": "Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PerfectChoroQGBC_0.9/Perfect.Choro.Q.GBC.EN.v0.9.5.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:980418458:2026-12-31T21:57:39Z:87339",
-        "release_notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.4.bps` | mixed case | 4E9961A8 |\n| `Perfect.Choro.Q.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | 7B871BE7 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.4.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:980727972:2026-12-31T23:24:16Z:87469",
+        "release_notes": "**Perfect Choro Q** is Takara's 2000 Game Boy Color racing RPG, released only in Japan. You are a little Choro Q car living on Choro Q Farm, out in the sticks of Choro Q World. You drive around the map, talk to the other cars, collect Choro Q Coins and Stamps, buy and fit parts, bet parts in Local Races and enter the Grand Prix races of every area, from the Farm and the Village to the Scorching Desert, the Mystic Ruins and Choro Q Castle. Sea, Land and Sky Parts let you cross the sea, wasteland and cliffs, and the Perfect Body evolves your car.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Perfect Choro Q (Japan).gbc* (No-Intro, 2 MB, CRC32 AFA1AAC3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM. The patched ROM is 4 MB, because the English text uses new banks.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.bps` | mixed case | C937B13E |\n| `Perfect.Choro.Q.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | 7CF01A10 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Perfect.Choro.Q.GBC.EN.v0.9.5.bps\" \"Perfect Choro Q (Japan).gbc\" \"Perfect …"
       },
       "first_seen": "2026-12-31"
     },
