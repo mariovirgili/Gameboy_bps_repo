@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 264 |
+| Game Boy Color | 385 | 265 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (374)
+## Titles with translation patches (375)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -269,6 +269,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Otogibanashi Taisen | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/otogibanashi-taisen-v1.0.2) |
 | ✅ | Ou Dorobou Jing - Angel Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2) |
 | ✅ | Ou Dorobou Jing - Devil Version | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2) |
+| ✅ | Pachinko CR Mouretsu Genshijin T | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9) |
 | ✅ | Pachipachi Pachisurou - New Pulsar Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
 | ✅ | Perfect Choro Q | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |
 | ✅ | Pia Carrot e Youkoso!! 2.2 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pia-carrot-v1.0.1) |
@@ -1141,7 +1142,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Ou Dorobou Jing - Angel Version** | `D47C0DCF` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-angel-v1.0.2) |
 | ✅ | **Ou Dorobou Jing - Devil Version** | `2A39A874` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2) |
 |  | Owarai Yoiko no Geemumichi - Oyaji Sagashite 3 Choume | `3F635A4F` | — |
-|  | Pachinko CR Mouretsu Genshijin T | `F75E269E` | — |
+| ✅ | **Pachinko CR Mouretsu Genshijin T** | `F75E269E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9) |
 |  | Pachinko Hisshou Guide - Data no Ousama | `1A631BAB` | — |
 | ✅ | **Pachipachi Pachisurou - New Pulsar Hen** | `1E443D1B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PachiPachiPachisuroGBC_0.9) |
 | ✅ | **Perfect Choro Q** | `AFA1AAC3` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PerfectChoroQGBC_0.9) |

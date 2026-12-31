@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F75E269E"
+ },
+ "crc32": "F75E269E",
+ "size": 1048576,
+ "names": [
+  "Pachinko CR Mouretsu Genshijin T",
+  "Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "0526bdeca54b41a6",
+   "game": "Pachinko CR Mouretsu Genshijin T",
+   "variant": "WildCaveman.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F75E269E",
+   "target_crc32": "7F0E7EF0",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.bps",
+   "sha256": "0526bdeca54b41a60a056403a0154772b688c78628f8c9657995a8f530426805",
+   "size": 7293,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+   "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
+  },
+  {
+   "id": "d96c98eb2719322e",
+   "game": "Pachinko CR Mouretsu Genshijin T",
+   "variant": "WildCaveman.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F75E269E",
+   "target_crc32": "AE27185A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "d96c98eb2719322ec5577362333a0d260a3d46eb53d0262273b24a57779875a3",
+   "size": 7490,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+   "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
+  }
+ ],
+ "produced_by": []
+}

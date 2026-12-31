@@ -21309,6 +21309,34 @@
     }
    ]
   },
+  "7F0E7EF0": {
+   "crc32": "7F0E7EF0",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0526bdeca54b41a6",
+     "game": "Pachinko CR Mouretsu Genshijin T",
+     "variant": "WildCaveman.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F75E269E",
+     "target_crc32": "7F0E7EF0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.bps",
+     "sha256": "0526bdeca54b41a60a056403a0154772b688c78628f8c9657995a8f530426805",
+     "size": 7293,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+     "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
+    }
+   ]
+  },
   "7FBF6670": {
    "crc32": "7FBF6670",
    "size": 524288,
@@ -29690,6 +29718,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SylvanianFamilies3GBC_0.9",
      "notes": "**Sylvanian Families 3 - Hourglass of the Starry Night** (*Hoshi Furu Yoru no Sunadokei*) is a 2001 game by Epoch for the Game Boy Color, released only in Japan. The stars have vanished from the sky over Sylvania Village. In the first chapters you play the Mouse Boy, the Ivory Rabbit Girl, the Cottontail Boy and the Chipmunk Girl, then the little Tabby Girl. The fairies give you the Hourglass of Time, and with it you travel into the past of the village to bring the stars back. Along the way there are lessons at school, flowers to grow, furniture to build, clothes to try on and many mini-games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sylvanian Families 3 - Hoshi Furu Yoru no Sunadokei (Japan)*, 2 MB, CRC32 ABF32B8B) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. The patched ROM is 4 MB.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Sylvanian.Families.3.GBC.EN.v0.9.bps` | normal | AE0F1C00 |\n| `Sylvanian.Families.3.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5A54502E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Sylvanian.Families.3.GBC.EN.v0.9.bps\" \"Sylvanian Families 3 - Hoshi Furu Yoru no …"
+    }
+   ]
+  },
+  "AE27185A": {
+   "crc32": "AE27185A",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d96c98eb2719322e",
+     "game": "Pachinko CR Mouretsu Genshijin T",
+     "variant": "WildCaveman.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F75E269E",
+     "target_crc32": "AE27185A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d96c98eb2719322ec5577362333a0d260a3d46eb53d0262273b24a57779875a3",
+     "size": 7490,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+     "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
     }
    ]
   },
@@ -44546,6 +44602,57 @@
      "notes": "## Evangelion Mahjong v1.0.3\n\nThe monochrome Game Boy warning now shows the English subtitle and complete striped border.\nThe boot screen names Studio Saizensen in English. The main menu shows the whole heading\neven when both Continue and the hidden Test Mode are available.\n\nThe final Gauntlet match now reads “Air / My Purest Heart for You”.\nThe debug luck tables keep equal-length numbers aligned across rows.\n\nThe Pocket Printer now prints English copyright lines on Rei, Asuka and Kaworu's cards.\nThe unused Stars command also shows its missing-module message in English.\nThe printouts and link play were checked in emulation.\n\nNot tested on real hardware.\nNot played through by hand.\n\nSome scenes and hidden menus required forced game states. Both Scenario and Suspend saves from v1.0.2 resumed in the emulator.\n\nApply `evangelion-mahjong-en-1.0.3.bps` to a fresh copy of the Japanese ROM (CRC32 `5337FF55`). The English ROM has CRC32 `F74634D3`.\n\nPatch instructions, screenshots, and secrets"
     }
    ]
+  },
+  "F75E269E": {
+   "crc32": "F75E269E",
+   "size": 1048576,
+   "names": [
+    "Pachinko CR Mouretsu Genshijin T",
+    "Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)"
+   ],
+   "patches": [
+    {
+     "id": "0526bdeca54b41a6",
+     "game": "Pachinko CR Mouretsu Genshijin T",
+     "variant": "WildCaveman.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F75E269E",
+     "target_crc32": "7F0E7EF0",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.bps",
+     "sha256": "0526bdeca54b41a60a056403a0154772b688c78628f8c9657995a8f530426805",
+     "size": 7293,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+     "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
+    },
+    {
+     "id": "d96c98eb2719322e",
+     "game": "Pachinko CR Mouretsu Genshijin T",
+     "variant": "WildCaveman.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F75E269E",
+     "target_crc32": "AE27185A",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/WildCavemanGBC_0.9/WildCaveman.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "d96c98eb2719322ec5577362333a0d260a3d46eb53d0262273b24a57779875a3",
+     "size": 7490,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WildCavemanGBC_0.9",
+     "notes": "**Pachinko CR Mouretsu Genshijin T** (\"Wild Caveman T\", Hector / Konami) is a simulator of a real pachinko machine with cavemen, mammoths and a volcano. You walk through the Stone Age Mall, choose one of the machines of a hall, buy balls and try to win enough money for the next picture.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible)*, 1 MB, CRC32 F75E269E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `WildCaveman.EN.v0.9.bps` | normal | 7F0E7EF0 |\n| `WildCaveman.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | AE27185A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"WildCaveman.EN.v0.9.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9).gbc\"\n    flips --apply \"WildCaveman.EN.v0.9.ALL.CAPS.bps\" \"Pachinko CR Mouretsu Genshijin T (Japan) (GB Compatible).gbc\" \"Pachinko CR Mouretsu Genshijin T (EN v0.9 …"
+    }
+   ],
+   "produced_by": []
   },
   "F766015A": {
    "crc32": "F766015A",
