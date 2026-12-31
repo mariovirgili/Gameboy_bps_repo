@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T13:12:55+00:00",
+  "generated_at": "2026-12-31T13:49:28+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 861,
+  "count": 863,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -7026,6 +7026,114 @@
         "release_notes": "**Doraemon - Aruke Aruke Labyrinth** (\"Walk! Walk! Labyrinth\", Epoch, 1999) is a puzzle game. Nobita keeps walking on his own. You turn him around, touch clouds and use gadgets, so that he reaches the goal in time. In the story the Smoke Robot from Arabin's Lamp is hit by lightning, runs off with Shizuka, and Doraemon and the others go after him through five areas.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible)*, 1 MB, CRC32 F6D79A79) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.1.bps` | normal | E2AA4A2E |\n| `Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | 732F948D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Doraemon.Aruke.Aruke.Labyrinth.GBC.EN.v0.9.1.bps\" \"Doraemon - Aruke Aruke Labyrinth (Japan) (GB Compatible).gbc\" \"Doraemon - Walk Walk Labyrinth (EN v0.9.1).gbc\"\n   …"
       },
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "9b20ec652b731b05",
+      "game": "Doraemon no Study Boy - Kanji Yomikaki Master",
+      "variant": "StudyBoyKanji.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "70156DA7",
+      "target_crc32": "46E2710A",
+      "source_rom": {
+        "crc32": "70156DA7",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Doraemon no Study Boy - Kanji Yomikaki Master (Japan)"
+      },
+      "target_rom": {
+        "crc32": "46E2710A",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+      "size": 187637,
+      "sha256": "9b20ec652b731b0563b59cb17a74672ff58a00387c121dbcecef7ec36dc9c665",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "81E7E8AB",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "StudyBoyKanjiGBC_0.9",
+        "release_name": "[GBC Release] Doraemon no Study Boy - Kanji Yomikaki Master (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9",
+        "published_at": "2026-12-31T13:47:12Z",
+        "prerelease": false,
+        "asset_name": "StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978297214:2026-12-31T13:46:50Z:187637",
+        "release_notes": "**Doraemon no Study Boy - Kanji Yomikaki Master** (Shogakukan) teaches the 240 kanji of the first two years of Japanese primary school. You choose the kana that spell the reading of a kanji inside a word, or tell in which order its strokes are written. There are courses for grade 1 and 2, a master course, a dictionary with stroke order and readings, and two games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy - Kanji Yomikaki Master (Japan)*, 1 MB, CRC32 70156DA7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoyKanji.EN.v0.9.bps` | normal | 004D643E |\n| `StudyBoyKanji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 46E2710A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoyKanji.EN.v0.9.bps\" \"Doraemon no Study Boy - Kanji Yomikaki Master (Japan).gbc\" \"Doraemon no Study Boy - Kanji Yomikaki Master (EN v0.9).gbc\"\n    flips --apply \"StudyBoyKanji.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+      },
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "9c02ebf68ad18e2f",
+      "game": "Doraemon no Study Boy - Kanji Yomikaki Master",
+      "variant": "StudyBoyKanji.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "70156DA7",
+      "target_crc32": "004D643E",
+      "source_rom": {
+        "crc32": "70156DA7",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Doraemon no Study Boy - Kanji Yomikaki Master (Japan)"
+      },
+      "target_rom": {
+        "crc32": "004D643E",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "StudyBoyKanji.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.bps",
+      "size": 179922,
+      "sha256": "9c02ebf68ad18e2f2fb82ecf2948cf5cbde6ba92fff1ae7cb8d7b0511b2a9c4b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "5939B5F5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "StudyBoyKanjiGBC_0.9",
+        "release_name": "[GBC Release] Doraemon no Study Boy - Kanji Yomikaki Master (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9",
+        "published_at": "2026-12-31T13:47:12Z",
+        "prerelease": false,
+        "asset_name": "StudyBoyKanji.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:978297344:2026-12-31T13:46:51Z:179922",
+        "release_notes": "**Doraemon no Study Boy - Kanji Yomikaki Master** (Shogakukan) teaches the 240 kanji of the first two years of Japanese primary school. You choose the kana that spell the reading of a kanji inside a word, or tell in which order its strokes are written. There are courses for grade 1 and 2, a master course, a dictionary with stroke order and readings, and two games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy - Kanji Yomikaki Master (Japan)*, 1 MB, CRC32 70156DA7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoyKanji.EN.v0.9.bps` | normal | 004D643E |\n| `StudyBoyKanji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 46E2710A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoyKanji.EN.v0.9.bps\" \"Doraemon no Study Boy - Kanji Yomikaki Master (Japan).gbc\" \"Doraemon no Study Boy - Kanji Yomikaki Master (EN v0.9).gbc\"\n    flips --apply \"StudyBoyKanji.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+      },
+      "first_seen": "2026-12-31"
     },
     {
       "id": "2e7a0d029c057327",

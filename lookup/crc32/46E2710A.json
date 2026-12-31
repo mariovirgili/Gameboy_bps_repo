@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "46E2710A"
+ },
+ "crc32": "46E2710A",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9b20ec652b731b05",
+   "game": "Doraemon no Study Boy - Kanji Yomikaki Master",
+   "variant": "StudyBoyKanji.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "70156DA7",
+   "target_crc32": "46E2710A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/StudyBoyKanjiGBC_0.9/StudyBoyKanji.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "9b20ec652b731b0563b59cb17a74672ff58a00387c121dbcecef7ec36dc9c665",
+   "size": 187637,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9",
+   "notes": "**Doraemon no Study Boy - Kanji Yomikaki Master** (Shogakukan) teaches the 240 kanji of the first two years of Japanese primary school. You choose the kana that spell the reading of a kanji inside a word, or tell in which order its strokes are written. There are courses for grade 1 and 2, a master course, a dictionary with stroke order and readings, and two games.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Study Boy - Kanji Yomikaki Master (Japan)*, 1 MB, CRC32 70156DA7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `StudyBoyKanji.EN.v0.9.bps` | normal | 004D643E |\n| `StudyBoyKanji.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 46E2710A |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"StudyBoyKanji.EN.v0.9.bps\" \"Doraemon no Study Boy - Kanji Yomikaki Master (Japan).gbc\" \"Doraemon no Study Boy - Kanji Yomikaki Master (EN v0.9).gbc\"\n    flips --apply \"StudyBoyKanji.EN.v0.9.ALL.CAPS.bps\" \"Doraemon no …"
+  }
+ ]
+}

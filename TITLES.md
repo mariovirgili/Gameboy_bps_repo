@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 107 |
-| Game Boy Color | 385 | 262 |
+| Game Boy Color | 385 | 263 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (369)
+## Titles with translation patches (370)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -82,6 +82,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1) |
 | ✅ | Doraemon no Quiz Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
 | ✅ | Doraemon no Study Boy - Gakushuu Kanji Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
+| ✅ | Doraemon no Study Boy - Kanji Yomikaki Master | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9) |
 | ✅ | Doraemon no Study Boy - Kuku Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |
 | ✅ | Downtown - Nekketsu Koushinkyoku - Dokodemo Daiundoukai | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/daiundoukai-v1.0) |
 | ✅ | Dr. Rin ni Kiitemite! - Koi no Rin Fuusui | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9) |
@@ -946,7 +947,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Doraemon no Quiz Boy** | `3BBF9EA8` `915356E3` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
 |  | Doraemon no Quiz Boy 2 | `9E80199A` | — |
 | ✅ | **Doraemon no Study Boy - Gakushuu Kanji Game** | `67413F65` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
-|  | Doraemon no Study Boy - Kanji Yomikaki Master | `70156DA7` | — |
+| ✅ | **Doraemon no Study Boy - Kanji Yomikaki Master** | `70156DA7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9) |
 | ✅ | **Doraemon no Study Boy - Kuku Game** | `A8A353D8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |
 | ✅ | **Dr. Rin ni Kiitemite! - Koi no Rin Fuusui** | `EC168A61` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DrRinGBC_0.9) |
 | ✅ | **DT - Lords of Genomes** | `42CEB854` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dt-lords-of-genomes-v1.0.2) |
