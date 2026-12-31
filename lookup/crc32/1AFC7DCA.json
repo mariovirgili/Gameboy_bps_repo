@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1AFC7DCA"
+ },
+ "crc32": "1AFC7DCA",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a33737870c16e855",
+   "game": "Seme COM Dungeon: Drururuaga",
+   "variant": "drururuaga-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0B1B928C",
+   "target_crc32": "1AFC7DCA",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/drururuaga-v1.0.1/drururuaga-en-1.0.1.bps",
+   "sha256": "a33737870c16e8554f1594338c351238fe524ba5590c0bd44160cde2edc75b20",
+   "size": 232156,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1",
+   "notes": "# Seme COM Dungeon: Drururuaga 1.0.1\n\nApply `drururuaga-en-1.0.1.bps` to the original Japanese Game Boy Color ROM (CRC32 `0B1B928C`). The English result has CRC32 `1AFC7DCA`.\n\n## Changes since 1.0\n\n- Both the player and deck keyboards skip empty cells. Backspace now removes the final “s” of the default name Gils first.\n- Names with slashes fit in dialogue, even with eight slashes in a row.\n- The hidden battle menu uses “Std.” so the Fast cursor leaves the other setting readable.\n- The eight World captions have clean backgrounds on monochrome Game Boy. The nine “Under Construction” gallery images retain their white background on Game Boy Color.\n\n## Testing and limits\n\nEmulator checks included all 218 Card List entries and 440 detail pages, both keyboards in color and monochrome, the 108 gallery pictures, and the staff roll. Some screens were opened with test flags. The dialogue window was checked separately for every story record.\n\nThe following parts were not replayed in full for this update.\n\n- A continuous first 90 minutes, every tutorial and story branch, all world maps, the later campaign including Worlds 5–8, hard mode, unlock conditions and the narrative ending.\n- Linked VS and Trade after connection, including rules, wagers, opponent data, transfers, results, rewards and failures.\n- Every battle inspection, hand and equipment action, variable message, result and reward. Training positions were opened with flags. Full Training battles and wagers remain outside the …"
+  }
+ ]
+}

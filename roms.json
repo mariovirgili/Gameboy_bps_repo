@@ -1742,13 +1742,33 @@
    ],
    "patches": [
     {
+     "id": "a33737870c16e855",
+     "game": "Seme COM Dungeon: Drururuaga",
+     "variant": "drururuaga-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B1B928C",
+     "target_crc32": "1AFC7DCA",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/drururuaga-v1.0.1/drururuaga-en-1.0.1.bps",
+     "sha256": "a33737870c16e8554f1594338c351238fe524ba5590c0bd44160cde2edc75b20",
+     "size": 232156,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1",
+     "notes": "# Seme COM Dungeon: Drururuaga 1.0.1\n\nApply `drururuaga-en-1.0.1.bps` to the original Japanese Game Boy Color ROM (CRC32 `0B1B928C`). The English result has CRC32 `1AFC7DCA`.\n\n## Changes since 1.0\n\n- Both the player and deck keyboards skip empty cells. Backspace now removes the final “s” of the default name Gils first.\n- Names with slashes fit in dialogue, even with eight slashes in a row.\n- The hidden battle menu uses “Std.” so the Fast cursor leaves the other setting readable.\n- The eight World captions have clean backgrounds on monochrome Game Boy. The nine “Under Construction” gallery images retain their white background on Game Boy Color.\n\n## Testing and limits\n\nEmulator checks included all 218 Card List entries and 440 detail pages, both keyboards in color and monochrome, the 108 gallery pictures, and the staff roll. Some screens were opened with test flags. The dialogue window was checked separately for every story record.\n\nThe following parts were not replayed in full for this update.\n\n- A continuous first 90 minutes, every tutorial and story branch, all world maps, the later campaign including Worlds 5–8, hard mode, unlock conditions and the narrative ending.\n- Linked VS and Trade after connection, including rules, wagers, opponent data, transfers, results, rewards and failures.\n- Every battle inspection, hand and equipment action, variable message, result and reward. Training positions were opened with flags. Full Training battles and wagers remain outside the …"
+    },
+    {
      "id": "967bbbbe54921b7f",
      "game": "Seme COM Dungeon: Drururuaga",
      "variant": "drururuaga-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B1B928C",
@@ -2366,7 +2386,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2D439D0D",
@@ -2467,7 +2487,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D83A5E8",
@@ -4292,6 +4312,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/ou-dorobou-jing-devil-v1.0.2",
      "notes": "English translation patch for Ou Dorobou Jing: Devil Version (Game Boy Color). Apply ou-dorobou-jing-devil-en-v1.0.2.bps to the original Japanese ROM (CRC32 2A39A874); the patched ROM's CRC32 is 1A9AED51.\n\nFixes long skill names breaking the border of the skill name box (two are now called \"Under Thumb\" and \"King Skillsteal\"), the training day number covering the \"y\" of \"Day\", and the name entry cursor stopping on blank spots. Monster names now show in full in messages and on the training screen, and the At and Df labels no longer touch the icons beside them. Your in-game save carries over. New players should start a new save instead of reusing one from the Japanese game. Not tested on real hardware. Not played through by hand. Made with AI (Claude). Details: games/ou-dorobou-jing-devil/README.md."
+    }
+   ]
+  },
+  "1AFC7DCA": {
+   "crc32": "1AFC7DCA",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a33737870c16e855",
+     "game": "Seme COM Dungeon: Drururuaga",
+     "variant": "drururuaga-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B1B928C",
+     "target_crc32": "1AFC7DCA",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/drururuaga-v1.0.1/drururuaga-en-1.0.1.bps",
+     "sha256": "a33737870c16e8554f1594338c351238fe524ba5590c0bd44160cde2edc75b20",
+     "size": 232156,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1",
+     "notes": "# Seme COM Dungeon: Drururuaga 1.0.1\n\nApply `drururuaga-en-1.0.1.bps` to the original Japanese Game Boy Color ROM (CRC32 `0B1B928C`). The English result has CRC32 `1AFC7DCA`.\n\n## Changes since 1.0\n\n- Both the player and deck keyboards skip empty cells. Backspace now removes the final “s” of the default name Gils first.\n- Names with slashes fit in dialogue, even with eight slashes in a row.\n- The hidden battle menu uses “Std.” so the Fast cursor leaves the other setting readable.\n- The eight World captions have clean backgrounds on monochrome Game Boy. The nine “Under Construction” gallery images retain their white background on Game Boy Color.\n\n## Testing and limits\n\nEmulator checks included all 218 Card List entries and 440 detail pages, both keyboards in color and monochrome, the 108 gallery pictures, and the staff roll. Some screens were opened with test flags. The dialogue window was checked separately for every story record.\n\nThe following parts were not replayed in full for this update.\n\n- A continuous first 90 minutes, every tutorial and story branch, all world maps, the later campaign including Worlds 5–8, hard mode, unlock conditions and the narrative ending.\n- Linked VS and Trade after connection, including rules, wagers, opponent data, transfers, results, rewards and failures.\n- Every battle inspection, hand and equipment action, variable message, result and reward. Training positions were opened with flags. Full Training battles and wagers remain outside the …"
     }
    ]
   },
@@ -6870,13 +6918,33 @@
    ],
    "patches": [
     {
+     "id": "46a5f4d6336c9389",
+     "game": "Mahoujin GuruGuru",
+     "variant": "mahoujin-guruguru-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2D439D0D",
+     "target_crc32": "96034C1C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahoujin-guruguru-v1.1/mahoujin-guruguru-en-1.1.bps",
+     "sha256": "46a5f4d6336c93891a639e8b0c299ce62c6202eac576f7cee77d04e58d004064",
+     "size": 58639,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.1",
+     "notes": "Mahoujin GuruGuru v1.1 fixes the win, loss and draw messages in Kita Kita Dance and other mini-game prompts. A slash now distinguishes the digit 0 from capital O in passwords. Existing passwords still work. If a code copied from v1.0 fails, try 0 in place of O.\n\nApply `mahoujin-guruguru-en-1.1.bps` directly to the original Japanese Game Boy ROM (CRC32 `2D439D0D`). The patched ROM has CRC32 `96034C1C`.\n\nOn the Game rank screen, tap Down five times for Very easy or Up five times for Very hard. No debug menu, sound test or special password was found.\n\nScripted emulator tests covered both endings, all 64 password characters and all ten mini-games, including two-controller Super Game Boy play. Tests used direct calls for late events, alternate outcomes and unused text, and extra HP for the final victory.\n\nNot tested on real hardware.\nNot played through by hand.\n\nPatch instructions, password chart and screenshots"
+    },
+    {
      "id": "1ea924097435977f",
      "game": "Mahoujin GuruGuru",
      "variant": "mahoujin-guruguru-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2D439D0D",
@@ -7147,13 +7215,33 @@
    ],
    "patches": [
     {
+     "id": "a5587f54d56ea788",
+     "game": "Doraemon: You & Your Pet's Story",
+     "variant": "doraemon-pet-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FA46211",
+     "target_crc32": "36D3D5A8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.1/doraemon-pet-en-v1.1.bps",
+     "sha256": "a5587f54d56ea78810b3f221f8b4597d9c4e931c55f923d1d91b10182677ff4c",
+     "size": 236743,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1",
+     "notes": "# Doraemon: You & Your Pet's Story · English patch v1.1\n\nThis update fixes text that disappeared or overlapped in v1.0. All eight affected quiz questions now stay on screen with their answers. “100,000 light-years” fits on one line, and the Medium, Hard and Pro victory messages fit inside the frame.\n\nShop prices, equipment counts and BP costs now have room beside longer names. Equipping a Leather Beanbag keeps its name on one line. Scrolling now keeps each name with its price, item count or BP cost. The Card Album no longer mixes parts of two names. Closing an item or skill list restores the battle commands, even after a long scroll.\n\nApply `doraemon-pet-en-v1.1.bps` directly to the Japanese game, CRC32 `2FA46211`. The patched game has CRC32 `36D3D5A8`. Use your own copy of the game. The original English translation used AI, and Codex checked and corrected these screens. The title, default names and credits are unchanged from v1.0.\n\nThe unused developer menu includes a warp, a portrait viewer, music and sound tests. It required an emulator to open. No working button code was found.\n\n## What we checked\n\nWe compared Japanese and English screens in an emulator, including all 150 quiz questions, 450 answers, four rank clears, 24 shop inventories, 200 cards, equipment and skill lists. We checked scrolling frame by frame in both directions, including battle inventories with one and three party members. Some checks used forced game states. A separate reviewer checked the fixes. The …"
+    },
+    {
      "id": "7e8b612d3162aac4",
      "game": "Doraemon: You & Your Pet's Story",
      "variant": "doraemon-pet-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2FA46211",
@@ -8139,6 +8227,34 @@
    ],
    "produced_by": []
   },
+  "36D3D5A8": {
+   "crc32": "36D3D5A8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a5587f54d56ea788",
+     "game": "Doraemon: You & Your Pet's Story",
+     "variant": "doraemon-pet-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2FA46211",
+     "target_crc32": "36D3D5A8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.1/doraemon-pet-en-v1.1.bps",
+     "sha256": "a5587f54d56ea78810b3f221f8b4597d9c4e931c55f923d1d91b10182677ff4c",
+     "size": 236743,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1",
+     "notes": "# Doraemon: You & Your Pet's Story · English patch v1.1\n\nThis update fixes text that disappeared or overlapped in v1.0. All eight affected quiz questions now stay on screen with their answers. “100,000 light-years” fits on one line, and the Medium, Hard and Pro victory messages fit inside the frame.\n\nShop prices, equipment counts and BP costs now have room beside longer names. Equipping a Leather Beanbag keeps its name on one line. Scrolling now keeps each name with its price, item count or BP cost. The Card Album no longer mixes parts of two names. Closing an item or skill list restores the battle commands, even after a long scroll.\n\nApply `doraemon-pet-en-v1.1.bps` directly to the Japanese game, CRC32 `2FA46211`. The patched game has CRC32 `36D3D5A8`. Use your own copy of the game. The original English translation used AI, and Codex checked and corrected these screens. The title, default names and credits are unchanged from v1.0.\n\nThe unused developer menu includes a warp, a portrait viewer, music and sound tests. It required an emulator to open. No working button code was found.\n\n## What we checked\n\nWe compared Japanese and English screens in an emulator, including all 150 quiz questions, 450 answers, four rank clears, 24 shop inventories, 200 cards, equipment and skill lists. We checked scrolling frame by frame in both directions, including battle inventories with one and three party members. Some checks used forced game states. A separate reviewer checked the fixes. The …"
+    }
+   ]
+  },
   "36E781CD": {
    "crc32": "36E781CD",
    "size": 131072,
@@ -8602,13 +8718,33 @@
    ],
    "patches": [
     {
+     "id": "50b214729a85a98f",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "AE43B46E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.3/devil-children-white-en-1.3.bps",
+     "sha256": "50b214729a85a98f9a79ee2862717a5fb4d72e183ce4115ccdd2577b18b53e3b",
+     "size": 249267,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.3",
+     "notes": "This update to the AI-assisted English translation of **Shin Megami Tensei: Devil Children - White Book** for Game Boy Color fixes four display problems.\n\n* The Combo list in Devidas now says “Combos” where the heading used to show garbled letters.\n* Removed stray question marks before twelve skill names, including Escape and Guard Up.\n* Restored the space before a skill name in a battle message.\n* Translated the “Dummy” graphic in the developers’ monster viewer. We found no way to open that viewer in normal play.\n\nApply `devil-children-white-en-1.3.bps` to your own Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `AE43B46E`. Use an in-game save to carry over progress from v1.2. Start a new file if you played the Japanese game, since names in Japanese saves will display incorrectly.\n\n**What we checked for v1.3**\n\nWe compared Japanese and English screens in an emulator. We opened all 35 Devidas combos and their partner lists, all 351 entries in the main encyclopedia and all 370 numbers in the hidden monster viewer. We called the game’s drawing routines directly to check all 190 skill names and the corrected battle message. We don’t know which of the twelve corrected skill names appear in normal play. We didn’t trigger that message in a real battle.\n\n* The new game run reached the first menu at home. We used saved states and direct calls for later screens and the staff roll. We didn’t replay the full first 90 minutes, all tutorials and modes, later …"
+    },
+    {
      "id": "51a8e2d5fc9dd6ca",
      "game": "Shin Megami Tensei: Devil Children",
      "variant": "devil-children-white-en-1.2",
      "version": "1.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "39A10855",
@@ -9011,6 +9147,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9",
      "notes": "**Ganbare Goemon - Seikuushi Dynamites Arawaru!!** (*Go for it, Goemon! Space Knight Dynamites Appears!!*) is Konami's 2000 Game Boy Color action platformer, released only in Japan. Goemon is away at Japan's coin-toss championship and Ebisumaru is at the national speed-eating contest when Space Knight Dynamites arrives from Planet Conquest and sends his Robo-Cats to take over Japan, starting with Hagure Town in Oedo. Play as Goemon or Ebisumaru, switch between them, collect Lucky Cats, play the minigames and chase Dynamites from the sky fort to the moon.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Ganbare Goemon - Seikuushi Dynamites Arawaru!! (Japan).gbc* (No-Intro, 1 MB, CRC32 2EA8D9D4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps` | mixed case | 3C395101 |\n| `Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.ALL.CAPS.bps` | ALL CAPS | 4F814244 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Goemon.Seikuushi.Dynamites.GBC.EN.v0.9.3.bps\" \"Ganbare Goemon - Seikuushi …"
+    }
+   ]
+  },
+  "3C78310B": {
+   "crc32": "3C78310B",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "723a872e07bec4c4",
+     "game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+     "variant": "ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EFAD8B34",
+     "target_crc32": "3C78310B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ZenNihonShounenSoccerGBC_0.9/ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "723a872e07bec4c457dabc5d1e05b2ed3fc92c8fe8ab77e044f7a0d873b77245",
+     "size": 172856,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9",
+     "notes": "**Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** (Success, 2001), here *All-Japan Youth Soccer Cup - Aim to be No.1!*, is the game of the national soccer cup for school children. Make your own team of 20 players with faces, birthdays and best friends, or take one of 2263 clubs from all over Japan. Train week after week, play friendly matches, and win the regional, the prefectural and at last the national cup.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)*, 2 MB, CRC32 EFAD8B34) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ZenNihonShounenSoccer.EN.v0.9.bps` | normal | FE04E5EB |\n| `ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3C78310B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ZenNihonShounenSoccer.EN.v0.9.bps\" \"Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan).gbc\" \"Zen-Nihon Shounen Soccer Taikai - …"
     }
    ]
   },
@@ -9683,7 +9847,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D390430E",
@@ -15494,7 +15658,7 @@
      "version": "1.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "39A10855",
@@ -20182,13 +20346,33 @@
    ],
    "patches": [
     {
+     "id": "d8e7ed79d2c6a39c",
+     "game": "Mahjong Queen",
+     "variant": "mahjong-joou-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D83A5E8",
+     "target_crc32": "C7E06461",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahjong-joou-v1.1/mahjong-joou-en-v1.1.bps",
+     "sha256": "d8e7ed79d2c6a39c9a74f0afa15733007f52d5fe727552d67fb516ecffd07c0f",
+     "size": 159227,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.1",
+     "notes": "Mahjong Queen v1.1 fixes the score labels in hand results, Records and Match Replay. A dark outline now separates the lettering from the grey frame. Only the 17 score pictures and the ROM checksum changed.\n\nApply `mahjong-joou-en-v1.1.bps` directly to the original Japanese ROM (CRC32 `7D83A5E8`). The patched ROM has CRC32 `C7E06461`.\n\nAll 17 labels and all nine ranks in Records and Match Replay were checked in colour and monochrome. Automated tests used forced cup wins to reach the Final Stage and ending. The reviewer sampled playback in all eight replay slots and checked Super Game Boy 2 startup through the Free Play introduction.\n\nNot tested on real hardware.\nNot played through by hand.\n\nThe cartridge contains an unused English developer menu and sound test. No button code to open them was found.\n\nPatch instructions and screenshots"
+    },
+    {
      "id": "c593567be947b774",
      "game": "Mahjong Queen",
      "variant": "mahjong-joou-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "7D83A5E8",
@@ -20427,7 +20611,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2FA46211",
@@ -24176,6 +24360,34 @@
    ],
    "produced_by": []
   },
+  "96034C1C": {
+   "crc32": "96034C1C",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "46a5f4d6336c9389",
+     "game": "Mahoujin GuruGuru",
+     "variant": "mahoujin-guruguru-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2D439D0D",
+     "target_crc32": "96034C1C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahoujin-guruguru-v1.1/mahoujin-guruguru-en-1.1.bps",
+     "sha256": "46a5f4d6336c93891a639e8b0c299ce62c6202eac576f7cee77d04e58d004064",
+     "size": 58639,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.1",
+     "notes": "Mahoujin GuruGuru v1.1 fixes the win, loss and draw messages in Kita Kita Dance and other mini-game prompts. A slash now distinguishes the digit 0 from capital O in passwords. Existing passwords still work. If a code copied from v1.0 fails, try 0 in place of O.\n\nApply `mahoujin-guruguru-en-1.1.bps` directly to the original Japanese Game Boy ROM (CRC32 `2D439D0D`). The patched ROM has CRC32 `96034C1C`.\n\nOn the Game rank screen, tap Down five times for Very easy or Up five times for Very hard. No debug menu, sound test or special password was found.\n\nScripted emulator tests covered both endings, all 64 password characters and all ten mini-games, including two-controller Super Game Boy play. Tests used direct calls for late events, alternate outcomes and unused text, and extra HP for the final victory.\n\nNot tested on real hardware.\nNot played through by hand.\n\nPatch instructions, password chart and screenshots"
+    }
+   ]
+  },
   "9612E614": {
    "crc32": "9612E614",
    "size": 2097152,
@@ -25345,7 +25557,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B6381744",
@@ -26703,6 +26915,34 @@
     }
    ],
    "produced_by": []
+  },
+  "A51428F2": {
+   "crc32": "A51428F2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "56918bc57cded6a9",
+     "game": "Bug Professor 2 (Konchuu Hakase 2)",
+     "variant": "konchuu-hakase-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B6381744",
+     "target_crc32": "A51428F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-hakase-2-v1.0.1/konchuu-hakase-2-en-1.0.1.bps",
+     "sha256": "56918bc57cded6a991574950c7bccc50fe3d880edf3c59dd8ecbb846b5b64359",
+     "size": 493988,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1",
+     "notes": "AI English translation of **Bug Professor 2** (Konchuu Hakase 2, Game Boy Color). Apply one BPS patch to your own copy of the Japanese game. Keep saves on the same cartridge revision.\n\n| Cartridge | Patch | Japanese CRC32 | English CRC32 |\n| --- | --- | --- | --- |\n| Rev 0 | `konchuu-hakase-2-en-1.0.1.bps` | `B6381744` | `A51428F2` |\n| Rev 1 | `konchuu-hakase-2-rev1-en-1.0.1.bps` | `D390430E` | `BEE8DB11` |\n\n**What changed in v1.0.1**\n\n* The Book now labels the Moths family in English. Empty inventory rows show dashes again.\n* A smaller hand cursor keeps item names and commands readable. Choose **Stow** to put equipment away.\n* The quiet reaction in the yard now displays all seven dots. The yard, shop and Cage menus no longer flash garbled tiles during the transitions we tested.\n* On Game Boy Color, the season name in the second save slot now appears in one color on both Save and Load.\n\n**Testing and limits**\n\nWe compared Japanese and English screens on both cartridge revisions. The tests covered all 28 Book families and 250 entries, every item and its action menu, and all nine contest registrations through the results. We used emulator states and direct scene entry for much of this testing. A two-player VIP auction completed on linked emulators.\n\n* The continuous new-game route reached the General Auction desk. We did not replay the full first 90 minutes, every first visit or tutorial, field collecting, appraisal, late tasks or the natural ending. We checked the credits …"
+    }
+   ]
   },
   "A557B587": {
    "crc32": "A557B587",
@@ -28528,6 +28768,34 @@
     }
    ]
   },
+  "AE43B46E": {
+   "crc32": "AE43B46E",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "50b214729a85a98f",
+     "game": "Shin Megami Tensei: Devil Children",
+     "variant": "devil-children-white-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "39A10855",
+     "target_crc32": "AE43B46E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/devil-children-white-v1.3/devil-children-white-en-1.3.bps",
+     "sha256": "50b214729a85a98f9a79ee2862717a5fb4d72e183ce4115ccdd2577b18b53e3b",
+     "size": 249267,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.3",
+     "notes": "This update to the AI-assisted English translation of **Shin Megami Tensei: Devil Children - White Book** for Game Boy Color fixes four display problems.\n\n* The Combo list in Devidas now says “Combos” where the heading used to show garbled letters.\n* Removed stray question marks before twelve skill names, including Escape and Guard Up.\n* Restored the space before a skill name in a battle message.\n* Translated the “Dummy” graphic in the developers’ monster viewer. We found no way to open that viewer in normal play.\n\nApply `devil-children-white-en-1.3.bps` to your own Japanese ROM (CRC32 `39A10855`, 2 MB). The patched ROM is 4 MB with CRC32 `AE43B46E`. Use an in-game save to carry over progress from v1.2. Start a new file if you played the Japanese game, since names in Japanese saves will display incorrectly.\n\n**What we checked for v1.3**\n\nWe compared Japanese and English screens in an emulator. We opened all 35 Devidas combos and their partner lists, all 351 entries in the main encyclopedia and all 370 numbers in the hidden monster viewer. We called the game’s drawing routines directly to check all 190 skill names and the corrected battle message. We don’t know which of the twelve corrected skill names appear in normal play. We didn’t trigger that message in a real battle.\n\n* The new game run reached the first menu at home. We used saved states and direct calls for later screens and the staff roll. We didn’t replay the full first 90 minutes, all tutorials and modes, later …"
+    }
+   ]
+  },
   "AE478A6F": {
    "crc32": "AE478A6F",
    "size": 262144,
@@ -30039,13 +30307,33 @@
    ],
    "patches": [
     {
+     "id": "56918bc57cded6a9",
+     "game": "Bug Professor 2 (Konchuu Hakase 2)",
+     "variant": "konchuu-hakase-2-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B6381744",
+     "target_crc32": "A51428F2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-hakase-2-v1.0.1/konchuu-hakase-2-en-1.0.1.bps",
+     "sha256": "56918bc57cded6a991574950c7bccc50fe3d880edf3c59dd8ecbb846b5b64359",
+     "size": 493988,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1",
+     "notes": "AI English translation of **Bug Professor 2** (Konchuu Hakase 2, Game Boy Color). Apply one BPS patch to your own copy of the Japanese game. Keep saves on the same cartridge revision.\n\n| Cartridge | Patch | Japanese CRC32 | English CRC32 |\n| --- | --- | --- | --- |\n| Rev 0 | `konchuu-hakase-2-en-1.0.1.bps` | `B6381744` | `A51428F2` |\n| Rev 1 | `konchuu-hakase-2-rev1-en-1.0.1.bps` | `D390430E` | `BEE8DB11` |\n\n**What changed in v1.0.1**\n\n* The Book now labels the Moths family in English. Empty inventory rows show dashes again.\n* A smaller hand cursor keeps item names and commands readable. Choose **Stow** to put equipment away.\n* The quiet reaction in the yard now displays all seven dots. The yard, shop and Cage menus no longer flash garbled tiles during the transitions we tested.\n* On Game Boy Color, the season name in the second save slot now appears in one color on both Save and Load.\n\n**Testing and limits**\n\nWe compared Japanese and English screens on both cartridge revisions. The tests covered all 28 Book families and 250 entries, every item and its action menu, and all nine contest registrations through the results. We used emulator states and direct scene entry for much of this testing. A two-player VIP auction completed on linked emulators.\n\n* The continuous new-game route reached the General Auction desk. We did not replay the full first 90 minutes, every first visit or tutorial, field collecting, appraisal, late tasks or the natural ending. We checked the credits …"
+    },
+    {
      "id": "195663c14be1579f",
      "game": "Bug Professor 2 (Konchuu Hakase 2)",
      "variant": "konchuu-hakase-2-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "B6381744",
@@ -31614,6 +31902,34 @@
     }
    ],
    "produced_by": []
+  },
+  "BEE8DB11": {
+   "crc32": "BEE8DB11",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "edeb7850fb07b185",
+     "game": "Bug Professor 2 (Konchuu Hakase 2)",
+     "variant": "konchuu-hakase-2-rev1-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D390430E",
+     "target_crc32": "BEE8DB11",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-hakase-2-v1.0.1/konchuu-hakase-2-rev1-en-1.0.1.bps",
+     "sha256": "edeb7850fb07b185dabd0a514921b66315a7c1afcadc56c34f96e4dd1e461b71",
+     "size": 493988,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1",
+     "notes": "AI English translation of **Bug Professor 2** (Konchuu Hakase 2, Game Boy Color). Apply one BPS patch to your own copy of the Japanese game. Keep saves on the same cartridge revision.\n\n| Cartridge | Patch | Japanese CRC32 | English CRC32 |\n| --- | --- | --- | --- |\n| Rev 0 | `konchuu-hakase-2-en-1.0.1.bps` | `B6381744` | `A51428F2` |\n| Rev 1 | `konchuu-hakase-2-rev1-en-1.0.1.bps` | `D390430E` | `BEE8DB11` |\n\n**What changed in v1.0.1**\n\n* The Book now labels the Moths family in English. Empty inventory rows show dashes again.\n* A smaller hand cursor keeps item names and commands readable. Choose **Stow** to put equipment away.\n* The quiet reaction in the yard now displays all seven dots. The yard, shop and Cage menus no longer flash garbled tiles during the transitions we tested.\n* On Game Boy Color, the season name in the second save slot now appears in one color on both Save and Load.\n\n**Testing and limits**\n\nWe compared Japanese and English screens on both cartridge revisions. The tests covered all 28 Book families and 250 entries, every item and its action menu, and all nine contest registrations through the results. We used emulator states and direct scene entry for much of this testing. A two-player VIP auction completed on linked emulators.\n\n* The continuous new-game route reached the General Auction desk. We did not replay the full first 90 minutes, every first visit or tutorial, field collecting, appraisal, late tasks or the natural ending. We checked the credits …"
+    }
+   ]
   },
   "BEFF4F57": {
    "crc32": "BEFF4F57",
@@ -33667,6 +33983,34 @@
     }
    ],
    "produced_by": []
+  },
+  "C7E06461": {
+   "crc32": "C7E06461",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d8e7ed79d2c6a39c",
+     "game": "Mahjong Queen",
+     "variant": "mahjong-joou-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7D83A5E8",
+     "target_crc32": "C7E06461",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahjong-joou-v1.1/mahjong-joou-en-v1.1.bps",
+     "sha256": "d8e7ed79d2c6a39c9a74f0afa15733007f52d5fe727552d67fb516ecffd07c0f",
+     "size": 159227,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.1",
+     "notes": "Mahjong Queen v1.1 fixes the score labels in hand results, Records and Match Replay. A dark outline now separates the lettering from the grey frame. Only the 17 score pictures and the ROM checksum changed.\n\nApply `mahjong-joou-en-v1.1.bps` directly to the original Japanese ROM (CRC32 `7D83A5E8`). The patched ROM has CRC32 `C7E06461`.\n\nAll 17 labels and all nine ranks in Records and Match Replay were checked in colour and monochrome. Automated tests used forced cup wins to reach the Final Stage and ending. The reviewer sampled playback in all eight replay slots and checked Super Game Boy 2 startup through the Free Play introduction.\n\nNot tested on real hardware.\nNot played through by hand.\n\nThe cartridge contains an unused English developer menu and sound test. No button code to open them was found.\n\nPatch instructions and screenshots"
+    }
+   ]
   },
   "C7E20DA4": {
    "crc32": "C7E20DA4",
@@ -35829,13 +36173,33 @@
    ],
    "patches": [
     {
+     "id": "edeb7850fb07b185",
+     "game": "Bug Professor 2 (Konchuu Hakase 2)",
+     "variant": "konchuu-hakase-2-rev1-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D390430E",
+     "target_crc32": "BEE8DB11",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/konchuu-hakase-2-v1.0.1/konchuu-hakase-2-rev1-en-1.0.1.bps",
+     "sha256": "edeb7850fb07b185dabd0a514921b66315a7c1afcadc56c34f96e4dd1e461b71",
+     "size": 493988,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1",
+     "notes": "AI English translation of **Bug Professor 2** (Konchuu Hakase 2, Game Boy Color). Apply one BPS patch to your own copy of the Japanese game. Keep saves on the same cartridge revision.\n\n| Cartridge | Patch | Japanese CRC32 | English CRC32 |\n| --- | --- | --- | --- |\n| Rev 0 | `konchuu-hakase-2-en-1.0.1.bps` | `B6381744` | `A51428F2` |\n| Rev 1 | `konchuu-hakase-2-rev1-en-1.0.1.bps` | `D390430E` | `BEE8DB11` |\n\n**What changed in v1.0.1**\n\n* The Book now labels the Moths family in English. Empty inventory rows show dashes again.\n* A smaller hand cursor keeps item names and commands readable. Choose **Stow** to put equipment away.\n* The quiet reaction in the yard now displays all seven dots. The yard, shop and Cage menus no longer flash garbled tiles during the transitions we tested.\n* On Game Boy Color, the season name in the second save slot now appears in one color on both Save and Load.\n\n**Testing and limits**\n\nWe compared Japanese and English screens on both cartridge revisions. The tests covered all 28 Book families and 250 entries, every item and its action menu, and all nine contest registrations through the results. We used emulator states and direct scene entry for much of this testing. A two-player VIP auction completed on linked emulators.\n\n* The continuous new-game route reached the General Auction desk. We did not replay the full first 90 minutes, every first visit or tutorial, field collecting, appraisal, late tasks or the natural ending. We checked the credits …"
+    },
+    {
      "id": "7192ced6d2628bde",
      "game": "Bug Professor 2 (Konchuu Hakase 2)",
      "variant": "konchuu-hakase-2-rev1-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D390430E",
@@ -38987,7 +39351,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B1B928C",
@@ -41189,6 +41553,57 @@
      "notes": "**Medarot 3 Parts Collection: Challenge from Z** (*Z kara no Chousenjou*) is Imagineer and Natsume's 2000 Game Boy Color companion to Medarot 3 (the series known as Medabots outside Japan), released only in Japan. A masked man who calls himself Phantom Z steals a mountain of parts from the Medarot Company and challenges Ikki to win them back: explore the Robattle World area by area, fight Robattles with transforming Medarots, collect every part and medal and find out who Phantom Z really is. It can also be linked with Medarot 3.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Two editions**\n\n* **Medabots edition** (`Medabots.3...`): the names of the English Medabots games and cartoon. The title says MEDABOTS, and you get Medabots, the Medawatch, Erika, Henry, Koji, Karin, Samantha, the Phantom Renegade, the Rubberrobo Gang and the English names of the robots.\n* **Medarot edition** (`Medarot.3...`): the Japanese names. The title says MEDAROT, with Medarots, the Medarotch, Arika, Hikaru, Phantom Retort, the RoboRobo Gang and Robottles.\n\nThe story and the rest of the text are the same. Each edition comes in mixed case and in ALL CAPS, with or without the developers' debug menu.\n\n**How to patch**\n\nApply **one** of the eight …"
     }
    ]
+  },
+  "EFAD8B34": {
+   "crc32": "EFAD8B34",
+   "size": 2097152,
+   "names": [
+    "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+    "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "2dc73de78195daed",
+     "game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+     "variant": "ZenNihonShounenSoccer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EFAD8B34",
+     "target_crc32": "FE04E5EB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ZenNihonShounenSoccerGBC_0.9/ZenNihonShounenSoccer.EN.v0.9.bps",
+     "sha256": "2dc73de78195daed03520b1b002e14ac1d7fd63add8c8103cbcc1d6c8e955d92",
+     "size": 162839,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9",
+     "notes": "**Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** (Success, 2001), here *All-Japan Youth Soccer Cup - Aim to be No.1!*, is the game of the national soccer cup for school children. Make your own team of 20 players with faces, birthdays and best friends, or take one of 2263 clubs from all over Japan. Train week after week, play friendly matches, and win the regional, the prefectural and at last the national cup.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)*, 2 MB, CRC32 EFAD8B34) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ZenNihonShounenSoccer.EN.v0.9.bps` | normal | FE04E5EB |\n| `ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3C78310B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ZenNihonShounenSoccer.EN.v0.9.bps\" \"Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan).gbc\" \"Zen-Nihon Shounen Soccer Taikai - …"
+    },
+    {
+     "id": "723a872e07bec4c4",
+     "game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+     "variant": "ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EFAD8B34",
+     "target_crc32": "3C78310B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ZenNihonShounenSoccerGBC_0.9/ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "723a872e07bec4c457dabc5d1e05b2ed3fc92c8fe8ab77e044f7a0d873b77245",
+     "size": 172856,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9",
+     "notes": "**Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** (Success, 2001), here *All-Japan Youth Soccer Cup - Aim to be No.1!*, is the game of the national soccer cup for school children. Make your own team of 20 players with faces, birthdays and best friends, or take one of 2263 clubs from all over Japan. Train week after week, play friendly matches, and win the regional, the prefectural and at last the national cup.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)*, 2 MB, CRC32 EFAD8B34) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ZenNihonShounenSoccer.EN.v0.9.bps` | normal | FE04E5EB |\n| `ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3C78310B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ZenNihonShounenSoccer.EN.v0.9.bps\" \"Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan).gbc\" \"Zen-Nihon Shounen Soccer Taikai - …"
+    }
+   ],
+   "produced_by": []
   },
   "EFB9D121": {
    "crc32": "EFB9D121",
@@ -43820,6 +44235,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketColorBilliardsGBC_0.9",
      "notes": "**Pocket Color Billiards** (Bottom Up, 1999) is a pool game for the Game Boy Color with Nine-ball, Eight-ball and Rotation, against the computer or a second player. Most of the menus were in English from the start; the title, the link mode and the whole rule book were in Japanese.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Color Billiards (Japan)*, 1 MB, CRC32 911007E1) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketColorBilliards.EN.v0.9.bps` | normal | 6B144025 |\n| `PocketColorBilliards.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | FDC1C354 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketColorBilliards.EN.v0.9.bps\" \"Pocket Color Billiards (Japan).gbc\" \"Pocket Color Billiards (EN v0.9).gbc\"\n    flips --apply \"PocketColorBilliards.EN.v0.9.ALL.CAPS.bps\" \"Pocket Color Billiards (Japan).gbc\" \"Pocket Color Billiards (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original …"
+    }
+   ]
+  },
+  "FE04E5EB": {
+   "crc32": "FE04E5EB",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2dc73de78195daed",
+     "game": "Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!",
+     "variant": "ZenNihonShounenSoccer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EFAD8B34",
+     "target_crc32": "FE04E5EB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/ZenNihonShounenSoccerGBC_0.9/ZenNihonShounenSoccer.EN.v0.9.bps",
+     "sha256": "2dc73de78195daed03520b1b002e14ac1d7fd63add8c8103cbcc1d6c8e955d92",
+     "size": 162839,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9",
+     "notes": "**Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** (Success, 2001), here *All-Japan Youth Soccer Cup - Aim to be No.1!*, is the game of the national soccer cup for school children. Make your own team of 20 players with faces, birthdays and best friends, or take one of 2263 clubs from all over Japan. Train week after week, play friendly matches, and win the regional, the prefectural and at last the national cup.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)*, 2 MB, CRC32 EFAD8B34) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `ZenNihonShounenSoccer.EN.v0.9.bps` | normal | FE04E5EB |\n| `ZenNihonShounenSoccer.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 3C78310B |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ZenNihonShounenSoccer.EN.v0.9.bps\" \"Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan).gbc\" \"Zen-Nihon Shounen Soccer Taikai - …"
     }
    ]
   },

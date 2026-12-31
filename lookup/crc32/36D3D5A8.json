@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "36D3D5A8"
+ },
+ "crc32": "36D3D5A8",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a5587f54d56ea788",
+   "game": "Doraemon: You & Your Pet's Story",
+   "variant": "doraemon-pet-en-v1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2FA46211",
+   "target_crc32": "36D3D5A8",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/doraemon-pet-v1.1/doraemon-pet-en-v1.1.bps",
+   "sha256": "a5587f54d56ea78810b3f221f8b4597d9c4e931c55f923d1d91b10182677ff4c",
+   "size": 236743,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1",
+   "notes": "# Doraemon: You & Your Pet's Story · English patch v1.1\n\nThis update fixes text that disappeared or overlapped in v1.0. All eight affected quiz questions now stay on screen with their answers. “100,000 light-years” fits on one line, and the Medium, Hard and Pro victory messages fit inside the frame.\n\nShop prices, equipment counts and BP costs now have room beside longer names. Equipping a Leather Beanbag keeps its name on one line. Scrolling now keeps each name with its price, item count or BP cost. The Card Album no longer mixes parts of two names. Closing an item or skill list restores the battle commands, even after a long scroll.\n\nApply `doraemon-pet-en-v1.1.bps` directly to the Japanese game, CRC32 `2FA46211`. The patched game has CRC32 `36D3D5A8`. Use your own copy of the game. The original English translation used AI, and Codex checked and corrected these screens. The title, default names and credits are unchanged from v1.0.\n\nThe unused developer menu includes a warp, a portrait viewer, music and sound tests. It required an emulator to open. No working button code was found.\n\n## What we checked\n\nWe compared Japanese and English screens in an emulator, including all 150 quiz questions, 450 answers, four rank clears, 24 shop inventories, 200 cards, equipment and skill lists. We checked scrolling frame by frame in both directions, including battle inventories with one and three party members. Some checks used forced game states. A separate reviewer checked the fixes. The …"
+  }
+ ]
+}

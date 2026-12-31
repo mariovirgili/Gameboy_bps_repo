@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 255 |
+| Game Boy Color | 385 | 256 |
 
 Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (361)
+## Titles with translation patches (362)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -76,7 +76,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Dokapon! - Millennium Quest | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokaponMillenniumQuestGBC_0.9) |
 | ✅ | Doki x Doki Sasete!! | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DokiDokiSaseteGBC_0.9) |
 | ✅ | Doraemon - Aruke Aruke Labyrinth | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
-| ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
+| ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1) |
 | ✅ | Doraemon no Quiz Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
 | ✅ | Doraemon no Study Boy - Gakushuu Kanji Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
 | ✅ | Doraemon no Study Boy - Kuku Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |
@@ -179,7 +179,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1) |
 | ✅ | Koguru Guruguru - Guruguru to Nakayoshi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
 | ✅ | Konchuu Fighters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
-| ✅ | Konchuu Hakase 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
+| ✅ | Konchuu Hakase 2 | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1) |
 | ✅ | Konchuu Hakase 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 | ✅ | Koukiatsu Boy | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/koukiatsu-boy-v1.1) |
 | ✅ | Koushien Pocket | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9) |
@@ -191,9 +191,9 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 | ✅ | Maerchen Club | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MaerchenClubGB_0.9) |
 | ✅ | Magical Taruruuto-kun | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
-| ✅ | Mahjong Joou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0) |
+| ✅ | Mahjong Joou | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.1) |
 | ✅ | Mahjong Quest | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
-| ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
+| ✅ | Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.1) |
 | ✅ | Masakari Densetsu - Kintarou RPG Hen | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kintarou-rpg-v1.1) |
 | ✅ | McDonald's Monogatari - Honobono Tenchou Ikusei Game | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/McDonaldsStoryGBC_0.9) |
 | ✅ | Medarot - Parts Collection | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.2) |
@@ -313,12 +313,12 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | SD Hiryuu no Ken Gaiden 2 | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-gaiden-2-v1.1) |
 | ✅ | SD Lupin Sansei - Kinko Yaburi Daisakusen | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-lupin-v1.0) |
 | ✅ | Sei Hai Densetsu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9) |
-| ✅ | Seme COM Dungeon - Drururuaga | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0) |
+| ✅ | Seme COM Dungeon - Drururuaga | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1) |
 | ✅ | Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
 | ✅ | Shin Megami Tensei Devil Children - Aka no Sho | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.3) |
-| ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
+| ✅ | Shin Megami Tensei Devil Children - Shiro no Sho | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.3) |
 | ✅ | Shin Megami Tensei Trading Card - Card Summoner | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | Shinseiki Evangelion - Mahjong Hokan Keikaku | Game Boy Color | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3) |
 | ✅ | Shougi 2 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9) |
@@ -370,6 +370,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Watashi no Restaurant | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 | ✅ | Welcome Nakayoshi Park | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9) |
 | ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+| ✅ | Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9) |
 | ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1) |
 | ✅ | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) |
 | ✅ | Zoids - Jashin Fukkatsu! Genobreaker Hen | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
@@ -620,7 +621,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Magic Knight Rayearth 2nd. - The Missing Colors | `00202DFA` | — |
 | ✅ | **Magical Taruruuto-kun** | `9C4F54F1` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalTaruruutoKunGB_0.9) |
 |  | Magical Taruruuto-kun 2 - Raibaa Zone Panic!! | `0AAD5217` | — |
-| ✅ | **Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken** | `2D439D0D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.0) |
+| ✅ | **Mahoujin GuruGuru - Yuusha to Kukuri no Daibouken** | `2D439D0D` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahoujin-guruguru-v1.1) |
 |  | Makaimura Gaiden - The Demon Darkness | `CFA358DE` | — |
 |  | Marmalade Boy | `0F3FF7DA` | — |
 |  | Masakari Densetsu - Kintarou Action Hen | `7CB70D3D` | — |
@@ -932,7 +933,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Dokidoki Densetsu - Mahoujin Guruguru | `83E47A1A` | — |
 |  | Donkey Kong GB - Dinky Kong & Dixie Kong | `28D7E8D3` | — |
 | ✅ | **Doraemon - Aruke Aruke Labyrinth** | `F6D79A79` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
-| ✅ | **Doraemon - Kimi to Pet no Monogatari** | `2FA46211` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.0) |
+| ✅ | **Doraemon - Kimi to Pet no Monogatari** | `2FA46211` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1) |
 |  | Doraemon Kart 2 | `CF1A2038` | — |
 |  | Doraemon Memories - Nobita no Omoide Daibouken | `D187CEC4` | — |
 | ✅ | **Doraemon no Quiz Boy** | `3BBF9EA8` `915356E3` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
@@ -1053,7 +1054,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Kisekae Series 3 - Kisekae Hamster | `A29D862F` | — |
 | ✅ | **Koguru Guruguru - Guruguru to Nakayoshi** | `D6050F64` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
 | ✅ | **Konchuu Fighters** | `C6758B0B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
-| ✅ | **Konchuu Hakase 2** | `B6381744` `D390430E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0) |
+| ✅ | **Konchuu Hakase 2** | `B6381744` `D390430E` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1) |
 | ✅ | **Konchuu Hakase 3** | `380F19ED` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KonchuuHakase3GBC_0.9) |
 |  | Koto Battle - Tengai no Moribito | `430EB1E1` | — |
 | ✅ | **Koushien Pocket** | `6910FF3A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoushienPocketGBC_0.9) |
@@ -1071,7 +1072,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Luca no Puzzle de Daibouken!** | `3AEBFAD8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
 |  | Macross 7 - Ginga no Heart o Furuwasero!! | `2B7ABBA4` | — |
 |  | Magical Chase GB - Minarai Mahoutsukai Kenja no Tani e | `15E5D499` | — |
-| ✅ | **Mahjong Joou** | `7D83A5E8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.0) |
+| ✅ | **Mahjong Joou** | `7D83A5E8` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.1) |
 | ✅ | **Mahjong Quest** | `C870B88F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MahjongQuestGBC_0.9) |
 |  | Majokko Mari-chan no Kisekae Monogatari | `0D16A545` `934F4B0A` | — |
 |  | Marie no Atelier GB | `6144FC66` | — |
@@ -1183,13 +1184,13 @@ Last change to the patch catalog: 2026-12-31.
 |  | Sanrio Timenet - Mirai Hen | `179DA7F3` `EFE51E17` | — |
 | ✅ | **SD Hiryuu no Ken EX** | `365BF43F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/sd-hiryuu-ex-v1.2) |
 | ✅ | **Sei Hai Densetsu** | `8804F856` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SeiHaiDensetsuGBC_0.9) |
-| ✅ | **Seme COM Dungeon - Drururuaga** | `0B1B928C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0) |
+| ✅ | **Seme COM Dungeon - Drururuaga** | `0B1B928C` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/drururuaga-v1.0.1) |
 | ✅ | **Senkai Ibunroku Juntei Taisen - TV Animation Senkaiden Houshin Engi Yori** | `23FA5F53` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/senkai-ibunroku-v1.0.1) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Funbari Hen** | `EF10272E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingFunbariHenGBC_0.9) |
 | ✅ | **Shaman King Card Game - Chou Senjiryakketsu - Meramera Hen** | `5730393D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ShamanKingMerameraHenGBC_0.9) |
 | ✅ | **Shin Megami Tensei Devil Children - Aka no Sho** | `C1E27556` `F90C4977` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-red-v1.3) |
 |  | Shin Megami Tensei Devil Children - Kuro no Sho | `3D4AE536` `55B9AF51` | — |
-| ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.2) |
+| ✅ | **Shin Megami Tensei Devil Children - Shiro no Sho** | `39A10855` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/devil-children-white-v1.3) |
 | ✅ | **Shin Megami Tensei Trading Card - Card Summoner** | `85264877` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CardSummonerGBC_0.9) |
 | ✅ | **Shinseiki Evangelion - Mahjong Hokan Keikaku** | `5337FF55` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/evangelion-mahjong-v1.0.3) |
 | ✅ | **Shougi 2** | `A7748D2B` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/Shougi2GBC_0.9) |
@@ -1248,7 +1249,7 @@ Last change to the patch catalog: 2026-12-31.
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck | `A4D06001` | — |
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck | `4D6105F6` | — |
 |  | Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories | `BA7182C3` | — |
-|  | Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! | `EFAD8B34` | — |
+| ✅ | **Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** | `EFAD8B34` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9) |
 | ✅ | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | `96461918` `F36C874D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
 |  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
 | ✅ | **Zok Zok Heroes** | `C09F9E1B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zok-zok-heroes-v1.0) |

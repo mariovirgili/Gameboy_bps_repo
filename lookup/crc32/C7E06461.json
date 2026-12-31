@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C7E06461"
+ },
+ "crc32": "C7E06461",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d8e7ed79d2c6a39c",
+   "game": "Mahjong Queen",
+   "variant": "mahjong-joou-en-v1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7D83A5E8",
+   "target_crc32": "C7E06461",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/mahjong-joou-v1.1/mahjong-joou-en-v1.1.bps",
+   "sha256": "d8e7ed79d2c6a39c9a74f0afa15733007f52d5fe727552d67fb516ecffd07c0f",
+   "size": 159227,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/mahjong-joou-v1.1",
+   "notes": "Mahjong Queen v1.1 fixes the score labels in hand results, Records and Match Replay. A dark outline now separates the lettering from the grey frame. Only the 17 score pictures and the ROM checksum changed.\n\nApply `mahjong-joou-en-v1.1.bps` directly to the original Japanese ROM (CRC32 `7D83A5E8`). The patched ROM has CRC32 `C7E06461`.\n\nAll 17 labels and all nine ranks in Records and Match Replay were checked in colour and monochrome. Automated tests used forced cup wins to reach the Final Stage and ending. The reviewer sampled playback in all eight replay slots and checked Super Game Boy 2 startup through the Free Play introduction.\n\nNot tested on real hardware.\nNot played through by hand.\n\nThe cartridge contains an unused English developer menu and sound test. No button code to open them was found.\n\nPatch instructions and screenshots"
+  }
+ ]
+}
