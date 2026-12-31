@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "74B0D8DB"
+ },
+ "crc32": "74B0D8DB",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b9c98f6940ddce27",
+   "game": "B-Daman Bakugaiden: Victory e no Michi",
+   "variant": "b-daman-bakugaiden-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "DDCE76D6",
+   "target_crc32": "74B0D8DB",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/b-daman-bakugaiden-v1.0.1/b-daman-bakugaiden-en-1.0.1.bps",
+   "sha256": "b9c98f6940ddce276938f52118268f98343e9806aa684482238abd2ce830d022",
+   "size": 126984,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0.1",
+   "notes": "# B-Daman Bakugaiden: Victory e no Michi — English v1.0.1\n\nApply `b-daman-bakugaiden-en-1.0.1.bps` to the Japanese Game Boy Color release with CRC32\n`DDCE76D6`. The patched ROM has CRC32 `74B0D8DB`.\n\nThis update fixes names and move labels that could erase parts of the\nframe or leave stray letters on the next Data Mode page. It also fixes\nthe W2-5 save heading, lines up numbers and labels on data and save\nscreens, gives battle and inventory headings room beside their borders,\nand centers both ending captions. The publisher screen and staff roll\nnow follow the original alignment. Letters on neighbouring lines\nno longer touch in dialogue, item descriptions, tutorials or credits.\nThe staff list and credit wording are unchanged.\n\nAutomated comparisons covered the Japanese and English games, including\n126 character pages, 136 item pages, all six tutorials, 22 save locations,\ntrade and battle screens, both epilogues and the 25 credit cards. Some\nchecks used temporary inventory, discovery flags or direct scene entry.\n\n## Replay limits\n\n- The story replay covered W1-1. W1-2 through W4-7, including later\n  destinations, event choices and story-only popups in their original windows, were not replayed in full.\n- Testing did not cover every late boss, combination of battle effects or\n  sequence and timing of automatic battle messages.\n- Both ending scripts were opened directly. The transitions into them\n  from a late-game save and the timing of those transitions were not replayed.\n- Not …"
+  }
+ ]
+}

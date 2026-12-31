@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 106 |
-| Game Boy Color | 385 | 253 |
+| Game Boy Color | 385 | 254 |
 
-Last change to the patch catalog: 2026-12-30.
+Last change to the patch catalog: 2026-12-31.
 
-## Titles with translation patches (359)
+## Titles with translation patches (360)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -21,7 +21,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Aretha II | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-2-v1.0.2) |
 | ✅ | Aretha III | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/aretha-3-v1.2) |
 | ✅ | Azarashi Sentai Inazuma - Dokidoki Daisakusen! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9) |
-| ✅ | B-Daman Bakugaiden - Victory e no Michi | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
+| ✅ | B-Daman Bakugaiden - Victory e no Michi | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0.1) |
 | ✅ | B-Daman Bakugaiden V - Final Mega Tune | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | Bad Badtz-Maru Robo Battle | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
@@ -116,7 +116,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Great Battle Pocket, The | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | Guruguru Garakutas | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
 | ✅ | Guruguru Town Hanamaru-kun | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9) |
-| ✅ | Gyouten Ningen Batseelor - Doctor Guy no Yabou | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
+| ✅ | Gyouten Ningen Batseelor - Doctor Guy no Yabou | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0.1) |
 | ✅ | Hajimari no Mori | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 | ✅ | Hamster Club | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9) |
 | ✅ | Hamster Club - Awasete Chuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
@@ -333,6 +333,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Space-Net - Cosmo Blue | Game Boy Color | **English**: [PokemonGoDB v1.0.5](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.5) |
 | ✅ | Space-Net - Cosmo Red | Game Boy Color | **English**: [PokemonGoDB v1.0.5](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.5) |
 | ✅ | Star Sweep | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/star-sweep-v1.1) |
+| ✅ | Super Black Bass - Real Fight | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperBlackBassRealFightGBC_0.9) |
 | ✅ | Super Chinese Fighter GB | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-fighter-gb-v1.1) |
 | ✅ | Super Chinese Land 1-2-3' | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-123-v1.0.3) |
 | ✅ | Super Chinese Land 3 | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/super-chinese-land-3-v1.0) |
@@ -871,7 +872,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Aqualife** | `E243FEB4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AqualifeGBC_0.9) |
 |  | Arle no Bouken - Mahou no Jewel | `8EE043EA` | — |
 | ✅ | **Azarashi Sentai Inazuma - Dokidoki Daisakusen!** | `98F63BD4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AzarashiSentaiInazumaGBC_0.9) |
-| ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0) |
+| ✅ | **B-Daman Bakugaiden - Victory e no Michi** | `DDCE76D6` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/b-daman-bakugaiden-v1.0.1) |
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | **Bad Badtz-Maru Robo Battle** | `4DD29B09` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
 | ✅ | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | `5C95D5A2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
@@ -978,7 +979,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Great Battle Pocket, The** | `B471C095` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GreatBattlePocketGBC_0.9) |
 | ✅ | **Guruguru Garakutas** | `7EAEEEAC` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0.1) |
 | ✅ | **Guruguru Town Hanamaru-kun** | `03FBFC9E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GuruguruTownHanamaruGBC_0.9) |
-| ✅ | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | `B17DC263` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0) |
+| ✅ | **Gyouten Ningen Batseelor - Doctor Guy no Yabou** | `B17DC263` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0.1) |
 | ✅ | **Hajimari no Mori** | `FECC8EE8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HajimarinoMoriGBC_0.9) |
 | ✅ | **Hamster Club** | `8A4D86A0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubGBC_0.9) |
 | ✅ | **Hamster Club - Awasete Chuu** | `D56D68FF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/HamsterClubSqueakAndMatchGBC_0.9) |
@@ -1202,7 +1203,7 @@ Last change to the patch catalog: 2026-12-30.
 |  | Space-Net - Cosmo Neo | `3A9D791B` | — |
 | ✅ | **Space-Net - Cosmo Red** | `01F96353` | **English**: [PokemonGoDB v1.0.5](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-red-v1.0.5) |
 |  | Star Ocean - Blue Sphere | `8C7DDBDA` | — |
-|  | Super Black Bass - Real Fight | `B7F77B6A` | — |
+| ✅ | **Super Black Bass - Real Fight** | `B7F77B6A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperBlackBassRealFightGBC_0.9) |
 |  | Super Bombliss DX | `34C8A4A5` | — |
 |  | Super Chinese Fighter EX | `DCDAA333` | — |
 | ✅ | **Super Doll Licca-chan - Kisekae Daisakusen** | `DF50473F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SuperDollLiccaGBC_0.9) |

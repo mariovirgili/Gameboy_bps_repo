@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C4ECBFA9"
+ },
+ "crc32": "C4ECBFA9",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2888488a5f1f12f9",
+   "game": "Gyouten Ningen Batseelor: Doctor Guy's Ambition",
+   "variant": "batseelor-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B17DC263",
+   "target_crc32": "C4ECBFA9",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/batseelor-v1.0.1/batseelor-en-v1.0.1.bps",
+   "sha256": "2888488a5f1f12f9ffe32b862c0badfeb6a7b09e548893f66eb280659f3fa32c",
+   "size": 194422,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/batseelor-v1.0.1",
+   "notes": "When a party member knew many skills, the last few names on the Status\nscreen could overwrite the character's name, level, heading and first skills.\nBoth editions now show the full list and respond to left and right presses\nwhile you switch party members.\n\nApply one BPS patch to the original Japanese Game Boy Color game (CRC32\n`B17DC263`). Both editions include the same fix.\n\n| Patch | Resulting CRC32 |\n|---|---|\n| batseelor-en-v1.0.1.bps | C4ECBFA9 |\n| batseelor-debug-en-v1.0.1.bps | FB9FEB38 |\n\nThe Debug Edition adds the developers' Debug Menu at the title screen.\nJump Ahead selects chapters and maps, View Art opens the picture viewer,\nand SE & Music opens the sound test. Reset to leave the sound test.\nThe expanded Options menu includes All Skills, All Stickers, level and\nitem changes, wall checks, healing and debug save/load. The standard\nedition keeps these menus hidden.\n\nGame page, screenshots and patching instructions\n\n## Testing and limits\n\nBoth editions passed emulator comparisons against the Japanese game for\nall ten party members and all 140 skill names in both directions. These\nchecks used a full party and learned skills set in memory. All Skills was\nalso tested through the Debug Edition menus. Both patches were rebuilt\nand tested for crashes.\n\nThe continuous new-game replay reached the first town and field menus.\nIt did not cover the full first 90 minutes, every lesson, story battle\nor later chapter through the ending. Chapter starts, battles and the staff\nroll …"
+  }
+ ]
+}
