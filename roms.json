@@ -6716,7 +6716,7 @@
      "version": "0.9.4",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
@@ -24132,13 +24132,53 @@
    ],
    "patches": [
     {
+     "id": "0faeed665ff680b3",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "AFCE93B2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
+     "sha256": "0faeed665ff680b30b68741966667114f3db829a0f68f6905862f5d055384dd1",
+     "size": 258986,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
+    },
+    {
+     "id": "ee3a354242488c60",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "D9321119",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
+     "sha256": "ee3a354242488c60a24cbe03af353f6f1714c96540c3628ba7d899c257b71952",
+     "size": 259725,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
+    },
+    {
      "id": "ec908bb6a484e0a5",
      "game": "Bakusou Dekotora Densetsu GB Special",
      "variant": "BakusouDekotora.GBC.EN.v0.9.4",
      "version": "0.9.4",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
@@ -24147,26 +24187,6 @@
      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.4.bps",
      "sha256": "ec908bb6a484e0a5d1609249c888ad79502bad7b864320238c32587edaaabd85",
      "size": 258797,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
-    },
-    {
-     "id": "48357a2052813e4a",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS",
-     "version": "0.9.4",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "EDA53453",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps",
-     "sha256": "48357a2052813e4a1eea0044fde5bded273057d099961eb3f3da79a41265dc9b",
-     "size": 259549,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
      "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
@@ -29575,6 +29595,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9",
      "notes": "**Cyborg Kuro-chan 2: White Woods Strikes Back** (*Cyborg Kuro-chan 2 - White Woods no Gyakushuu*) is a 2000 action game by Konami for the Game Boy Color, released only in Japan and based on the manga and anime by Naoki Yokouchi. White Woods is back, and the black cyborg cat Kuro-chan has to stop him, whether he likes it or not. Run, jump, shoot down half the scenery and collect 420 \"Kuropon\": gatling guns, missiles, giant swords, spears, shields, a bucket and a pair of woolen undies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc* (No-Intro, 1 MB, CRC32 E86BF12E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps` | mixed case | AFCC0CB5 |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F674DEE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps\" \"Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc\" \"Cyborg Kuro-chan 2 (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
+  "AFCE93B2": {
+   "crc32": "AFCE93B2",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0faeed665ff680b3",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "AFCE93B2",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
+     "sha256": "0faeed665ff680b30b68741966667114f3db829a0f68f6905862f5d055384dd1",
+     "size": 258986,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
     }
    ]
   },
@@ -38020,6 +38068,34 @@
     }
    ]
   },
+  "D9321119": {
+   "crc32": "D9321119",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ee3a354242488c60",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "D9321119",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
+     "sha256": "ee3a354242488c60a24cbe03af353f6f1714c96540c3628ba7d899c257b71952",
+     "size": 259725,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
+    }
+   ]
+  },
   "D94E7D14": {
    "crc32": "D94E7D14",
    "size": 1048576,
@@ -41610,34 +41686,6 @@
     }
    ],
    "produced_by": []
-  },
-  "EDA53453": {
-   "crc32": "EDA53453",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "48357a2052813e4a",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS",
-     "version": "0.9.4",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "EDA53453",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps",
-     "sha256": "48357a2052813e4a1eea0044fde5bded273057d099961eb3f3da79a41265dc9b",
-     "size": 259549,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.4.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.4.bps` | normal | 2B24D2FA |\n| `BakusouDekotora.GBC.EN.v0.9.4.ALL.CAPS.bps` | ALL CAPS | EDA53453 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.4.bps\" \"Bakusou Dekotora …"
-    }
-   ]
   },
   "EE17E772": {
    "crc32": "EE17E772",
