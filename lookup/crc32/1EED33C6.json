@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1EED33C6"
+ },
+ "crc32": "1EED33C6",
+ "size": 2097152,
+ "names": [
+  "Pocket no Naka no Oukoku",
+  "Pocket no Naka no Oukoku (Japan) (Proto)"
+ ],
+ "patches": [
+  {
+   "id": "c12f1e6ddca59ad4",
+   "game": "Pocket no Naka no Oukoku",
+   "variant": "PocketNoNakaNoOukoku.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1EED33C6",
+   "target_crc32": "A191988D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.bps",
+   "sha256": "c12f1e6ddca59ad4f5ee64e0c3651a27b5fcd9f76a0371322a9ef8a2a79b233f",
+   "size": 499357,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9",
+   "notes": "**Pocket no Naka no Oukoku** (\"The Kingdom in Your Pocket\", HECT, 2000) was never sold: this is the prototype \"version 0.950\" of January 2001. Princess Filia of a small, faraway kingdom reaches you through your Game Boy and asks you to be the Adviser of her Hobbits. Every week you decide who trains, who explores and who stays at home. Then they call you with their reports: what they found, whom they met, whom they fought. You dress them, lend them tools and answer their questions, while they look for the eight Jewels of legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket no Naka no Oukoku (Japan) (Proto)*, 2 MB, CRC32 1EED33C6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketNoNakaNoOukoku.EN.v0.9.bps` | normal | A191988D |\n| `PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB887F34 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketNoNakaNoOukoku.EN.v0.9.bps\" \"Pocket no …"
+  },
+  {
+   "id": "be579c07f0ef1ef6",
+   "game": "Pocket no Naka no Oukoku",
+   "variant": "PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1EED33C6",
+   "target_crc32": "EB887F34",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "be579c07f0ef1ef6391a566ae178f2815e63c5cf4cc676e0e2a60966fb16fd62",
+   "size": 489396,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9",
+   "notes": "**Pocket no Naka no Oukoku** (\"The Kingdom in Your Pocket\", HECT, 2000) was never sold: this is the prototype \"version 0.950\" of January 2001. Princess Filia of a small, faraway kingdom reaches you through your Game Boy and asks you to be the Adviser of her Hobbits. Every week you decide who trains, who explores and who stays at home. Then they call you with their reports: what they found, whom they met, whom they fought. You dress them, lend them tools and answer their questions, while they look for the eight Jewels of legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket no Naka no Oukoku (Japan) (Proto)*, 2 MB, CRC32 1EED33C6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketNoNakaNoOukoku.EN.v0.9.bps` | normal | A191988D |\n| `PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB887F34 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketNoNakaNoOukoku.EN.v0.9.bps\" \"Pocket no …"
+  }
+ ],
+ "produced_by": []
+}

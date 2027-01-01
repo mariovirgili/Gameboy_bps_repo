@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2027-01-01T14:32:31+00:00",
+  "generated_at": "2027-01-01T16:28:05+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 918,
+  "count": 920,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -35686,6 +35686,114 @@
         "release_notes": "AI English translation of Pocket Lure Boy (King Records, 1999). Apply to the Japanese ROM, CRC32 35A29628. See the game page: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/pocket-lure-boy/README.md"
       },
       "first_seen": "2026-12-24"
+    },
+    {
+      "id": "be579c07f0ef1ef6",
+      "game": "Pocket no Naka no Oukoku",
+      "variant": "PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "1EED33C6",
+      "target_crc32": "EB887F34",
+      "source_rom": {
+        "crc32": "1EED33C6",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Pocket no Naka no Oukoku (Japan) (Proto)"
+      },
+      "target_rom": {
+        "crc32": "EB887F34",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+      "size": 489396,
+      "sha256": "be579c07f0ef1ef6391a566ae178f2815e63c5cf4cc676e0e2a60966fb16fd62",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "94434F23",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PocketNoNakaNoOukokuGBC_0.9",
+        "release_name": "[GBC Release] Pocket no Naka no Oukoku (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9",
+        "published_at": "2027-01-01T16:24:52Z",
+        "prerelease": false,
+        "asset_name": "PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:984681234:2027-01-01T16:24:30Z:489396",
+        "release_notes": "**Pocket no Naka no Oukoku** (\"The Kingdom in Your Pocket\", HECT, 2000) was never sold: this is the prototype \"version 0.950\" of January 2001. Princess Filia of a small, faraway kingdom reaches you through your Game Boy and asks you to be the Adviser of her Hobbits. Every week you decide who trains, who explores and who stays at home. Then they call you with their reports: what they found, whom they met, whom they fought. You dress them, lend them tools and answer their questions, while they look for the eight Jewels of legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket no Naka no Oukoku (Japan) (Proto)*, 2 MB, CRC32 1EED33C6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketNoNakaNoOukoku.EN.v0.9.bps` | normal | A191988D |\n| `PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB887F34 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketNoNakaNoOukoku.EN.v0.9.bps\" \"Pocket no …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "c12f1e6ddca59ad4",
+      "game": "Pocket no Naka no Oukoku",
+      "variant": "PocketNoNakaNoOukoku.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "1EED33C6",
+      "target_crc32": "A191988D",
+      "source_rom": {
+        "crc32": "1EED33C6",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Pocket no Naka no Oukoku (Japan) (Proto)"
+      },
+      "target_rom": {
+        "crc32": "A191988D",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "PocketNoNakaNoOukoku.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.bps",
+      "size": 499357,
+      "sha256": "c12f1e6ddca59ad4f5ee64e0c3651a27b5fcd9f76a0371322a9ef8a2a79b233f",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "ECA08D1A",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PocketNoNakaNoOukokuGBC_0.9",
+        "release_name": "[GBC Release] Pocket no Naka no Oukoku (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9",
+        "published_at": "2027-01-01T16:24:52Z",
+        "prerelease": false,
+        "asset_name": "PocketNoNakaNoOukoku.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/PocketNoNakaNoOukokuGBC_0.9/PocketNoNakaNoOukoku.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:984681334:2027-01-01T16:24:31Z:499357",
+        "release_notes": "**Pocket no Naka no Oukoku** (\"The Kingdom in Your Pocket\", HECT, 2000) was never sold: this is the prototype \"version 0.950\" of January 2001. Princess Filia of a small, faraway kingdom reaches you through your Game Boy and asks you to be the Adviser of her Hobbits. Every week you decide who trains, who explores and who stays at home. Then they call you with their reports: what they found, whom they met, whom they fought. You dress them, lend them tools and answer their questions, while they look for the eight Jewels of legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket no Naka no Oukoku (Japan) (Proto)*, 2 MB, CRC32 1EED33C6) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `PocketNoNakaNoOukoku.EN.v0.9.bps` | normal | A191988D |\n| `PocketNoNakaNoOukoku.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | EB887F34 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"PocketNoNakaNoOukoku.EN.v0.9.bps\" \"Pocket no …"
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "925d89a7cee86464",

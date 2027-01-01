@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 279 |
+| Game Boy Color | 385 | 280 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (389)
+## Titles with translation patches (390)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -296,6 +296,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
 | ✅ | Pocket Lure Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
+| ✅ | Pocket no Naka no Oukoku | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9) |
 | ✅ | Pocket Pro Wrestling - Perfect Wrestler | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
 | ✅ | Pocket Pro Yakyuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProYakyuuGBC_0.9) |
 | ✅ | Pocket Puyo Puyo-n | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketPuyoPuyonGBC_0.9) |
@@ -1173,7 +1174,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Pocket Hanafuda** | `AF0C51B8` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1) |
 |  | Pocket King | `DEE71D44` | — |
 | ✅ | **Pocket Lure Boy** | `35A29628` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-lure-boy-v1.0) |
-|  | Pocket no Naka no Oukoku | `1EED33C6` | — |
+| ✅ | **Pocket no Naka no Oukoku** | `1EED33C6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketNoNakaNoOukokuGBC_0.9) |
 | ✅ | **Pocket Pro Wrestling - Perfect Wrestler** | `D4EBBA41` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9) |
 | ✅ | **Pocket Pro Yakyuu** | `2A6EF6A8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProYakyuuGBC_0.9) |
 |  | Pocket Puyo Puyo Sun | `45661EC3` | — |
