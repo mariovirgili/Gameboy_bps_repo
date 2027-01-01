@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3FF8743C"
+ },
+ "crc32": "3FF8743C",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4a964d4ec6dc5cf0",
+   "game": "Jikuu Senki Mu",
+   "variant": "jikuu-senki-mu-en-v1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "435C4697",
+   "target_crc32": "3FF8743C",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jikuu-senki-mu-v1.1/jikuu-senki-mu-en-v1.1.bps",
+   "sha256": "4a964d4ec6dc5cf08f76cc379e5960abc0d5b9dd3a31ad13070047beb98cf34c",
+   "size": 60128,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.1",
+   "notes": "## v1.1 release notes\n\nApply `jikuu-senki-mu-en-v1.1.bps` directly to the original Japanese ROM\n(CRC32 `435C4697`). The resulting English ROM has CRC32 `3FF8743C`.\nIf you played v1.0, keep your battery save and choose Continue.\n\n* Leaving the name blank now gives the hero the default name Chokki. Continue also recognizes that default in v1.0 battery saves. The cursor tracks the selected character in both directions and skips empty cells. Selecting the colon leaves a gap before Next. Capital O and zero now look different in typed names, including names loaded from a save. The face editor keeps stat labels intact.\n* Shop labels leave a gap above prices and keep the right border intact. Thunder Sword and Holy Vestment are now Storm Sword and Holy Robe.\n* Dialogue now waits for input before lines scroll out of view. Two long shop and welcome messages fit the window.\n* Move shows Radol, the last town. Party conditions, the swap warning, spare prompts and all 28 debug warp labels now display in English.\n* Rosanna’s full name fits beside HP in Camp and the status selector. The debug warp list clears the previous label when you change destinations.\n* Enemy graphics no longer overwrite the Attack command in crowded battles.\n\n### How far we replayed\n\nWe started a new game in Japanese and English, left Elibe, defeated Devil Ant and beat Big Worm in the opening cave.\nThe rest of the first 90 minutes, later story events and the ending were not reached.\nThe continuous route covered 20 of …"
+  }
+ ]
+}

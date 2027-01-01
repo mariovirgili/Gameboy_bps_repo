@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9FFE9673"
+ },
+ "crc32": "9FFE9673",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b16769717722d6da",
+   "game": "Kanji Boy",
+   "variant": "KanjiBoy.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "18CAA513",
+   "target_crc32": "9FFE9673",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoyGBC_0.9/KanjiBoy.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "b16769717722d6dadcac35bcb140e352237e6f196f223febf2f4e312756cac81",
+   "size": 297393,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9",
+   "notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
+  }
+ ]
+}

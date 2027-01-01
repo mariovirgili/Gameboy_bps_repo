@@ -928,7 +928,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "435C4697",
@@ -4133,6 +4133,57 @@
     }
    ]
   },
+  "18CAA513": {
+   "crc32": "18CAA513",
+   "size": 4194304,
+   "names": [
+    "Kanji Boy",
+    "Kanji Boy (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "36051d69aec749e1",
+     "game": "Kanji Boy",
+     "variant": "KanjiBoy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "18CAA513",
+     "target_crc32": "25350E1E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoyGBC_0.9/KanjiBoy.EN.v0.9.bps",
+     "sha256": "36051d69aec749e1b800c778ee7a7fab9290cb1325d216cd303f487798b319f8",
+     "size": 291764,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9",
+     "notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
+    },
+    {
+     "id": "b16769717722d6da",
+     "game": "Kanji Boy",
+     "variant": "KanjiBoy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "18CAA513",
+     "target_crc32": "9FFE9673",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoyGBC_0.9/KanjiBoy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b16769717722d6dadcac35bcb140e352237e6f196f223febf2f4e312756cac81",
+     "size": 297393,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9",
+     "notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
+    }
+   ],
+   "produced_by": []
+  },
   "18E21AD7": {
    "crc32": "18E21AD7",
    "size": 524288,
@@ -6152,6 +6203,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/space-net-cosmo-blue-v1.0.5",
      "notes": "Space-Net v1.0.5 restores the requested element in Bulletin Board trades. Five long poster names now fit their nameplates. Opening a letter clears the inbox text before the letter appears. Existing saves carry over.\n\nApply the BPS to the Japanese Cosmo Blue ROM (CRC32 `F606D369`). The patched ROM has CRC32 `251F238B`.\n\nPatch instructions, screenshots and secrets\n\n**What we replayed for v1.0.5**\n\nWe compared Japanese and English screens in both editions, including all five requested elements, all 47 random poster names and all 256 mail slots. The fresh-save route reached Camellia on Orange Planet in about 30–32 minutes. We opened the staff roll separately in the emulator.\n\n**What we didn't replay in full**\n\n* The rest of the first 90 minutes, the later story and the ending through normal play. The route covers only part of the tutorials, modes and dialogue.\n* Bookmarks, hints, messages, chat, contact details and calls, later mail deliveries and Time Castle.\n* Lab development and sending, Locker lists, later shops, battle popups, the third status page and all link combinations. We repeated an item trade and the opening turns of a link battle.\n* We checked how long text stays visible on the repaired screens and selected other windows. We didn't repeat the hands-off timing check for every window above.\n\n**Known issues and test limits**\n\n* While a list redraws, the lines that change can be blank or partly drawn for a moment before the new text appears, and now and then a single …"
+    }
+   ]
+  },
+  "25350E1E": {
+   "crc32": "25350E1E",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "36051d69aec749e1",
+     "game": "Kanji Boy",
+     "variant": "KanjiBoy.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "18CAA513",
+     "target_crc32": "25350E1E",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoyGBC_0.9/KanjiBoy.EN.v0.9.bps",
+     "sha256": "36051d69aec749e1b800c778ee7a7fab9290cb1325d216cd303f487798b319f8",
+     "size": 291764,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9",
+     "notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
     }
    ]
   },
@@ -10118,6 +10197,34 @@
     }
    ]
   },
+  "3FF8743C": {
+   "crc32": "3FF8743C",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4a964d4ec6dc5cf0",
+     "game": "Jikuu Senki Mu",
+     "variant": "jikuu-senki-mu-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "435C4697",
+     "target_crc32": "3FF8743C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jikuu-senki-mu-v1.1/jikuu-senki-mu-en-v1.1.bps",
+     "sha256": "4a964d4ec6dc5cf08f76cc379e5960abc0d5b9dd3a31ad13070047beb98cf34c",
+     "size": 60128,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.1",
+     "notes": "## v1.1 release notes\n\nApply `jikuu-senki-mu-en-v1.1.bps` directly to the original Japanese ROM\n(CRC32 `435C4697`). The resulting English ROM has CRC32 `3FF8743C`.\nIf you played v1.0, keep your battery save and choose Continue.\n\n* Leaving the name blank now gives the hero the default name Chokki. Continue also recognizes that default in v1.0 battery saves. The cursor tracks the selected character in both directions and skips empty cells. Selecting the colon leaves a gap before Next. Capital O and zero now look different in typed names, including names loaded from a save. The face editor keeps stat labels intact.\n* Shop labels leave a gap above prices and keep the right border intact. Thunder Sword and Holy Vestment are now Storm Sword and Holy Robe.\n* Dialogue now waits for input before lines scroll out of view. Two long shop and welcome messages fit the window.\n* Move shows Radol, the last town. Party conditions, the swap warning, spare prompts and all 28 debug warp labels now display in English.\n* Rosanna’s full name fits beside HP in Camp and the status selector. The debug warp list clears the previous label when you change destinations.\n* Enemy graphics no longer overwrite the Attack command in crowded battles.\n\n### How far we replayed\n\nWe started a new game in Japanese and English, left Elibe, defeated Devil Ant and beat Big Worm in the opening cave.\nThe rest of the first 90 minutes, later story events and the ending were not reached.\nThe continuous route covered 20 of …"
+    }
+   ]
+  },
   "3FFCD45B": {
    "crc32": "3FFCD45B",
    "size": 2097152,
@@ -11086,13 +11193,33 @@
    ],
    "patches": [
     {
+     "id": "4a964d4ec6dc5cf0",
+     "game": "Jikuu Senki Mu",
+     "variant": "jikuu-senki-mu-en-v1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "435C4697",
+     "target_crc32": "3FF8743C",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/jikuu-senki-mu-v1.1/jikuu-senki-mu-en-v1.1.bps",
+     "sha256": "4a964d4ec6dc5cf08f76cc379e5960abc0d5b9dd3a31ad13070047beb98cf34c",
+     "size": 60128,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.1",
+     "notes": "## v1.1 release notes\n\nApply `jikuu-senki-mu-en-v1.1.bps` directly to the original Japanese ROM\n(CRC32 `435C4697`). The resulting English ROM has CRC32 `3FF8743C`.\nIf you played v1.0, keep your battery save and choose Continue.\n\n* Leaving the name blank now gives the hero the default name Chokki. Continue also recognizes that default in v1.0 battery saves. The cursor tracks the selected character in both directions and skips empty cells. Selecting the colon leaves a gap before Next. Capital O and zero now look different in typed names, including names loaded from a save. The face editor keeps stat labels intact.\n* Shop labels leave a gap above prices and keep the right border intact. Thunder Sword and Holy Vestment are now Storm Sword and Holy Robe.\n* Dialogue now waits for input before lines scroll out of view. Two long shop and welcome messages fit the window.\n* Move shows Radol, the last town. Party conditions, the swap warning, spare prompts and all 28 debug warp labels now display in English.\n* Rosanna’s full name fits beside HP in Camp and the status selector. The debug warp list clears the previous label when you change destinations.\n* Enemy graphics no longer overwrite the Attack command in crowded battles.\n\n### How far we replayed\n\nWe started a new game in Japanese and English, left Elibe, defeated Devil Ant and beat Big Worm in the opening cave.\nThe rest of the first 90 minutes, later story events and the ending were not reached.\nThe continuous route covered 20 of …"
+    },
+    {
      "id": "454657dddaccf971",
      "game": "Jikuu Senki Mu",
      "variant": "jikuu-senki-mu-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "435C4697",
@@ -27415,6 +27542,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9FFE9673": {
+   "crc32": "9FFE9673",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b16769717722d6da",
+     "game": "Kanji Boy",
+     "variant": "KanjiBoy.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "18CAA513",
+     "target_crc32": "9FFE9673",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoyGBC_0.9/KanjiBoy.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "b16769717722d6dadcac35bcb140e352237e6f196f223febf2f4e312756cac81",
+     "size": 297393,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9",
+     "notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
+    }
+   ]
   },
   "A0789587": {
    "crc32": "A0789587",
