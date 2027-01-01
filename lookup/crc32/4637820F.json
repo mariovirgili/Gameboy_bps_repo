@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4637820F"
+ },
+ "crc32": "4637820F",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "53f4da7e8c1c70d4",
+   "game": "Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories",
+   "variant": "YuGiOhDuelMonsters2.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BA7182C3",
+   "target_crc32": "4637820F",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/YuGiOhDuelMonsters2GBC_0.9/YuGiOhDuelMonsters2.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "53f4da7e8c1c70d47473f86cb09016b797e916db1c541c1b50f6ddf1464afaae",
+   "size": 363740,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/YuGiOhDuelMonsters2GBC_0.9",
+   "notes": "**Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories** (Konami, 1999) is the second card game of the series and never left Japan. (The *Dark Duel Stories* sold in the West is the third one.) You build a deck from 720 cards and duel against 21 opponents from the manga, from Yugi, Joey, Tristan and Bakura to Pegasus and Yami Yugi. Each one of a stage must be beaten five times before the next stage opens.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (Japan)*, 4 MB, CRC32 BA7182C3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `YuGiOhDuelMonsters2.EN.v0.9.bps` | normal | 5F43C167 |\n| `YuGiOhDuelMonsters2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4637820F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"YuGiOhDuelMonsters2.EN.v0.9.bps\" \"Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (Japan).gbc\" \"Yu-Gi-Oh Duel Monsters II - Dark Duel Stories (EN v0.9).gbc\"\n    flips …"
+  }
+ ]
+}

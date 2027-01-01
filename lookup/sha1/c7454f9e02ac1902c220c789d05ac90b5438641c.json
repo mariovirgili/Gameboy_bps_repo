@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "c7454f9e02ac1902c220c789d05ac90b5438641c"
+ },
+ "crc32": "5664568F",
+ "size": 4194304,
+ "sha1": "c7454f9e02ac1902c220c789d05ac90b5438641c",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "de621f09db564ff7",
+   "game": "Jisedai Begoma Battle Beyblade",
+   "variant": "beyblade-en-1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9C56977E",
+   "target_crc32": "5664568F",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/beyblade-v1.0.1/beyblade-en-1.0.1.bps",
+   "sha256": "de621f09db564ff7deaf5b8cb1d9d81e417658e86655f85775f660fc4c33b76a",
+   "size": 767818,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0.1",
+   "notes": "# Jisedai Begoma Battle Beyblade v1.0.1\n\nEnglish translation update for Game Boy Color. Apply `beyblade-en-1.0.1.bps` to\nthe original Japanese ROM (CRC32 `9C56977E`). The patched ROM has CRC32\n`5664568F` and SHA-1 `c7454f9e02ac1902c220c789d05ac90b5438641c`.\n\nGame page and Japanese/English screenshots\n\nMade with AI by Claude and Codex. Please do not upload this hobby translation to ROM hacking sites.\n\n## Changes since v1.0\n\n- Adjacent lines stay separate in dialogue, item descriptions, parts shops, equipment selectors, Bit profiles and BBS listings.\n- “Next” has a clear gap before the arrow on Status, BB Bank Withdraw, the Bit File list and Bit profiles.\n- Buy Parts and Sell Parts show the correct TP balance and a single sign for each stat.\n- Both BBS lists display holder names without repeating the first letters.\n- The WBA Sign-Up heading stays centered from name entry through registration.\n- Lowercase f now displays in player names. Two blank spaces on the name grid now enter + and /.\n- The shooter terminal shows the whole saved name even when it contains ? or &. Its startup messages fit the screen.\n- Four dialogue lines now wrap correctly with the widest five-letter names.\n- Two battle challenges now stay on screen in full while you choose a response.\n- Eight crystals now show the actual stat change instead of zero.\n\n## Testing limits\n\nThe scripted new game reached the first practice launch. Tests also used\nemulator states and seeded inventories to show specific entries …"
+  }
+ ]
+}

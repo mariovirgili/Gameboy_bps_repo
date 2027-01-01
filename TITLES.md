@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 269 |
+| Game Boy Color | 385 | 270 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (379)
+## Titles with translation patches (380)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -161,7 +161,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Jikuu Senki Mu | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) |
 | ✅ | Jinsei Game - Tomodachi Takusan Tsukurou yo! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
 | ✅ | Jinsei Game Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) |
-| ✅ | Jisedai Begoma Battle Beyblade | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
+| ✅ | Jisedai Begoma Battle Beyblade | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0.1) |
 | ✅ | Jissen ni Yakudatsu Tsumego | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9) |
 | ✅ | Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/joryuu-janshi-v1.0) |
 | ✅ | Jungle no Ouja Tar-chan | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tar-chan-v1.0) |
@@ -386,7 +386,8 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Watashi no Kitchen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoKitchenGBC_0.9) |
 | ✅ | Watashi no Restaurant | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WatashiNoRestaurantGBC_0.9) |
 | ✅ | Welcome Nakayoshi Park | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WelcomeNakayoshiParkGB_0.9) |
-| ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+| ✅ | Yakouchuu GB | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.1) |
+| ✅ | Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/YuGiOhDuelMonsters2GBC_0.9) |
 | ✅ | Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9) |
 | ✅ | Zerd no Densetsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-v1.0.1) |
 | ✅ | Zerd no Densetsu 2 - Xerd!! Gishin no Ryouiki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zerd-no-densetsu-2-v1.0) |
@@ -1036,7 +1037,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Jet de Go! - Let's Go by Airliner** | `20C4CCF6` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JetDeGoGBC_0.9) |
 | ✅ | **Jibaku-kun - Rei no Itsuki no Kajitsu** | `1900BCC8` `73250DD4` | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jibakukun-v1.0.3) |
 | ✅ | **Jinsei Game - Tomodachi Takusan Tsukurou yo!** | `C8D46E99` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JinseiGameTomodachiGBC_0.9) |
-| ✅ | **Jisedai Begoma Battle Beyblade** | `9C56977E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0) |
+| ✅ | **Jisedai Begoma Battle Beyblade** | `9C56977E` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beyblade-v1.0.1) |
 | ✅ | **Jissen ni Yakudatsu Tsumego** | `55EFA05E` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JissenTsumegoGBC_0.9) |
 | ✅ | **Joryuu Janshi ni Chousen GB - Watashi-tachi ni Chousen Shitene!** | `9FA5CDB5` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/joryuu-janshi-v1.0) |
 | ✅ | **Juukou Senki Bullet Battlers** | `4039C187` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BulletBattlersGBC_0.9) |
@@ -1260,12 +1261,12 @@ Last change to the patch catalog: 2027-01-01.
 |  | Wizardry I - Proving Grounds of the Mad Overlord | `A99A33DC` | — |
 |  | Wizardry II - Llylgamyn no Isan | `DD727F1A` | — |
 |  | Wizardry III - Diamond no Kishi | `D44D3596` | — |
-| ✅ | **Yakouchuu GB** | `E0A06018` `AA05DAF1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.0) |
+| ✅ | **Yakouchuu GB** | `E0A06018` `AA05DAF1` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/yakouchuu-v1.1) |
 |  | Yu-Gi-Oh! - Monster Capsule GB | `1371E872` | — |
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Jounouchi Deck | `298BD054` | — |
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck | `A4D06001` | — |
 |  | Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Yuugi Deck | `4D6105F6` | — |
-|  | Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories | `BA7182C3` | — |
+| ✅ | **Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories** | `BA7182C3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/YuGiOhDuelMonsters2GBC_0.9) |
 | ✅ | **Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi!** | `EFAD8B34` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/ZenNihonShounenSoccerGBC_0.9) |
 | ✅ | **Zoids - Jashin Fukkatsu! Genobreaker Hen** | `96461918` `F36C874D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/zoids-genobreaker-v1.0) |
 |  | Zoids - Shirogane no Juukishin Liger Zero | `530705A1` | — |
