@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CE4DB0E5"
+ },
+ "crc32": "CE4DB0E5",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0960fbda41c80338",
+   "game": "Kanji de Puzzle",
+   "variant": "KanjiDePuzzle.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "25EFA1D7",
+   "target_crc32": "CE4DB0E5",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiDePuzzleGBC_0.9/KanjiDePuzzle.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "0960fbda41c80338835ff4b198bb0b3536ca353f264d8b46365d7476bb5fc65d",
+   "size": 480031,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiDePuzzleGBC_0.9",
+   "notes": "**Kanji de Puzzle** (MTO, 2000) has four games with kanji: **Spartan Z**, a quiz with a strict robot teacher, **Kanji Code**, a crossword where a number stands for a kanji, **Kanji Jigsaw**, where you build the two kanji of a word from their parts, and **Elephant Dragon**, where you take away pairs of tiles that make a word.\n\nThis version is for people who **study Japanese**. The kanji of the puzzles and the readings stay in Japanese, because they are the exercise. Everything around them is in English, and the questions now also show the **meaning** of the words.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji de Puzzle (Japan)*, 1 MB, CRC32 25EFA1D7) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiDePuzzle.EN.v0.9.bps` | normal | 5A35916D |\n| `KanjiDePuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | CE4DB0E5 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiDePuzzle.EN.v0.9.bps\" \"Kanji de Puzzle …"
+  }
+ ]
+}

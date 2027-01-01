@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 273 |
+| Game Boy Color | 385 | 274 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (383)
+## Titles with translation patches (384)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -174,6 +174,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Kanji Boy | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9) |
 | ✅ | Kanji Boy 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9) |
 | ✅ | Kanji Boy 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy3GBC_0.9) |
+| ✅ | Kanji de Puzzle | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiDePuzzleGBC_0.9) |
 | ✅ | Kanji Shishuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | Kanzume Monsters Parfait | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | Karamuchou wa Oosawagi! - Okawari! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
@@ -1052,7 +1053,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Kanji Boy** | `18CAA513` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9) |
 | ✅ | **Kanji Boy 2** | `81FD8918` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9) |
 | ✅ | **Kanji Boy 3** | `2D4D8597` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy3GBC_0.9) |
-|  | Kanji de Puzzle | `25EFA1D7` | — |
+| ✅ | **Kanji de Puzzle** | `25EFA1D7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiDePuzzleGBC_0.9) |
 | ✅ | **Kanji Shishuu** | `29A1932F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | **Kanzume Monsters Parfait** | `6D5B59C0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | **Karamuchou wa Oosawagi! - Okawari!** | `6C568E06` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
