@@ -650,6 +650,34 @@
     }
    ]
   },
+  "028746AD": {
+   "crc32": "028746AD",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "31390b1d40b13ca3",
+     "game": "Money Idol Exchanger",
+     "variant": "money-idol-exchanger-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "800226A9",
+     "target_crc32": "028746AD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.1/money-idol-exchanger-en-1.1.bps",
+     "sha256": "31390b1d40b13ca38d2230c9f2db6aab9aba168ea887588f38de04daa35f7caf",
+     "size": 11670,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1",
+     "notes": "Apply `money-idol-exchanger-en-1.1.bps` to your original Japanese copy of Money Idol Exchanger (Game Boy, CRC32 `800226A9`). The English ROM has CRC32 `028746AD`. Start from the original even if you already have v1.0.\n\n## Changes in v1.1\n\n* Resuming a link match no longer flashes part of PAUSE on the second Game Boy.\n* The staff roll clears each page before the next one appears.\n* Rank Exam leaves a gap between END and the grade when you confirm your initials.\n* MAX CHAIN now leaves a one-pixel margin at the right edge of the screen.\n\n## Testing\n\nScripted emulator tests covered all four modes, the full Easy campaign through the credits, two-player link matches and Super Game Boy. The tests used forced results to check losses, ranking positions and all 16 grades.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nThe staff roll contains a translated 22nd page that the game normally skips. We found no debug menu, cheat code or sound test.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+    }
+   ]
+  },
   "02F7AEE4": {
    "crc32": "02F7AEE4",
    "size": 2097152,
@@ -7651,7 +7679,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "755152BB",
@@ -12365,6 +12393,34 @@
     }
    ]
   },
+  "491247CF": {
+   "crc32": "491247CF",
+   "size": 262144,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9cc4af7013641b46",
+     "game": "Pocket Golf",
+     "variant": "pocket-golf-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "755152BB",
+     "target_crc32": "491247CF",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+     "sha256": "9cc4af7013641b46bc09200700e852d327688641ab34918ca90d58c197baa1fd",
+     "size": 31302,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1",
+     "notes": "Apply `pocket-golf-en-v1.0.1.bps` to your original Japanese copy of Pocket Golf (Game Boy, CRC32 `755152BB`). Start from the original even if you already have v1.0. The English ROM has CRC32 `491247CF`.\n\n## Changes in v1.0.1\n\nNames now line up with the scores for all 12 Knockout opponents and all 16 computer golfers in the Tournament standings. Knockout opponent names also start in the same column as PLAYER. Passwords from v1.0 still work.\n\n## Testing\n\nScripted emulator tests covered all 18 Tournament holes, two Knockout matches and all 36 password characters. The tests used prepared match data to check wins, a draw, both winning screens and the computer's stroke limit. In Match Play and Stroke Play, linked emulators played through the opening shots. Both link scorecards were checked separately using prepared states. The tests did not play a full winning campaign or a full link round from the start.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nA+B+Select+Start resets the game. The game has a hidden hexadecimal readout, but we found no way to activate it during play. We found no debug menu, sound test or cheat password.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+    }
+   ]
+  },
   "492EDB36": {
    "crc32": "492EDB36",
    "size": 131072,
@@ -12826,6 +12882,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
      "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
+    }
+   ]
+  },
+  "4AFB8B97": {
+   "crc32": "4AFB8B97",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "94709d759c2aa076",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.6",
+     "version": "0.9.6",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "4AFB8B97",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.bps",
+     "sha256": "94709d759c2aa076c6012b06ccd13fe37848f07f55f4cb333eba3e263c0db798",
+     "size": 255031,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
     }
    ]
   },
@@ -20023,7 +20107,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "800226A9",
@@ -20634,13 +20718,33 @@
    ],
    "patches": [
     {
+     "id": "9cc4af7013641b46",
+     "game": "Pocket Golf",
+     "variant": "pocket-golf-en-v1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "755152BB",
+     "target_crc32": "491247CF",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+     "sha256": "9cc4af7013641b46bc09200700e852d327688641ab34918ca90d58c197baa1fd",
+     "size": 31302,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1",
+     "notes": "Apply `pocket-golf-en-v1.0.1.bps` to your original Japanese copy of Pocket Golf (Game Boy, CRC32 `755152BB`). Start from the original even if you already have v1.0. The English ROM has CRC32 `491247CF`.\n\n## Changes in v1.0.1\n\nNames now line up with the scores for all 12 Knockout opponents and all 16 computer golfers in the Tournament standings. Knockout opponent names also start in the same column as PLAYER. Passwords from v1.0 still work.\n\n## Testing\n\nScripted emulator tests covered all 18 Tournament holes, two Knockout matches and all 36 password characters. The tests used prepared match data to check wins, a draw, both winning screens and the computer's stroke limit. In Match Play and Stroke Play, linked emulators played through the opening shots. Both link scorecards were checked separately using prepared states. The tests did not play a full winning campaign or a full link round from the start.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nA+B+Select+Start resets the game. The game has a hidden hexadecimal readout, but we found no way to activate it during play. We found no debug menu, sound test or cheat password.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+    },
+    {
      "id": "26e6bc2092c08c1e",
      "game": "Pocket Golf",
      "variant": "pocket-golf-en-v1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "755152BB",
@@ -22042,13 +22146,33 @@
    ],
    "patches": [
     {
+     "id": "31390b1d40b13ca3",
+     "game": "Money Idol Exchanger",
+     "variant": "money-idol-exchanger-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "800226A9",
+     "target_crc32": "028746AD",
+     "target_size": 262144,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.1/money-idol-exchanger-en-1.1.bps",
+     "sha256": "31390b1d40b13ca38d2230c9f2db6aab9aba168ea887588f38de04daa35f7caf",
+     "size": 11670,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1",
+     "notes": "Apply `money-idol-exchanger-en-1.1.bps` to your original Japanese copy of Money Idol Exchanger (Game Boy, CRC32 `800226A9`). The English ROM has CRC32 `028746AD`. Start from the original even if you already have v1.0.\n\n## Changes in v1.1\n\n* Resuming a link match no longer flashes part of PAUSE on the second Game Boy.\n* The staff roll clears each page before the next one appears.\n* Rank Exam leaves a gap between END and the grade when you confirm your initials.\n* MAX CHAIN now leaves a one-pixel margin at the right edge of the screen.\n\n## Testing\n\nScripted emulator tests covered all four modes, the full Easy campaign through the credits, two-player link matches and Super Game Boy. The tests used forced results to check losses, ranking positions and all 16 grades.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nThe staff roll contains a translated 22nd page that the game normally skips. We found no debug menu, cheat code or sound test.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+    },
+    {
      "id": "948515cf49179ac6",
      "game": "Money Idol Exchanger",
      "variant": "money-idol-exchanger-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "800226A9",
@@ -23720,6 +23844,34 @@
    ],
    "produced_by": []
   },
+  "891A771C": {
+   "crc32": "891A771C",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c1530312148eeac1",
+     "game": "Bakusou Dekotora Densetsu GB Special",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS",
+     "version": "0.9.6",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "92C8B9B5",
+     "target_crc32": "891A771C",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+     "sha256": "c1530312148eeac1ce2517d1cec825447ed39b92754176db937daa55b622f7a2",
+     "size": 255770,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
+    }
+   ]
+  },
   "892797EA": {
    "crc32": "892797EA",
    "size": 4194304,
@@ -25273,7 +25425,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "995D0838",
@@ -25297,44 +25449,44 @@
    ],
    "patches": [
     {
-     "id": "0faeed665ff680b3",
+     "id": "94709d759c2aa076",
      "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.5",
-     "version": "0.9.5",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.6",
+     "version": "0.9.6",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
-     "target_crc32": "AFCE93B2",
+     "target_crc32": "4AFB8B97",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
-     "sha256": "0faeed665ff680b30b68741966667114f3db829a0f68f6905862f5d055384dd1",
-     "size": 258986,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.bps",
+     "sha256": "94709d759c2aa076c6012b06ccd13fe37848f07f55f4cb333eba3e263c0db798",
+     "size": 255031,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
     },
     {
-     "id": "ee3a354242488c60",
+     "id": "c1530312148eeac1",
      "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS",
-     "version": "0.9.5",
+     "variant": "BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS",
+     "version": "0.9.6",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "92C8B9B5",
-     "target_crc32": "D9321119",
+     "target_crc32": "891A771C",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-     "sha256": "ee3a354242488c60a24cbe03af353f6f1714c96540c3628ba7d899c257b71952",
-     "size": 259725,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+     "sha256": "c1530312148eeac1ce2517d1cec825447ed39b92754176db937daa55b622f7a2",
+     "size": 255770,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
+     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
     }
    ],
    "produced_by": []
@@ -26628,13 +26780,33 @@
    ],
    "patches": [
     {
+     "id": "d327a1c0a4933d52",
+     "game": "Nettou Samurai Spirits: Zankurou Musouken",
+     "variant": "nettou-samurai-zankurou-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "995D0838",
+     "target_crc32": "F2C524B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+     "sha256": "d327a1c0a4933d52a72fd9ea7d56569d86a3e9b25d69a95a9dcda3c960ed9473",
+     "size": 176195,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2",
+     "notes": "# Nettou Samurai Spirits – Zankurou Musouken | English 1.2\n\nApply `nettou-samurai-zankurou-en-1.2.bps` with a BPS patcher to a clean Japanese Game Boy ROM (SGB Enhanced, 1 MiB, CRC32 `995D0838`). Start from the Japanese ROM even if you have an earlier patch. Save the result to a new .gb file. The English ROM is 2 MiB, CRC32 `F2C524B3`.\n\nGalford's opening and Shizumaru's ending now keep each complete thought on screen for the same sequence of pauses as the Japanese game. Eight other pages have new line breaks to separate letters on adjacent lines. Hit Info now lines up with Difficulty and Rage.\n\nThe patch covers the story, endings, moves, options, battle messages and victory cards. The original title logos and the 怒 rage symbol remain. Press A to advance the move list, including both halves of Zankuro's last entry.\n\n## Secrets\n\nEnter these at the TAKARA logo.\n\n- Press Select three times to unlock Jubei and Zankuro.\n- Press A, Up, B, Left, A, Down, B, Right for Demo Check. Choose a fighter in 1P Game to watch their opening and ending.\n- On Super Game Boy, press Up, Up, Up, A, Down, Down, Down, B for a faster game.\n\nOption includes Music, Sound FX and Voice tests. Choose a number with Left or Right and press A.\n\nThe unused message viewer has no button code. On a test copy, change the byte at file offset `0x13DA` from `00` to `0B`. Use Up and Down to select 000 through 054, A to play and Start to exit. Higher numbers are empty or read past the script table.\n\n## Testing\n\nScripted …"
+    },
+    {
      "id": "b1244fb4e05fe8aa",
      "game": "Nettou Samurai Spirits: Zankurou Musouken",
      "variant": "nettou-samurai-zankurou-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "gb",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "995D0838",
@@ -31059,34 +31231,6 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9",
      "notes": "**Cyborg Kuro-chan 2: White Woods Strikes Back** (*Cyborg Kuro-chan 2 - White Woods no Gyakushuu*) is a 2000 action game by Konami for the Game Boy Color, released only in Japan and based on the manga and anime by Naoki Yokouchi. White Woods is back, and the black cyborg cat Kuro-chan has to stop him, whether he likes it or not. Run, jump, shoot down half the scenery and collect 420 \"Kuropon\": gatling guns, missiles, giant swords, spears, shields, a bucket and a pair of woolen undies.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc* (No-Intro, 1 MB, CRC32 E86BF12E) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, and always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps` | mixed case | AFCC0CB5 |\n| `Cyborg.Kuro-chan.2.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 1F674DEE |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Cyborg.Kuro-chan.2.GBC.EN.v0.9.bps\" \"Cyborg Kuro-chan 2 - White Woods no Gyakushuu (Japan).gbc\" \"Cyborg Kuro-chan 2 (EN v0.9).gbc\"\n    flips --apply …"
-    }
-   ]
-  },
-  "AFCE93B2": {
-   "crc32": "AFCE93B2",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "0faeed665ff680b3",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.5",
-     "version": "0.9.5",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "AFCE93B2",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
-     "sha256": "0faeed665ff680b30b68741966667114f3db829a0f68f6905862f5d055384dd1",
-     "size": 258986,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
     }
    ]
   },
@@ -39718,34 +39862,6 @@
     }
    ]
   },
-  "D9321119": {
-   "crc32": "D9321119",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "ee3a354242488c60",
-     "game": "Bakusou Dekotora Densetsu GB Special",
-     "variant": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS",
-     "version": "0.9.5",
-     "language": "en",
-     "platform": "gbc",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "92C8B9B5",
-     "target_crc32": "D9321119",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-     "sha256": "ee3a354242488c60a24cbe03af353f6f1714c96540c3628ba7d899c257b71952",
-     "size": 259725,
-     "source": "mariovirgili/Gameboy-AI_Translation",
-     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
-     "notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
-    }
-   ]
-  },
   "D94E7D14": {
    "crc32": "D94E7D14",
    "size": 1048576,
@@ -44408,6 +44524,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-pc-v1.1.1",
      "notes": "Clears small icons that could be left on top of the medal screen. Apply one patch to the original Medarot - Parts Collection (Japan), CRC32 F4CAB596. Patched CRC32: F2C309EE (medarot-pc-en-1.1.1.bps), 28E0E75E (medarot-pc-en-medarot-names-1.1.1.bps). See games/medarot-pc/README.md."
+    }
+   ]
+  },
+  "F2C524B3": {
+   "crc32": "F2C524B3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d327a1c0a4933d52",
+     "game": "Nettou Samurai Spirits: Zankurou Musouken",
+     "variant": "nettou-samurai-zankurou-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "gb",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "995D0838",
+     "target_crc32": "F2C524B3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+     "sha256": "d327a1c0a4933d52a72fd9ea7d56569d86a3e9b25d69a95a9dcda3c960ed9473",
+     "size": 176195,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2",
+     "notes": "# Nettou Samurai Spirits – Zankurou Musouken | English 1.2\n\nApply `nettou-samurai-zankurou-en-1.2.bps` with a BPS patcher to a clean Japanese Game Boy ROM (SGB Enhanced, 1 MiB, CRC32 `995D0838`). Start from the Japanese ROM even if you have an earlier patch. Save the result to a new .gb file. The English ROM is 2 MiB, CRC32 `F2C524B3`.\n\nGalford's opening and Shizumaru's ending now keep each complete thought on screen for the same sequence of pauses as the Japanese game. Eight other pages have new line breaks to separate letters on adjacent lines. Hit Info now lines up with Difficulty and Rage.\n\nThe patch covers the story, endings, moves, options, battle messages and victory cards. The original title logos and the 怒 rage symbol remain. Press A to advance the move list, including both halves of Zankuro's last entry.\n\n## Secrets\n\nEnter these at the TAKARA logo.\n\n- Press Select three times to unlock Jubei and Zankuro.\n- Press A, Up, B, Left, A, Down, B, Right for Demo Check. Choose a fighter in 1P Game to watch their opening and ending.\n- On Super Game Boy, press Up, Up, Up, A, Down, Down, Down, B for a faster game.\n\nOption includes Music, Sound FX and Voice tests. Choose a number with Left or Right and press A.\n\nThe unused message viewer has no button code. On a test copy, change the byte at file offset `0x13DA` from `00` to `0B`. Use Up and Down to select 000 through 054, A to play and Start to exit. Higher numbers are empty or read past the script table.\n\n## Testing\n\nScripted …"
     }
    ]
   },

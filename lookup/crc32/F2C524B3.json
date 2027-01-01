@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F2C524B3"
+ },
+ "crc32": "F2C524B3",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d327a1c0a4933d52",
+   "game": "Nettou Samurai Spirits: Zankurou Musouken",
+   "variant": "nettou-samurai-zankurou-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "995D0838",
+   "target_crc32": "F2C524B3",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+   "sha256": "d327a1c0a4933d52a72fd9ea7d56569d86a3e9b25d69a95a9dcda3c960ed9473",
+   "size": 176195,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2",
+   "notes": "# Nettou Samurai Spirits – Zankurou Musouken | English 1.2\n\nApply `nettou-samurai-zankurou-en-1.2.bps` with a BPS patcher to a clean Japanese Game Boy ROM (SGB Enhanced, 1 MiB, CRC32 `995D0838`). Start from the Japanese ROM even if you have an earlier patch. Save the result to a new .gb file. The English ROM is 2 MiB, CRC32 `F2C524B3`.\n\nGalford's opening and Shizumaru's ending now keep each complete thought on screen for the same sequence of pauses as the Japanese game. Eight other pages have new line breaks to separate letters on adjacent lines. Hit Info now lines up with Difficulty and Rage.\n\nThe patch covers the story, endings, moves, options, battle messages and victory cards. The original title logos and the 怒 rage symbol remain. Press A to advance the move list, including both halves of Zankuro's last entry.\n\n## Secrets\n\nEnter these at the TAKARA logo.\n\n- Press Select three times to unlock Jubei and Zankuro.\n- Press A, Up, B, Left, A, Down, B, Right for Demo Check. Choose a fighter in 1P Game to watch their opening and ending.\n- On Super Game Boy, press Up, Up, Up, A, Down, Down, Down, B for a faster game.\n\nOption includes Music, Sound FX and Voice tests. Choose a number with Left or Right and press A.\n\nThe unused message viewer has no button code. On a test copy, change the byte at file offset `0x13DA` from `00` to `0B`. Use Up and Down to select 000 through 054, A to play and Start to exit. Higher numbers are empty or read past the script table.\n\n## Testing\n\nScripted …"
+  }
+ ]
+}

@@ -28,7 +28,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Bakuchou Retrieve Master | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetrieveMasterGB_0.9) |
 | ✅ | Bakuchou Retsuden Shou - Hyper Fishing | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakuchouRetsudenShouHyperFishingGB_0.9) |
 | ✅ | Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
-| ✅ | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | Game Boy Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
+| ✅ | Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu | Game Boy Color | **English**: [mariovirgili v0.9.6](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | Bakuten Shoot Beyblade | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
 | ✅ | Barcode Taisen Bardigun | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.1) |
 | ✅ | Battle Crusher | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/battle-crusher-v1.0) |
@@ -238,7 +238,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Momotarou Densetsu 1-2 | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-12-v1.2) |
 | ✅ | Momotarou Densetsu Gaiden | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
 | ✅ | Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9) |
-| ✅ | Money Idol Exchanger | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0) |
+| ✅ | Money Idol Exchanger | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1) |
 | ✅ | Monster Maker | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | Monster Maker - Barcode Saga | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9) |
 | ✅ | Monster Maker 2 - Uru no Hiken | Game Boy | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
@@ -260,7 +260,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Nekketsu Koukou Dodgeball-bu - Kyouteki! Dodge Soldier no Maki | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nekketsu-dodgeball-v1.0) |
 | ✅ | Nekketsu! Beach Volley Da yo Kunio-kun | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/beach-volley-v1.0) |
 | ✅ | Nettou Garou Densetsu 2 - Aratanaru Tatakai | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.2) |
-| ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
+| ✅ | Nettou Samurai Spirits - Zankurou Musouken | Game Boy | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2) |
 | ✅ | Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9) |
 | ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0.1) |
 | ✅ | Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9) |
@@ -287,7 +287,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Pocket Densha | Game Boy | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9) |
 | ✅ | Pocket Densha 2 | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDensha2GBC_0.9) |
 | ✅ | Pocket Family GB 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-family-gb2-v1.0) |
-| ✅ | Pocket Golf | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
+| ✅ | Pocket Golf | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1) |
 | ✅ | Pocket Hanafuda | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-hanafuda-v1.1) |
 | ✅ | Pocket Love | Game Boy | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
 | ✅ | Pocket Love 2 | Game Boy | **English**: [PokemonGoDB v1.0.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.3) |
@@ -674,7 +674,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Momotarou Dengeki 2** | `3C1C5EB4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDengeki2GB_0.9) |
 | ✅ | **Momotarou Densetsu Gaiden** | `BA5611EF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/momotarou-gaiden-v1.0) |
 | ✅ | **Momotarou Dentetsu jr. - Zenkoku Ramen Meguri no Maki** | `218265B3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MomotarouDentetsuJrGB_0.9) |
-| ✅ | **Money Idol Exchanger** | `800226A9` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.0) |
+| ✅ | **Money Idol Exchanger** | `800226A9` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1) |
 | ✅ | **Monster Maker** | `725EE86C` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerGB_0.9) |
 | ✅ | **Monster Maker - Barcode Saga** | `56BA6A71` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMakerBarcodeSagaGB_0.9) |
 | ✅ | **Monster Maker 2 - Uru no Hiken** | `66E708FC` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterMaker2GB_0.9) |
@@ -698,7 +698,7 @@ Last change to the patch catalog: 2027-01-01.
 |  | Nekojara Monogatari | `3D6D309B` | — |
 | ✅ | **Nettou Garou Densetsu 2 - Aratanaru Tatakai** | `AA98687F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-garou-2-v1.2) |
 |  | Nettou Real Bout Garou Densetsu Special | `F4031D4C` | — |
-| ✅ | **Nettou Samurai Spirits - Zankurou Musouken** | `995D0838` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.1) |
+| ✅ | **Nettou Samurai Spirits - Zankurou Musouken** | `995D0838` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2) |
 |  | Nichibutsu Mahjong - Yoshimoto Gekijou | `D983FF48` | — |
 |  | Nihon Daihyou Team - Eikou no Eleven | `E497842E` | — |
 |  | Nihon Daihyou Team France de Ganbare! - J.League Supporter Soccer | `91E6BF74` | — |
@@ -746,7 +746,7 @@ Last change to the patch catalog: 2027-01-01.
 |  | Pocket Battle | `17114316` | — |
 | ✅ | **Pocket Densha** | `845BB677` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketDenshaGB_0.9) |
 |  | Pocket Family GB | `48993D4F` | — |
-| ✅ | **Pocket Golf** | `755152BB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0) |
+| ✅ | **Pocket Golf** | `755152BB` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1) |
 |  | Pocket Kanjirou | `E18AEDAF` | — |
 |  | Pocket Kyoro-chan | `C034ECE1` | — |
 | ✅ | **Pocket Love** | `D570A9DF` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketLoveGB_0.9) |
@@ -900,7 +900,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **B-Daman Bakugaiden V - Final Mega Tune** | `547A9A69` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BDamanBakugaidenVGBC_0.9) |
 | ✅ | **Bad Badtz-Maru Robo Battle** | `4DD29B09` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BadtzMaruGBC_0.9) |
 | ✅ | **Bakukyuu Renpatsu!! Super B-Daman - Gekitan! Rising Valkyrie!!** | `5C95D5A2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/rising-valkyrie-v1.0) |
-| ✅ | **Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu** | `92C8B9B5` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
+| ✅ | **Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu** | `92C8B9B5` | **English**: [mariovirgili v0.9.6](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9) |
 | ✅ | **Bakuten Shoot Beyblade** | `BC306EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BeybladeGBC_0.9) |
 |  | Balloon Fight GB | `D2AF64CE` | — |
 | ✅ | **Barcode Taisen Bardigun** | `DDFCF4B7` `F6D291A9` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/barcode-bardigun-v1.1) |

@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2027-01-01T04:05:36+00:00",
+  "generated_at": "2027-01-01T07:45:01+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 899,
+  "count": 902,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -1737,10 +1737,10 @@
       "first_seen": "2026-12-23"
     },
     {
-      "id": "ee3a354242488c60",
+      "id": "c1530312148eeac1",
       "game": "Bakusou Dekotora Densetsu GB Special",
-      "variant": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS",
-      "version": "0.9.5",
+      "variant": "BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS",
+      "version": "0.9.6",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -1750,7 +1750,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "92C8B9B5",
-      "target_crc32": "D9321119",
+      "target_crc32": "891A771C",
       "source_rom": {
         "crc32": "92C8B9B5",
         "size": 1048576,
@@ -1758,19 +1758,19 @@
         "name": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)"
       },
       "target_rom": {
-        "crc32": "D9321119",
+        "crc32": "891A771C",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-      "size": 259725,
-      "sha256": "ee3a354242488c60a24cbe03af353f6f1714c96540c3628ba7d899c257b71952",
+      "file_name": "BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+      "size": 255770,
+      "sha256": "c1530312148eeac1ce2517d1cec825447ed39b92754176db937daa55b622f7a2",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "E4AD2615",
+      "patch_crc32_footer": "639A7766",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -1778,23 +1778,23 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BakusouDekotoraGBC_0.9",
-        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.5.c",
+        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.6.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
         "published_at": "2026-12-25T10:15:41Z",
         "prerelease": false,
-        "asset_name": "BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps",
+        "asset_name": "BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:978007951:2026-12-31T13:01:28Z:259725",
-        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:982503323:2027-01-01T07:42:55Z:255770",
+        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
       },
-      "first_seen": "2026-12-31"
+      "first_seen": "2027-01-01"
     },
     {
-      "id": "0faeed665ff680b3",
+      "id": "94709d759c2aa076",
       "game": "Bakusou Dekotora Densetsu GB Special",
-      "variant": "BakusouDekotora.GBC.EN.v0.9.5",
-      "version": "0.9.5",
+      "variant": "BakusouDekotora.GBC.EN.v0.9.6",
+      "version": "0.9.6",
       "language": "en",
       "platform": "gbc",
       "latest": true,
@@ -1804,7 +1804,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "92C8B9B5",
-      "target_crc32": "AFCE93B2",
+      "target_crc32": "4AFB8B97",
       "source_rom": {
         "crc32": "92C8B9B5",
         "size": 1048576,
@@ -1812,19 +1812,19 @@
         "name": "Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)"
       },
       "target_rom": {
-        "crc32": "AFCE93B2",
+        "crc32": "4AFB8B97",
         "size": 1048576,
         "crc32_from": "bps"
       },
-      "file_name": "BakusouDekotora.GBC.EN.v0.9.5.bps",
-      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
-      "size": 258986,
-      "sha256": "0faeed665ff680b30b68741966667114f3db829a0f68f6905862f5d055384dd1",
+      "file_name": "BakusouDekotora.GBC.EN.v0.9.6.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.bps",
+      "size": 255031,
+      "sha256": "94709d759c2aa076c6012b06ccd13fe37848f07f55f4cb333eba3e263c0db798",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 1048576,
-      "patch_crc32_footer": "00E28163",
+      "patch_crc32_footer": "5FC9CDD6",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -1832,17 +1832,17 @@
         "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BakusouDekotoraGBC_0.9",
-        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.5.c",
+        "release_name": "[GBC Release] Bakusou Dekotora Densetsu GB Special (Game Boy Color) - English v0.9.6.c",
         "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BakusouDekotoraGBC_0.9",
         "published_at": "2026-12-25T10:15:41Z",
         "prerelease": false,
-        "asset_name": "BakusouDekotora.GBC.EN.v0.9.5.bps",
-        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.5.bps",
+        "asset_name": "BakusouDekotora.GBC.EN.v0.9.6.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/BakusouDekotoraGBC_0.9/BakusouDekotora.GBC.EN.v0.9.6.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/Gameboy-AI_Translation:978008105:2026-12-31T13:01:28Z:258986",
-        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.5.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.5.bps` | normal | AFCE93B2 |\n| `BakusouDekotora.GBC.EN.v0.9.5.ALL.CAPS.bps` | ALL CAPS | D9321119 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.5.bps\" \"Bakusou Dekotora …"
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:982503422:2027-01-01T07:42:56Z:255031",
+        "release_notes": "**Bakusou Dekotora Densetsu GB Special** (Human / KID, 2000; \"Blazing Dekotora Legend GB Special - A Man's Guts Unite Japan\" in this translation) is about dekotora, the Japanese trucks covered with lamps, chrome and paintings. A young driver has promised his girlfriend Yukie to come back as the best trucker in Japan. He hauls cargo from town to town, meets rivals at the rest areas, races them on the highway, takes a part from every loser and turns his plain truck into a legend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.6.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Bakusou Dekotora Densetsu GB Special - Otoko Dokyou no Tenka Touitsu (Japan)*, 1 MB, CRC32 92C8B9B5) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `BakusouDekotora.GBC.EN.v0.9.6.bps` | normal | 4AFB8B97 |\n| `BakusouDekotora.GBC.EN.v0.9.6.ALL.CAPS.bps` | ALL CAPS | 891A771C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BakusouDekotora.GBC.EN.v0.9.6.bps\" \"Bakusou Dekotora …"
       },
-      "first_seen": "2026-12-31"
+      "first_seen": "2027-01-01"
     },
     {
       "id": "9af37ced55a23860",
@@ -27937,7 +27937,7 @@
       "version": "1.0",
       "language": "en",
       "platform": "gb",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -27983,6 +27983,59 @@
         "release_notes": "First release. Apply to the original Money Idol Exchanger (Japan), CRC32 800226A9. Patched CRC32: 7220F1B0. See games/money-idol-exchanger/README.md."
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "31390b1d40b13ca3",
+      "game": "Money Idol Exchanger",
+      "variant": "money-idol-exchanger-en-1.1",
+      "version": "1.1",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "800226A9",
+      "target_crc32": "028746AD",
+      "source_rom": {
+        "crc32": "800226A9",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "028746AD",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "money-idol-exchanger-en-1.1.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.1/money-idol-exchanger-en-1.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/money-idol-exchanger-v1.1/money-idol-exchanger-en-1.1.bps",
+      "size": 11670,
+      "sha256": "31390b1d40b13ca38d2230c9f2db6aab9aba168ea887588f38de04daa35f7caf",
+      "patch_crc32": "2144DF1C",
+      "source_size": 262144,
+      "target_size": 262144,
+      "patch_crc32_footer": "69441933",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Money Idol Exchanger - English translation v1.1",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "money-idol-exchanger-v1.1",
+        "release_name": "Money Idol Exchanger English v1.1",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/money-idol-exchanger-v1.1",
+        "published_at": "2027-01-01T04:26:18Z",
+        "prerelease": false,
+        "asset_name": "money-idol-exchanger-en-1.1.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/money-idol-exchanger-v1.1/money-idol-exchanger-en-1.1.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:981808878:2027-01-01T04:26:17Z:11670",
+        "release_notes": "Apply `money-idol-exchanger-en-1.1.bps` to your original Japanese copy of Money Idol Exchanger (Game Boy, CRC32 `800226A9`). The English ROM has CRC32 `028746AD`. Start from the original even if you already have v1.0.\n\n## Changes in v1.1\n\n* Resuming a link match no longer flashes part of PAUSE on the second Game Boy.\n* The staff roll clears each page before the next one appears.\n* Rank Exam leaves a gap between END and the grade when you confirm your initials.\n* MAX CHAIN now leaves a one-pixel margin at the right edge of the screen.\n\n## Testing\n\nScripted emulator tests covered all four modes, the full Easy campaign through the credits, two-player link matches and Super Game Boy. The tests used forced results to check losses, ranking positions and all 16 grades.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nThe staff roll contains a translated 22nd page that the game normally skips. We found no debug menu, cheat code or sound test.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "8a34f05cae2fc5a3",
@@ -31175,7 +31228,7 @@
       "version": "1.1",
       "language": "en",
       "platform": "gb",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -31221,6 +31274,59 @@
         "release_notes": "English translation patch v1.1 for Nettou Samurai Spirits: Zankurou Musouken (Game Boy, the GB version of Samurai Shodown III). The 12 victory cards and five other drawn screens that v1.0 left in Japanese are now in English. Apply nettou-samurai-zankurou-en-1.1.bps to \"Nettou Samurai Spirits - Zankurou Musouken (Japan) (SGB Enhanced)\" (CRC32 995D0838). Result: CRC32 9230D3A3, 2 MB, keep the .gb extension. Details, images and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/nettou-samurai-zankurou/README.md"
       },
       "first_seen": "2026-12-22"
+    },
+    {
+      "id": "d327a1c0a4933d52",
+      "game": "Nettou Samurai Spirits: Zankurou Musouken",
+      "variant": "nettou-samurai-zankurou-en-1.2",
+      "version": "1.2",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "995D0838",
+      "target_crc32": "F2C524B3",
+      "source_rom": {
+        "crc32": "995D0838",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "F2C524B3",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "nettou-samurai-zankurou-en-1.2.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+      "size": 176195,
+      "sha256": "d327a1c0a4933d52a72fd9ea7d56569d86a3e9b25d69a95a9dcda3c960ed9473",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "5C26FCC6",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Zankurou Musouken English",
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "nettou-samurai-zankurou-v1.2",
+        "release_name": "Nettou Samurai Spirits: Zankurou Musouken - English v1.2",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nettou-samurai-zankurou-v1.2",
+        "published_at": "2027-01-01T04:31:05Z",
+        "prerelease": false,
+        "asset_name": "nettou-samurai-zankurou-en-1.2.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/nettou-samurai-zankurou-v1.2/nettou-samurai-zankurou-en-1.2.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:981828600:2027-01-01T04:31:04Z:176195",
+        "release_notes": "# Nettou Samurai Spirits – Zankurou Musouken | English 1.2\n\nApply `nettou-samurai-zankurou-en-1.2.bps` with a BPS patcher to a clean Japanese Game Boy ROM (SGB Enhanced, 1 MiB, CRC32 `995D0838`). Start from the Japanese ROM even if you have an earlier patch. Save the result to a new .gb file. The English ROM is 2 MiB, CRC32 `F2C524B3`.\n\nGalford's opening and Shizumaru's ending now keep each complete thought on screen for the same sequence of pauses as the Japanese game. Eight other pages have new line breaks to separate letters on adjacent lines. Hit Info now lines up with Difficulty and Rage.\n\nThe patch covers the story, endings, moves, options, battle messages and victory cards. The original title logos and the 怒 rage symbol remain. Press A to advance the move list, including both halves of Zankuro's last entry.\n\n## Secrets\n\nEnter these at the TAKARA logo.\n\n- Press Select three times to unlock Jubei and Zankuro.\n- Press A, Up, B, Left, A, Down, B, Right for Demo Check. Choose a fighter in 1P Game to watch their opening and ending.\n- On Super Game Boy, press Up, Up, Up, A, Down, Down, Down, B for a faster game.\n\nOption includes Music, Sound FX and Voice tests. Choose a number with Left or Right and press A.\n\nThe unused message viewer has no button code. On a test copy, change the byte at file offset `0x13DA` from `00` to `0B`. Use Up and Down to select 000 through 054, A to play and Start to exit. Higher numbers are empty or read past the script table.\n\n## Testing\n\nScripted …"
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "fa814d4d9288518d",
@@ -34238,7 +34344,7 @@
       "version": "1.0",
       "language": "en",
       "platform": "gb",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -34283,6 +34389,59 @@
         "release_notes": "English translation of Pocket Golf (Game Boy, Japan), CRC32 `755152BB`. Patched ROM CRC32 `2ED1FF52`. See the game page for how to patch."
       },
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "9cc4af7013641b46",
+      "game": "Pocket Golf",
+      "variant": "pocket-golf-en-v1.0.1",
+      "version": "1.0.1",
+      "language": "en",
+      "platform": "gb",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "755152BB",
+      "target_crc32": "491247CF",
+      "source_rom": {
+        "crc32": "755152BB",
+        "size": 131072,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "491247CF",
+        "size": 262144,
+        "crc32_from": "bps"
+      },
+      "file_name": "pocket-golf-en-v1.0.1.bps",
+      "path": "patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+      "size": 31302,
+      "sha256": "9cc4af7013641b46bc09200700e852d327688641ab34918ca90d58c197baa1fd",
+      "patch_crc32": "2144DF1C",
+      "source_size": 131072,
+      "target_size": 262144,
+      "patch_crc32_footer": "0751CFB5",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "PokemonGoDB/gameboy-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/gameboy-english-patches",
+        "kind": "release_asset",
+        "release_tag": "pocket-golf-v1.0.1",
+        "release_name": "Pocket Golf - English v1.0.1",
+        "release_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1",
+        "published_at": "2027-01-01T05:01:03Z",
+        "prerelease": false,
+        "asset_name": "pocket-golf-en-v1.0.1.bps",
+        "download_url": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/download/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/gameboy-english-patches:981928740:2027-01-01T05:01:02Z:31302",
+        "release_notes": "Apply `pocket-golf-en-v1.0.1.bps` to your original Japanese copy of Pocket Golf (Game Boy, CRC32 `755152BB`). Start from the original even if you already have v1.0. The English ROM has CRC32 `491247CF`.\n\n## Changes in v1.0.1\n\nNames now line up with the scores for all 12 Knockout opponents and all 16 computer golfers in the Tournament standings. Knockout opponent names also start in the same column as PLAYER. Passwords from v1.0 still work.\n\n## Testing\n\nScripted emulator tests covered all 18 Tournament holes, two Knockout matches and all 36 password characters. The tests used prepared match data to check wins, a draw, both winning screens and the computer's stroke limit. In Match Play and Stroke Play, linked emulators played through the opening shots. Both link scorecards were checked separately using prepared states. The tests did not play a full winning campaign or a full link round from the start.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nA+B+Select+Start resets the game. The game has a hidden hexadecimal readout, but we found no way to activate it during play. We found no debug menu, sound test or cheat password.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "6850a17fc6b611de",

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "491247CF"
+ },
+ "crc32": "491247CF",
+ "size": 262144,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9cc4af7013641b46",
+   "game": "Pocket Golf",
+   "variant": "pocket-golf-en-v1.0.1",
+   "version": "1.0.1",
+   "language": "en",
+   "platform": "gb",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "755152BB",
+   "target_crc32": "491247CF",
+   "target_size": 262144,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/pocket-golf-v1.0.1/pocket-golf-en-v1.0.1.bps",
+   "sha256": "9cc4af7013641b46bc09200700e852d327688641ab34918ca90d58c197baa1fd",
+   "size": 31302,
+   "source": "PokemonGoDB/gameboy-english-patches",
+   "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-golf-v1.0.1",
+   "notes": "Apply `pocket-golf-en-v1.0.1.bps` to your original Japanese copy of Pocket Golf (Game Boy, CRC32 `755152BB`). Start from the original even if you already have v1.0. The English ROM has CRC32 `491247CF`.\n\n## Changes in v1.0.1\n\nNames now line up with the scores for all 12 Knockout opponents and all 16 computer golfers in the Tournament standings. Knockout opponent names also start in the same column as PLAYER. Passwords from v1.0 still work.\n\n## Testing\n\nScripted emulator tests covered all 18 Tournament holes, two Knockout matches and all 36 password characters. The tests used prepared match data to check wins, a draw, both winning screens and the computer's stroke limit. In Match Play and Stroke Play, linked emulators played through the opening shots. Both link scorecards were checked separately using prepared states. The tests did not play a full winning campaign or a full link round from the start.\n\nNot tested on real hardware.\n\nNot played through by hand.\n\n## Secrets\n\nA+B+Select+Start resets the game. The game has a hidden hexadecimal readout, but we found no way to activate it during play. We found no debug menu, sound test or cheat password.\n\nSee the game page and paired screenshots for patching instructions and AI translation credits. Please don't upload the patch to ROM hacking sites."
+  }
+ ]
+}
