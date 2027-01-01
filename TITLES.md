@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 275 |
+| Game Boy Color | 385 | 278 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (385)
+## Titles with translation patches (388)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -203,6 +203,9 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Legend - Ashita e no Tsubasa | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/legend-tsubasa-v1.1) |
 | ✅ | Lode Runner - Domudomu Dan no Yabou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | Lodoss-tou Senki - Eiyuu Kishiden GB | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
+| ✅ | Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle2GBC_0.9) |
+| ✅ | Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle3GBC_0.9) |
+| ✅ | Loppi Puzzle Magazine - Hirameku Puzzle Soukangou | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle1GBC_0.9) |
 | ✅ | Love Hina Party | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPartyGBC_0.9) |
 | ✅ | Love Hina Pocket | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9) |
 | ✅ | Luca no Puzzle de Daibouken! | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/luca-puzzle-v1.0) |
@@ -1084,9 +1087,9 @@ Last change to the patch catalog: 2027-01-01.
 |  | Little Magic | `CA38283D` | — |
 | ✅ | **Lode Runner - Domudomu Dan no Yabou** | `ECEAB84E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LodeRunnerDomDomGBC_0.9) |
 | ✅ | **Lodoss-tou Senki - Eiyuu Kishiden GB** | `66E166BB` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/lodoss-v1.0.1) |
-|  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou | `29E193C5` `D54D5836` | — |
-|  | Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou | `065A3BF5` `E078D9F8` | — |
-|  | Loppi Puzzle Magazine - Hirameku Puzzle Soukangou | `267B5253` `C0287CF2` | — |
+| ✅ | **Loppi Puzzle Magazine - Hirameku Puzzle Dai-2-gou** | `29E193C5` `D54D5836` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle2GBC_0.9) |
+| ✅ | **Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou** | `065A3BF5` `E078D9F8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle3GBC_0.9) |
+| ✅ | **Loppi Puzzle Magazine - Hirameku Puzzle Soukangou** | `267B5253` `C0287CF2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle1GBC_0.9) |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou | `27AB2187` `D457CC6C` | — |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Dai-3-gou | `3EF25533` `62D3F1E5` | — |
 |  | Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou | `094FFD1E` `88CE5C13` | — |

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "70DCC0D4"
+ },
+ "crc32": "70DCC0D4",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "80b1b88a7e51123d",
+   "game": "Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou",
+   "variant": "LoppiHiramekuPuzzle3.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E078D9F8",
+   "target_crc32": "70DCC0D4",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoppiHiramekuPuzzle3GBC_0.9/LoppiHiramekuPuzzle3.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "80b1b88a7e51123dbcd900183b5054ab21e59dd5b60a70cf6f8046fdc714e45a",
+   "size": 83355,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoppiHiramekuPuzzle3GBC_0.9",
+   "notes": "**Loppi Puzzle Magazine - Hirameku Puzzle** (\"Bright Idea Puzzles\", third issue, Success, 2001) is a small puzzle collection that was sold at the Loppi machines of the Lawson shops for the Nintendo Power cartridge. It has three kinds of puzzles: **Codeword** (each number is a letter), **Crossword** (24 puzzles in three sizes) and **Spot the Difference** (fish and sea lions).\n\n**Please note:** the clues, menus and rules are in English, but the **answers of Codeword and Crossword are still Japanese words, written in katakana**. So these two are a nice exercise for people who learn Japanese. Spot the Difference needs no Japanese at all.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou (Japan) (SGB Enhanced, GB Compatible) (NP)*, 256 KB, CRC32 E078D9F8) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `LoppiHiramekuPuzzle3.EN.v0.9.bps` | normal | 65F0AD5E |\n| …"
+  }
+ ]
+}
