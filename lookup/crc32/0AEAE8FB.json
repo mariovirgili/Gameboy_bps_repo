@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0AEAE8FB"
+ },
+ "crc32": "0AEAE8FB",
+ "size": 4194304,
+ "names": [
+  "Totsugeki! Papparatai",
+  "Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)"
+ ],
+ "patches": [
+  {
+   "id": "0d0fd11c8c3c5337",
+   "game": "Totsugeki! Papparatai",
+   "variant": "TotsugekiPapparatai.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0AEAE8FB",
+   "target_crc32": "1B3E3933",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.bps",
+   "sha256": "0d0fd11c8c3c5337d918876ddd76b644193c1536be71887e798201427a42c087",
+   "size": 454994,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+   "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+  },
+  {
+   "id": "1c5d1b5687e470b7",
+   "game": "Totsugeki! Papparatai",
+   "variant": "TotsugekiPapparatai.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0AEAE8FB",
+   "target_crc32": "D1C15DAD",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "1c5d1b5687e470b764614628321704decc8f6d375f4b53063a07c1c8d9955fa8",
+   "size": 456583,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+   "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}

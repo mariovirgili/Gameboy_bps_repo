@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2027-01-01T12:54:28+00:00",
+  "generated_at": "2027-01-01T14:32:31+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 916,
+  "count": 918,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -47326,6 +47326,114 @@
         "release_notes": "**Tokoro-san no Setagaya C.C.** (\"Tokoro's Setagaya Country Club\", Natsume, 2000) is a golf game with the TV entertainer George Tokoro: strokes, training, tournaments, a link match and an album with pictures to collect.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Tokoro-san no Setagaya C.C. (Japan)*, 1 MB, CRC32 9139E307) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TokorosanSetagayaCC.EN.v0.9.bps` | normal | 2AF17B0F |\n| `TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | E5AA83EA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9).gbc\"\n    flips --apply \"TokorosanSetagayaCC.EN.v0.9.ALL.CAPS.bps\" \"Tokoro-san no Setagaya C.C. (Japan).gbc\" \"Tokoro-san no Setagaya C.C. (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nThe game can also …"
       },
       "first_seen": "2026-12-29"
+    },
+    {
+      "id": "1c5d1b5687e470b7",
+      "game": "Totsugeki! Papparatai",
+      "variant": "TotsugekiPapparatai.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "0AEAE8FB",
+      "target_crc32": "D1C15DAD",
+      "source_rom": {
+        "crc32": "0AEAE8FB",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "D1C15DAD",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+      "size": 456583,
+      "sha256": "1c5d1b5687e470b764614628321704decc8f6d375f4b53063a07c1c8d9955fa8",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "CB86F3E3",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "TotsugekiPapparataiGBC_0.9",
+        "release_name": "[GBC Release] Totsugeki! Papparatai (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+        "published_at": "2027-01-01T14:30:31Z",
+        "prerelease": false,
+        "asset_name": "TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:984172477:2027-01-01T14:30:00Z:456583",
+        "release_notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "0d0fd11c8c3c5337",
+      "game": "Totsugeki! Papparatai",
+      "variant": "TotsugekiPapparatai.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "0AEAE8FB",
+      "target_crc32": "1B3E3933",
+      "source_rom": {
+        "crc32": "0AEAE8FB",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)"
+      },
+      "target_rom": {
+        "crc32": "1B3E3933",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "TotsugekiPapparatai.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.bps",
+      "size": 454994,
+      "sha256": "0d0fd11c8c3c5337d918876ddd76b644193c1536be71887e798201427a42c087",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "CD0D2C63",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "TotsugekiPapparataiGBC_0.9",
+        "release_name": "[GBC Release] Totsugeki! Papparatai (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+        "published_at": "2027-01-01T14:30:31Z",
+        "prerelease": false,
+        "asset_name": "TotsugekiPapparatai.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:984172587:2027-01-01T14:30:01Z:454994",
+        "release_notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "71394b40d6fa302f",

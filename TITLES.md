@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 278 |
+| Game Boy Color | 385 | 279 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (388)
+## Titles with translation patches (389)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -379,6 +379,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
 | ✅ | Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3) |
 | ✅ | Tokoro-san no Setagaya C.C. | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9) |
+| ✅ | Totsugeki! Papparatai | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
 | ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1) |
@@ -1255,7 +1256,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody** | `4BE4A8ED` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
 | ✅ | **Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph** | `78E14FA9` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3) |
 | ✅ | **Tokoro-san no Setagaya C.C.** | `9139E307` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9) |
-|  | Totsugeki! Papparatai | `0AEAE8FB` | — |
+| ✅ | **Totsugeki! Papparatai** | `0AEAE8FB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
 |  | Tottoko Hamutarou - Tomodachi Daisakusen Dechu | `19EB4516` `D549E074` | — |
 |  | Trade & Battle Card Hero | `B18CBA2A` `D98A877D` | — |
 | ✅ | **Tsuri Sensei 2** | `1BE00A6E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |
