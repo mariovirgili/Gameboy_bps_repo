@@ -6245,6 +6245,57 @@
     }
    ]
   },
+  "233862D0": {
+   "crc32": "233862D0",
+   "size": 1048576,
+   "names": [
+    "Nobunaga no Yabou - Game Boy Ban 2",
+    "Nobunaga no Yabou - Game Boy Ban 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "c482e3785a2d6eff",
+     "game": "Nobunaga's Ambition: Game Boy Edition 2",
+     "variant": "NobunagasAmbitionGB2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "233862D0",
+     "target_crc32": "76BC1D33",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.bps",
+     "sha256": "c482e3785a2d6effb0d6db1cda2bfcb4237153c899f5129a581e81551b0b3994",
+     "size": 39144,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+     "notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+    },
+    {
+     "id": "ebba1c2b47829539",
+     "game": "Nobunaga's Ambition: Game Boy Edition 2",
+     "variant": "NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "233862D0",
+     "target_crc32": "9609F88F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ebba1c2b4782953926490ef8121f313375a48a1a82d88f15510d557b9e5ea0fb",
+     "size": 39085,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+     "notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+    }
+   ],
+   "produced_by": []
+  },
   "2376F369": {
    "crc32": "2376F369",
    "size": 4194304,
@@ -21633,6 +21684,34 @@
     }
    ]
   },
+  "76BC1D33": {
+   "crc32": "76BC1D33",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c482e3785a2d6eff",
+     "game": "Nobunaga's Ambition: Game Boy Edition 2",
+     "variant": "NobunagasAmbitionGB2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "233862D0",
+     "target_crc32": "76BC1D33",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.bps",
+     "sha256": "c482e3785a2d6effb0d6db1cda2bfcb4237153c899f5129a581e81551b0b3994",
+     "size": 39144,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+     "notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+    }
+   ]
+  },
   "76F0BB15": {
    "crc32": "76F0BB15",
    "size": 524288,
@@ -26972,6 +27051,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9609F88F": {
+   "crc32": "9609F88F",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ebba1c2b47829539",
+     "game": "Nobunaga's Ambition: Game Boy Edition 2",
+     "variant": "NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "233862D0",
+     "target_crc32": "9609F88F",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "ebba1c2b4782953926490ef8121f313375a48a1a82d88f15510d557b9e5ea0fb",
+     "size": 39085,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+     "notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+    }
+   ]
   },
   "9612E614": {
    "crc32": "9612E614",

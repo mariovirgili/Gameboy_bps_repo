@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2027-01-01T18:59:59+00:00",
+  "generated_at": "2027-01-01T19:58:37+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 931,
+  "count": 933,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -32616,6 +32616,114 @@
         "release_notes": "**Nisemon Puzzle da Mon!** (Prime System, 2001) is a falling-block puzzle game full of odd little monsters whose names all end in -mon and play with a word: Goofmon, Bratmon, Lazymon, Stinkmon... The bad ones have locked up Princess Feromon and her friends in strange balls. Kirito and his show-off partner Jollymon free them one after the other.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan)*, 2 MB, CRC32 2F7D62F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NisemonPuzzle.EN.v0.9.bps` | normal | CBFE3DEB |\n| `NisemonPuzzle.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 143F3470 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NisemonPuzzle.EN.v0.9.bps\" \"Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! (Japan).gbc\" \"Nisemon Puzzle da Mon - Rescue Feromon (EN v0.9).gbc\"\n    flips --apply \"NisemonPuzzle.EN.v0.9.ALL.CAPS.bps\" \"Nisemon Puzzle da …"
       },
       "first_seen": "2026-12-30"
+    },
+    {
+      "id": "ebba1c2b47829539",
+      "game": "Nobunaga's Ambition: Game Boy Edition 2",
+      "variant": "NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "233862D0",
+      "target_crc32": "9609F88F",
+      "source_rom": {
+        "crc32": "233862D0",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Nobunaga no Yabou - Game Boy Ban 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "9609F88F",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+      "size": 39085,
+      "sha256": "ebba1c2b4782953926490ef8121f313375a48a1a82d88f15510d557b9e5ea0fb",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "3C120411",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "NobunagasAmbitionGB2GBC_0.9",
+        "release_name": "[GBC Release] Nobunaga's Ambition: Game Boy Edition 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+        "published_at": "2027-01-01T19:55:57Z",
+        "prerelease": false,
+        "asset_name": "NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:985592556:2027-01-01T19:55:31Z:39085",
+        "release_notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "c482e3785a2d6eff",
+      "game": "Nobunaga's Ambition: Game Boy Edition 2",
+      "variant": "NobunagasAmbitionGB2.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "233862D0",
+      "target_crc32": "76BC1D33",
+      "source_rom": {
+        "crc32": "233862D0",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Nobunaga no Yabou - Game Boy Ban 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "76BC1D33",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "NobunagasAmbitionGB2.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.bps",
+      "size": 39144,
+      "sha256": "c482e3785a2d6effb0d6db1cda2bfcb4237153c899f5129a581e81551b0b3994",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "3A3B1014",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "NobunagasAmbitionGB2GBC_0.9",
+        "release_name": "[GBC Release] Nobunaga's Ambition: Game Boy Edition 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9",
+        "published_at": "2027-01-01T19:55:57Z",
+        "prerelease": false,
+        "asset_name": "NobunagasAmbitionGB2.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/NobunagasAmbitionGB2GBC_0.9/NobunagasAmbitionGB2.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:985592623:2027-01-01T19:55:31Z:39144",
+        "release_notes": "**Nobunaga no Yabou: Game Boy Ban 2** (Koei, 1999) is a strategy game about the Warring States of Japan. You choose a daimyo of 1560 or 1582, develop your provinces, trade, hire and reward officers, send envoys and ninja, and march on your neighbours until the whole land is yours. Battles are fought on a map of hexes with foot soldiers, cavalry and guns. One or two players; it runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nobunaga no Yabou - Game Boy Ban 2 (Japan)*, 1 MB, CRC32 233862D0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NobunagasAmbitionGB2.EN.v0.9.bps` | normal | 76BC1D33 |\n| `NobunagasAmbitionGB2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9609F88F |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NobunagasAmbitionGB2.EN.v0.9.bps\" \"Nobunaga no Yabou - Game Boy Ban 2 (Japan).gbc\" \"Nobunagas Ambition - Game Boy Edition 2 (EN v0.9).gbc\"\n    flips …"
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "6e3764a62cf4edc6",

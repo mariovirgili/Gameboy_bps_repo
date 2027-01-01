@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 282 |
+| Game Boy Color | 385 | 283 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (392)
+## Titles with translation patches (393)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -269,6 +269,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9) |
 | ✅ | Nintama Rantarou GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/nintama-rantarou-v1.0.1) |
 | ✅ | Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9) |
+| ✅ | Nobunaga no Yabou - Game Boy Ban 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9) |
 | ✅ | Ohasuta Dance Dance Revolution GB | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
 | ✅ | Ohasuta Yama-chan & Raymond | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
 | ✅ | Oide Rascal | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OideRascalGBC_0.9) |
@@ -1148,7 +1149,7 @@ Last change to the patch catalog: 2027-01-01.
 |  | Network Boukenki Bugsite - Beta Version | `56F52663` | — |
 | ✅ | **Nintama Rantarou - Ninjutsu Gakuen ni Nyuugaku Shiyou no Dan** | `4631D8BF` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NintamaRantarouNyuugakuGBC_0.9) |
 | ✅ | **Nisemon Puzzle da Mon! - Feromon Kyuushutsu Daisakusen!** | `2F7D62F3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NisemonPuzzleGBC_0.9) |
-|  | Nobunaga no Yabou - Game Boy Ban 2 | `233862D0` | — |
+| ✅ | **Nobunaga no Yabou - Game Boy Ban 2** | `233862D0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NobunagasAmbitionGB2GBC_0.9) |
 |  | Nushi Tsuri Adventure - Kite no Bouken | `AC52F6EF` | — |
 | ✅ | **Ohasuta Dance Dance Revolution GB** | `E338C118` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaDDRGB_0.9) |
 | ✅ | **Ohasuta Yama-chan & Raymond** | `840EF32F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OhasutaYamachanRaymondGBC_0.9) |
