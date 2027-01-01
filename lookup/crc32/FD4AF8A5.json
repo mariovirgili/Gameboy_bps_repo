@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FD4AF8A5"
+ },
+ "crc32": "FD4AF8A5",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "ae5a439b13851f6c",
+   "game": "Data-Navi Pro Yakyuu 2",
+   "variant": "DataNaviBaseball2.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "96071AD0",
+   "target_crc32": "FD4AF8A5",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+   "sha256": "ae5a439b13851f6cfb5000d6a30aa360318d1461f0425c0d984bfe3728f0bb01",
+   "size": 121960,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+   "notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+  }
+ ]
+}

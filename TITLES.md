@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 268 |
+| Game Boy Color | 385 | 269 |
 
-Last change to the patch catalog: 2026-12-31.
+Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (378)
+## Titles with translation patches (379)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -71,6 +71,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | Dance Dance Revolution GB 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB2_0.9) |
 | ✅ | Dance Dance Revolution GB 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9) |
 | ✅ | Dancing Furby | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
+| ✅ | Data-Navi Pro Yakyuu 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9) |
 | ✅ | Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9) |
 | ✅ | Dejiko no Mahjong Party | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | Densha de Go! | Game Boy Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |
@@ -937,7 +938,7 @@ Last change to the patch catalog: 2026-12-31.
 | ✅ | **Dance Dance Revolution GB 3** | `58F26F36` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DDRGB3_0.9) |
 | ✅ | **Dancing Furby** | `3263F692` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DancingFurbyGBC_0.9) |
 |  | Data-Navi Pro Yakyuu | `C958AD75` | — |
-|  | Data-Navi Pro Yakyuu 2 | `96071AD0` | — |
+| ✅ | **Data-Navi Pro Yakyuu 2** | `96071AD0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9) |
 | ✅ | **Dear Daniel no Sweet Adventure - Kitty-chan o Sagashite** | `0FD34427` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DearDanielSweetAdventureGBC_0.9) |
 | ✅ | **Dejiko no Mahjong Party** | `C5501FCE` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dejiko-mahjong-v1.1) |
 | ✅ | **Densha de Go!** | `14375072` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/densha-de-go-v1.2) |

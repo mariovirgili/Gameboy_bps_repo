@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2026-12-31T23:50:28+00:00",
+  "generated_at": "2027-01-01T01:14:06+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 883,
+  "count": 885,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -5993,6 +5993,114 @@
         "release_notes": "**Dancing Furby** (Tomy, 1999) is a rhythm game with the Furby toy: press the right button when a mark reaches the target, and the Furby dances better and better. There is also a composer with a small piano, four minigames, a dictionary of the Furbish language and a link mode. It runs on the Game Boy Color and on the old Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Dancing Furby (Japan) (GB Compatible)*, 1 MB, CRC32 3263F692) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DancingFurby.EN.v0.9.bps` | normal | 7B2A1017 |\n| `DancingFurby.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5053506E |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DancingFurby.EN.v0.9.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9).gbc\"\n    flips --apply \"DancingFurby.EN.v0.9.ALL.CAPS.bps\" \"Dancing Furby (Japan) (GB Compatible).gbc\" \"Dancing Furby (EN v0.9 ALL CAPS).gbc\"\n\nYou must provide your own copy …"
       },
       "first_seen": "2026-12-28"
+    },
+    {
+      "id": "7c6ab8730c091e70",
+      "game": "Data-Navi Pro Yakyuu 2",
+      "variant": "DataNaviBaseball2.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "96071AD0",
+      "target_crc32": "A1098415",
+      "source_rom": {
+        "crc32": "96071AD0",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Data-Navi Pro Yakyuu 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "A1098415",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+      "size": 120207,
+      "sha256": "7c6ab8730c091e70d33ec6d63c884076c99ff4582bdd5aef6ba5cbc82e5111bc",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "6A41B764",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DataNaviBaseball2GBC_0.9",
+        "release_name": "[GBC Release] Data-Navi Pro Yakyuu 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+        "published_at": "2027-01-01T01:11:54Z",
+        "prerelease": false,
+        "asset_name": "DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:981111791:2027-01-01T01:11:31Z:120207",
+        "release_notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "ae5a439b13851f6c",
+      "game": "Data-Navi Pro Yakyuu 2",
+      "variant": "DataNaviBaseball2.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "96071AD0",
+      "target_crc32": "FD4AF8A5",
+      "source_rom": {
+        "crc32": "96071AD0",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Data-Navi Pro Yakyuu 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "FD4AF8A5",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "DataNaviBaseball2.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+      "size": 121960,
+      "sha256": "ae5a439b13851f6cfb5000d6a30aa360318d1461f0425c0d984bfe3728f0bb01",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "BBC37072",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DataNaviBaseball2GBC_0.9",
+        "release_name": "[GBC Release] Data-Navi Pro Yakyuu 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+        "published_at": "2027-01-01T01:11:54Z",
+        "prerelease": false,
+        "asset_name": "DataNaviBaseball2.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:981111885:2027-01-01T01:11:31Z:121960",
+        "release_notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+      },
+      "first_seen": "2027-01-01"
     },
     {
       "id": "63106cc1f754df73",

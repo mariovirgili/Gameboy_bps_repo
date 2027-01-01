@@ -25364,6 +25364,57 @@
     }
    ]
   },
+  "96071AD0": {
+   "crc32": "96071AD0",
+   "size": 1048576,
+   "names": [
+    "Data-Navi Pro Yakyuu 2",
+    "Data-Navi Pro Yakyuu 2 (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "ae5a439b13851f6c",
+     "game": "Data-Navi Pro Yakyuu 2",
+     "variant": "DataNaviBaseball2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "96071AD0",
+     "target_crc32": "FD4AF8A5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+     "sha256": "ae5a439b13851f6cfb5000d6a30aa360318d1461f0425c0d984bfe3728f0bb01",
+     "size": 121960,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+     "notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+    },
+    {
+     "id": "7c6ab8730c091e70",
+     "game": "Data-Navi Pro Yakyuu 2",
+     "variant": "DataNaviBaseball2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "96071AD0",
+     "target_crc32": "A1098415",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7c6ab8730c091e70d33ec6d63c884076c99ff4582bdd5aef6ba5cbc82e5111bc",
+     "size": 120207,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+     "notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+    }
+   ],
+   "produced_by": []
+  },
   "9612E614": {
    "crc32": "9612E614",
    "size": 2097152,
@@ -27286,6 +27337,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9",
      "notes": "**Karamuchou wa Oosawagi! - Okawari!** (Starfish, 2000), in English *Karamucho Town Goes Wild! - More, Please!*, is the second edition of the cheerful puzzle action game with the mascots of the Japanese snack maker Koikeya. The story, the minigames and the stickers are the same as in the first game (*Polinkies to Okashina Nakama-tachi*, also translated here), but all 100 rooms in the five worlds are new. It was sold only on the rewritable cartridges of the Nintendo Power service. Guide the three triangle brothers Jean, Paul and Belmondo: collect the keys, use the right snack in the right place and find the door.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Karamuchou wa Oosawagi! - Okawari! (Japan)*, 1 MB, CRC32 6C568E06) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KaramuchoOkawari.EN.v0.9.bps` | normal | 24DA48D9 |\n| `KaramuchoOkawari.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A0969EF3 |\n\nWith Floating IPS on the …"
+    }
+   ]
+  },
+  "A1098415": {
+   "crc32": "A1098415",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7c6ab8730c091e70",
+     "game": "Data-Navi Pro Yakyuu 2",
+     "variant": "DataNaviBaseball2.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "96071AD0",
+     "target_crc32": "A1098415",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "7c6ab8730c091e70d33ec6d63c884076c99ff4582bdd5aef6ba5cbc82e5111bc",
+     "size": 120207,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+     "notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
     }
    ]
   },
@@ -46017,6 +46096,34 @@
     }
    ],
    "produced_by": []
+  },
+  "FD4AF8A5": {
+   "crc32": "FD4AF8A5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ae5a439b13851f6c",
+     "game": "Data-Navi Pro Yakyuu 2",
+     "variant": "DataNaviBaseball2.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "96071AD0",
+     "target_crc32": "FD4AF8A5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DataNaviBaseball2GBC_0.9/DataNaviBaseball2.EN.v0.9.bps",
+     "sha256": "ae5a439b13851f6cfb5000d6a30aa360318d1461f0425c0d984bfe3728f0bb01",
+     "size": 121960,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DataNaviBaseball2GBC_0.9",
+     "notes": "**Data-Navi Pro Yakyuu 2** (\"Data-Navi Pro Baseball 2\", Now Production, 2001) is a baseball game where you are the manager: you choose the starting pitcher and the lineup, give signs to your players and watch the match, or skip straight to the result. It has the twelve teams of the Japanese league with the real players of the 2001 season, a full pennant season, trades, All-Star games and the Japan Series.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Data-Navi Pro Yakyuu 2 (Japan)*, 1 MB, CRC32 96071AD0) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DataNaviBaseball2.EN.v0.9.bps` | normal | FD4AF8A5 |\n| `DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | A1098415 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DataNaviBaseball2.EN.v0.9.bps\" \"Data-Navi Pro Yakyuu 2 (Japan).gbc\" \"Data-Navi Pro Yakyuu 2 (EN v0.9).gbc\"\n    flips --apply \"DataNaviBaseball2.EN.v0.9.ALL.CAPS.bps\" \"Data-Navi Pro Yakyuu 2 …"
+    }
+   ]
   },
   "FDC1C354": {
    "crc32": "FDC1C354",
