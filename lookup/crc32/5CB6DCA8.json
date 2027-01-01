@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5CB6DCA8"
+ },
+ "crc32": "5CB6DCA8",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1be861f730cd874b",
+   "game": "Sanrio Timenet: Future Version",
+   "variant": "SanrioTimenetFuture.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "179DA7F3",
+   "target_crc32": "5CB6DCA8",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/SanrioTimenetFutureGBC_0.9/SanrioTimenetFuture.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "1be861f730cd874bf601fcefb380412258a9cc2239330ce5a249a16ad0bbca24",
+   "size": 196792,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/SanrioTimenetFutureGBC_0.9",
+   "notes": "**Sanrio Timenet: Mirai Hen** (Imagineer, 1998) is a monster-collecting role-playing game with the Sanrio characters. The Pillar of Time is broken and its parts, the Time Fragments, have turned into monsters all over the past and the future. You catch them with Get Cards, train them, set their skills and repair the pillar. On the way you meet Pochacco, Pekkle, Keroppi, Badtz-Maru, Kitty and many more. This is the Future version; the Past version (Kako Hen) has its own English patch by PokemonGoDB. It runs on a Game Boy Color and on an older Game Boy.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Sanrio Timenet - Mirai Hen (Japan)*, 1 MB, CRC32 179DA7F3) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `SanrioTimenetFuture.EN.v0.9.bps` | normal | 4FA91BA4 |\n| `SanrioTimenetFuture.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5CB6DCA8 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SanrioTimenetFuture.EN.v0.9.bps\" …"
+  }
+ ]
+}
