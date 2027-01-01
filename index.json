@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/Gameboy_bps_repo",
-  "generated_at": "2027-01-01T02:43:06+00:00",
+  "generated_at": "2027-01-01T03:07:46+00:00",
   "sources": [
     "mariovirgili/Gameboy-AI_Translation",
     "PokemonGoDB/gameboy-english-patches"
@@ -11,7 +11,7 @@
     "gbc",
     null
   ],
-  "count": 893,
+  "count": 895,
   "entries": [
     {
       "id": "818e50e5ed348c83",
@@ -17675,6 +17675,114 @@
         "archive_member": null,
         "key": "asset:mariovirgili/Gameboy-AI_Translation:981439763:2027-01-01T02:40:32Z:291764",
         "release_notes": "**Kanji Boy** (J-Wing, 1999) is a collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 6900 questions for Level 7 (kanji of the first four school years) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy (Japan)*, 4 MB, CRC32 18CAA513) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy.EN.v0.9.bps` | normal | 25350E1E |\n| `KanjiBoy.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9FFE9673 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy.EN.v0.9.bps\" \"Kanji Boy (Japan).gbc\" \"Kanji Boy (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy.EN.v0.9.ALL.CAPS.bps\" \"Kanji Boy (Japan).gbc\" …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "6e77296f83304f22",
+      "game": "Kanji Boy 2",
+      "variant": "KanjiBoy2.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "81FD8918",
+      "target_crc32": "5FBC1050",
+      "source_rom": {
+        "crc32": "81FD8918",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Kanji Boy 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "5FBC1050",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "KanjiBoy2.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.ALL.CAPS.bps",
+      "size": 361431,
+      "sha256": "6e77296f83304f22a1839f9b9b0bcd69c5aeb74e979f35d116b5b6744464a3e7",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "4D59384E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KanjiBoy2GBC_0.9",
+        "release_name": "[GBC Release] Kanji Boy 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9",
+        "published_at": "2027-01-01T03:05:26Z",
+        "prerelease": false,
+        "asset_name": "KanjiBoy2.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:981527936:2027-01-01T03:05:03Z:361431",
+        "release_notes": "**Kanji Boy 2** (J-Wing, 2000) is the second collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 14500 questions, from Level 10 (80 kanji of the first school year) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy 2 (Japan)*, 4 MB, CRC32 81FD8918) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy2.EN.v0.9.bps` | normal | 6F88E67D |\n| `KanjiBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5FBC1050 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy2.EN.v0.9.bps\" \"Kanji Boy 2 (Japan).gbc\" \"Kanji Boy 2 (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy2.EN.v0.9.ALL.CAPS.bps\" …"
+      },
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "1d161db3354021fa",
+      "game": "Kanji Boy 2",
+      "variant": "KanjiBoy2.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "gbc",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "81FD8918",
+      "target_crc32": "6F88E67D",
+      "source_rom": {
+        "crc32": "81FD8918",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Kanji Boy 2 (Japan)"
+      },
+      "target_rom": {
+        "crc32": "6F88E67D",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "KanjiBoy2.EN.v0.9.bps",
+      "path": "patches/mariovirgili/Gameboy-AI_Translation/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.bps",
+      "size": 355535,
+      "sha256": "1d161db3354021fa91b78a4442f8d9a5e655d631c7fe81c8af9786a5f105e64e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "5F9D6AB2",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/Gameboy-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/Gameboy-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KanjiBoy2GBC_0.9",
+        "release_name": "[GBC Release] Kanji Boy 2 (Game Boy Color) - English v0.9.c",
+        "release_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9",
+        "published_at": "2027-01-01T03:05:26Z",
+        "prerelease": false,
+        "asset_name": "KanjiBoy2.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/download/KanjiBoy2GBC_0.9/KanjiBoy2.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/Gameboy-AI_Translation:981528039:2027-01-01T03:05:03Z:355535",
+        "release_notes": "**Kanji Boy 2** (J-Wing, 2000) is the second collection of questions from old *Kanken* tests, the official Japan Kanji Aptitude Test: about 14500 questions, from Level 10 (80 kanji of the first school year) up to Level 2 (all 1945 common kanji).\n\nThis version is for people who **study Japanese**. The questions and the answers stay in Japanese, because reading them is the exercise. Everything else is in English, and after each answer the game now shows the **English meaning** of the word.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Kanji Boy 2 (Japan)*, 4 MB, CRC32 81FD8918) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KanjiBoy2.EN.v0.9.bps` | normal | 6F88E67D |\n| `KanjiBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 5FBC1050 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KanjiBoy2.EN.v0.9.bps\" \"Kanji Boy 2 (Japan).gbc\" \"Kanji Boy 2 (EN v0.9).gbc\"\n    flips --apply \"KanjiBoy2.EN.v0.9.ALL.CAPS.bps\" …"
       },
       "first_seen": "2027-01-01"
     },
