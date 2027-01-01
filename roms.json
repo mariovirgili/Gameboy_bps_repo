@@ -1365,7 +1365,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D60E1C0A",
@@ -1376,7 +1376,7 @@
      "size": 69836,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
-     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
     }
    ]
   },
@@ -4398,6 +4398,35 @@
     }
    ]
   },
+  "18AF9724": {
+   "crc32": "18AF9724",
+   "size": 8388608,
+   "sha256": "90fa2bac9e662380962432dda02d9fab96a2f278663a4c4a5e1ae233b01d2f89",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "98986d4cc8c8c31f",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "18AF9724",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.3.bps",
+     "sha256": "98986d4cc8c8c31fa9d5e4519282cd31a37b4a747bffac85a69172e0dfc3d8e3",
+     "size": 891786,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
+    }
+   ]
+  },
   "18CAA513": {
    "crc32": "18CAA513",
    "size": 4194304,
@@ -4490,7 +4519,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D60E1C0A",
@@ -4501,7 +4530,7 @@
      "size": 244757,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
-     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
     }
    ]
   },
@@ -6518,7 +6547,7 @@
      "size": 891660,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     }
    ]
   },
@@ -15261,24 +15290,24 @@
    ],
    "patches": [
     {
-     "id": "35dd147c963b3c45",
+     "id": "98986d4cc8c8c31f",
      "game": "Love Hina Pocket",
-     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "gbc",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "55DD0BA6",
-     "target_crc32": "9ED9A670",
+     "target_crc32": "18AF9724",
      "target_size": 8388608,
-     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
-     "sha256": "35dd147c963b3c4509eb61ab464e5e9b58ccbcf3c1bcdf6c060b88bbf5351f96",
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.3.bps",
+     "sha256": "98986d4cc8c8c31fa9d5e4519282cd31a37b4a747bffac85a69172e0dfc3d8e3",
      "size": 891786,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     },
     {
      "id": "0e006c8e18f364d2",
@@ -15298,7 +15327,27 @@
      "size": 891660,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
+    },
+    {
+     "id": "35dd147c963b3c45",
+     "game": "Love Hina Pocket",
+     "variant": "Love.Hina.Pocket.GBC.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "55DD0BA6",
+     "target_crc32": "9ED9A670",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/LoveHinaPocketGBC_0.9/Love.Hina.Pocket.GBC.EN.v0.9.2.bps",
+     "sha256": "35dd147c963b3c4509eb61ab464e5e9b58ccbcf3c1bcdf6c060b88bbf5351f96",
+     "size": 891786,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     },
     {
      "id": "52d71d31e0e95100",
@@ -15318,7 +15367,7 @@
      "size": 891994,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     }
    ],
    "produced_by": []
@@ -28678,7 +28727,6 @@
   "9ED9A670": {
    "crc32": "9ED9A670",
    "size": 8388608,
-   "sha256": "13df24240f74f4ea34591fa2986c1358be059ffeda1f372a52e8bd4a15b0397d",
    "names": [],
    "patches": [],
    "produced_by": [
@@ -28689,7 +28737,7 @@
      "version": "0.9.2",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "55DD0BA6",
@@ -28700,7 +28748,7 @@
      "size": 891786,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     }
    ]
   },
@@ -29769,6 +29817,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/versus-hero-v1.0",
      "notes": "First English release of Banpresto's 1992 Game Boy fighter Versus Hero: Kakutou Ou e no Michi.\n\nApply `versus-hero-en-1.0.bps` to \"Versus Hero - Kakutou Ou e no Michi (Japan)\" (CRC32 449CF2E4). The result is CRC32 A4702690.\n\nDetails, screenshots and known issues: game page."
+    }
+   ]
+  },
+  "A48E0512": {
+   "crc32": "A48E0512",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2c24164adca8a890",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "Jankyuusei.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "A48E0512",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/Jankyuusei.GBC.EN.v0.9.1.bps",
+     "sha256": "2c24164adca8a890ec6c4ca20ab29ead61165585616fe1c7fc27535954be8ee3",
+     "size": 244758,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
     }
    ]
   },
@@ -36175,7 +36251,7 @@
      "size": 891994,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/LoveHinaPocketGBC_0.9",
-     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.2\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n- Apply the **v0.9.2 BPS** to a clean original ROM. The previous assets are retained below for archival purposes.\n\n## What's translated\n- 20,393 extracted script entries reviewed against the Japanese text, including dialogue, branching choices, mini-games and tutorial text.\n- 279 uncompressed UI entries and 34 graphical records edited, including title lettering and speaker-name graphics.\n- Custom ASCII renderer, line wrapping, and expanded script storage.\n\n## How to …"
+     "notes": "# Love Hina Pocket (Game Boy Color) - English v0.9.3\n\nAn AI-assisted English fan translation and ROM hacking project. Keitaro manages the Hinata Inn, meets its residents, studies, and takes part in events and minigames.\n\n**Please read:** This is a personal project made with AI and shared as-is. It has not had exhaustive human playtesting. Please do not upload it to ROM hacking sites (including romhacking.net).\n\n## v0.9.3 update\n- Restored a missing nuance in one dialogue line to better match the original Japanese. All 914 decompressed scripts were compared; only the intended line changed, with the original layout, pointers, title/menu graphics and game logic preserved. BPS round-trip verified. No new complete playthrough.\n- Apply the **v0.9.3 BPS** to a clean original ROM. Older assets remain for archival purposes.\n\n## v0.9.2 update\n- Centered Collection, Application and Seal Maker on a single right-column axis, symmetric with the left. Both columns were verified at x=43.5 and x=115.5 pixels respectively. All six red highlights exactly match their blue labels. No changes to scripts or game logic.\n\n## v0.9.1 update\n- New compact title menu font with proper letter spacing.\n- Corrected the six selection sprite tile ranges and aligned red highlights exactly with blue labels.\n- Verified all six highlighted states in PyBoy; 24 sampled opening gameplay frames and all 914 compressed scripts remain identical to v0.9.\n\n## What's translated\n- 20,393 extracted script entries reviewed …"
     }
    ]
   },
@@ -37120,6 +37196,57 @@
      "notes": "Fixes for text that could show scrambled or cut off: the start menu after the Town Map, the album, a long item list, a Name Tag or a monster's pages; album pages after Next or Back; messages that name certain items; missing stat names in drink and herb messages; map labels spilling out of their boxes; item counts under the page arrow. Saves from v1.0 to v1.2 carry over.\n\nApply the BPS to the Japanese ROM (CRC32 C191BD66). Patched CRC32: C7580BD8. Details and known issues: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/monster-race/README.md"
     }
    ]
+  },
+  "C7800576": {
+   "crc32": "C7800576",
+   "size": 1048576,
+   "names": [
+    "Othello Millennium",
+    "Othello Millennium (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "a0c02fb5d1cea554",
+     "game": "Othello Millennium",
+     "variant": "OthelloMillennium.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7800576",
+     "target_crc32": "F61D0DB5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.bps",
+     "sha256": "a0c02fb5d1cea5546cce094993462bc824d79f2705db68db2244cc4d33a5200e",
+     "size": 36426,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+     "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    },
+    {
+     "id": "351d6912978abacc",
+     "game": "Othello Millennium",
+     "variant": "OthelloMillennium.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7800576",
+     "target_crc32": "F92FAFF4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "351d6912978abacc9a303ecc2b2ddc7bd8a4846f9afba1df9b81f0aee2317261",
+     "size": 37464,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+     "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
   },
   "C79F683A": {
    "crc32": "C79F683A",
@@ -40289,13 +40416,33 @@
    ],
    "patches": [
     {
+     "id": "2c24164adca8a890",
+     "game": "Jankyuusei - Cosplay Paradise",
+     "variant": "Jankyuusei.GBC.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D60E1C0A",
+     "target_crc32": "A48E0512",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/JankyuuseiGBC_0.9/Jankyuusei.GBC.EN.v0.9.1.bps",
+     "sha256": "2c24164adca8a890ec6c4ca20ab29ead61165585616fe1c7fc27535954be8ee3",
+     "size": 244758,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
+    },
+    {
      "id": "2e6ad76dc2ac613f",
      "game": "Jankyuusei - Cosplay Paradise",
      "variant": "Jankyuusei.GBC.EN.v0.9",
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D60E1C0A",
@@ -40306,7 +40453,7 @@
      "size": 244757,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
-     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
     },
     {
      "id": "a8e52d8758393046",
@@ -40315,7 +40462,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D60E1C0A",
@@ -40326,7 +40473,7 @@
      "size": 69836,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/JankyuuseiGBC_0.9",
-     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9 | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. The main ZIP contains the patch, this README and the screenshot collage. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the original glyphs. The text engine packs up to three letters into a font cell. All 7,189 event …"
+     "notes": "**Jankyuusei – Cosplay Paradise** (雀級生 ～コスプレ☆パラダイス～) is a Game Boy Color mahjong game from elf. As Tsumorou, a student teacher, you have a week at each of two schools to recruit five members for a mahjong club. Free Match lets you go straight to a two- or four-player game.\n\n**Please read**\nThis AI translation is a personal project, shared as it is for anyone who wants to play. Please do not upload it to ROM hacking sites, including romhacking.net. It has not had the full playtesting and editorial review of a traditional fan translation.\n\n## How to patch\n\nApply `Jankyuusei.GBC.EN.v0.9.1.bps` to your own clean copy of **Jankyuusei - Cosplay Paradise (Japan).gbc** using Floating IPS, beat or ROM Patcher JS.\n\n| File | Size | CRC32 |\n| --- | --- | --- |\n| Japanese ROM | 4 MiB | `D60E1C0A` |\n| English v0.9.1 | 4 MiB | `A48E0512` |\n| English v0.9 (previous) | 4 MiB | `193D7110` |\n\nStart the game from a fresh boot. For v0.9.1 use the separate BPS, README and incremental tools assets. The older v0.9 ZIP is retained for reference. No ROM or dialogue spreadsheet is included.\n\n## What is translated\n\n- Story dialogue, recruitment scenes and endings at Sakimake Academy and Uzuki Academy.\n- Title screen, introduction, school selection, map commands, options, rules and twelve character profiles.\n- Free Match setup, names, round indicators and action labels.\n\n## How it was made\n\nChatGPT helped review the English script against the Japanese dialogue and check questionable readings against the …"
     }
    ],
    "produced_by": []
@@ -46928,6 +47075,34 @@
     }
    ]
   },
+  "F61D0DB5": {
+   "crc32": "F61D0DB5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a0c02fb5d1cea554",
+     "game": "Othello Millennium",
+     "variant": "OthelloMillennium.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7800576",
+     "target_crc32": "F61D0DB5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.bps",
+     "sha256": "a0c02fb5d1cea5546cce094993462bc824d79f2705db68db2244cc4d33a5200e",
+     "size": 36426,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+     "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "F635C6BB": {
    "crc32": "F635C6BB",
    "size": 32768,
@@ -47762,6 +47937,34 @@
     }
    ],
    "produced_by": []
+  },
+  "F92FAFF4": {
+   "crc32": "F92FAFF4",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "351d6912978abacc",
+     "game": "Othello Millennium",
+     "variant": "OthelloMillennium.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C7800576",
+     "target_crc32": "F92FAFF4",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "351d6912978abacc9a303ecc2b2ddc7bd8a4846f9afba1df9b81f0aee2317261",
+     "size": 37464,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+     "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "FA158E16": {
    "crc32": "FA158E16",
@@ -48656,8 +48859,8 @@
   "ff805d51ecee77912ebe5c665e67c75585b219aa": "BAF30CDC"
  },
  "by_sha256": {
-  "13df24240f74f4ea34591fa2986c1358be059ffeda1f372a52e8bd4a15b0397d": "9ED9A670",
   "8f96e1381d8807baf592b712d8e7102416ff98113152b5efdf83a8057c4ab863": "55DD0BA6",
+  "90fa2bac9e662380962432dda02d9fab96a2f278663a4c4a5e1ae233b01d2f89": "18AF9724",
   "e7eae90d685d901db55c365c37872de50c8c93a3bed58da36eaeb56607383a1a": "19A73F60"
  }
 }

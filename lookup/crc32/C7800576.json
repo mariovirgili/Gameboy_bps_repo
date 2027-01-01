@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C7800576"
+ },
+ "crc32": "C7800576",
+ "size": 1048576,
+ "names": [
+  "Othello Millennium",
+  "Othello Millennium (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "a0c02fb5d1cea554",
+   "game": "Othello Millennium",
+   "variant": "OthelloMillennium.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C7800576",
+   "target_crc32": "F61D0DB5",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.bps",
+   "sha256": "a0c02fb5d1cea5546cce094993462bc824d79f2705db68db2244cc4d33a5200e",
+   "size": 36426,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+   "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "351d6912978abacc",
+   "game": "Othello Millennium",
+   "variant": "OthelloMillennium.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C7800576",
+   "target_crc32": "F92FAFF4",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/OthelloMillenniumGBC_0.9/OthelloMillennium.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "351d6912978abacc9a303ecc2b2ddc7bd8a4846f9afba1df9b81f0aee2317261",
+   "size": 37464,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/OthelloMillenniumGBC_0.9",
+   "notes": "**Othello Millennium** (Tsukuda Original, 1999) is the official Othello game for the Game Boy Color; it also runs on an older Game Boy. In the Adventure you help Poron, a prankster from the Othello Kingdom, to get home over the snowy mountain. Five animals stand in the way: each one asks you quiz questions, sets three \"find the best move\" puzzles and then plays a real match. The food you win makes Poron grow into one of 15 forms, and at the end you get a certificate with your rank. In Versus mode you play Murasaki Shikibu, Oda Nobunaga, Cleopatra, Shakespeare or a friend.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Othello Millennium (Japan)*, 1 MB, CRC32 C7800576) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `OthelloMillennium.EN.v0.9.bps` | normal | F61D0DB5 |\n| `OthelloMillennium.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | F92FAFF4 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}
