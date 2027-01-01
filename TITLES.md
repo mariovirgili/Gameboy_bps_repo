@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 280 |
+| Game Boy Color | 385 | 281 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (390)
+## Titles with translation patches (391)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -61,7 +61,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Cyborg Kuro-chan 2 - White Woods no Gyakushuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 | ✅ | Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9) |
 | ✅ | Dai-2-ji Super Robot Taisen G | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/dai-2-ji-super-robot-taisen-g-v1.0.1) |
-| ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
+| ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room | Game Boy Color | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0.1) |
 | ✅ | Daikaijuu Monogatari - Poyon no Dungeon Room 2 | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone | Game Boy | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZoneGB_0.9) |
 | ✅ | Daikaijuu Monogatari - The Miracle of the Zone II | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
@@ -113,6 +113,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou! | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | Ganbare Goemon - Seikuushi Dynamites Arawaru!! | Game Boy Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | Ganbare Goemon - Tengutou no Gyakushuu | Game Boy Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.4) |
+| ✅ | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9) |
 | ✅ | GB Harobots | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | GB Karan Koron Gakuen - Hanafuda Mahjong | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 | ✅ | Gegege no Kitarou - Youkai Souzoushu Arawaru! | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gegege-kitarou-v1.0.2) |
@@ -380,7 +381,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody | Game Boy Color | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
 | ✅ | Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph | Game Boy Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3) |
 | ✅ | Tokoro-san no Setagaya C.C. | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9) |
-| ✅ | Totsugeki! Papparatai | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
+| ✅ | Totsugeki! Papparatai | Game Boy Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
 | ✅ | Trump Boy | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) |
 | ✅ | Trump Boy II | Game Boy | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-2-v1.0) |
 | ✅ | Trump Collection GB | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-collection-v1.0.1) |
@@ -939,7 +940,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Cyborg Kuro-chan - Devil Fukkatsu** | `392D630F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochanGBC_0.9) |
 | ✅ | **Cyborg Kuro-chan 2 - White Woods no Gyakushuu** | `E86BF12E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/CyborgKurochan2GBC_0.9) |
 | ✅ | **Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de!** | `F41BB392` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DaaDaaDaaGBC_0.9) |
-| ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room** | `2F368DA6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0) |
+| ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room** | `2F368DA6` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0.1) |
 | ✅ | **Daikaijuu Monogatari - Poyon no Dungeon Room 2** | `5E312730` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-2-v1.0) |
 | ✅ | **Daikaijuu Monogatari - The Miracle of the Zone II** | `692D6794` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MiracleZone2GBC_0.9) |
 |  | Daiku no Gen-san - Kachikachi no Tonkachi ga Kachi | `E2071293` | — |
@@ -990,7 +991,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Ganbare Goemon - Mononoke Douchuu Tobidase Nabebugyou!** | `73311CFA` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonMononokeGBC_0.9) |
 | ✅ | **Ganbare Goemon - Seikuushi Dynamites Arawaru!!** | `2EA8D9D4` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GoemonDynamitesGBC_0.9) |
 | ✅ | **Ganbare Goemon - Tengutou no Gyakushuu** | `D829EB2F` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/goemon-tengu-v1.4) |
-|  | Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle | `58421179` | — |
+| ✅ | **Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle** | `58421179` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9) |
 | ✅ | **GB Harobots** | `1C0368FA` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GBHarobotsGBC_0.9) |
 | ✅ | **GB Karan Koron Gakuen - Hanafuda Mahjong** | `AABA1EA4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9) |
 |  | GB-Memory Multi Menu | `EC823CC1` | — |
@@ -1257,7 +1258,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody** | `4BE4A8ED` | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-culture-v1.0.2) |
 | ✅ | **Tokimeki Memorial Pocket - Sport Hen - Koutei no Photograph** | `78E14FA9` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tokimeki-sport-v1.3) |
 | ✅ | **Tokoro-san no Setagaya C.C.** | `9139E307` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TokorosanSetagayaCCGBC_0.9) |
-| ✅ | **Totsugeki! Papparatai** | `0AEAE8FB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
+| ✅ | **Totsugeki! Papparatai** | `0AEAE8FB` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9) |
 |  | Tottoko Hamutarou - Tomodachi Daisakusen Dechu | `19EB4516` `D549E074` | — |
 |  | Trade & Battle Card Hero | `B18CBA2A` `D98A877D` | — |
 | ✅ | **Tsuri Sensei 2** | `1BE00A6E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/tsuri-sensei-2-v1.0) |

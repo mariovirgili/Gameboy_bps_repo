@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F7F82024"
+ },
+ "crc32": "F7F82024",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0822c8c4928bdc43",
+   "game": "Totsugeki! Papparatai",
+   "variant": "TotsugekiPapparatai.EN.v0.9.2",
+   "version": "0.9.2",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0AEAE8FB",
+   "target_crc32": "F7F82024",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.2.bps",
+   "sha256": "0822c8c4928bdc43d367393710ef05825afce0ead99f960a7c6741a7136fd976",
+   "size": 456121,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+   "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+  }
+ ]
+}

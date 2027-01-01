@@ -1979,13 +1979,53 @@
    ],
    "patches": [
     {
+     "id": "0822c8c4928bdc43",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "F7F82024",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.2.bps",
+     "sha256": "0822c8c4928bdc43d367393710ef05825afce0ead99f960a7c6741a7136fd976",
+     "size": 456121,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    },
+    {
+     "id": "b3bdf19c463fd7dd",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "C2D3EA08",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "b3bdf19c463fd7dd55618a302f14612e450d25ebb86a9542d409484fa9032fef",
+     "size": 457687,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    },
+    {
      "id": "0d0fd11c8c3c5337",
      "game": "Totsugeki! Papparatai",
      "variant": "TotsugekiPapparatai.EN.v0.9",
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0AEAE8FB",
@@ -1996,7 +2036,7 @@
      "size": 454994,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
-     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     },
     {
      "id": "1c5d1b5687e470b7",
@@ -2005,7 +2045,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0AEAE8FB",
@@ -2016,7 +2056,47 @@
      "size": 456583,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
-     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    },
+    {
+     "id": "6da056dd97a755f1",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "859010A1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.1.bps",
+     "sha256": "6da056dd97a755f1a8b209cf59b834b47899f97e32c9211eb9dbbf7ddfc2752e",
+     "size": 456099,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    },
+    {
+     "id": "1508e08e95779561",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "305C85B2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1508e08e95779561355ce3119cdf90c8a3d65a8f219daded83cbe8cca7d961d8",
+     "size": 457671,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     }
    ],
    "produced_by": []
@@ -4931,7 +5011,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0AEAE8FB",
@@ -4942,7 +5022,7 @@
      "size": 454994,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
-     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     }
    ]
   },
@@ -8182,13 +8262,33 @@
    ],
    "patches": [
     {
+     "id": "1cfc59d98b32baa8",
+     "game": "Poyon's Dungeon Room",
+     "variant": "poyon-dungeon-room-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F368DA6",
+     "target_crc32": "B4F5F389",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/poyon-dungeon-room-v1.0.1/poyon-dungeon-room-en-1.0.1.bps",
+     "sha256": "1cfc59d98b32baa8c16e70e34949012afa33ba335bb3ce6295aefd161db1c2af",
+     "size": 162386,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0.1",
+     "notes": "# Poyon's Dungeon Room v1.0.1\n\nEnglish translation update for Daikaijuu Monogatari: Poyon no Dungeon Room (Game Boy Color). Apply `poyon-dungeon-room-en-1.0.1.bps` to the original Japanese ROM (CRC32 `2F368DA6`). The patched ROM's CRC32 is `B4F5F389`. Saves made with v1.0 keep working.\n\n## Changes since v1.0\n\n- The summoning spell in Relic Red B1F can now be typed in English (SEADRAKE), so the Sea Dragon can be summoned. Magma Man now hints at where to find it.\n- The screen where you choose a stat to raise is in English.\n- The nut names that appear in battle after \"Guess What?\" are in English; they were garbled.\n- The moves of two enemies, Pagu and Green Dragon, are in English; they were garbled.\n- Room reports show \"NO\" before the room number again.\n- Second lines of dialogue no longer start one pixel too far left (44 pages).\n\n## Testing limits\n\nThe fixes were tested by jumping to each scene in an emulator. Not played from start to finish, link play not tested again for this version, and not tested on real hardware.\n\nMade with AI by Claude and Codex. Please do not upload this hobby translation to ROM hacking sites. Details: games/poyon-dungeon-room/README.md."
+    },
+    {
      "id": "67855020585a1236",
      "game": "Poyon's Dungeon Room",
      "variant": "poyon-dungeon-room-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2F368DA6",
@@ -8409,6 +8509,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/PocketProWrestlingGBC_0.9",
      "notes": "**Pocket Pro Wrestling - Perfect Wrestler** (J-Wing, 2000) is a wrestling game with twelve fighters, two of them hidden, on a ring that scrolls in all directions. Champion Road takes you through all rivals to the belt, Exhibition Match is a single fight, Elimination Match a battle of two teams of three, and Challenge Match counts how many opponents you beat in a row.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Pocket Pro Wrestling - Perfect Wrestler (Japan)*, 2 MB, CRC32 D4EBBA41) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps` | normal | 2EF85E33 |\n| `Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 2FF9084C |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Pocket.Pro.Wrestling.Perfect.Wrestler.GBC.EN.v0.9.bps\" \"Pocket Pro Wrestling - Perfect Wrestler (Japan).gbc\" \"Pocket Pro Wrestling - Perfect Wrestler (EN …"
+    }
+   ]
+  },
+  "305C85B2": {
+   "crc32": "305C85B2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1508e08e95779561",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "305C85B2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1508e08e95779561355ce3119cdf90c8a3d65a8f219daded83cbe8cca7d961d8",
+     "size": 457671,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     }
    ]
   },
@@ -15954,6 +16082,57 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BlackOnyxGBC_0.9",
      "notes": "**The Black Onyx** is the 2001 Game Boy Color remake of Bullet-Proof Software's 1984 role-playing game, released by Taito only in Japan. Heroes gather in the town of Utsuro, where the Black Tower soars to the sky, and descend into the maze beneath it to find the legendary Black Onyx, said to grant eternal life and boundless power. Many have tried; none came back. Play the Legend mode, or the Legacy mode that recreates the original 1984 game.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the two .bps patches to *Black Onyx, The (Japan).gbc* (No-Intro, 1 MB, CRC32 582FE338) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension. Apply only one patch, always to the original Japanese ROM.\n\n| Patch | Text | Patched ROM CRC32 |\n| --- | --- | --- |\n| `The.Black.Onyx.GBC.EN.v0.9.1.bps` | mixed case | AA77499F |\n| `The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps` | ALL CAPS | F808CBCA |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1).gbc\"\n    flips --apply \"The.Black.Onyx.GBC.EN.v0.9.1.ALL.CAPS.bps\" \"Black Onyx, The (Japan).gbc\" \"The Black Onyx (EN v0.9.1 ALL CAPS).gbc\"\n\nYou must provide …"
+    }
+   ],
+   "produced_by": []
+  },
+  "58421179": {
+   "crc32": "58421179",
+   "size": 1048576,
+   "names": [
+    "Ganso! Doubutsu Uranai (Japan) (Proto)",
+    "Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle"
+   ],
+   "patches": [
+    {
+     "id": "1c333e67fa2ef1d7",
+     "game": "Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle",
+     "variant": "GansoDoubutsuUranai.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58421179",
+     "target_crc32": "FC68AD80",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GansoDoubutsuUranaiGBC_0.9/GansoDoubutsuUranai.EN.v0.9.bps",
+     "sha256": "1c333e67fa2ef1d7c78c6464949aa985d3fa52976470995ca629d60d9a33f9e6",
+     "size": 235462,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9",
+     "notes": "**Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle** (\"The Original! Animal Fortunes GB + Love Puzzle\", Culture Brain, 2001) was never sold: this is a prototype. Doubutsu Uranai was a big fashion in Japan around the year 2000: your date of birth makes you one of 60 characters, from the \"Long-Distance Runner Cheetah\" to the \"Merciful Tiger\". A fortune teller with a crystal ball reads your character, your day and how well you get on with somebody else. In the Love Puzzle you clear blocks with suns, moons and planets, and an angel then tells you about your crush: the right gift, a place for a date, a killer line, the things that are taboo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ganso! Doubutsu Uranai (Japan) (Proto)*, 1 MB, CRC32 58421179) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GansoDoubutsuUranai.EN.v0.9.bps` | normal | FC68AD80 |\n| `GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 891381A5 …"
+    },
+    {
+     "id": "140a37d076f1747c",
+     "game": "Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle",
+     "variant": "GansoDoubutsuUranai.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58421179",
+     "target_crc32": "891381A5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GansoDoubutsuUranaiGBC_0.9/GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "140a37d076f1747c6ef34faeef321ad49351a5148a06ac339575b2169f3a28e8",
+     "size": 236471,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9",
+     "notes": "**Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle** (\"The Original! Animal Fortunes GB + Love Puzzle\", Culture Brain, 2001) was never sold: this is a prototype. Doubutsu Uranai was a big fashion in Japan around the year 2000: your date of birth makes you one of 60 characters, from the \"Long-Distance Runner Cheetah\" to the \"Merciful Tiger\". A fortune teller with a crystal ball reads your character, your day and how well you get on with somebody else. In the Love Puzzle you clear blocks with suns, moons and planets, and an angel then tells you about your crush: the right gift, a place for a date, a killer line, the things that are taboo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ganso! Doubutsu Uranai (Japan) (Proto)*, 1 MB, CRC32 58421179) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GansoDoubutsuUranai.EN.v0.9.bps` | normal | FC68AD80 |\n| `GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 891381A5 …"
     }
    ],
    "produced_by": []
@@ -23701,6 +23880,34 @@
     }
    ]
   },
+  "859010A1": {
+   "crc32": "859010A1",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6da056dd97a755f1",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "859010A1",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.1.bps",
+     "sha256": "6da056dd97a755f1a8b209cf59b834b47899f97e32c9211eb9dbbf7ddfc2752e",
+     "size": 456099,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    }
+   ]
+  },
   "85C984F2": {
    "crc32": "85C984F2",
    "size": 262144,
@@ -24387,6 +24594,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/NakayoshiPet2GBC_0.9",
      "notes": "**Nakayoshi Pet Series 2 - Kawaii Usagi** (MTO, 2000) is the second pet game of the series. This time the box holds a rabbit. You feed it, brush it, cut its claws, clean its place in the garden and go out with it: to your room, to the yard, to the park or to the pet shop. The album has 109 photos.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Nakayoshi Pet Series 2 - Kawaii Usagi (Japan)*, 1 MB, CRC32 866095C2) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `NakayoshiPet2.EN.v0.9.bps` | normal | 3C9B59F7 |\n| `NakayoshiPet2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 88DE3049 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"NakayoshiPet2.EN.v0.9.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9).gbc\"\n    flips --apply \"NakayoshiPet2.EN.v0.9.ALL.CAPS.bps\" \"Nakayoshi Pet Series 2 - Kawaii Usagi (Japan).gbc\" \"Nakayoshi Pet Series 2 - Cute Rabbit (EN v0.9 ALL …"
+    }
+   ]
+  },
+  "891381A5": {
+   "crc32": "891381A5",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "140a37d076f1747c",
+     "game": "Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle",
+     "variant": "GansoDoubutsuUranai.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58421179",
+     "target_crc32": "891381A5",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GansoDoubutsuUranaiGBC_0.9/GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "140a37d076f1747c6ef34faeef321ad49351a5148a06ac339575b2169f3a28e8",
+     "size": 236471,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9",
+     "notes": "**Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle** (\"The Original! Animal Fortunes GB + Love Puzzle\", Culture Brain, 2001) was never sold: this is a prototype. Doubutsu Uranai was a big fashion in Japan around the year 2000: your date of birth makes you one of 60 characters, from the \"Long-Distance Runner Cheetah\" to the \"Merciful Tiger\". A fortune teller with a crystal ball reads your character, your day and how well you get on with somebody else. In the Love Puzzle you clear blocks with suns, moons and planets, and an angel then tells you about your crush: the right gift, a place for a date, a killer line, the things that are taboo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ganso! Doubutsu Uranai (Japan) (Proto)*, 1 MB, CRC32 58421179) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GansoDoubutsuUranai.EN.v0.9.bps` | normal | FC68AD80 |\n| `GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 891381A5 …"
     }
    ]
   },
@@ -31388,7 +31623,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "2F368DA6",
@@ -32884,6 +33119,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-5-kabuto-v1.0",
      "notes": "First release. Apply one patch to Medarot 5 - Susutake Mura no Tenkousei - Kabuto (Japan), CRC32 A3C1756E. medarot-5-kabuto-en-1.0.bps uses the Medabots names (patched CRC32 B4DADC12); medarot-5-kabuto-en-medarot-names-1.0.bps uses the Medarot names (patched CRC32 E050C57D). The two -for-F8A6FEE2 files are for a copy whose header title bytes differ (CRC32 F8A6FEE2); they give the same patched ROMs. See games/medarot-5-kabuto/README.md for instructions."
+    }
+   ]
+  },
+  "B4F5F389": {
+   "crc32": "B4F5F389",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1cfc59d98b32baa8",
+     "game": "Poyon's Dungeon Room",
+     "variant": "poyon-dungeon-room-en-1.0.1",
+     "version": "1.0.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2F368DA6",
+     "target_crc32": "B4F5F389",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/PokemonGoDB/gameboy-english-patches/poyon-dungeon-room-v1.0.1/poyon-dungeon-room-en-1.0.1.bps",
+     "sha256": "1cfc59d98b32baa8c16e70e34949012afa33ba335bb3ce6295aefd161db1c2af",
+     "size": 162386,
+     "source": "PokemonGoDB/gameboy-english-patches",
+     "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/poyon-dungeon-room-v1.0.1",
+     "notes": "# Poyon's Dungeon Room v1.0.1\n\nEnglish translation update for Daikaijuu Monogatari: Poyon no Dungeon Room (Game Boy Color). Apply `poyon-dungeon-room-en-1.0.1.bps` to the original Japanese ROM (CRC32 `2F368DA6`). The patched ROM's CRC32 is `B4F5F389`. Saves made with v1.0 keep working.\n\n## Changes since v1.0\n\n- The summoning spell in Relic Red B1F can now be typed in English (SEADRAKE), so the Sea Dragon can be summoned. Magma Man now hints at where to find it.\n- The screen where you choose a stat to raise is in English.\n- The nut names that appear in battle after \"Guess What?\" are in English; they were garbled.\n- The moves of two enemies, Pagu and Green Dragon, are in English; they were garbled.\n- Room reports show \"NO\" before the room number again.\n- Second lines of dialogue no longer start one pixel too far left (44 pages).\n\n## Testing limits\n\nThe fixes were tested by jumping to each scene in an emulator. Not played from start to finish, link play not tested again for this version, and not tested on real hardware.\n\nMade with AI by Claude and Codex. Please do not upload this hobby translation to ROM hacking sites. Details: games/poyon-dungeon-room/README.md."
     }
    ]
   },
@@ -35857,6 +36120,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/qui-qui-v1.0",
      "notes": "# Qui Qui (Game Boy Color) - AI English translation patch v1.0\n\n**Qui Qui** (クイクイ) is Magical Company's 1999 Game Boy Color creature-raising game, released only in Japan. You name your own little planet and raise three Qui Qui creatures (Earth, Water and Green). Each month you send them down Training Roads that you build from habitat panels, where they meet the road residents, grow and evolve into new forms. Then you take them to the spaceport to battle rivals, all to win the Galaxy One tournament. Your father is waiting somewhere beyond it, held on Battle Planet.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nEach picture shows the original game on the left and the patched game on the right.\n\n**What's translated**\n\n* The whole script: 875 dialogue messages (the intro, training roads and their residents, evolution, rival visits, battles, the Galaxy One tournament, the prison on Battle Planet, all four endings and the staff credits), including 50 unused lines that can't be seen in normal play.\n* All 314 pieces of menu and screen text: name entry (Latin letters), the main and training menus, the road map and …"
+    }
+   ]
+  },
+  "C2D3EA08": {
+   "crc32": "C2D3EA08",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b3bdf19c463fd7dd",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "C2D3EA08",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "b3bdf19c463fd7dd55618a302f14612e450d25ebb86a9542d409484fa9032fef",
+     "size": 457687,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     }
    ]
   },
@@ -38873,7 +39164,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0AEAE8FB",
@@ -38884,7 +39175,7 @@
      "size": 456583,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
-     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.bps` | normal | 1B3E3933 |\n| `TotsugekiPapparatai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | D1C15DAD |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"TotsugekiPapparatai.EN.v0.9.bps\" \"Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible).gbc\" \"Totsugeki Papparatai (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
     }
    ]
   },
@@ -47117,6 +47408,34 @@
     }
    ]
   },
+  "F7F82024": {
+   "crc32": "F7F82024",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0822c8c4928bdc43",
+     "game": "Totsugeki! Papparatai",
+     "variant": "TotsugekiPapparatai.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0AEAE8FB",
+     "target_crc32": "F7F82024",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/TotsugekiPapparataiGBC_0.9/TotsugekiPapparatai.EN.v0.9.2.bps",
+     "sha256": "0822c8c4928bdc43d367393710ef05825afce0ead99f960a7c6741a7136fd976",
+     "size": 456121,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/TotsugekiPapparataiGBC_0.9",
+     "notes": "**Totsugeki! Papparatai** (\"Charge! Papparatai\", J-Wing, 2000) is the game of the slapstick manga and anime about the worst squad of the army. In **Story Mode** you follow Mizushima, Ranko or the Jealous Mask through 22 chapters with eight kinds of action games in between, choices and nine endings. **Attack Mode** is for high scores, **Battle Mode** for two players with a link cable.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.2**: a further Japanese-to-English fidelity pass revises 15 dialogue lines from v0.9.1, restoring more precise language, original comic references and character dialogue. The v0.9.1 review covered all 22 chapters (2,450 text records, including 96 choice options). Both v0.9.2 editions passed static script checks and BPS round-trip verification; a new complete playthrough was not performed.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)*, 4 MB, CRC32 0AEAE8FB) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `TotsugekiPapparatai.EN.v0.9.2.bps` | normal | F7F82024 |\n| `TotsugekiPapparatai.EN.v0.9.2.ALL.CAPS.bps` | ALL …"
+    }
+   ]
+  },
   "F8022604": {
    "crc32": "F8022604",
    "size": 262144,
@@ -47868,6 +48187,34 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaranKoronGBC_0.9",
      "notes": "**Karan Koron Academy** (*GB Karan Koron Gakuen - Hanafuda Mahjong*) is a game of riichi mahjong and hanafuda (koi-koi) by J-Wing and Mics for the Game Boy Color, released only in Japan in 2000. You play against 16 schoolgirls, each with her own style. Mahjong has a round robin and single games on three levels. Hanafuda has a tournament and a climb from 3rd kyu to 9th dan.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *GB Karan Koron Gakuen - Hanafuda Mahjong (Japan)*, 2 MB, CRC32 AABA1EA4) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `Karan.Koron.Academy.GBC.EN.v0.9.bps` | normal | FC48F189 |\n| `Karan.Koron.Academy.GBC.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 9612E614 |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Karan.Koron.Academy.GBC.EN.v0.9.bps\" \"GB Karan Koron Gakuen - Hanafuda Mahjong (Japan).gbc\" \"GB Karan Koron Gakuen (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
+  "FC68AD80": {
+   "crc32": "FC68AD80",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1c333e67fa2ef1d7",
+     "game": "Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle",
+     "variant": "GansoDoubutsuUranai.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "58421179",
+     "target_crc32": "FC68AD80",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GansoDoubutsuUranaiGBC_0.9/GansoDoubutsuUranai.EN.v0.9.bps",
+     "sha256": "1c333e67fa2ef1d7c78c6464949aa985d3fa52976470995ca629d60d9a33f9e6",
+     "size": 235462,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GansoDoubutsuUranaiGBC_0.9",
+     "notes": "**Ganso! Doubutsu Uranai GB + Renai Uranai Puzzle** (\"The Original! Animal Fortunes GB + Love Puzzle\", Culture Brain, 2001) was never sold: this is a prototype. Doubutsu Uranai was a big fashion in Japan around the year 2000: your date of birth makes you one of 60 characters, from the \"Long-Distance Runner Cheetah\" to the \"Merciful Tiger\". A fortune teller with a crystal ball reads your character, your day and how well you get on with somebody else. In the Love Puzzle you clear blocks with suns, moons and planets, and an angel then tells you about your crush: the right gift, a place for a date, a killer line, the things that are taboo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Ganso! Doubutsu Uranai (Japan) (Proto)*, 1 MB, CRC32 58421179) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GansoDoubutsuUranai.EN.v0.9.bps` | normal | FC68AD80 |\n| `GansoDoubutsuUranai.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 891381A5 …"
     }
    ]
   },
