@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 272 |
+| Game Boy Color | 385 | 273 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (382)
+## Titles with translation patches (383)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -173,6 +173,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | Kanji Boy | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9) |
 | ✅ | Kanji Boy 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9) |
+| ✅ | Kanji Boy 3 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy3GBC_0.9) |
 | ✅ | Kanji Shishuu | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | Kanzume Monsters Parfait | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
 | ✅ | Karamuchou wa Oosawagi! - Okawari! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KaramuchoOkawariGBC_0.9) |
@@ -1050,7 +1051,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen** | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | ✅ | **Kanji Boy** | `18CAA513` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoyGBC_0.9) |
 | ✅ | **Kanji Boy 2** | `81FD8918` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy2GBC_0.9) |
-|  | Kanji Boy 3 | `2D4D8597` | — |
+| ✅ | **Kanji Boy 3** | `2D4D8597` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiBoy3GBC_0.9) |
 |  | Kanji de Puzzle | `25EFA1D7` | — |
 | ✅ | **Kanji Shishuu** | `29A1932F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanjiShishuuGBC_0.9) |
 | ✅ | **Kanzume Monsters Parfait** | `6D5B59C0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KanzumeMonstersParfaitGBC_0.9) |
