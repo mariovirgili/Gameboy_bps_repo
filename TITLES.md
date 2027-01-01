@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 274 |
+| Game Boy Color | 385 | 275 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (384)
+## Titles with translation patches (385)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -83,6 +83,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Doraemon - Aruke Aruke Labyrinth | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonLabyrinthGBC_0.9) |
 | ✅ | Doraemon - Kimi to Pet no Monogatari | Game Boy Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-pet-v1.1) |
 | ✅ | Doraemon no Quiz Boy | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
+| ✅ | Doraemon no Quiz Boy 2 | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonNoQuizBoy2GBC_0.9) |
 | ✅ | Doraemon no Study Boy - Gakushuu Kanji Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
 | ✅ | Doraemon no Study Boy - Kanji Yomikaki Master | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9) |
 | ✅ | Doraemon no Study Boy - Kuku Game | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |
@@ -959,7 +960,7 @@ Last change to the patch catalog: 2027-01-01.
 |  | Doraemon Kart 2 | `CF1A2038` | — |
 |  | Doraemon Memories - Nobita no Omoide Daibouken | `D187CEC4` | — |
 | ✅ | **Doraemon no Quiz Boy** | `3BBF9EA8` `915356E3` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-quiz-boy-v1.0) |
-|  | Doraemon no Quiz Boy 2 | `9E80199A` | — |
+| ✅ | **Doraemon no Quiz Boy 2** | `9E80199A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonNoQuizBoy2GBC_0.9) |
 | ✅ | **Doraemon no Study Boy - Gakushuu Kanji Game** | `67413F65` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kanji-v1.0) |
 | ✅ | **Doraemon no Study Boy - Kanji Yomikaki Master** | `70156DA7` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/StudyBoyKanjiGBC_0.9) |
 | ✅ | **Doraemon no Study Boy - Kuku Game** | `A8A353D8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/doraemon-kuku-v1.0) |

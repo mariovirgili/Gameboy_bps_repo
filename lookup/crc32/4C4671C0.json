@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4C4671C0"
+ },
+ "crc32": "4C4671C0",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "3d77baf211bdf150",
+   "game": "Doraemon no Quiz Boy 2",
+   "variant": "DoraemonNoQuizBoy2.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9E80199A",
+   "target_crc32": "4C4671C0",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/DoraemonNoQuizBoy2GBC_0.9/DoraemonNoQuizBoy2.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "3d77baf211bdf150cb3c9d4a34479756a0d69b44925755629768d94fae58fdc5",
+   "size": 667096,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/DoraemonNoQuizBoy2GBC_0.9",
+   "notes": "**Doraemon no Quiz Boy 2** (Shogakukan) is a school quiz with more than **5000 questions** about maths, Japanese, science, society, sport, music and Doraemon himself. In **Practice** you choose a subject and win items. In **Challenge** you meet Gian, Suneo, Shizuka and Dekisugi in four games: Up-Down Quiz, Time Trial, Panel Attack and Bingo Quiz.\n\nThe questions follow the books of Japanese schools. In the questions about the Japanese language the kanji and kana **stay in Japanese**, because they are the exercise, and the question and the meaning are in English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Doraemon no Quiz Boy 2 (Japan)*, 1 MB, CRC32 9E80199A) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `DoraemonNoQuizBoy2.EN.v0.9.bps` | normal | 30D55833 |\n| `DoraemonNoQuizBoy2.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4C4671C0 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ]
+}
