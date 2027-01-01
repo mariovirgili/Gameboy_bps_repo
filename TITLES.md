@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 284 |
+| Game Boy Color | 385 | 285 |
 
 Last change to the patch catalog: 2027-01-01.
 
-## Titles with translation patches (394)
+## Titles with translation patches (395)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -121,6 +121,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1) |
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
+| ✅ | Gimmick Land | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1) |
 | ✅ | Golf Ou - The King of Golf | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 | ✅ | Grand Casino | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9) |
@@ -1002,7 +1003,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Gensou Maden Saiyuuki - Sabaku no Shijin** | `918A40E7` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
 |  | Get Chuu Club - Minna no Konchuu Daizukan | `9EBDB6C6` | — |
 |  | Get!! Loto Club | `910E6FDE` | — |
-|  | Gimmick Land | `228D0B0C` | — |
+| ✅ | **Gimmick Land** | `228D0B0C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
 |  | Golf Daisuki! | `80444A86` | — |
 | ✅ | **Golf Ou - The King of Golf** | `634B2D43` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 |  | Gonta no Okiraku Daibouken | `E45E99D2` | — |

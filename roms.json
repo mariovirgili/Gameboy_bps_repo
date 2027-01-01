@@ -6212,6 +6212,57 @@
     }
    ]
   },
+  "228D0B0C": {
+   "crc32": "228D0B0C",
+   "size": 2097152,
+   "names": [
+    "Gimmick Land",
+    "Gimmick Land (Japan) (Proto)"
+   ],
+   "patches": [
+    {
+     "id": "24907974df616c48",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "3BC993F5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.bps",
+     "sha256": "24907974df616c4806eb6b794df138fca75d358eb49a869707370d5baa2fd5f5",
+     "size": 253269,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+    },
+    {
+     "id": "46f78a74a2f49fe6",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "4ABA321D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "46f78a74a2f49fe6aa1f9ccd7d3cf45463237997f76ab44f644e94d822785eff",
+     "size": 253255,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
   "228F0B85": {
    "crc32": "228F0B85",
    "size": 262144,
@@ -10518,6 +10569,34 @@
    ],
    "produced_by": []
   },
+  "3BC993F5": {
+   "crc32": "3BC993F5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "24907974df616c48",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "3BC993F5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.bps",
+     "sha256": "24907974df616c4806eb6b794df138fca75d358eb49a869707370d5baa2fd5f5",
+     "size": 253269,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+    }
+   ]
+  },
   "3C1C5EB4": {
    "crc32": "3C1C5EB4",
    "size": 524288,
@@ -13618,6 +13697,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-cardrobottle-kuwagata-v1.0",
      "notes": "First release. Apply one patch to the original Medarot Cardrobottle - Kuwagata Version (Japan), CRC32 A3735F81. Patched CRC32: 4AAC667C (medarot-cardrobottle-kuwagata-en-1.0.bps, Medabots names), E8646421 (medarot-cardrobottle-kuwagata-en-medarot-names-1.0.bps, Medarot names). See games/medarot-cardrobottle-kuwagata/README.md."
+    }
+   ]
+  },
+  "4ABA321D": {
+   "crc32": "4ABA321D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "46f78a74a2f49fe6",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "4ABA321D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "46f78a74a2f49fe6aa1f9ccd7d3cf45463237997f76ab44f644e94d822785eff",
+     "size": 253255,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
     }
    ]
   },
