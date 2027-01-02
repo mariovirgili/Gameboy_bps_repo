@@ -5,11 +5,11 @@ Every Japanese Game Boy and Game Boy Color title (and edition with content missi
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | Game Boy | 483 | 110 |
-| Game Boy Color | 385 | 285 |
+| Game Boy Color | 385 | 286 |
 
-Last change to the patch catalog: 2027-01-01.
+Last change to the patch catalog: 2027-01-02.
 
-## Titles with translation patches (395)
+## Titles with translation patches (396)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -121,7 +121,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Gem Gem | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/gem-gem-v1.0.1) |
 | ✅ | Genjin Cottsu | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/genjin-cottsu-v1.0.1) |
 | ✅ | Gensou Maden Saiyuuki - Sabaku no Shijin | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
-| ✅ | Gimmick Land | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
+| ✅ | Gimmick Land | Game Boy Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
 | ✅ | Go Go Ackman | Game Boy | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.1) |
 | ✅ | Golf Ou - The King of Golf | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 | ✅ | Grand Casino | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GrandCasinoGBC_0.9) |
@@ -195,6 +195,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | Kinniku Banzuke GB 2 - Mezase! Muscle Champion | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
 | ✅ | Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden! | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB3GBC_0.9) |
 | ✅ | Kinnikuman - The Dream Match | Game Boy | **English**: [PokemonGoDB v1.0.2](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kinnikuman-dream-match-v1.0.2) |
+| ✅ | Kisekae Series 3 - Kisekae Hamster | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9) |
 | ✅ | Kitchen Panic | Game Boy | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kitchen-panic-v1.0.1) |
 | ✅ | Koguru Guruguru - Guruguru to Nakayoshi | Game Boy Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
 | ✅ | Konchuu Fighters | Game Boy Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
@@ -1003,7 +1004,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Gensou Maden Saiyuuki - Sabaku no Shijin** | `918A40E7` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/saiyuki-v1.0) |
 |  | Get Chuu Club - Minna no Konchuu Daizukan | `9EBDB6C6` | — |
 |  | Get!! Loto Club | `910E6FDE` | — |
-| ✅ | **Gimmick Land** | `228D0B0C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
+| ✅ | **Gimmick Land** | `228D0B0C` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9) |
 |  | Golf Daisuki! | `80444A86` | — |
 | ✅ | **Golf Ou - The King of Golf** | `634B2D43` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GolfOuGBC_0.9) |
 |  | Gonta no Okiraku Daibouken | `E45E99D2` | — |
@@ -1084,7 +1085,7 @@ Last change to the patch catalog: 2027-01-01.
 | ✅ | **Kinniku Banzuke GB 2 - Mezase! Muscle Champion** | `42DE9092` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB2GBC_0.9) |
 | ✅ | **Kinniku Banzuke GB 3 - Shinseiki Survival Retsuden!** | `E2F6253E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MuscleRankingGB3GBC_0.9) |
 |  | Kisekae Series 2 - Oshare Nikki | `948F4A96` `E915337C` | — |
-|  | Kisekae Series 3 - Kisekae Hamster | `A29D862F` | — |
+| ✅ | **Kisekae Series 3 - Kisekae Hamster** | `A29D862F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9) |
 | ✅ | **Koguru Guruguru - Guruguru to Nakayoshi** | `D6050F64` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KoguruGuruguruGBC_0.9) |
 | ✅ | **Konchuu Fighters** | `C6758B0B` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-fighters-v1.0) |
 | ✅ | **Konchuu Hakase 2** | `B6381744` `D390430E` | **English**: [PokemonGoDB v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/konchuu-hakase-2-v1.0.1) |

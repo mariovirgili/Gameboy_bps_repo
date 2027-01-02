@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4001A3FF"
+ },
+ "crc32": "4001A3FF",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "6a39bc77470590fb",
+   "game": "Kisekae Series 3 - Kisekae Hamster",
+   "variant": "KisekaeHamster.GBC.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "gbc",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A29D862F",
+   "target_crc32": "4001A3FF",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KisekaeHamsterGBC_0.9/KisekaeHamster.GBC.EN.v0.9.bps",
+   "sha256": "6a39bc77470590fb3db3b051e8d02c0700ba66c8568edd8d240a9142c80b93bd",
+   "size": 424982,
+   "source": "mariovirgili/Gameboy-AI_Translation",
+   "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9",
+   "notes": "English fan-translation patch for **Kisekae Series 3 - Kisekae Hamster** (Game Boy Color, Japan).\n\n## Features\n- English dialogue, registration, town, castle, menus, Ham Type quiz and profiles.\n- Ham Life career guidance, activities, calendar, exams, graduation and relationship events.\n- English title lettering (Dress-Up Hamster) and ending credits.\n\n## Patching\nApply the BPS patch to your own unmodified Japanese ROM.\n- Source CRC32: `A29D862F`\n- Patched CRC32: `4001A3FF`\n- Source size: 2 MiB\n\nNo ROM is included. See the attached README for checksums and detailed instructions.\n\n## Testing\nThe BPS is verified byte-for-byte, and the final title and registration were tested in PyBoy. The known inline-dialogue bank inventory is clear; some later event paths, endings, graphical labels and actual link transactions remain untested. This is v0.9, not a claim of exhaustive coverage. Please report any remaining Japanese or issues.\n\nUnofficial fan translation. All rights in the original game remain with their respective owners."
+  }
+ ]
+}

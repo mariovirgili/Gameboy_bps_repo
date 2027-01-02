@@ -15,7 +15,7 @@
    "version": "0.9",
    "language": "en",
    "platform": "gbc",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "228D0B0C",
@@ -26,7 +26,7 @@
    "size": 253269,
    "source": "mariovirgili/Gameboy-AI_Translation",
    "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
-   "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+   "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
   }
  ]
 }

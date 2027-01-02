@@ -6221,13 +6221,53 @@
    ],
    "patches": [
     {
+     "id": "7fa3ade156d6da7f",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "77CD458F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.1.bps",
+     "sha256": "7fa3ade156d6da7ff7b71870886a4b52576f334c2bacc33df03e6d291e9205d0",
+     "size": 253194,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
+    },
+    {
+     "id": "1ef1e3801a872ce0",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "5E0336A7",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1ef1e3801a872ce0039f9941b83ecc039c5930d0486fa545b55f055b43a1483f",
+     "size": 253178,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
+    },
+    {
      "id": "24907974df616c48",
      "game": "Gimmick Land",
      "variant": "GimmickLand.EN.v0.9",
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "228D0B0C",
@@ -6238,7 +6278,7 @@
      "size": 253269,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
-     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     },
     {
      "id": "46f78a74a2f49fe6",
@@ -6247,7 +6287,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "228D0B0C",
@@ -6258,7 +6298,7 @@
      "size": 253255,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
-     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     }
    ],
    "produced_by": []
@@ -10582,7 +10622,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "228D0B0C",
@@ -10593,7 +10633,7 @@
      "size": 253269,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
-     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     }
    ]
   },
@@ -11191,6 +11231,34 @@
     }
    ],
    "produced_by": []
+  },
+  "4001A3FF": {
+   "crc32": "4001A3FF",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6a39bc77470590fb",
+     "game": "Kisekae Series 3 - Kisekae Hamster",
+     "variant": "KisekaeHamster.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A29D862F",
+     "target_crc32": "4001A3FF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KisekaeHamsterGBC_0.9/KisekaeHamster.GBC.EN.v0.9.bps",
+     "sha256": "6a39bc77470590fb3db3b051e8d02c0700ba66c8568edd8d240a9142c80b93bd",
+     "size": 424982,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9",
+     "notes": "English fan-translation patch for **Kisekae Series 3 - Kisekae Hamster** (Game Boy Color, Japan).\n\n## Features\n- English dialogue, registration, town, castle, menus, Ham Type quiz and profiles.\n- Ham Life career guidance, activities, calendar, exams, graduation and relationship events.\n- English title lettering (Dress-Up Hamster) and ending credits.\n\n## Patching\nApply the BPS patch to your own unmodified Japanese ROM.\n- Source CRC32: `A29D862F`\n- Patched CRC32: `4001A3FF`\n- Source size: 2 MiB\n\nNo ROM is included. See the attached README for checksums and detailed instructions.\n\n## Testing\nThe BPS is verified byte-for-byte, and the final title and registration were tested in PyBoy. The known inline-dialogue bank inventory is clear; some later event paths, endings, graphical labels and actual link transactions remain untested. This is v0.9, not a claim of exhaustive coverage. Please report any remaining Japanese or issues.\n\nUnofficial fan translation. All rights in the original game remain with their respective owners."
+    }
+   ]
   },
   "4002FE88": {
    "crc32": "4002FE88",
@@ -13713,7 +13781,7 @@
      "version": "0.9",
      "language": "en",
      "platform": "gbc",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "228D0B0C",
@@ -13724,7 +13792,7 @@
      "size": 253255,
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
-     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.bps` | normal | 3BC993F5 |\n| `GimmickLand.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 4ABA321D |\n\nWith Floating IPS on the command line:\n\n    flips --apply \"GimmickLand.EN.v0.9.bps\" \"Gimmick Land (Japan) (Proto).gbc\" \"Gimmick Land (EN v0.9).gbc\"\n    flips --apply …"
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     }
    ]
   },
@@ -17662,6 +17730,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/robopon-bombom-gbc-v1.0.1",
      "notes": "Fixes six short menu and message lines that showed the wrong English, and three symbols. Apply to a fresh copy of Robot Poncots - Comic Bom Bom Special Version (Japan), CRC32 4AA209CD. Patched ROM CRC32 5DD6D5E5. See the game page."
+    }
+   ]
+  },
+  "5E0336A7": {
+   "crc32": "5E0336A7",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1ef1e3801a872ce0",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "5E0336A7",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "1ef1e3801a872ce0039f9941b83ecc039c5930d0486fa545b55f055b43a1483f",
+     "size": 253178,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     }
    ]
   },
@@ -21979,6 +22075,34 @@
      "source": "PokemonGoDB/gameboy-english-patches",
      "page": "https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/medarot-2-kuwagata-v1.0",
      "notes": "v1.0: first release. The whole game in English, in two editions (Medabots names or Medarot names), with an Animations On/Off setting on the Setup screen. Original ROM CRC32 5B8FFD37.\n\nDetails and how to patch: https://github.com/PokemonGoDB/gameboy-english-patches/blob/main/games/medarot-2-kuwagata/README.md"
+    }
+   ]
+  },
+  "77CD458F": {
+   "crc32": "77CD458F",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7fa3ade156d6da7f",
+     "game": "Gimmick Land",
+     "variant": "GimmickLand.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "228D0B0C",
+     "target_crc32": "77CD458F",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/GimmickLandGBC_0.9/GimmickLand.EN.v0.9.1.bps",
+     "sha256": "7fa3ade156d6da7ff7b71870886a4b52576f334c2bacc33df03e6d291e9205d0",
+     "size": 253194,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/GimmickLandGBC_0.9",
+     "notes": "**Gimmick Land** (AlphaDream, 2001) is a role-playing game that was finished for the Game Boy Color but never sold; it became *Tomato Adventure* on the Game Boy Advance. In the Ketchup Kingdom only children live. DeMille hates tomatoes and has to live in Kobore Village. When King Abira takes his friend Pasaran away, he sets out to beat the Super Kids and to open the Gimmick Palace. In battle you fight with toys, the Gimmicks, and each of them is a small game of its own.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.1 — targeted fidelity update:** ChatGPT checked 14 previously adapted dialogue entries against the original Japanese ROM and restored the references to marriage, brides and kisses, including Pasaran’s closing dialogue. The other 4,100 text entries remain unchanged. The previous v0.9.c files are retained below for archival purposes. This is a targeted review, not a full second translation.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Gimmick Land (Japan) (Proto)*, 2 MB, CRC32 228D0B0C) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `GimmickLand.EN.v0.9.1.bps` | normal | 77CD458F |\n| …"
     }
    ]
   },
@@ -29736,6 +29860,36 @@
      "source": "mariovirgili/Gameboy-AI_Translation",
      "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KatoHifumiShogiClassGBC_0.9",
      "notes": "**Katou Hifumi Kudan - Shougi Kyoushitsu** (Culture Brain, 1999), here *Kato Hifumi's Shogi Class*, teaches shogi, the Japanese chess. Hifumi Kato was one of the great players of the 20th century: a professional at the age of 14 and later Meijin, the holder of the highest title. The game has mate problems, positions in which you look for the next move, harder problems from the master himself, and 20 records of his games to replay.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Version 0.9.c**: the final \"c\" means that the text was translated and checked by Claude alone. A second check with ChatGPT is planned for a later version.\n\n**How to patch**\n\nApply **one** patch to the original Japanese ROM (No-Intro *Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)*, 1 MB, CRC32 A262269F) with Floating IPS, beat or ROM Patcher JS. Keep the .gbc extension.\n\n| Patch | Text | Patched CRC32 |\n| --- | --- | --- |\n| `KatoHifumiShogiClass.EN.v0.9.bps` | normal | ABD7E426 |\n| `KatoHifumiShogiClass.EN.v0.9.ALL.CAPS.bps` | ALL CAPS | 6144A56E |\n| `KatoHifumiShogiClass.EN.v0.9.WESTERN.PIECES.bps` | normal, pieces with letters | F58CEF31 |\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ],
+   "produced_by": []
+  },
+  "A29D862F": {
+   "crc32": "A29D862F",
+   "size": 2097152,
+   "names": [
+    "Kisekae Series 3 - Kisekae Hamster"
+   ],
+   "patches": [
+    {
+     "id": "6a39bc77470590fb",
+     "game": "Kisekae Series 3 - Kisekae Hamster",
+     "variant": "KisekaeHamster.GBC.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "gbc",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A29D862F",
+     "target_crc32": "4001A3FF",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/Gameboy_bps_repo/main/patches/mariovirgili/Gameboy-AI_Translation/KisekaeHamsterGBC_0.9/KisekaeHamster.GBC.EN.v0.9.bps",
+     "sha256": "6a39bc77470590fb3db3b051e8d02c0700ba66c8568edd8d240a9142c80b93bd",
+     "size": 424982,
+     "source": "mariovirgili/Gameboy-AI_Translation",
+     "page": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/KisekaeHamsterGBC_0.9",
+     "notes": "English fan-translation patch for **Kisekae Series 3 - Kisekae Hamster** (Game Boy Color, Japan).\n\n## Features\n- English dialogue, registration, town, castle, menus, Ham Type quiz and profiles.\n- Ham Life career guidance, activities, calendar, exams, graduation and relationship events.\n- English title lettering (Dress-Up Hamster) and ending credits.\n\n## Patching\nApply the BPS patch to your own unmodified Japanese ROM.\n- Source CRC32: `A29D862F`\n- Patched CRC32: `4001A3FF`\n- Source size: 2 MiB\n\nNo ROM is included. See the attached README for checksums and detailed instructions.\n\n## Testing\nThe BPS is verified byte-for-byte, and the final title and registration were tested in PyBoy. The known inline-dialogue bank inventory is clear; some later event paths, endings, graphical labels and actual link transactions remain untested. This is v0.9, not a claim of exhaustive coverage. Please report any remaining Japanese or issues.\n\nUnofficial fan translation. All rights in the original game remain with their respective owners."
     }
    ],
    "produced_by": []
